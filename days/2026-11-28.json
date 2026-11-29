@@ -1,0 +1,3212 @@
+{
+  "schema": 1,
+  "date": "2026-11-28",
+  "stories": [
+    {
+      "id": "2026-11-28-01",
+      "category": "culture",
+      "region": {
+        "country": "US",
+        "city": "New York",
+        "lat": 40.76,
+        "lng": -73.98
+      },
+      "headline": {
+        "en": "Macy's Thanksgiving Parade Marches On Saturday After First Weather Postponement in Its 100-Year History",
+        "ko": "Macy's 추수감사절 퍼레이드, 100년 역사상 처음 날씨로 연기됐다가 토요일에 열려",
+        "fr": "New York : la parade de Thanksgiving de Macy's a lieu samedi, après un report inédit en 100 ans à cause de la météo"
+      },
+      "hook": {
+        "en": "What did New York do when storms stopped its famous parade?",
+        "ko": "폭풍이 유명한 퍼레이드를 막자 뉴욕은 어떻게 했을까요?",
+        "fr": "Qu'a fait New York quand les tempêtes ont bloqué sa célèbre parade ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A storm forced New York to postpone its famous parade.",
+            "It was the first delay in the parade's history.",
+            "Two days later, thousands of people finally cheered."
+          ],
+          "easy_ko": [
+            "폭풍 때문에 뉴욕이 유명한 퍼레이드를 미뤄야 했어요.",
+            "퍼레이드 역사상 처음 있는 연기였어요.",
+            "이틀 뒤, 마침내 수많은 사람이 환호했어요."
+          ],
+          "normal": [
+            "The 100th Macy's Thanksgiving Day Parade marched through New York on Saturday, two days later than planned, after it was postponed for the first time in its history.",
+            "City officials and Macy's made the decision less than a day before the start, when forecasts showed gale-force winds that could threaten the giant balloons and the crowds.",
+            "The parade began in 1924 and was cancelled for three years during World War Two, which is why this year counted as the 100th edition.",
+            "The delay left marching bands with unexpected costs, so some of them turned to the public for help.",
+            "A band from Hawaii raised more than $800,000 online to stay in New York, and a high school band from Tennessee also collected enough to perform.",
+            "The parade's executive producer called this support proof of the power of the parade, and it returned with old favourites such as Felix the Cat and Underdog."
+          ],
+          "normal_ko": [
+            "100번째 Macy's 추수감사절 퍼레이드가 역사상 처음으로 연기된 끝에, 계획보다 이틀 늦은 토요일에 뉴욕 거리를 행진했습니다.",
+            "시와 Macy's는 시작 하루도 안 남은 때, 강풍 예보로 거대한 풍선과 관중이 위험해질 수 있다고 보고 연기를 결정했습니다.",
+            "이 퍼레이드는 1924년에 시작됐고 2차 세계대전 때 3년 동안 취소됐기 때문에 올해가 100번째입니다.",
+            "연기 때문에 행진 악단들이 뜻밖의 비용을 떠안았고, 일부는 대중에게 도움을 청했습니다.",
+            "하와이의 한 악단은 온라인으로 80만 달러 넘게 모아 뉴욕에 머물렀고, 테네시의 한 고등학교 악단도 공연할 만큼의 돈을 모았습니다.",
+            "퍼레이드 총괄 프로듀서는 이 지원이 퍼레이드의 힘을 보여 주는 증거라고 했고, 올해는 펠릭스 더 캣과 언더독 같은 옛 인기 캐릭터도 돌아왔습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Une tempête a obligé New York à reporter sa célèbre parade.",
+            "C'est le premier report de toute l'histoire de la parade.",
+            "Deux jours plus tard, des milliers de personnes ont enfin applaudi."
+          ],
+          "normal": [
+            "La 100e parade de Thanksgiving de Macy's a défilé à New York samedi, avec deux jours de retard, après avoir été reportée pour la première fois de son histoire.",
+            "La ville et Macy's ont pris cette décision moins d'une journée avant le départ, quand les prévisions annonçaient des rafales qui pouvaient menacer les ballons géants et la foule.",
+            "La parade existe depuis 1924 et a été annulée pendant trois ans durant la Seconde Guerre mondiale, ce qui explique que cette édition soit la centième.",
+            "Ce report a imposé des frais imprévus aux fanfares, et certaines ont demandé l'aide du public.",
+            "Une fanfare d'Hawaï a récolté plus de 800 000 dollars en ligne pour rester à New York, et un lycée du Tennessee a lui aussi réuni assez d'argent pour se produire.",
+            "Le producteur exécutif de la parade a vu dans ce soutien la preuve de la force de la parade, qui est revenue avec de vieux favoris comme Felix le chat et Underdog."
+          ],
+          "normal_ko": [
+            "100번째 Macy's 추수감사절 퍼레이드가 역사상 처음으로 연기된 끝에, 계획보다 이틀 늦은 토요일에 뉴욕 거리를 행진했습니다.",
+            "시와 Macy's는 시작 하루도 안 남은 때, 강풍 예보로 거대한 풍선과 관중이 위험해질 수 있다고 보고 연기를 결정했습니다.",
+            "이 퍼레이드는 1924년에 시작됐고 2차 세계대전 때 3년 동안 취소됐기 때문에 올해가 100번째입니다.",
+            "연기 때문에 행진 악단들이 뜻밖의 비용을 떠안았고, 일부는 대중에게 도움을 청했습니다.",
+            "하와이의 한 악단은 온라인으로 80만 달러 넘게 모아 뉴욕에 머물렀고, 테네시의 한 고등학교 악단도 공연할 만큼의 돈을 모았습니다.",
+            "퍼레이드 총괄 프로듀서는 이 지원이 퍼레이드의 힘을 보여 주는 증거라고 했고, 올해는 펠릭스 더 캣과 언더독 같은 옛 인기 캐릭터도 돌아왔습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "Macy's 추수감사절 퍼레이드는 매년 추수감사절(11월 넷째 목요일)에 뉴욕에서 열리는 미국의 대표 명절 행사로, 거대한 캐릭터 풍선과 행진 악단이 상징입니다. 풍선은 강한 바람이 불면 위험해서 날씨 예보가 중요해요. 올해는 폭풍이 동부 전역의 정전과 교통 혼란을 일으켜, 이 행사가 날씨 때문에 연기된 첫 사례가 됐습니다. 본문은 BBC와 Guardian을 읽었고 NPR은 요약으로 확인했어요. 정전 인원(18만 6천 명 이상)은 토요일 아침 기준 수치입니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "parade",
+          "pos": "noun",
+          "ko": "퍼레이드, 행진",
+          "example": "The parade passed our street.",
+          "example_ko": "퍼레이드가 우리 거리를 지나갔어요.",
+          "note_ko": "동사로도 쓰여요(parade through). 비슷한 말 procession(행렬)."
+        },
+        {
+          "lang": "en",
+          "word": "postpone",
+          "pos": "verb",
+          "ko": "연기하다",
+          "example": "They postponed the match.",
+          "example_ko": "그들은 경기를 연기했어요.",
+          "note_ko": "put off와 같은 뜻. 반대는 bring forward(앞당기다). cancel은 '취소'."
+        },
+        {
+          "lang": "en",
+          "word": "historic",
+          "pos": "adjective",
+          "ko": "역사적인, 역사에 남을",
+          "example": "It was a historic night.",
+          "example_ko": "역사적인 밤이었어요.",
+          "note_ko": "historical은 '역사와 관련된'. historic은 '역사에 남을 만큼 중요한'."
+        },
+        {
+          "lang": "en",
+          "word": "forecast",
+          "pos": "noun",
+          "ko": "예보",
+          "example": "The forecast says rain.",
+          "example_ko": "예보는 비라고 해요.",
+          "note_ko": "weather forecast. 동사로도 쓰여요(forecast-forecast-forecast)."
+        },
+        {
+          "lang": "en",
+          "word": "gale",
+          "pos": "noun",
+          "ko": "강풍",
+          "example": "A gale shook the windows.",
+          "example_ko": "강풍이 창문을 흔들었어요.",
+          "note_ko": "gale-force winds = 강풍. 약한 바람은 breeze."
+        },
+        {
+          "lang": "en",
+          "word": "threaten",
+          "pos": "verb",
+          "ko": "위협하다, ~할 우려가 있다",
+          "example": "The storm threatens the event.",
+          "example_ko": "폭풍이 행사를 위협해요.",
+          "note_ko": "명사 threat. threaten to + 동사원형도 가능."
+        },
+        {
+          "lang": "en",
+          "word": "spectator",
+          "pos": "noun",
+          "ko": "관중, 구경꾼",
+          "example": "Spectators filled the street.",
+          "example_ko": "관중이 거리를 가득 채웠어요.",
+          "note_ko": "audience는 공연 관객, spectator는 스포츠·행사 구경꾼."
+        },
+        {
+          "lang": "en",
+          "word": "cancel",
+          "pos": "verb",
+          "ko": "취소하다",
+          "example": "The show was cancelled.",
+          "example_ko": "공연이 취소됐어요.",
+          "note_ko": "미국식 철자 canceled도 써요. 반대 느낌은 go ahead(예정대로 진행)."
+        },
+        {
+          "lang": "en",
+          "word": "edition",
+          "pos": "noun",
+          "ko": "(정기 행사의) 회, 판",
+          "example": "This is the 100th edition.",
+          "example_ko": "이번이 100번째예요.",
+          "note_ko": "신문·책의 판도 edition. 행사 회차 표현으로 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "marching band",
+          "pos": "noun",
+          "ko": "행진 악단",
+          "example": "The marching band played loudly.",
+          "example_ko": "행진 악단이 크게 연주했어요.",
+          "note_ko": "marching(행진하는)+band(악단). 학교마다 있는 경우가 많아요."
+        },
+        {
+          "lang": "en",
+          "word": "raise",
+          "pos": "verb",
+          "ko": "(돈을) 모으다",
+          "example": "They raised money online.",
+          "example_ko": "그들은 온라인으로 돈을 모았어요.",
+          "note_ko": "raise money/funds. 명사 fundraiser(모금 행사)."
+        },
+        {
+          "lang": "en",
+          "word": "donation",
+          "pos": "noun",
+          "ko": "기부(금)",
+          "example": "Every donation helped.",
+          "example_ko": "모든 기부가 도움이 됐어요.",
+          "note_ko": "동사 donate. donor는 기부하는 사람."
+        },
+        {
+          "lang": "en",
+          "word": "milestone",
+          "pos": "noun",
+          "ko": "이정표, 중요한 단계",
+          "example": "It marks a milestone for the city.",
+          "example_ko": "이것은 도시의 중요한 이정표예요.",
+          "note_ko": "birthday milestone처럼 인생·역사의 중요한 시점에도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "un défilé",
+          "pos": "nom masculin",
+          "ko": "퍼레이드, 행진",
+          "example": "Le défilé passe dans notre rue.",
+          "example_ko": "퍼레이드가 우리 거리를 지나가요.",
+          "note_ko": "동사 défiler. 패션쇼도 un défilé de mode."
+        },
+        {
+          "lang": "fr",
+          "word": "reporter",
+          "pos": "verbe",
+          "ko": "연기하다",
+          "example": "On a reporté la parade.",
+          "example_ko": "퍼레이드를 연기했어요.",
+          "note_ko": "reporter = 날짜를 미루다. 비슷한 말 repousser. 명사 un report."
+        },
+        {
+          "lang": "fr",
+          "word": "historique",
+          "pos": "adjectif",
+          "ko": "역사적인",
+          "example": "Une soirée historique.",
+          "example_ko": "역사적인 저녁이에요.",
+          "note_ko": "남녀 동형. 명사 l'histoire(역사·이야기)."
+        },
+        {
+          "lang": "fr",
+          "word": "une prévision",
+          "pos": "nom féminin",
+          "ko": "예보, 예측",
+          "example": "Les prévisions annoncent du vent.",
+          "example_ko": "예보는 바람을 알려요.",
+          "note_ko": "la météo = 일기예보. prévoir(예측하다)와 같은 어근."
+        },
+        {
+          "lang": "fr",
+          "word": "une rafale",
+          "pos": "nom féminin",
+          "ko": "돌풍",
+          "example": "Des rafales de vent.",
+          "example_ko": "돌풍이에요.",
+          "note_ko": "des rafales de vent. 총알 연사에도 쓰이는 말."
+        },
+        {
+          "lang": "fr",
+          "word": "menacer",
+          "pos": "verbe",
+          "ko": "위협하다",
+          "example": "La tempête menace l'événement.",
+          "example_ko": "폭풍이 행사를 위협해요.",
+          "note_ko": "une menace = 위협. menacer de + 동사원형."
+        },
+        {
+          "lang": "fr",
+          "word": "la foule",
+          "pos": "nom féminin",
+          "ko": "군중, 인파",
+          "example": "La foule applaudit.",
+          "example_ko": "인파가 박수를 쳐요.",
+          "note_ko": "une foule de ~ = 많은 ~. 비슷한 말 les gens."
+        },
+        {
+          "lang": "fr",
+          "word": "annuler",
+          "pos": "verbe",
+          "ko": "취소하다",
+          "example": "On a annulé le spectacle.",
+          "example_ko": "공연을 취소했어요.",
+          "note_ko": "명사 une annulation. 반대 느낌은 maintenir(그대로 진행하다)."
+        },
+        {
+          "lang": "fr",
+          "word": "une édition",
+          "pos": "nom féminin",
+          "ko": "(정기 행사의) 회, 판",
+          "example": "La 100e édition.",
+          "example_ko": "100번째 회예요.",
+          "note_ko": "책의 판도 une édition. 서수 + édition으로 회차를 나타내요."
+        },
+        {
+          "lang": "fr",
+          "word": "une fanfare",
+          "pos": "nom féminin",
+          "ko": "행진 악단",
+          "example": "La fanfare du lycée joue.",
+          "example_ko": "고등학교 악단이 연주해요.",
+          "note_ko": "금관·타악기 중심의 악단. 군악대는 la musique militaire."
+        },
+        {
+          "lang": "fr",
+          "word": "récolter",
+          "pos": "verbe",
+          "ko": "(돈을) 모으다, 거두다",
+          "example": "Ils ont récolté de l'argent.",
+          "example_ko": "그들은 돈을 모았어요.",
+          "note_ko": "récolter des fonds = 모금하다. 원래는 '수확하다'."
+        },
+        {
+          "lang": "fr",
+          "word": "un don",
+          "pos": "nom masculin",
+          "ko": "기부, 선물",
+          "example": "Chaque don aide.",
+          "example_ko": "모든 기부가 도움이 돼요.",
+          "note_ko": "faire un don = 기부하다. un donateur = 기부자."
+        },
+        {
+          "lang": "fr",
+          "word": "un soutien",
+          "pos": "nom masculin",
+          "ko": "지지, 지원",
+          "example": "Le soutien du public est fort.",
+          "example_ko": "대중의 지지가 커요.",
+          "note_ko": "soutenir(지지하다)의 명사. apporter son soutien = 지지를 보내다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If an event is 'postponed', it is…",
+          "choices": [
+            "moved to a later date",
+            "cancelled forever",
+            "made bigger"
+          ],
+          "answer": 0,
+          "explain_ko": "postpone = 날짜를 뒤로 미루다."
+        },
+        {
+          "lang": "fr",
+          "q": "Si un défilé est « reporté », il est…",
+          "choices": [
+            "déplacé à une date plus tard",
+            "annulé pour toujours",
+            "agrandi"
+          ],
+          "answer": 0,
+          "explain_ko": "reporter = 날짜를 미루다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
+          "accessed": "2026-11-29"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
+          "accessed": "2026-11-29"
+        },
+        {
+          "name": "NPR (summary)",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6054859/crowds-celebrate-as-delayed-100th-macys-thanksgiving-day-parade-marches-on",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-11-29",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-28/e2506a8e79305dd4.mp3",
+            "2026-11-28/8e924db6ab9baed5.mp3",
+            "2026-11-28/328b59e14c3441b8.mp3"
+          ],
+          "normal": [
+            "2026-11-28/f3d1bfb701b33dd9.mp3",
+            "2026-11-28/d88071846bb1c675.mp3",
+            "2026-11-28/e6e6f9bf73bbe458.mp3",
+            "2026-11-28/b46e9fd67d835290.mp3",
+            "2026-11-28/6430d4b66ca39fc5.mp3",
+            "2026-11-28/eb152ea0a397b359.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-28/80a0438e2b8ceb3b.mp3",
+            "2026-11-28/832daaf3ab77f90e.mp3",
+            "2026-11-28/7a1d452379898662.mp3"
+          ],
+          "normal": [
+            "2026-11-28/70c50a23152e6205.mp3",
+            "2026-11-28/fb0a5db1d49ffe9d.mp3",
+            "2026-11-28/616506af3ad1fc63.mp3",
+            "2026-11-28/62f29ae423114a72.mp3",
+            "2026-11-28/8e271cc8c25c70fd.mp3",
+            "2026-11-28/95854072dc26163e.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-28/fc7e3486ef901935.mp3",
+          "2026-11-28/d0c99ae208174fa7.mp3",
+          "2026-11-28/66611847cf3abae4.mp3",
+          "2026-11-28/3d3331a59ce651ca.mp3",
+          "2026-11-28/f23c7181c9a5366a.mp3",
+          "2026-11-28/e5b8d68ceaff3f81.mp3",
+          "2026-11-28/36a4ead7223d5b50.mp3",
+          "2026-11-28/30e8636c3f0d206a.mp3",
+          "2026-11-28/b3506455d473d774.mp3",
+          "2026-11-28/168a3670fdbb3716.mp3",
+          "2026-11-28/4232d1c2e290170a.mp3",
+          "2026-11-28/40cb108bb47a8520.mp3",
+          "2026-11-28/a862cc0b6a77c461.mp3",
+          "2026-11-28/3e7d3ae0221e77e2.mp3",
+          "2026-11-28/bbe043ec2dd8d1a7.mp3",
+          "2026-11-28/52c8e908facf33c4.mp3",
+          "2026-11-28/2bc6d0e50def4151.mp3",
+          "2026-11-28/ef3b569e82260c07.mp3",
+          "2026-11-28/64a016f8c1c312e9.mp3",
+          "2026-11-28/f5ffecb80c22c9cb.mp3",
+          "2026-11-28/627c2ec63e7ad880.mp3",
+          "2026-11-28/f2d2e604e4f4a76b.mp3",
+          "2026-11-28/08e81d983eb3d065.mp3",
+          "2026-11-28/5ef4dea615e1ef62.mp3",
+          "2026-11-28/74681e4a2cde4547.mp3",
+          "2026-11-28/323303197f3ec88f.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.109,
+              0.172,
+              0.234,
+              0.296,
+              0.359,
+              0.421,
+              0.483,
+              0.608,
+              0.67,
+              0.795
+            ],
+            [
+              0.137,
+              0.204,
+              0.27,
+              0.336,
+              0.403,
+              0.535,
+              0.602,
+              0.668,
+              0.801
+            ],
+            [
+              0,
+              0.08,
+              0.16,
+              0.438,
+              0.578,
+              0.649,
+              0.719,
+              0.93
+            ]
+          ],
+          "normal": [
+            [
+              0.042,
+              0.06,
+              0.078,
+              0.113,
+              0.166,
+              0.184,
+              0.219,
+              0.237,
+              0.254,
+              0.272,
+              0.29,
+              0.307,
+              0.375,
+              0.395,
+              0.416,
+              0.457,
+              0.478,
+              0.534,
+              0.594,
+              0.624,
+              0.654,
+              0.714,
+              0.744,
+              0.773,
+              0.803,
+              0.833,
+              0.863,
+              0.893
+            ],
+            [
+              0,
+              0.042,
+              0.104,
+              0.125,
+              0.167,
+              0.188,
+              0.209,
+              0.272,
+              0.293,
+              0.313,
+              0.334,
+              0.355,
+              0.397,
+              0.418,
+              0.491,
+              0.516,
+              0.592,
+              0.618,
+              0.694,
+              0.72,
+              0.745,
+              0.771,
+              0.822,
+              0.847,
+              0.873,
+              0.924,
+              0.949,
+              0.975
+            ],
+            [
+              0.017,
+              0.044,
+              0.1,
+              0.156,
+              0.184,
+              0.267,
+              0.295,
+              0.323,
+              0.379,
+              0.407,
+              0.434,
+              0.462,
+              0.518,
+              0.546,
+              0.574,
+              0.66,
+              0.687,
+              0.714,
+              0.741,
+              0.768,
+              0.795,
+              0.822,
+              0.849,
+              0.876,
+              0.902
+            ],
+            [
+              0.101,
+              0.133,
+              0.195,
+              0.226,
+              0.288,
+              0.319,
+              0.35,
+              0.444,
+              0.493,
+              0.535,
+              0.577,
+              0.619,
+              0.661,
+              0.703,
+              0.745,
+              0.787,
+              0.872,
+              0.914
+            ],
+            [
+              0,
+              0.028,
+              0.056,
+              0.084,
+              0.14,
+              0.169,
+              0.197,
+              0.225,
+              0.337,
+              0.393,
+              0.421,
+              0.45,
+              0.478,
+              0.506,
+              0.547,
+              0.572,
+              0.597,
+              0.622,
+              0.647,
+              0.672,
+              0.698,
+              0.773,
+              0.824,
+              0.874,
+              0.924,
+              0.95
+            ],
+            [
+              0.048,
+              0.069,
+              0.111,
+              0.195,
+              0.258,
+              0.279,
+              0.299,
+              0.341,
+              0.362,
+              0.383,
+              0.404,
+              0.446,
+              0.467,
+              0.488,
+              0.571,
+              0.592,
+              0.613,
+              0.655,
+              0.676,
+              0.697,
+              0.76,
+              0.781,
+              0.802,
+              0.844,
+              0.865,
+              0.886,
+              0.908
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.091,
+              0.138,
+              0.232,
+              0.279,
+              0.42,
+              0.467,
+              0.514,
+              0.561,
+              0.703,
+              0.75,
+              0.844
+            ],
+            [
+              0.165,
+              0.213,
+              0.261,
+              0.357,
+              0.453,
+              0.501,
+              0.549,
+              0.645,
+              0.693,
+              0.741
+            ],
+            [
+              0.164,
+              0.217,
+              0.27,
+              0.323,
+              0.472,
+              0.512,
+              0.593,
+              0.633,
+              0.714,
+              0.754,
+              0.835
+            ]
+          ],
+          "normal": [
+            [
+              0.047,
+              0.067,
+              0.087,
+              0.127,
+              0.147,
+              0.208,
+              0.228,
+              0.268,
+              0.288,
+              0.348,
+              0.369,
+              0.389,
+              0.409,
+              0.495,
+              0.533,
+              0.552,
+              0.57,
+              0.589,
+              0.659,
+              0.692,
+              0.725,
+              0.758,
+              0.807,
+              0.824,
+              0.84,
+              0.873,
+              0.89,
+              0.906,
+              0.923
+            ],
+            [
+              0.056,
+              0.075,
+              0.093,
+              0.112,
+              0.15,
+              0.169,
+              0.187,
+              0.206,
+              0.263,
+              0.281,
+              0.3,
+              0.338,
+              0.375,
+              0.394,
+              0.471,
+              0.489,
+              0.507,
+              0.56,
+              0.614,
+              0.632,
+              0.668,
+              0.685,
+              0.721,
+              0.775,
+              0.792,
+              0.828,
+              0.846,
+              0.864,
+              0.882
+            ],
+            [
+              0.047,
+              0.068,
+              0.11,
+              0.153,
+              0.195,
+              0.259,
+              0.28,
+              0.301,
+              0.344,
+              0.407,
+              0.45,
+              0.471,
+              0.492,
+              0.535,
+              0.556,
+              0.598,
+              0.619,
+              0.722,
+              0.74,
+              0.758,
+              0.811,
+              0.829,
+              0.847,
+              0.9,
+              0.918,
+              0.935
+            ],
+            [
+              0.059,
+              0.092,
+              0.16,
+              0.193,
+              0.294,
+              0.328,
+              0.362,
+              0.463,
+              0.496,
+              0.599,
+              0.63,
+              0.691,
+              0.722,
+              0.814,
+              0.845,
+              0.876
+            ],
+            [
+              0.047,
+              0.065,
+              0.099,
+              0.133,
+              0.151,
+              0.202,
+              0.219,
+              0.237,
+              0.271,
+              0.305,
+              0.34,
+              0.357,
+              0.374,
+              0.391,
+              0.426,
+              0.443,
+              0.46,
+              0.491,
+              0.511,
+              0.53,
+              0.569,
+              0.588,
+              0.646,
+              0.665,
+              0.685,
+              0.723,
+              0.762,
+              0.801,
+              0.82,
+              0.839,
+              0.859
+            ],
+            [
+              0.043,
+              0.061,
+              0.114,
+              0.185,
+              0.203,
+              0.221,
+              0.256,
+              0.274,
+              0.292,
+              0.31,
+              0.328,
+              0.363,
+              0.381,
+              0.399,
+              0.417,
+              0.434,
+              0.452,
+              0.47,
+              0.488,
+              0.568,
+              0.587,
+              0.607,
+              0.665,
+              0.703,
+              0.723,
+              0.742,
+              0.8,
+              0.819,
+              0.858,
+              0.877,
+              0.897,
+              0.916
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-28-02",
+      "category": "politics",
+      "region": {
+        "country": "AU",
+        "city": "Melbourne",
+        "lat": -37.81,
+        "lng": 144.96
+      },
+      "headline": {
+        "en": "Victorian Labor Suffers Historic Defeat as Coalition Wins Majority and 36-Year-Old Jess Wilson Set to Lead",
+        "ko": "호주 빅토리아주 노동당 역사적 참패…36세 제스 윌슨이 이끄는 연합이 과반",
+        "fr": "Australie : le Labor subit une défaite historique dans l'État de Victoria, la Coalition obtient la majorité"
+      },
+      "hook": {
+        "en": "Who will lead Victoria after Labor's historic defeat?",
+        "ko": "노동당의 역사적 패배 뒤 빅토리아주는 누가 이끌까요?",
+        "fr": "Qui dirigera l'État de Victoria après la défaite historique du Labor ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Voters in Victoria, Australia, chose a new government.",
+            "Labor lost after twelve years in power.",
+            "Jess Wilson, aged thirty-six, will become the new leader."
+          ],
+          "easy_ko": [
+            "호주 빅토리아주 유권자들이 새 정부를 골랐어요.",
+            "노동당은 12년 집권 끝에 졌어요.",
+            "36세의 제스 윌슨이 새 리더가 될 거예요."
+          ],
+          "normal": [
+            "Victorian Labor has suffered a historic defeat in Saturday's state election, ending 12 years in government.",
+            "The Liberal-National Coalition won a majority, which means it can form a government without needing help from other parties.",
+            "Its leader, Jess Wilson, is 36, and she is set to become the state's youngest leader since federation and the first woman popularly elected as premier.",
+            "The Labor leader, Ben Carroll, lost his own seat, the first time a Victorian premier has done so, after only 123 days in the job.",
+            "The Greens won a record number of seats, and One Nation received about a fifth of the primary vote, though it won few seats.",
+            "Carroll said he took full responsibility, while Wilson told voters that they had lent her party their vote and that it did not own it."
+          ],
+          "normal_ko": [
+            "토요일 호주 빅토리아주 선거에서 노동당이 역사적인 참패를 당해 12년 집권이 끝났습니다.",
+            "자유당·국민당 연합이 과반을 차지해 다른 정당의 도움 없이도 정부를 꾸릴 수 있게 됐습니다.",
+            "연합을 이끄는 제스 윌슨은 36세로, 연방 성립 이후 주의 최연소 리더이자 직접선거로 뽑힌 첫 여성 주 총리가 될 예정입니다.",
+            "노동당 대표 벤 캐럴은 자신의 지역구 의석마저 잃었는데, 빅토리아주 총리로는 처음이며 재임 123일 만입니다.",
+            "녹색당은 사상 최다 의석을 얻었고, 원네이션은 1차 득표의 약 5분의 1을 얻었지만 의석은 적었습니다.",
+            "캐럴은 모든 책임을 지겠다고 말했고, 윌슨은 유권자가 자신들에게 표를 '빌려 준 것'이지 '소유한 것이 아니다'라고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Les électeurs de l'État de Victoria, en Australie, ont choisi un nouveau gouvernement.",
+            "Le Labor a perdu après douze ans au pouvoir.",
+            "Jess Wilson, 36 ans, va devenir la nouvelle dirigeante."
+          ],
+          "normal": [
+            "Le Labor a subi une défaite historique aux élections de samedi dans l'État de Victoria, ce qui met fin à 12 ans de pouvoir.",
+            "La Coalition libérale-nationale a obtenu la majorité, ce qui lui permet de gouverner sans l'aide d'autres partis.",
+            "Sa cheffe, Jess Wilson, a 36 ans et devrait devenir la plus jeune dirigeante de l'État depuis la fédération, ainsi que la première femme élue au suffrage populaire au poste de première ministre de l'État.",
+            "Le chef du Labor, Ben Carroll, a perdu son propre siège, une première pour un premier ministre de Victoria, après seulement 123 jours à son poste.",
+            "Les Verts ont remporté un nombre record de sièges, et One Nation a obtenu environ un cinquième des premières voix, même si le parti a eu peu de sièges.",
+            "Ben Carroll a dit assumer l'entière responsabilité, tandis que Jess Wilson a dit aux électeurs qu'ils lui avaient prêté leur voix et qu'elle ne lui appartenait pas."
+          ],
+          "normal_ko": [
+            "토요일 호주 빅토리아주 선거에서 노동당이 역사적인 참패를 당해 12년 집권이 끝났습니다.",
+            "자유당·국민당 연합이 과반을 차지해 다른 정당의 도움 없이도 정부를 꾸릴 수 있게 됐습니다.",
+            "연합을 이끄는 제스 윌슨은 36세로, 연방 성립 이후 주의 최연소 리더이자 직접선거로 뽑힌 첫 여성 주 총리가 될 예정입니다.",
+            "노동당 대표 벤 캐럴은 자신의 지역구 의석마저 잃었는데, 빅토리아주 총리로는 처음이며 재임 123일 만입니다.",
+            "녹색당은 사상 최다 의석을 얻었고, 원네이션은 1차 득표의 약 5분의 1을 얻었지만 의석은 적었습니다.",
+            "캐럴은 모든 책임을 지겠다고 말했고, 윌슨은 유권자가 자신들에게 표를 '빌려 준 것'이지 '소유한 것이 아니다'라고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "호주는 여섯 개 주와 연방 정부로 이뤄져 있고, 빅토리아주(주도 멜버른)는 자체 의회와 총리가 있습니다. 노동당(Labor)은 중도좌파, 자유당·국민당 연합(Coalition)은 중도우파입니다. 이번 선거는 노동당이 오래 이어 온 정권에 대한 평가로 읽히고, 최종 의석수는 개표가 끝나야 확정돼요. 본문은 Guardian 기사 2건을 읽었고 위키백과 요약으로 맞춰 봤습니다. 숫자는 보도 시점 기준이니 이후 바뀔 수 있습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "state election",
+          "pos": "noun",
+          "ko": "주(州) 선거",
+          "example": "The state election is on Saturday.",
+          "example_ko": "주 선거는 토요일이에요.",
+          "note_ko": "호주·미국에서 쓰는 말. 나라 전체는 federal/national election."
+        },
+        {
+          "lang": "en",
+          "word": "historic",
+          "pos": "adjective",
+          "ko": "역사적인",
+          "example": "It was a historic win.",
+          "example_ko": "역사적인 승리였어요.",
+          "note_ko": "good이든 bad든 '역사에 남을 규모'일 때. historic defeat도 가능."
+        },
+        {
+          "lang": "en",
+          "word": "defeat",
+          "pos": "noun",
+          "ko": "패배",
+          "example": "The party accepted defeat.",
+          "example_ko": "그 당은 패배를 인정했어요.",
+          "note_ko": "동사로 '이기다'. 반대는 victory. concede defeat = 패배를 인정하다."
+        },
+        {
+          "lang": "en",
+          "word": "majority",
+          "pos": "noun",
+          "ko": "과반, 다수",
+          "example": "She won a majority.",
+          "example_ko": "그녀는 과반을 얻었어요.",
+          "note_ko": "majority government = 단독 과반 정부. 반대는 minority."
+        },
+        {
+          "lang": "en",
+          "word": "coalition",
+          "pos": "noun",
+          "ko": "연합, 연립",
+          "example": "A coalition governs the state.",
+          "example_ko": "연합이 주를 다스려요.",
+          "note_ko": "여러 정당·단체의 협력체. 호주에서는 자유당+국민당을 가리켜요."
+        },
+        {
+          "lang": "en",
+          "word": "seat",
+          "pos": "noun",
+          "ko": "의석, 지역구",
+          "example": "He lost his seat.",
+          "example_ko": "그는 의석을 잃었어요.",
+          "note_ko": "lose/win a seat. 의자 뜻도 있지만 정치에서는 의석."
+        },
+        {
+          "lang": "en",
+          "word": "premier",
+          "pos": "noun",
+          "ko": "(주·지방의) 총리",
+          "example": "The premier gave a speech.",
+          "example_ko": "주 총리가 연설을 했어요.",
+          "note_ko": "prime minister는 나라, premier는 주·지방 정부 수장."
+        },
+        {
+          "lang": "en",
+          "word": "landslide",
+          "pos": "noun",
+          "ko": "압승",
+          "example": "It was a landslide victory.",
+          "example_ko": "압승이었어요.",
+          "note_ko": "원래 '산사태'. win by a landslide = 압도적으로 이기다."
+        },
+        {
+          "lang": "en",
+          "word": "primary vote",
+          "pos": "noun",
+          "ko": "1차 득표(선호 투표 이전)",
+          "example": "Her party got a third of the primary vote.",
+          "example_ko": "그녀의 당은 1차 득표의 3분의 1을 얻었어요.",
+          "note_ko": "호주 선거 특유의 말. 순위를 매기는 선호 투표 이전의 첫 표."
+        },
+        {
+          "lang": "en",
+          "word": "take responsibility",
+          "pos": "phrase",
+          "ko": "책임을 지다",
+          "example": "He took responsibility for the loss.",
+          "example_ko": "그는 패배의 책임을 졌어요.",
+          "note_ko": "full responsibility는 '전적인 책임'. 반대는 blame others."
+        },
+        {
+          "lang": "en",
+          "word": "concede",
+          "pos": "verb",
+          "ko": "인정하다, 패배를 시인하다",
+          "example": "She conceded defeat.",
+          "example_ko": "그녀는 패배를 시인했어요.",
+          "note_ko": "concede defeat. 명사 concession(양보·시인)."
+        },
+        {
+          "lang": "en",
+          "word": "opposition",
+          "pos": "noun",
+          "ko": "야당",
+          "example": "The Greens may become the opposition.",
+          "example_ko": "녹색당이 야당이 될 수도 있어요.",
+          "note_ko": "official opposition = 제1야당. 반대는 government."
+        },
+        {
+          "lang": "en",
+          "word": "promise",
+          "pos": "verb",
+          "ko": "약속하다",
+          "example": "She promised to bring back hope.",
+          "example_ko": "그녀는 희망을 되찾겠다고 약속했어요.",
+          "note_ko": "promise to + 동사원형. 명사로도 a promise."
+        },
+        {
+          "lang": "fr",
+          "word": "les élections d'un État",
+          "pos": "locution",
+          "ko": "주(州) 선거",
+          "example": "Les élections de l'État ont lieu samedi.",
+          "example_ko": "주 선거는 토요일에 열려요.",
+          "note_ko": "호주·미국 같은 연방국가 표현. 전국 선거는 les élections fédérales."
+        },
+        {
+          "lang": "fr",
+          "word": "historique",
+          "pos": "adjectif",
+          "ko": "역사적인",
+          "example": "Une victoire historique.",
+          "example_ko": "역사적인 승리예요.",
+          "note_ko": "défaite historique도 쓸 수 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "une défaite",
+          "pos": "nom féminin",
+          "ko": "패배",
+          "example": "Le parti reconnaît sa défaite.",
+          "example_ko": "그 당은 패배를 인정해요.",
+          "note_ko": "반대는 une victoire. reconnaître sa défaite = 패배를 인정하다."
+        },
+        {
+          "lang": "fr",
+          "word": "la majorité",
+          "pos": "nom féminin",
+          "ko": "과반, 다수",
+          "example": "Elle obtient la majorité.",
+          "example_ko": "그녀가 과반을 얻어요.",
+          "note_ko": "la majorité absolue = 절대 과반. 반대는 la minorité."
+        },
+        {
+          "lang": "fr",
+          "word": "une coalition",
+          "pos": "nom féminin",
+          "ko": "연합",
+          "example": "Une coalition gouverne l'État.",
+          "example_ko": "연합이 주를 다스려요.",
+          "note_ko": "gouvernement de coalition = 연립정부."
+        },
+        {
+          "lang": "fr",
+          "word": "un siège",
+          "pos": "nom masculin",
+          "ko": "의석, 의자",
+          "example": "Il perd son siège.",
+          "example_ko": "그는 의석을 잃어요.",
+          "note_ko": "perdre/gagner un siège. 의자와 같은 단어예요."
+        },
+        {
+          "lang": "fr",
+          "word": "un premier ministre",
+          "pos": "nom masculin",
+          "ko": "총리",
+          "example": "Le premier ministre prend la parole.",
+          "example_ko": "총리가 발언해요.",
+          "note_ko": "여성형 une première ministre. 주 정부 수장은 premier로 부르기도 해요."
+        },
+        {
+          "lang": "fr",
+          "word": "une victoire écrasante",
+          "pos": "locution",
+          "ko": "압승",
+          "example": "Une victoire écrasante.",
+          "example_ko": "압승이에요.",
+          "note_ko": "écraser = 짓누르다. 형용사 écrasant(압도적인)."
+        },
+        {
+          "lang": "fr",
+          "word": "le vote",
+          "pos": "nom masculin",
+          "ko": "표, 투표",
+          "example": "Les électeurs ont prêté leur vote.",
+          "example_ko": "유권자들이 표를 빌려 줬어요.",
+          "note_ko": "voter(투표하다), un électeur(유권자). le premier tour = 1차 투표."
+        },
+        {
+          "lang": "fr",
+          "word": "assumer",
+          "pos": "verbe",
+          "ko": "(책임을) 지다, 받아들이다",
+          "example": "Il assume l'entière responsabilité.",
+          "example_ko": "그는 전적인 책임을 져요.",
+          "note_ko": "assumer ses responsabilités. 영어 assume(가정하다)과 뜻이 달라요."
+        },
+        {
+          "lang": "fr",
+          "word": "reconnaître",
+          "pos": "verbe",
+          "ko": "인정하다",
+          "example": "Elle reconnaît sa défaite.",
+          "example_ko": "그녀는 패배를 인정해요.",
+          "note_ko": "reconnaître un fait/une erreur. 명사 la reconnaissance."
+        },
+        {
+          "lang": "fr",
+          "word": "l'opposition",
+          "pos": "nom féminin",
+          "ko": "야당",
+          "example": "Les Verts pourraient devenir l'opposition.",
+          "example_ko": "녹색당이 야당이 될 수도 있어요.",
+          "note_ko": "chef de l'opposition = 야당 대표. 반대는 le gouvernement."
+        },
+        {
+          "lang": "fr",
+          "word": "promettre",
+          "pos": "verbe",
+          "ko": "약속하다",
+          "example": "Elle promet de ramener l'espoir.",
+          "example_ko": "그녀는 희망을 되찾겠다고 약속해요.",
+          "note_ko": "promettre de + 동사원형. 명사 une promesse."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a party 'concedes defeat', it…",
+          "choices": [
+            "admits it lost",
+            "demands a recount",
+            "wins by a landslide"
+          ],
+          "answer": 0,
+          "explain_ko": "concede = 패배를 시인하다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Reconnaître sa défaite », c'est…",
+          "choices": [
+            "admettre qu'on a perdu",
+            "demander un nouveau vote",
+            "gagner largement"
+          ],
+          "answer": 0,
+          "explain_ko": "reconnaître sa défaite = 패배를 인정하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian (results)",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+          "accessed": "2026-11-29"
+        },
+        {
+          "name": "The Guardian (analysis)",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+          "accessed": "2026-11-29"
+        },
+        {
+          "name": "Wikipedia Current events (summary)",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-11-29",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-28/72239a1e0774485c.mp3",
+            "2026-11-28/84a05bc41b73dc37.mp3",
+            "2026-11-28/eb844c248b0cab29.mp3"
+          ],
+          "normal": [
+            "2026-11-28/d31ff2c94814a4b3.mp3",
+            "2026-11-28/8bb98cadff08651b.mp3",
+            "2026-11-28/c42472dbc69763e9.mp3",
+            "2026-11-28/2caecc1137d5231d.mp3",
+            "2026-11-28/f68372e8fc7950c0.mp3",
+            "2026-11-28/3d637fc3ae9cb14a.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-28/c0003dcbc9ce14ba.mp3",
+            "2026-11-28/1ecdbf8fa9432c00.mp3",
+            "2026-11-28/2519831a84baacc3.mp3"
+          ],
+          "normal": [
+            "2026-11-28/d91c1f0fa35acc26.mp3",
+            "2026-11-28/5b7259e310940957.mp3",
+            "2026-11-28/97dc600f70370dbe.mp3",
+            "2026-11-28/39b48b41ae7d9cdf.mp3",
+            "2026-11-28/ca0a33a62a65ddab.mp3",
+            "2026-11-28/7e86b25c280394db.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-28/a006ecc4ad240b40.mp3",
+          "2026-11-28/69e2aa1eb0883ec9.mp3",
+          "2026-11-28/1b7d6689bf1b72e0.mp3",
+          "2026-11-28/d218ecdd52853ba0.mp3",
+          "2026-11-28/efb9e9dc793ccd57.mp3",
+          "2026-11-28/a511f0c6cc800b03.mp3",
+          "2026-11-28/0f880917c65bd539.mp3",
+          "2026-11-28/25c14344de730e2e.mp3",
+          "2026-11-28/1d37cddef6f01eb7.mp3",
+          "2026-11-28/4fe8a19f11d11879.mp3",
+          "2026-11-28/26c888f939aaaec0.mp3",
+          "2026-11-28/7350e3d4fffabee3.mp3",
+          "2026-11-28/765f7d4529043194.mp3",
+          "2026-11-28/afe8b7b346bf5b80.mp3",
+          "2026-11-28/813fb4e1af93ae55.mp3",
+          "2026-11-28/60df7f1c73a8d1b8.mp3",
+          "2026-11-28/a5da34e760cdd1b5.mp3",
+          "2026-11-28/347561782828eeab.mp3",
+          "2026-11-28/8202acdf31c75d85.mp3",
+          "2026-11-28/7a41bb99ddd390b4.mp3",
+          "2026-11-28/775c88b11c64f473.mp3",
+          "2026-11-28/1b060162e8241dc5.mp3",
+          "2026-11-28/174a636d6d395119.mp3",
+          "2026-11-28/798059813e74c729.mp3",
+          "2026-11-28/2bd50c10359f448e.mp3",
+          "2026-11-28/f133ee8993271874.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.133,
+              0.2,
+              0.4,
+              0.6,
+              0.667,
+              0.733,
+              0.8
+            ],
+            [
+              0.238,
+              0.37,
+              0.436,
+              0.568,
+              0.634,
+              0.7,
+              0.766
+            ],
+            [
+              0,
+              0.085,
+              0.3,
+              0.329,
+              0.467,
+              0.543,
+              0.695,
+              0.771,
+              0.848
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.089,
+              0.149,
+              0.178,
+              0.238,
+              0.267,
+              0.357,
+              0.416,
+              0.446,
+              0.535,
+              0.565,
+              0.753,
+              0.804,
+              0.854,
+              0.88,
+              0.905
+            ],
+            [
+              0.096,
+              0.117,
+              0.247,
+              0.311,
+              0.333,
+              0.354,
+              0.476,
+              0.502,
+              0.527,
+              0.553,
+              0.578,
+              0.604,
+              0.629,
+              0.705,
+              0.756,
+              0.807,
+              0.833,
+              0.858,
+              0.909
+            ],
+            [
+              0.024,
+              0.051,
+              0.105,
+              0.132,
+              0.204,
+              0.231,
+              0.32,
+              0.34,
+              0.361,
+              0.382,
+              0.402,
+              0.423,
+              0.464,
+              0.484,
+              0.505,
+              0.546,
+              0.587,
+              0.608,
+              0.69,
+              0.711,
+              0.731,
+              0.752,
+              0.793,
+              0.875,
+              0.916,
+              0.937
+            ],
+            [
+              0,
+              0.028,
+              0.083,
+              0.138,
+              0.166,
+              0.221,
+              0.249,
+              0.277,
+              0.304,
+              0.378,
+              0.402,
+              0.425,
+              0.449,
+              0.472,
+              0.543,
+              0.591,
+              0.614,
+              0.638,
+              0.707,
+              0.766,
+              0.824,
+              0.883,
+              0.912,
+              0.941,
+              0.971
+            ],
+            [
+              0,
+              0.031,
+              0.061,
+              0.092,
+              0.122,
+              0.183,
+              0.244,
+              0.275,
+              0.355,
+              0.38,
+              0.406,
+              0.457,
+              0.508,
+              0.56,
+              0.585,
+              0.611,
+              0.637,
+              0.662,
+              0.739,
+              0.791,
+              0.833,
+              0.875,
+              0.916,
+              0.958
+            ],
+            [
+              0.035,
+              0.081,
+              0.103,
+              0.126,
+              0.149,
+              0.171,
+              0.364,
+              0.391,
+              0.446,
+              0.473,
+              0.528,
+              0.556,
+              0.583,
+              0.61,
+              0.638,
+              0.665,
+              0.72,
+              0.748,
+              0.775,
+              0.802,
+              0.83,
+              0.857,
+              0.885,
+              0.912,
+              0.939
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.091,
+              0.121,
+              0.213,
+              0.244,
+              0.305,
+              0.336,
+              0.474,
+              0.506,
+              0.641,
+              0.671,
+              0.732,
+              0.762,
+              0.823
+            ],
+            [
+              0.216,
+              0.269,
+              0.374,
+              0.427,
+              0.532,
+              0.638,
+              0.69,
+              0.743,
+              0.796
+            ],
+            [
+              0.157,
+              0.22,
+              0.437,
+              0.524,
+              0.628,
+              0.658,
+              0.745,
+              0.775,
+              0.833
+            ]
+          ],
+          "normal": [
+            [
+              0.083,
+              0.103,
+              0.145,
+              0.165,
+              0.207,
+              0.227,
+              0.269,
+              0.351,
+              0.372,
+              0.434,
+              0.455,
+              0.517,
+              0.537,
+              0.579,
+              0.599,
+              0.711,
+              0.733,
+              0.754,
+              0.775,
+              0.797,
+              0.818,
+              0.861,
+              0.882,
+              0.904
+            ],
+            [
+              0.096,
+              0.117,
+              0.178,
+              0.321,
+              0.341,
+              0.402,
+              0.423,
+              0.567,
+              0.593,
+              0.619,
+              0.645,
+              0.696,
+              0.722,
+              0.799,
+              0.825,
+              0.851,
+              0.877
+            ],
+            [
+              0.037,
+              0.065,
+              0.106,
+              0.131,
+              0.216,
+              0.23,
+              0.257,
+              0.27,
+              0.283,
+              0.31,
+              0.351,
+              0.364,
+              0.377,
+              0.391,
+              0.431,
+              0.444,
+              0.471,
+              0.498,
+              0.512,
+              0.616,
+              0.645,
+              0.659,
+              0.674,
+              0.703,
+              0.717,
+              0.746,
+              0.761,
+              0.789,
+              0.833,
+              0.847,
+              0.862,
+              0.876,
+              0.905,
+              0.934,
+              0.948
+            ],
+            [
+              0.026,
+              0.046,
+              0.066,
+              0.087,
+              0.155,
+              0.183,
+              0.278,
+              0.303,
+              0.353,
+              0.379,
+              0.404,
+              0.463,
+              0.482,
+              0.521,
+              0.54,
+              0.559,
+              0.598,
+              0.637,
+              0.656,
+              0.759,
+              0.801,
+              0.844,
+              0.886,
+              0.908,
+              0.929,
+              0.95
+            ],
+            [
+              0.053,
+              0.076,
+              0.099,
+              0.121,
+              0.189,
+              0.211,
+              0.234,
+              0.279,
+              0.301,
+              0.367,
+              0.385,
+              0.403,
+              0.439,
+              0.457,
+              0.51,
+              0.564,
+              0.582,
+              0.618,
+              0.636,
+              0.671,
+              0.727,
+              0.746,
+              0.765,
+              0.783,
+              0.821,
+              0.84,
+              0.858,
+              0.877,
+              0.896
+            ],
+            [
+              0.083,
+              0.101,
+              0.136,
+              0.154,
+              0.172,
+              0.226,
+              0.261,
+              0.407,
+              0.447,
+              0.466,
+              0.486,
+              0.525,
+              0.545,
+              0.565,
+              0.585,
+              0.644,
+              0.664,
+              0.683,
+              0.723,
+              0.762,
+              0.782,
+              0.802,
+              0.821,
+              0.841,
+              0.861,
+              0.881,
+              0.96
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-28-03",
+      "category": "politics",
+      "region": {
+        "country": "TW",
+        "city": "Taipei",
+        "lat": 25.03,
+        "lng": 121.56
+      },
+      "headline": {
+        "en": "Taiwan's Ruling Party Secures Its Best Local Election Result in a Decade as the Opposition Keeps Taipei",
+        "ko": "대만 집권 민진당, 지방선거에서 10년 만에 최고 성적…타이베이는 야당이 지켜",
+        "fr": "Taïwan : le parti au pouvoir réalise son meilleur score local en dix ans, l'opposition garde Taipei"
+      },
+      "hook": {
+        "en": "What did Taiwan's voters decide in these local elections?",
+        "ko": "이번 지방선거에서 대만 유권자들은 무엇을 선택했을까요?",
+        "fr": "Qu'ont décidé les électeurs taïwanais lors de ces élections locales ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Taiwan held local elections on Saturday.",
+            "The ruling party won more places than before.",
+            "The opposition still kept the capital, Taipei."
+          ],
+          "easy_ko": [
+            "대만이 토요일에 지방선거를 치렀어요.",
+            "집권당이 전보다 더 많은 곳에서 이겼어요.",
+            "그래도 야당이 수도 타이베이는 지켰어요."
+          ],
+          "normal": [
+            "Taiwan's ruling Democratic Progressive Party won its best result in a decade in Saturday's local elections.",
+            "It took 10 of the 22 mayoral and county races, up from five in the last vote four years ago.",
+            "The main opposition party, the Kuomintang, won fewer races than before but kept the capital, Taipei, and the neighbouring city of New Taipei.",
+            "In Taipei, the incumbent mayor Chiang Wan-an narrowly beat Puma Shen, a ruling-party lawmaker, who conceded and called the result a victory for democracy.",
+            "Campaigns focused mainly on everyday issues such as housing costs rather than relations with China, which claims Taiwan as its territory.",
+            "Even so, analysts say the results will shape the political landscape before the 2028 presidential election."
+          ],
+          "normal_ko": [
+            "대만의 집권 민주진보당(민진당)이 토요일 지방선거에서 10년 만에 가장 좋은 성적을 거뒀습니다.",
+            "22개 시장·현장 선거 가운데 10곳을 얻었고, 4년 전 지난 선거의 5곳보다 늘었습니다.",
+            "제1야당 국민당은 전보다 적게 이겼지만 수도 타이베이와 이웃한 신베이시는 지켰습니다.",
+            "타이베이에서는 현직 시장 장완안이 집권당 입법위원 푸마 션을 근소하게 이겼고, 션은 패배를 인정하며 '민주주의의 승리'라고 말했습니다.",
+            "선거운동은 대만을 자국 영토라고 주장하는 중국과의 관계보다 주거비 같은 생활 문제에 집중됐습니다.",
+            "그런데도 분석가들은 이 결과가 2028년 대선을 앞둔 정치 지형에 영향을 줄 것이라고 말합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Taïwan a organisé des élections locales samedi.",
+            "Le parti au pouvoir a gagné plus de villes qu'avant.",
+            "L'opposition a quand même gardé la capitale, Taipei."
+          ],
+          "normal": [
+            "Le Parti démocrate progressiste, au pouvoir à Taïwan, a obtenu son meilleur résultat en dix ans aux élections locales de samedi.",
+            "Il a remporté 10 des 22 mairies et comtés, contre cinq lors du dernier scrutin, il y a quatre ans.",
+            "Le principal parti d'opposition, le Kuomintang, a gagné moins de sièges qu'avant, mais il garde la capitale, Taipei, et la ville voisine de Nouveau Taipei.",
+            "À Taipei, le maire sortant Chiang Wan-an l'a emporté de justesse face à Puma Shen, un député du parti au pouvoir, qui a reconnu sa défaite et parlé d'une victoire pour la démocratie.",
+            "La campagne a surtout porté sur des sujets du quotidien comme le coût du logement, plus que sur les relations avec la Chine, qui revendique Taïwan comme son territoire.",
+            "Malgré cela, des analystes estiment que ces résultats pèseront sur le paysage politique avant la présidentielle de 2028."
+          ],
+          "normal_ko": [
+            "대만의 집권 민주진보당(민진당)이 토요일 지방선거에서 10년 만에 가장 좋은 성적을 거뒀습니다.",
+            "22개 시장·현장 선거 가운데 10곳을 얻었고, 4년 전 지난 선거의 5곳보다 늘었습니다.",
+            "제1야당 국민당은 전보다 적게 이겼지만 수도 타이베이와 이웃한 신베이시는 지켰습니다.",
+            "타이베이에서는 현직 시장 장완안이 집권당 입법위원 푸마 션을 근소하게 이겼고, 션은 패배를 인정하며 '민주주의의 승리'라고 말했습니다.",
+            "선거운동은 대만을 자국 영토라고 주장하는 중국과의 관계보다 주거비 같은 생활 문제에 집중됐습니다.",
+            "그런데도 분석가들은 이 결과가 2028년 대선을 앞둔 정치 지형에 영향을 줄 것이라고 말합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "대만은 스스로 통치하는 섬이지만 중국은 자국 영토라고 주장합니다. 집권 민진당은 중국과 거리를 두는 쪽, 국민당은 중국과의 교류를 늘리자는 쪽으로 알려져 있어요. 지방선거는 시장·현장 등을 뽑는 선거라 대선과 직접 연결되진 않지만, 2028년 대선을 앞둔 분위기를 가늠하는 시험대로 해석됩니다. 본문은 Guardian을 읽었고 SCMP·France 24·NPR 요약과 위키백과로 맞춰 봤습니다. 국민당 승리 숫자는 보도마다 달라(10곳 또는 12곳) 쓰지 않았어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "local election",
+          "pos": "noun",
+          "ko": "지방선거",
+          "example": "The local election is on Saturday.",
+          "example_ko": "지방선거는 토요일이에요.",
+          "note_ko": "national election은 전국 선거. 지방선거는 시장·시의원 등을 뽑아요."
+        },
+        {
+          "lang": "en",
+          "word": "ruling party",
+          "pos": "noun",
+          "ko": "집권당, 여당",
+          "example": "The ruling party gained ground.",
+          "example_ko": "집권당이 세를 넓혔어요.",
+          "note_ko": "governing party와 같은 뜻. 반대는 opposition party(야당)."
+        },
+        {
+          "lang": "en",
+          "word": "opposition",
+          "pos": "noun",
+          "ko": "야당, 반대",
+          "example": "The opposition kept the capital.",
+          "example_ko": "야당이 수도를 지켰어요.",
+          "note_ko": "the opposition = 야당 전체. 일반적인 '반대'의 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "mayor",
+          "pos": "noun",
+          "ko": "시장",
+          "example": "The mayor was re-elected.",
+          "example_ko": "시장이 재선됐어요.",
+          "note_ko": "mayoral은 '시장의'(mayoral race). 군 단위는 county magistrate."
+        },
+        {
+          "lang": "en",
+          "word": "incumbent",
+          "pos": "noun",
+          "ko": "현직자",
+          "example": "The incumbent won again.",
+          "example_ko": "현직자가 다시 이겼어요.",
+          "note_ko": "형용사로도 써요(incumbent mayor). 반대는 challenger(도전자)."
+        },
+        {
+          "lang": "en",
+          "word": "narrowly",
+          "pos": "adverb",
+          "ko": "근소하게",
+          "example": "She narrowly won the race.",
+          "example_ko": "그녀는 근소하게 이겼어요.",
+          "note_ko": "narrowly win/miss. 비슷한 말 by a small margin."
+        },
+        {
+          "lang": "en",
+          "word": "concede",
+          "pos": "verb",
+          "ko": "패배를 인정하다",
+          "example": "He conceded defeat on stage.",
+          "example_ko": "그는 무대에서 패배를 인정했어요.",
+          "note_ko": "concede defeat. 명사 concession."
+        },
+        {
+          "lang": "en",
+          "word": "lawmaker",
+          "pos": "noun",
+          "ko": "국회의원, 입법위원",
+          "example": "A lawmaker ran for mayor.",
+          "example_ko": "한 의원이 시장에 출마했어요.",
+          "note_ko": "legislator와 같은 뜻으로 뉴스에서 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "bread-and-butter",
+          "pos": "adjective",
+          "ko": "생계와 직결된, 기본적인",
+          "example": "Bread-and-butter issues decided the vote.",
+          "example_ko": "생계 문제가 표심을 갈랐어요.",
+          "note_ko": "bread-and-butter issues = 월급·집값 같은 일상 문제. 관용 표현."
+        },
+        {
+          "lang": "en",
+          "word": "cross-Strait",
+          "pos": "adjective",
+          "ko": "양안(중국-대만 사이)의",
+          "example": "Cross-Strait ties are tense.",
+          "example_ko": "양안 관계가 긴장돼 있어요.",
+          "note_ko": "Strait = 해협. cross-Strait relations = 중국과 대만의 관계."
+        },
+        {
+          "lang": "en",
+          "word": "claim",
+          "pos": "verb",
+          "ko": "주장하다, 영유권을 주장하다",
+          "example": "China claims the island.",
+          "example_ko": "중국은 그 섬이 자기 것이라고 주장해요.",
+          "note_ko": "claim은 증명되지 않았을 수도 있는 주장. 명사로도 a claim."
+        },
+        {
+          "lang": "en",
+          "word": "landscape",
+          "pos": "noun",
+          "ko": "(정치) 지형, 풍경",
+          "example": "The political landscape is changing.",
+          "example_ko": "정치 지형이 바뀌고 있어요.",
+          "note_ko": "political/economic landscape = 정치·경제의 전체 구도."
+        },
+        {
+          "lang": "en",
+          "word": "analyst",
+          "pos": "noun",
+          "ko": "분석가",
+          "example": "Analysts expect more tension.",
+          "example_ko": "분석가들은 더 긴장될 거라고 봐요.",
+          "note_ko": "동사 analyse(미국식 analyze). 명사 analysis."
+        },
+        {
+          "lang": "fr",
+          "word": "les élections locales",
+          "pos": "nom féminin pluriel",
+          "ko": "지방선거",
+          "example": "Les élections locales ont lieu samedi.",
+          "example_ko": "지방선거는 토요일에 열려요.",
+          "note_ko": "les municipales는 프랑스의 시장·시의원 선거를 가리켜요."
+        },
+        {
+          "lang": "fr",
+          "word": "le parti au pouvoir",
+          "pos": "locution",
+          "ko": "집권당",
+          "example": "Le parti au pouvoir progresse.",
+          "example_ko": "집권당이 약진해요.",
+          "note_ko": "au pouvoir = 집권 중인. 반대는 le parti d'opposition."
+        },
+        {
+          "lang": "fr",
+          "word": "l'opposition",
+          "pos": "nom féminin",
+          "ko": "야당",
+          "example": "L'opposition garde la capitale.",
+          "example_ko": "야당이 수도를 지켜요.",
+          "note_ko": "chef de l'opposition = 야당 대표."
+        },
+        {
+          "lang": "fr",
+          "word": "un maire",
+          "pos": "nom masculin",
+          "ko": "시장",
+          "example": "Le maire est réélu.",
+          "example_ko": "시장이 재선돼요.",
+          "note_ko": "여성형 une maire(또는 la mairesse). la mairie = 시청."
+        },
+        {
+          "lang": "fr",
+          "word": "sortant",
+          "pos": "adjectif",
+          "ko": "임기를 마치는, 현직의",
+          "example": "Le maire sortant gagne.",
+          "example_ko": "현직 시장이 이겨요.",
+          "note_ko": "여성형 sortante. le maire sortant = 임기 끝나는 현직 시장."
+        },
+        {
+          "lang": "fr",
+          "word": "de justesse",
+          "pos": "locution",
+          "ko": "간신히, 근소하게",
+          "example": "Il l'emporte de justesse.",
+          "example_ko": "그가 간신히 이겨요.",
+          "note_ko": "gagner de justesse. 비슷한 말 d'un cheveu."
+        },
+        {
+          "lang": "fr",
+          "word": "reconnaître sa défaite",
+          "pos": "locution",
+          "ko": "패배를 인정하다",
+          "example": "Il reconnaît sa défaite.",
+          "example_ko": "그가 패배를 인정해요.",
+          "note_ko": "반대는 contester le résultat(결과에 이의를 제기하다)."
+        },
+        {
+          "lang": "fr",
+          "word": "un député",
+          "pos": "nom masculin",
+          "ko": "국회의원",
+          "example": "Un député se présente à la mairie.",
+          "example_ko": "한 의원이 시장에 출마해요.",
+          "note_ko": "여성형 une députée. 대만 입법원 의원도 député로 옮겨요."
+        },
+        {
+          "lang": "fr",
+          "word": "le quotidien",
+          "pos": "nom masculin",
+          "ko": "일상",
+          "example": "Les sujets du quotidien comptent.",
+          "example_ko": "일상 문제가 중요해요.",
+          "note_ko": "신문 le quotidien(일간지)의 뜻도 있어요. au quotidien = 매일."
+        },
+        {
+          "lang": "fr",
+          "word": "le coût",
+          "pos": "nom masculin",
+          "ko": "비용",
+          "example": "Le coût du logement monte.",
+          "example_ko": "주거 비용이 올라요.",
+          "note_ko": "le coût de la vie = 생활비. 동사 coûter."
+        },
+        {
+          "lang": "fr",
+          "word": "revendiquer",
+          "pos": "verbe",
+          "ko": "(권리·영유권을) 주장하다",
+          "example": "La Chine revendique l'île.",
+          "example_ko": "중국은 그 섬을 자기 것이라고 주장해요.",
+          "note_ko": "une revendication = 요구·주장. 책임을 인정할 때도 쓰여요."
+        },
+        {
+          "lang": "fr",
+          "word": "un paysage politique",
+          "pos": "locution",
+          "ko": "정치 지형",
+          "example": "Le paysage politique change.",
+          "example_ko": "정치 지형이 바뀌어요.",
+          "note_ko": "paysage = 풍경. 정치·경제 구도를 풍경에 비유해요."
+        },
+        {
+          "lang": "fr",
+          "word": "un analyste",
+          "pos": "nom masculin",
+          "ko": "분석가",
+          "example": "Les analystes sont prudents.",
+          "example_ko": "분석가들은 신중해요.",
+          "note_ko": "여성형 une analyste. 동사 analyser."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "An 'incumbent' mayor is…",
+          "choices": [
+            "the one currently in office",
+            "a new candidate",
+            "a retired mayor"
+          ],
+          "answer": 0,
+          "explain_ko": "incumbent = 현재 그 자리에 있는 현직자."
+        },
+        {
+          "lang": "fr",
+          "q": "Un maire « sortant » est…",
+          "choices": [
+            "le maire en place actuellement",
+            "un nouveau candidat",
+            "un ancien maire retraité"
+          ],
+          "answer": 0,
+          "explain_ko": "sortant = 임기를 마치는 현직."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+          "accessed": "2026-11-29"
+        },
+        {
+          "name": "SCMP, France 24 (summaries)",
+          "url": "https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise",
+          "accessed": "2026-11-29"
+        },
+        {
+          "name": "NPR (summary)",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-11-29",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-28/281d243427e5e56d.mp3",
+            "2026-11-28/00176c7767d50fa0.mp3",
+            "2026-11-28/a67b0503ece773aa.mp3"
+          ],
+          "normal": [
+            "2026-11-28/db4a2123c66f73ee.mp3",
+            "2026-11-28/6ff9a572ae7c72de.mp3",
+            "2026-11-28/53aca06984bce3f3.mp3",
+            "2026-11-28/fdea4396b7d8217c.mp3",
+            "2026-11-28/ef4351485733d8b1.mp3",
+            "2026-11-28/59dfb9f790dc83f2.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-28/390139a3922612c7.mp3",
+            "2026-11-28/bf01e59c234a62df.mp3",
+            "2026-11-28/7b64e7d81a63fe6f.mp3"
+          ],
+          "normal": [
+            "2026-11-28/e13e6f6859eb7560.mp3",
+            "2026-11-28/0166197307544bdf.mp3",
+            "2026-11-28/4565de6bb790bdf6.mp3",
+            "2026-11-28/46d27dd59a8aaa11.mp3",
+            "2026-11-28/e10a13168a24c102.mp3",
+            "2026-11-28/e24879f525109d97.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-28/ed332baad5a8ed82.mp3",
+          "2026-11-28/6f96c3a1ab49ab85.mp3",
+          "2026-11-28/2bbb841eab9f2869.mp3",
+          "2026-11-28/dbcf03c4fb5cfb07.mp3",
+          "2026-11-28/507b78d3a7607ccc.mp3",
+          "2026-11-28/d6cb1be3b18a3a40.mp3",
+          "2026-11-28/ffa15e42e4c49399.mp3",
+          "2026-11-28/44eef15105b519c2.mp3",
+          "2026-11-28/dac4763f32d1dea6.mp3",
+          "2026-11-28/1bda8936855dced2.mp3",
+          "2026-11-28/d7594f05c2dd4240.mp3",
+          "2026-11-28/c974398e940ffb1c.mp3",
+          "2026-11-28/70ce6606c660b888.mp3",
+          "2026-11-28/60bd85971b85eb0e.mp3",
+          "2026-11-28/56da9db86accf018.mp3",
+          "2026-11-28/46832fbaa8953ad8.mp3",
+          "2026-11-28/1daabd3772026372.mp3",
+          "2026-11-28/d12ca3465ca30d3c.mp3",
+          "2026-11-28/7f4ea561725ae0fd.mp3",
+          "2026-11-28/914477b8a0ec61b3.mp3",
+          "2026-11-28/8e0bc77afd7106c6.mp3",
+          "2026-11-28/3bfceafce513f972.mp3",
+          "2026-11-28/3c6b28a731fbfffc.mp3",
+          "2026-11-28/5e79e64ba07aee00.mp3",
+          "2026-11-28/d798ffac3ea1ec90.mp3",
+          "2026-11-28/6e21a50c4d60eb5f.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.14,
+              0.274,
+              0.341,
+              0.474,
+              0.675,
+              0.742
+            ],
+            [
+              0.158,
+              0.23,
+              0.376,
+              0.521,
+              0.594,
+              0.666,
+              0.739,
+              0.811
+            ],
+            [
+              0.118,
+              0.167,
+              0.363,
+              0.412,
+              0.461,
+              0.51,
+              0.774
+            ]
+          ],
+          "normal": [
+            [
+              0.064,
+              0.123,
+              0.182,
+              0.3,
+              0.389,
+              0.447,
+              0.477,
+              0.506,
+              0.536,
+              0.595,
+              0.624,
+              0.654,
+              0.713,
+              0.742,
+              0.831,
+              0.89
+            ],
+            [
+              0.059,
+              0.097,
+              0.134,
+              0.209,
+              0.246,
+              0.283,
+              0.358,
+              0.432,
+              0.47,
+              0.544,
+              0.602,
+              0.635,
+              0.668,
+              0.7,
+              0.733,
+              0.766,
+              0.799,
+              0.831,
+              0.864,
+              0.897
+            ],
+            [
+              0,
+              0.02,
+              0.04,
+              0.119,
+              0.18,
+              0.207,
+              0.332,
+              0.345,
+              0.373,
+              0.386,
+              0.4,
+              0.427,
+              0.441,
+              0.454,
+              0.468,
+              0.545,
+              0.586,
+              0.623,
+              0.661,
+              0.774,
+              0.849,
+              0.887,
+              0.925
+            ],
+            [
+              0,
+              0.031,
+              0.123,
+              0.136,
+              0.174,
+              0.187,
+              0.2,
+              0.225,
+              0.263,
+              0.276,
+              0.301,
+              0.347,
+              0.366,
+              0.44,
+              0.531,
+              0.558,
+              0.613,
+              0.641,
+              0.669,
+              0.696,
+              0.751,
+              0.779,
+              0.862,
+              0.89
+            ],
+            [
+              0.054,
+              0.102,
+              0.15,
+              0.198,
+              0.221,
+              0.317,
+              0.365,
+              0.389,
+              0.413,
+              0.461,
+              0.485,
+              0.533,
+              0.557,
+              0.628,
+              0.652,
+              0.756,
+              0.778,
+              0.801,
+              0.847,
+              0.87,
+              0.893
+            ],
+            [
+              0.047,
+              0.113,
+              0.172,
+              0.255,
+              0.283,
+              0.31,
+              0.366,
+              0.393,
+              0.421,
+              0.449,
+              0.559,
+              0.615,
+              0.67,
+              0.698,
+              0.781,
+              0.891
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.117,
+              0.217,
+              0.267,
+              0.467,
+              0.517,
+              0.667,
+              0.767
+            ],
+            [
+              0.211,
+              0.265,
+              0.371,
+              0.425,
+              0.531,
+              0.585,
+              0.691,
+              0.745,
+              0.798,
+              0.852
+            ],
+            [
+              0.12,
+              0.296,
+              0.339,
+              0.383,
+              0.427,
+              0.515,
+              0.559,
+              0.769
+            ]
+          ],
+          "normal": [
+            [
+              0.073,
+              0.097,
+              0.145,
+              0.217,
+              0.327,
+              0.351,
+              0.397,
+              0.421,
+              0.503,
+              0.522,
+              0.58,
+              0.6,
+              0.639,
+              0.697,
+              0.716,
+              0.736,
+              0.755,
+              0.774,
+              0.833,
+              0.871,
+              0.891
+            ],
+            [
+              0.075,
+              0.1,
+              0.124,
+              0.198,
+              0.247,
+              0.272,
+              0.321,
+              0.37,
+              0.395,
+              0.523,
+              0.559,
+              0.595,
+              0.631,
+              0.667,
+              0.739,
+              0.833,
+              0.855,
+              0.878,
+              0.901,
+              0.923
+            ],
+            [
+              0.066,
+              0.083,
+              0.135,
+              0.169,
+              0.255,
+              0.279,
+              0.387,
+              0.405,
+              0.441,
+              0.46,
+              0.478,
+              0.496,
+              0.559,
+              0.574,
+              0.59,
+              0.605,
+              0.621,
+              0.668,
+              0.717,
+              0.741,
+              0.765,
+              0.79,
+              0.838,
+              0.862,
+              0.911
+            ],
+            [
+              0.041,
+              0.061,
+              0.133,
+              0.145,
+              0.157,
+              0.182,
+              0.194,
+              0.218,
+              0.231,
+              0.267,
+              0.28,
+              0.304,
+              0.316,
+              0.329,
+              0.353,
+              0.365,
+              0.378,
+              0.414,
+              0.427,
+              0.451,
+              0.463,
+              0.517,
+              0.54,
+              0.562,
+              0.629,
+              0.652,
+              0.697,
+              0.719,
+              0.764,
+              0.787,
+              0.832,
+              0.854,
+              0.877
+            ],
+            [
+              0.085,
+              0.097,
+              0.122,
+              0.135,
+              0.16,
+              0.185,
+              0.198,
+              0.21,
+              0.235,
+              0.248,
+              0.286,
+              0.298,
+              0.311,
+              0.323,
+              0.336,
+              0.394,
+              0.425,
+              0.456,
+              0.487,
+              0.517,
+              0.609,
+              0.671,
+              0.702,
+              0.762,
+              0.779,
+              0.848,
+              0.883,
+              0.9,
+              0.917
+            ],
+            [
+              0.034,
+              0.082,
+              0.193,
+              0.216,
+              0.283,
+              0.328,
+              0.35,
+              0.373,
+              0.44,
+              0.508,
+              0.53,
+              0.553,
+              0.598,
+              0.687,
+              0.732,
+              0.755,
+              0.845,
+              0.867
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-28-04",
+      "category": "society",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.86,
+        "lng": 2.35
+      },
+      "headline": {
+        "en": "Thousands March Across France Against Violence Towards Women, Pushing for a Comprehensive Law",
+        "ko": "프랑스 전역에서 여성 대상 폭력 규탄 시위…'포괄적 법안' 촉구",
+        "fr": "Violences faites aux femmes : des milliers de manifestants dans toute la France, pour réclamer la loi intégrale"
+      },
+      "hook": {
+        "en": "Why did thousands of people march across France on Saturday?",
+        "ko": "토요일에 프랑스 곳곳에서 수천 명이 행진한 이유는 무엇일까요?",
+        "fr": "Pourquoi des milliers de personnes ont-elles manifesté partout en France samedi ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Thousands of people marched in France on Saturday.",
+            "They demanded more protection for women.",
+            "Many also asked lawmakers to pass a new law."
+          ],
+          "easy_ko": [
+            "토요일에 프랑스에서 수천 명이 행진했어요.",
+            "그들은 여성을 더 보호해 달라고 요구했어요.",
+            "많은 사람이 새 법을 통과시켜 달라고도 했어요."
+          ],
+          "normal": [
+            "Demonstrations against violence towards women took place in cities across France on Saturday.",
+            "In Paris, two marches drew about 12,500 people, according to the police, and feminist groups were joined by unions, youth organisations and Yellow Vest activists.",
+            "Banners in the capital denounced the 149 femicides reported in France so far this year.",
+            "Every year, the Saturday after the international day against violence towards women is a day of protest in France.",
+            "Campaigners are demanding more resources and a comprehensive law, which the National Assembly has already adopted and the Senate is due to examine.",
+            "The marches also come during a wider wave of protests over living costs."
+          ],
+          "normal_ko": [
+            "토요일 프랑스 곳곳의 도시에서 여성 대상 폭력에 항의하는 시위가 열렸습니다.",
+            "파리에서는 두 개의 행진에 경찰 집계로 약 1만 2천 5백 명이 모였고, 페미니스트 단체에 노조, 청년 단체, '노란 조끼' 활동가들이 함께했습니다.",
+            "수도의 현수막들은 올해 프랑스에서 지금까지 집계된 여성 살해 149건을 규탄했습니다.",
+            "프랑스에서는 해마다 '여성폭력 근절의 날' 다음 토요일이 시위의 날입니다.",
+            "활동가들은 더 많은 예산과 '포괄적 법안'을 요구하고 있는데, 이 법안은 하원이 이미 통과시켰고 상원이 심의할 예정입니다.",
+            "이번 행진은 생활비 문제로 이어지는 더 큰 시위 물결 속에서 열렸습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Des milliers de personnes ont manifesté en France samedi.",
+            "Elles demandent une meilleure protection des femmes.",
+            "Beaucoup demandent aussi aux élus de voter une nouvelle loi."
+          ],
+          "normal": [
+            "Des manifestations contre les violences faites aux femmes ont eu lieu samedi dans des villes de toute la France.",
+            "À Paris, deux cortèges ont réuni environ 12 500 personnes, selon la police, et des associations féministes ont été rejointes par des syndicats, des organisations de jeunesse et des Gilets jaunes.",
+            "Dans la capitale, des banderoles dénonçaient les 149 féminicides recensés en France depuis le début de l'année.",
+            "Chaque année, le samedi qui suit la journée internationale contre les violences faites aux femmes est un jour de mobilisation en France.",
+            "Les militantes réclament plus de moyens et une loi intégrale, déjà adoptée par l'Assemblée nationale et que le Sénat doit examiner.",
+            "Ces marches s'inscrivent aussi dans une vague plus large de protestations contre le coût de la vie."
+          ],
+          "normal_ko": [
+            "토요일 프랑스 곳곳의 도시에서 여성 대상 폭력에 항의하는 시위가 열렸습니다.",
+            "파리에서는 두 개의 행진에 경찰 집계로 약 1만 2천 5백 명이 모였고, 페미니스트 단체에 노조, 청년 단체, '노란 조끼' 활동가들이 함께했습니다.",
+            "수도의 현수막들은 올해 프랑스에서 지금까지 집계된 여성 살해 149건을 규탄했습니다.",
+            "프랑스에서는 해마다 '여성폭력 근절의 날' 다음 토요일이 시위의 날입니다.",
+            "활동가들은 더 많은 예산과 '포괄적 법안'을 요구하고 있는데, 이 법안은 하원이 이미 통과시켰고 상원이 심의할 예정입니다.",
+            "이번 행진은 생활비 문제로 이어지는 더 큰 시위 물결 속에서 열렸습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "프랑스는 매년 11월 25일 '여성폭력 근절을 위한 국제 기념일' 직후 토요일에 대규모 행진을 엽니다. '페미시드(féminicide)'는 여성이라는 이유로 여성이 살해되는 것을 뜻하며, 프랑스는 시민단체가 공식 집계와 별도로 사건을 모아 숫자를 내기도 합니다. '포괄적 법안(loi intégrale)'은 예방·보호·사법 절차를 한꺼번에 다루는 법을 말해요. 이 기사는 France 24와 Le Monde 본문을 읽지 못해 제목·요약만 확인했으므로, 요약에 나온 사실만 썼습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "demonstration",
+          "pos": "noun",
+          "ko": "시위",
+          "example": "A demonstration took place in Paris.",
+          "example_ko": "파리에서 시위가 열렸어요.",
+          "note_ko": "줄여서 demo. protest는 '항의', demonstration은 '공개 시위·행사'."
+        },
+        {
+          "lang": "en",
+          "word": "march",
+          "pos": "verb",
+          "ko": "행진하다",
+          "example": "Thousands marched through the streets.",
+          "example_ko": "수천 명이 거리를 행진했어요.",
+          "note_ko": "명사 a march. 군대 행진·시위 행진 모두에 써요."
+        },
+        {
+          "lang": "en",
+          "word": "violence",
+          "pos": "noun",
+          "ko": "폭력",
+          "example": "They protested against violence.",
+          "example_ko": "그들은 폭력에 항의했어요.",
+          "note_ko": "형용사 violent. domestic violence = 가정 폭력."
+        },
+        {
+          "lang": "en",
+          "word": "denounce",
+          "pos": "verb",
+          "ko": "규탄하다, 공개적으로 비난하다",
+          "example": "Banners denounced the killings.",
+          "example_ko": "현수막들이 살해를 규탄했어요.",
+          "note_ko": "denounce A as B(A를 B라고 비난). 명사 denunciation."
+        },
+        {
+          "lang": "en",
+          "word": "femicide",
+          "pos": "noun",
+          "ko": "여성 살해(페미사이드)",
+          "example": "Femicide is a crime against women.",
+          "example_ko": "페미사이드는 여성에 대한 범죄예요.",
+          "note_ko": "female+-cide(살해). 뉴스에서 통계 단어로 자주 나와요."
+        },
+        {
+          "lang": "en",
+          "word": "according to",
+          "pos": "phrase",
+          "ko": "~에 따르면",
+          "example": "According to the police, 12,500 came.",
+          "example_ko": "경찰에 따르면 1만 2천 5백 명이 왔어요.",
+          "note_ko": "출처를 밝히는 기사 표현. 의견에는 쓰지 않아요."
+        },
+        {
+          "lang": "en",
+          "word": "activist",
+          "pos": "noun",
+          "ko": "활동가",
+          "example": "Activists joined the march.",
+          "example_ko": "활동가들이 행진에 합류했어요.",
+          "note_ko": "동사 act, 명사 activism. 환경·인권 활동가 모두."
+        },
+        {
+          "lang": "en",
+          "word": "union",
+          "pos": "noun",
+          "ko": "노동조합",
+          "example": "Unions supported the protest.",
+          "example_ko": "노조들이 시위를 지지했어요.",
+          "note_ko": "trade union이 정식 표현. 동사 unite(결합하다)와 같은 어근."
+        },
+        {
+          "lang": "en",
+          "word": "resources",
+          "pos": "noun",
+          "ko": "자원, 예산",
+          "example": "They want more resources.",
+          "example_ko": "그들은 더 많은 예산을 원해요.",
+          "note_ko": "복수형으로 '돈·인력·장비'를 뜻하기도 해요."
+        },
+        {
+          "lang": "en",
+          "word": "comprehensive",
+          "pos": "adjective",
+          "ko": "포괄적인",
+          "example": "A comprehensive law covers every step.",
+          "example_ko": "포괄적인 법은 모든 단계를 다뤄요.",
+          "note_ko": "comprehensive plan/review. 비슷한 말 all-inclusive, thorough."
+        },
+        {
+          "lang": "en",
+          "word": "adopt",
+          "pos": "verb",
+          "ko": "채택하다, 통과시키다",
+          "example": "The Assembly adopted the bill.",
+          "example_ko": "의회가 법안을 채택했어요.",
+          "note_ko": "adopt a law/proposal. 입양하다 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "bill",
+          "pos": "noun",
+          "ko": "법안",
+          "example": "The bill goes to the Senate.",
+          "example_ko": "법안이 상원으로 넘어가요.",
+          "note_ko": "계산서·지폐 뜻도. 법이 되기 전의 법안을 말해요."
+        },
+        {
+          "lang": "en",
+          "word": "wave",
+          "pos": "noun",
+          "ko": "물결, 파도",
+          "example": "A wave of protests began.",
+          "example_ko": "시위의 물결이 시작됐어요.",
+          "note_ko": "a wave of + 명사. heat wave(폭염)도 같은 단어."
+        },
+        {
+          "lang": "fr",
+          "word": "une manifestation",
+          "pos": "nom féminin",
+          "ko": "시위",
+          "example": "Une manifestation a lieu à Paris.",
+          "example_ko": "파리에서 시위가 열려요.",
+          "note_ko": "줄여서 une manif. manifester = 시위하다."
+        },
+        {
+          "lang": "fr",
+          "word": "défiler",
+          "pos": "verbe",
+          "ko": "행진하다",
+          "example": "Des milliers de personnes ont défilé.",
+          "example_ko": "수천 명이 행진했어요.",
+          "note_ko": "un défilé = 행진·퍼레이드. 군대·패션에도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "la violence",
+          "pos": "nom féminin",
+          "ko": "폭력",
+          "example": "Contre la violence.",
+          "example_ko": "폭력에 반대해요.",
+          "note_ko": "les violences faites aux femmes = 여성 대상 폭력(복수형 관용)."
+        },
+        {
+          "lang": "fr",
+          "word": "dénoncer",
+          "pos": "verbe",
+          "ko": "규탄하다",
+          "example": "Les banderoles dénoncent les féminicides.",
+          "example_ko": "현수막이 페미사이드를 규탄해요.",
+          "note_ko": "une dénonciation. dénoncer 'un scandale'처럼도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "un féminicide",
+          "pos": "nom masculin",
+          "ko": "여성 살해",
+          "example": "149 féminicides ont été recensés.",
+          "example_ko": "여성 살해 149건이 집계됐어요.",
+          "note_ko": "féminin+-cide. recenser = 집계하다."
+        },
+        {
+          "lang": "fr",
+          "word": "selon",
+          "pos": "préposition",
+          "ko": "~에 따르면",
+          "example": "Selon la police, 12 500 personnes.",
+          "example_ko": "경찰에 따르면 1만 2천 5백 명이에요.",
+          "note_ko": "d'après와 같은 뜻. 출처 표현."
+        },
+        {
+          "lang": "fr",
+          "word": "un militant",
+          "pos": "nom masculin",
+          "ko": "활동가",
+          "example": "Des militantes réclament plus de moyens.",
+          "example_ko": "활동가들이 더 많은 예산을 요구해요.",
+          "note_ko": "여성형 une militante. le militantisme = 운동."
+        },
+        {
+          "lang": "fr",
+          "word": "un syndicat",
+          "pos": "nom masculin",
+          "ko": "노동조합",
+          "example": "Les syndicats rejoignent le cortège.",
+          "example_ko": "노조들이 행렬에 합류해요.",
+          "note_ko": "여성형 없음. un syndicaliste = 노조원."
+        },
+        {
+          "lang": "fr",
+          "word": "les moyens",
+          "pos": "nom masculin pluriel",
+          "ko": "수단, 예산",
+          "example": "Plus de moyens pour la justice.",
+          "example_ko": "사법에 더 많은 예산을요.",
+          "note_ko": "복수형 les moyens는 '재정·인력'. avoir les moyens = 형편이 되다."
+        },
+        {
+          "lang": "fr",
+          "word": "intégral",
+          "pos": "adjectif",
+          "ko": "전체적인, 포괄적인",
+          "example": "Une loi intégrale.",
+          "example_ko": "포괄적인 법이에요.",
+          "note_ko": "여성형 intégrale. 'lecture intégrale'은 전문 읽기."
+        },
+        {
+          "lang": "fr",
+          "word": "adopter",
+          "pos": "verbe",
+          "ko": "(법안을) 채택하다, 통과시키다",
+          "example": "L'Assemblée a adopté le texte.",
+          "example_ko": "의회가 그 법안을 채택했어요.",
+          "note_ko": "입양하다 뜻도. 반대는 rejeter."
+        },
+        {
+          "lang": "fr",
+          "word": "un projet de loi",
+          "pos": "nom masculin",
+          "ko": "법안(정부 제출)",
+          "example": "Le projet de loi passe au Sénat.",
+          "example_ko": "법안이 상원으로 넘어가요.",
+          "note_ko": "의원 발의는 une proposition de loi로 구분해요."
+        },
+        {
+          "lang": "fr",
+          "word": "une vague",
+          "pos": "nom féminin",
+          "ko": "물결, 파도",
+          "example": "Une vague de manifestations.",
+          "example_ko": "시위의 물결이에요.",
+          "note_ko": "une vague de chaleur = 폭염. 바다 파도도 같은 단어."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a bill is 'adopted', it…",
+          "choices": [
+            "is approved by lawmakers",
+            "is thrown away",
+            "is read aloud"
+          ],
+          "answer": 0,
+          "explain_ko": "adopt = (법안을) 통과시키다·채택하다."
+        },
+        {
+          "lang": "fr",
+          "q": "Une loi « adoptée » est une loi…",
+          "choices": [
+            "approuvée par les élus",
+            "rejetée",
+            "oubliée"
+          ],
+          "answer": 0,
+          "explain_ko": "adopter = 법안을 통과시키다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Le Monde (summary only)",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-paris-plusieurs-milliers-de-manifestants-pour-reclamer-la-loi-integrale-contre-les-violences-faites-aux-femmes_6816141_3224.html",
+          "accessed": "2026-11-29"
+        },
+        {
+          "name": "France 24 (summaries only)",
+          "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-11-29",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-28/8967c5e726b12ae5.mp3",
+            "2026-11-28/4388f4174a990cb0.mp3",
+            "2026-11-28/4fd3b845ff604083.mp3"
+          ],
+          "normal": [
+            "2026-11-28/c187fbcca7e07a02.mp3",
+            "2026-11-28/85a138c9097b416d.mp3",
+            "2026-11-28/d3c24a146d520b9e.mp3",
+            "2026-11-28/2e0a26e1b68a35ca.mp3",
+            "2026-11-28/f701726082a7bbdf.mp3",
+            "2026-11-28/3a30e6b3db950080.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-28/923d40002dccd028.mp3",
+            "2026-11-28/0f757308b09d59c2.mp3",
+            "2026-11-28/a39b9f875c58b381.mp3"
+          ],
+          "normal": [
+            "2026-11-28/2f8b265617e93003.mp3",
+            "2026-11-28/d41d19857c5bab0f.mp3",
+            "2026-11-28/af3d86604819cad8.mp3",
+            "2026-11-28/e6879dc6364bfb42.mp3",
+            "2026-11-28/e1383f63c0c1c91e.mp3",
+            "2026-11-28/34acad13063cab23.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-28/f3a7cbb4beb75a9e.mp3",
+          "2026-11-28/74979f309d4ba018.mp3",
+          "2026-11-28/5e18c633d1ccc658.mp3",
+          "2026-11-28/fa969724fb5fee28.mp3",
+          "2026-11-28/294018edbc829750.mp3",
+          "2026-11-28/94f490aa6d15c536.mp3",
+          "2026-11-28/5d0a3106bb1ab7c2.mp3",
+          "2026-11-28/24d2fc3a1bbca732.mp3",
+          "2026-11-28/7f5bd659dcfc5e09.mp3",
+          "2026-11-28/e670c3d1b15b156d.mp3",
+          "2026-11-28/b6914c146f2a820e.mp3",
+          "2026-11-28/d6216bb4b59741b5.mp3",
+          "2026-11-28/6fd849362d6c9718.mp3",
+          "2026-11-28/c33b39a749a3e8ce.mp3",
+          "2026-11-28/8df725cf17ced201.mp3",
+          "2026-11-28/daf5a6190732bc7a.mp3",
+          "2026-11-28/9a2cb3ddfe92a26d.mp3",
+          "2026-11-28/b0d78ad43897a575.mp3",
+          "2026-11-28/e7813949427a4605.mp3",
+          "2026-11-28/74113bed919d2ccf.mp3",
+          "2026-11-28/c09cb2cab53aa605.mp3",
+          "2026-11-28/a88a27639e8bae9f.mp3",
+          "2026-11-28/b586be64aa9bb775.mp3",
+          "2026-11-28/19fb3413263c26bd.mp3",
+          "2026-11-28/dc6571e944629d31.mp3",
+          "2026-11-28/64bc7e08b36a9694.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.174,
+              0.324,
+              0.399,
+              0.475,
+              0.55,
+              0.625,
+              0.7,
+              0.775
+            ],
+            [
+              0.178,
+              0.255,
+              0.409,
+              0.486,
+              0.716,
+              0.793
+            ],
+            [
+              0.145,
+              0.259,
+              0.372,
+              0.428,
+              0.598,
+              0.655,
+              0.711,
+              0.768,
+              0.825
+            ]
+          ],
+          "normal": [
+            [
+              0.072,
+              0.217,
+              0.29,
+              0.363,
+              0.436,
+              0.509,
+              0.545,
+              0.582,
+              0.618,
+              0.691,
+              0.764,
+              0.8,
+              0.836
+            ],
+            [
+              0.031,
+              0.049,
+              0.116,
+              0.13,
+              0.143,
+              0.157,
+              0.183,
+              0.237,
+              0.29,
+              0.368,
+              0.394,
+              0.42,
+              0.514,
+              0.534,
+              0.591,
+              0.611,
+              0.63,
+              0.649,
+              0.668,
+              0.707,
+              0.726,
+              0.822,
+              0.841,
+              0.88,
+              0.899
+            ],
+            [
+              0.071,
+              0.147,
+              0.185,
+              0.223,
+              0.338,
+              0.414,
+              0.452,
+              0.529,
+              0.643,
+              0.72,
+              0.758,
+              0.796,
+              0.834,
+              0.872,
+              0.911
+            ],
+            [
+              0.068,
+              0.138,
+              0.191,
+              0.217,
+              0.294,
+              0.346,
+              0.372,
+              0.501,
+              0.527,
+              0.578,
+              0.63,
+              0.682,
+              0.733,
+              0.759,
+              0.785,
+              0.811,
+              0.837,
+              0.888,
+              0.914
+            ],
+            [
+              0.07,
+              0.111,
+              0.125,
+              0.165,
+              0.179,
+              0.206,
+              0.219,
+              0.233,
+              0.287,
+              0.333,
+              0.36,
+              0.387,
+              0.467,
+              0.548,
+              0.575,
+              0.655,
+              0.709,
+              0.735,
+              0.762,
+              0.816,
+              0.843,
+              0.869,
+              0.896
+            ],
+            [
+              0.08,
+              0.126,
+              0.172,
+              0.264,
+              0.31,
+              0.402,
+              0.449,
+              0.541,
+              0.587,
+              0.633,
+              0.725,
+              0.817,
+              0.91
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.103,
+              0.152,
+              0.252,
+              0.302,
+              0.402,
+              0.452,
+              0.651,
+              0.701,
+              0.751
+            ],
+            [
+              0.25,
+              0.312,
+              0.436,
+              0.498,
+              0.621,
+              0.807,
+              0.869
+            ],
+            [
+              0.125,
+              0.222,
+              0.318,
+              0.414,
+              0.462,
+              0.558,
+              0.606,
+              0.702,
+              0.75,
+              0.846
+            ]
+          ],
+          "normal": [
+            [
+              0.116,
+              0.148,
+              0.308,
+              0.34,
+              0.372,
+              0.436,
+              0.468,
+              0.5,
+              0.532,
+              0.564,
+              0.597,
+              0.629,
+              0.725,
+              0.757,
+              0.789,
+              0.821,
+              0.853,
+              0.885,
+              0.917
+            ],
+            [
+              0.056,
+              0.07,
+              0.129,
+              0.142,
+              0.166,
+              0.179,
+              0.204,
+              0.241,
+              0.266,
+              0.291,
+              0.316,
+              0.341,
+              0.353,
+              0.391,
+              0.409,
+              0.427,
+              0.499,
+              0.553,
+              0.571,
+              0.606,
+              0.642,
+              0.66,
+              0.678,
+              0.732,
+              0.75,
+              0.839,
+              0.857,
+              0.893,
+              0.911,
+              0.929,
+              0.965
+            ],
+            [
+              0.109,
+              0.133,
+              0.156,
+              0.259,
+              0.284,
+              0.357,
+              0.43,
+              0.454,
+              0.503,
+              0.601,
+              0.674,
+              0.699,
+              0.723,
+              0.772,
+              0.796,
+              0.845,
+              0.869
+            ],
+            [
+              0.034,
+              0.074,
+              0.147,
+              0.172,
+              0.246,
+              0.271,
+              0.295,
+              0.32,
+              0.369,
+              0.493,
+              0.518,
+              0.542,
+              0.592,
+              0.616,
+              0.641,
+              0.666,
+              0.691,
+              0.715,
+              0.74,
+              0.765,
+              0.888,
+              0.913
+            ],
+            [
+              0.097,
+              0.121,
+              0.195,
+              0.244,
+              0.269,
+              0.294,
+              0.318,
+              0.343,
+              0.368,
+              0.392,
+              0.516,
+              0.555,
+              0.612,
+              0.631,
+              0.689,
+              0.747,
+              0.766,
+              0.785,
+              0.804,
+              0.843,
+              0.862
+            ],
+            [
+              0.139,
+              0.174,
+              0.208,
+              0.277,
+              0.345,
+              0.38,
+              0.414,
+              0.483,
+              0.517,
+              0.552,
+              0.586,
+              0.723,
+              0.758,
+              0.792,
+              0.826,
+              0.861,
+              0.895
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}

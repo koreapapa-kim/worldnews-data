@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-11-28",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-11-28-01",
+          "ko": "Macy's 추수감사절 퍼레이드, 100년 역사상 처음 날씨로 연기됐다가 토요일에 열려",
+          "en": "Macy's Thanksgiving Parade Marches On Saturday After First Weather Postponement in Its 100-Year History",
+          "fr": "New York : la parade de Thanksgiving de Macy's a lieu samedi, après un report inédit en 100 ans à cause de la météo",
+          "category": "culture",
+          "country": "US"
+        },
+        {
+          "id": "2026-11-28-02",
+          "ko": "호주 빅토리아주 노동당 역사적 참패…36세 제스 윌슨이 이끄는 연합이 과반",
+          "en": "Victorian Labor Suffers Historic Defeat as Coalition Wins Majority and 36-Year-Old Jess Wilson Set to Lead",
+          "fr": "Australie : le Labor subit une défaite historique dans l'État de Victoria, la Coalition obtient la majorité",
+          "category": "politics",
+          "country": "AU"
+        },
+        {
+          "id": "2026-11-28-03",
+          "ko": "대만 집권 민진당, 지방선거에서 10년 만에 최고 성적…타이베이는 야당이 지켜",
+          "en": "Taiwan's Ruling Party Secures Its Best Local Election Result in a Decade as the Opposition Keeps Taipei",
+          "fr": "Taïwan : le parti au pouvoir réalise son meilleur score local en dix ans, l'opposition garde Taipei",
+          "category": "politics",
+          "country": "TW"
+        },
+        {
+          "id": "2026-11-28-04",
+          "ko": "프랑스 전역에서 여성 대상 폭력 규탄 시위…'포괄적 법안' 촉구",
+          "en": "Thousands March Across France Against Violence Towards Women, Pushing for a Comprehensive Law",
+          "fr": "Violences faites aux femmes : des milliers de manifestants dans toute la France, pour réclamer la loi intégrale",
+          "category": "society",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "count": 4,
       "headlines": [
@@ -1206,6 +1244,6 @@
       ]
     }
   ],
-  "latest": "2026-11-27",
-  "updated_at": "2026-11-27T15:57:41.525Z"
+  "latest": "2026-11-28",
+  "updated_at": "2026-11-29T00:36:06.927Z"
 }
