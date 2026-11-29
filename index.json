@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-11-29",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-11-29-01",
+          "ko": "스위스 국민투표, 무기 수출 규정 완화에 찬성",
+          "en": "Swiss Voters Back Easing Arms Export Rules in Referendum",
+          "fr": "Les Suisses approuvent par référendum l'assouplissement des exportations d'armes",
+          "category": "politics",
+          "country": "CH"
+        },
+        {
+          "id": "2026-11-29-02",
+          "ko": "구글, 벨기에 AI 데이터센터 공사 중단…건축 허가 논란",
+          "en": "Google Halts Construction of Belgian AI Data Centre Over Permit Row",
+          "fr": "Google suspend la construction de son centre de données en Wallonie, faute de permis adéquat",
+          "category": "technology",
+          "country": "BE"
+        },
+        {
+          "id": "2026-11-29-03",
+          "ko": "로스앤젤레스 규모 5.0 지진…공항 유리창 깨지고 여진 40회 넘어",
+          "en": "Magnitude 5.0 Earthquake Rattles Los Angeles, Shattering Windows at LAX",
+          "fr": "Un séisme de magnitude 5,0 secoue Los Angeles et brise des vitres à l'aéroport",
+          "category": "disaster",
+          "country": "US"
+        },
+        {
+          "id": "2026-11-29-04",
+          "ko": "대만 집권당, 지방선거서 10년 만에 최고 성적…타이베이는 야당이 지켜",
+          "en": "Taiwan's Ruling Party Wins Best Local Election Result in a Decade, but Opposition Holds Taipei",
+          "fr": "Taïwan : le parti au pouvoir progresse aux élections locales, mais l'opposition garde Taipei",
+          "category": "politics",
+          "country": "TW"
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "count": 4,
       "headlines": [
@@ -1244,6 +1282,6 @@
       ]
     }
   ],
-  "latest": "2026-11-28",
-  "updated_at": "2026-11-29T00:36:06.927Z"
+  "latest": "2026-11-29",
+  "updated_at": "2026-11-29T15:41:03.847Z"
 }

@@ -1,0 +1,3280 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "stories": [
+    {
+      "id": "2026-11-29-01",
+      "category": "politics",
+      "region": {
+        "country": "CH",
+        "city": "Bern",
+        "lat": 46.95,
+        "lng": 7.45
+      },
+      "headline": {
+        "en": "Swiss Voters Back Easing Arms Export Rules in Referendum",
+        "ko": "스위스 국민투표, 무기 수출 규정 완화에 찬성",
+        "fr": "Les Suisses approuvent par référendum l'assouplissement des exportations d'armes"
+      },
+      "hook": {
+        "en": "Will neutral Switzerland sell more weapons?",
+        "ko": "중립국 스위스가 무기를 더 팔게 될까요?",
+        "fr": "La Suisse neutre va-t-elle vendre plus d'armes ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Swiss voters decided on arms exports.",
+            "They want easier rules for selling weapons.",
+            "Critics say it hurts Swiss neutrality."
+          ],
+          "easy_ko": [
+            "스위스 유권자들이 무기 수출을 두고 결정했어요.",
+            "무기를 파는 규정을 더 쉽게 하길 원했어요.",
+            "비판하는 사람들은 스위스의 중립에 해가 된다고 말해요."
+          ],
+          "normal": [
+            "Voters in Switzerland have backed a proposal to ease the country's strict rules on arms exports, according to exit polls and French-language reports.",
+            "A projection by the polling institute GFS Bern gave the Yes side 54% of the vote against 46% for No.",
+            "Until now, Switzerland has not sold weapons to countries involved in armed conflicts, but the reform would lift that restriction for 36 Western countries.",
+            "Supporters say it is vital to keep the Swiss arms industry competitive, while opponents argue it undermines the country's neutrality.",
+            "Parliament approved the change in 2025 after Russia's invasion of Ukraine, but left-wing parties and aid groups forced a referendum under Switzerland's system of direct democracy.",
+            "Ukraine will not benefit, because the government says exports there are still prohibited."
+          ],
+          "normal_ko": [
+            "출구조사와 프랑스어권 보도에 따르면 스위스 유권자들은 엄격한 무기 수출 규정을 완화하는 안에 찬성했습니다.",
+            "여론조사 기관 GFS 베른의 예측으로는 찬성 54%, 반대 46%였습니다.",
+            "지금까지 스위스는 무력 충돌 중인 나라에 무기를 팔지 않았지만, 이번 개혁은 서방 36개국에 대해서는 그 제한을 없앱니다.",
+            "찬성 쪽은 스위스 무기 산업의 경쟁력을 지키는 데 꼭 필요하다고 말하고, 반대 쪽은 중립을 해친다고 주장합니다.",
+            "의회는 러시아의 우크라이나 침공 뒤인 2025년에 이 변경을 승인했지만, 좌파 정당과 구호 단체들이 스위스의 직접민주주의 제도를 이용해 국민투표를 이끌어 냈습니다.",
+            "정부는 우크라이나로의 수출은 여전히 금지돼 있다고 하므로 우크라이나는 혜택을 보지 못합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Les électeurs suisses ont voté sur les exportations d'armes.",
+            "Ils veulent des règles plus souples pour vendre des armes.",
+            "Les opposants disent que cela nuit à la neutralité suisse."
+          ],
+          "normal": [
+            "Les électeurs suisses ont approuvé une proposition qui assouplit les règles strictes sur les exportations d'armes, selon des sondages à la sortie des urnes et des médias francophones.",
+            "Une projection de l'institut GFS Bern donnait 54 % des voix au oui contre 46 % au non.",
+            "Jusqu'ici, la Suisse ne vendait pas d'armes aux pays impliqués dans des conflits armés, mais la réforme lèverait cette restriction pour 36 pays occidentaux.",
+            "Les partisans disent qu'elle est vitale pour garder l'industrie d'armement suisse compétitive, tandis que les opposants estiment qu'elle porte atteinte à la neutralité du pays.",
+            "Le Parlement avait approuvé le changement en 2025 après l'invasion de l'Ukraine par la Russie, mais des partis de gauche et des ONG ont imposé un référendum grâce au système de démocratie directe de la Suisse.",
+            "L'Ukraine n'en profitera pas, car le gouvernement indique que les exportations vers ce pays restent interdites."
+          ],
+          "normal_ko": [
+            "출구조사와 프랑스어권 보도에 따르면 스위스 유권자들은 엄격한 무기 수출 규정을 완화하는 안에 찬성했습니다.",
+            "여론조사 기관 GFS 베른의 예측으로는 찬성 54%, 반대 46%였습니다.",
+            "지금까지 스위스는 무력 충돌 중인 나라에 무기를 팔지 않았지만, 이번 개혁은 서방 36개국에 대해서는 그 제한을 없앱니다.",
+            "찬성 쪽은 스위스 무기 산업의 경쟁력을 지키는 데 꼭 필요하다고 말하고, 반대 쪽은 중립을 해친다고 주장합니다.",
+            "의회는 러시아의 우크라이나 침공 뒤인 2025년에 이 변경을 승인했지만, 좌파 정당과 구호 단체들이 스위스의 직접민주주의 제도를 이용해 국민투표를 이끌어 냈습니다.",
+            "정부는 우크라이나로의 수출은 여전히 금지돼 있다고 하므로 우크라이나는 혜택을 보지 못합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "스위스는 오랫동안 군사적 중립을 지켜 온 나라이고, 중요한 문제는 국민투표(직접민주주의)로 결정합니다. 이번에도 의회가 통과시킨 법을 반대하는 쪽이 투표를 요구했어요. 찬성 54%는 BBC가 전한 투표 직후 예측이고, 최종 득표율은 따로 확인하지 못했습니다. 이날 스위스는 모두 네 가지 안건을 투표했지만 이 기사는 무기 수출 건만 다룹니다. 본문은 BBC를 읽었고 France 24와 Le Monde는 요약으로 맞춰 봤습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "neutral",
+          "pos": "adjective",
+          "ko": "중립의",
+          "example": "Switzerland is a neutral country.",
+          "example_ko": "스위스는 중립국이에요.",
+          "note_ko": "명사 neutrality. 중립을 지키다 = stay neutral."
+        },
+        {
+          "lang": "en",
+          "word": "ease",
+          "pos": "verb",
+          "ko": "완화하다",
+          "example": "They want to ease the rules.",
+          "example_ko": "그들은 규정을 완화하길 원해요.",
+          "note_ko": "ease restrictions = 규제를 완화하다. 반대는 tighten."
+        },
+        {
+          "lang": "en",
+          "word": "export",
+          "pos": "noun",
+          "ko": "수출",
+          "example": "Arms exports fell.",
+          "example_ko": "무기 수출이 줄었어요.",
+          "note_ko": "동사 export(수출하다). 반대는 import(수입)."
+        },
+        {
+          "lang": "en",
+          "word": "exit poll",
+          "pos": "noun",
+          "ko": "출구조사",
+          "example": "An exit poll suggested a majority.",
+          "example_ko": "출구조사는 과반을 시사했어요.",
+          "note_ko": "투표를 마친 사람에게 물어보는 조사. 결과 확정 전 예측용."
+        },
+        {
+          "lang": "en",
+          "word": "projection",
+          "pos": "noun",
+          "ko": "예측치",
+          "example": "A projection gave Yes a majority.",
+          "example_ko": "예측치는 찬성이 과반이라고 봤어요.",
+          "note_ko": "동사 project. 선거에서는 개표 전 추정 결과."
+        },
+        {
+          "lang": "en",
+          "word": "competitive",
+          "pos": "adjective",
+          "ko": "경쟁력 있는",
+          "example": "They want to stay competitive.",
+          "example_ko": "그들은 경쟁력을 유지하고 싶어 해요.",
+          "note_ko": "명사 competition. stay/remain competitive = 경쟁력을 유지하다."
+        },
+        {
+          "lang": "en",
+          "word": "opponent",
+          "pos": "noun",
+          "ko": "반대자",
+          "example": "Opponents warn of risks.",
+          "example_ko": "반대하는 사람들은 위험을 경고해요.",
+          "note_ko": "반대는 supporter. oppose(반대하다)의 명사형."
+        },
+        {
+          "lang": "en",
+          "word": "undermine",
+          "pos": "verb",
+          "ko": "약화시키다, 훼손하다",
+          "example": "It could undermine neutrality.",
+          "example_ko": "그것이 중립을 훼손할 수 있어요.",
+          "note_ko": "under(아래)+mine(파다). 신뢰·권위를 서서히 해칠 때 써요."
+        },
+        {
+          "lang": "en",
+          "word": "armed conflict",
+          "pos": "noun",
+          "ko": "무력 충돌",
+          "example": "Weapons are not sold to countries in armed conflict.",
+          "example_ko": "무력 충돌 중인 나라에는 무기를 팔지 않아요.",
+          "note_ko": "war보다 공식적·넓은 표현. 국제법 뉴스에 자주 나와요."
+        },
+        {
+          "lang": "en",
+          "word": "restriction",
+          "pos": "noun",
+          "ko": "제한, 규제",
+          "example": "The restriction was lifted.",
+          "example_ko": "그 제한이 풀렸어요.",
+          "note_ko": "lift a restriction = 제한을 풀다. 동사 restrict."
+        },
+        {
+          "lang": "en",
+          "word": "invasion",
+          "pos": "noun",
+          "ko": "침공",
+          "example": "The invasion changed Europe's security.",
+          "example_ko": "그 침공이 유럽의 안보를 바꿨어요.",
+          "note_ko": "동사 invade. 반대 방향은 withdrawal(철수)."
+        },
+        {
+          "lang": "en",
+          "word": "referendum",
+          "pos": "noun",
+          "ko": "국민투표",
+          "example": "A referendum was forced by the left.",
+          "example_ko": "좌파가 국민투표를 이끌어 냈어요.",
+          "note_ko": "복수형 referendums/referenda. 한 가지 안건에 찬반을 묻는 투표."
+        },
+        {
+          "lang": "en",
+          "word": "prohibit",
+          "pos": "verb",
+          "ko": "금지하다",
+          "example": "Exports to Ukraine are prohibited.",
+          "example_ko": "우크라이나 수출은 금지돼 있어요.",
+          "note_ko": "ban보다 격식. 명사 prohibition. be prohibited from -ing."
+        },
+        {
+          "lang": "fr",
+          "word": "neutre",
+          "pos": "adjectif",
+          "ko": "중립의",
+          "example": "Un pays neutre.",
+          "example_ko": "중립국이에요.",
+          "note_ko": "la neutralité = 중립. 남녀 형태 같음."
+        },
+        {
+          "lang": "fr",
+          "word": "assouplir",
+          "pos": "verbe",
+          "ko": "완화하다",
+          "example": "Assouplir les règles.",
+          "example_ko": "규정을 완화해요.",
+          "note_ko": "souple = 유연한. 반대는 durcir. 명사 un assouplissement."
+        },
+        {
+          "lang": "fr",
+          "word": "une exportation",
+          "pos": "nom féminin",
+          "ko": "수출",
+          "example": "Les exportations d'armes baissent.",
+          "example_ko": "무기 수출이 줄어요.",
+          "note_ko": "exporter = 수출하다. 반대는 une importation."
+        },
+        {
+          "lang": "fr",
+          "word": "un sondage à la sortie des urnes",
+          "pos": "nom masculin",
+          "ko": "출구조사",
+          "example": "Un sondage à la sortie des urnes donne le oui gagnant.",
+          "example_ko": "출구조사는 찬성이 이긴다고 봐요.",
+          "note_ko": "une urne = 투표함. 줄여서 sondage sortie des urnes."
+        },
+        {
+          "lang": "fr",
+          "word": "une projection",
+          "pos": "nom féminin",
+          "ko": "예측치",
+          "example": "Une projection donne 54 % au oui.",
+          "example_ko": "예측치는 찬성 54%예요.",
+          "note_ko": "영화 상영(une projection)도 같은 단어."
+        },
+        {
+          "lang": "fr",
+          "word": "compétitif",
+          "pos": "adjectif",
+          "ko": "경쟁력 있는",
+          "example": "Une industrie compétitive.",
+          "example_ko": "경쟁력 있는 산업이에요.",
+          "note_ko": "여성형 compétitive. 명사 la compétitivité."
+        },
+        {
+          "lang": "fr",
+          "word": "un opposant",
+          "pos": "nom masculin",
+          "ko": "반대자",
+          "example": "Les opposants critiquent la loi.",
+          "example_ko": "반대자들이 법을 비판해요.",
+          "note_ko": "여성형 une opposante. s'opposer à = ~에 반대하다."
+        },
+        {
+          "lang": "fr",
+          "word": "porter atteinte à",
+          "pos": "locution",
+          "ko": "~을 해치다",
+          "example": "Cela porte atteinte à la neutralité.",
+          "example_ko": "그것이 중립을 해쳐요.",
+          "note_ko": "une atteinte = 침해. 권리·이미지를 해칠 때 자주 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "un conflit armé",
+          "pos": "nom masculin",
+          "ko": "무력 충돌",
+          "example": "Les pays en conflit armé.",
+          "example_ko": "무력 충돌 중인 나라들이에요.",
+          "note_ko": "une guerre보다 격식 있는 표현."
+        },
+        {
+          "lang": "fr",
+          "word": "une restriction",
+          "pos": "nom féminin",
+          "ko": "제한, 규제",
+          "example": "Lever une restriction.",
+          "example_ko": "제한을 풀어요.",
+          "note_ko": "lever = 풀다·들다. restreindre = 제한하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une invasion",
+          "pos": "nom féminin",
+          "ko": "침공",
+          "example": "L'invasion de l'Ukraine.",
+          "example_ko": "우크라이나 침공이에요.",
+          "note_ko": "envahir = 침공하다."
+        },
+        {
+          "lang": "fr",
+          "word": "un référendum",
+          "pos": "nom masculin",
+          "ko": "국민투표",
+          "example": "Un référendum a été organisé.",
+          "example_ko": "국민투표가 열렸어요.",
+          "note_ko": "복수 des référendums. la démocratie directe = 직접민주주의."
+        },
+        {
+          "lang": "fr",
+          "word": "interdit",
+          "pos": "adjectif",
+          "ko": "금지된",
+          "example": "Les exportations restent interdites.",
+          "example_ko": "수출은 여전히 금지돼 있어요.",
+          "note_ko": "여성형 interdite. interdire = 금지하다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a country is 'neutral', it…",
+          "choices": [
+            "does not take sides in wars",
+            "always joins wars",
+            "has no army"
+          ],
+          "answer": 0,
+          "explain_ko": "neutral = 전쟁에서 어느 편에도 서지 않는."
+        },
+        {
+          "lang": "fr",
+          "q": "Un pays « neutre »…",
+          "choices": [
+            "ne prend pas parti dans les guerres",
+            "rejoint toutes les guerres",
+            "n'a pas d'armée"
+          ],
+          "answer": 0,
+          "explain_ko": "neutre = 중립의."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+          "accessed": "2026-11-30"
+        },
+        {
+          "name": "France 24 FR (summary only)",
+          "url": "https://www.france24.com/fr/europe/20261129-les-suisses-approuvent-l-all%C3%A8gement-des-r%C3%A8gles-encadrant-l-exportation-d-armes",
+          "accessed": "2026-11-30"
+        },
+        {
+          "name": "Le Monde (summary only)",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/les-suisses-favorable-a-un-assouplissement-des-regles-encadrant-les-exportations-d-armes_6816319_3211.html",
+          "accessed": "2026-11-30"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-11-30",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-29/0e71a42d674543fb.mp3",
+            "2026-11-29/361af1c4ce55629c.mp3",
+            "2026-11-29/07a4d653872519bc.mp3"
+          ],
+          "normal": [
+            "2026-11-29/926bedd5fedf59c9.mp3",
+            "2026-11-29/49743356690c50ff.mp3",
+            "2026-11-29/40f9950d9d0b4ba9.mp3",
+            "2026-11-29/5947ace993d7932e.mp3",
+            "2026-11-29/da819f9dcb660b64.mp3",
+            "2026-11-29/a0da1f3a5dfaa214.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-29/006b4eb8587518f1.mp3",
+            "2026-11-29/9e1d77515507354b.mp3",
+            "2026-11-29/5b0b3da8d8854cba.mp3"
+          ],
+          "normal": [
+            "2026-11-29/6034daff1962ca03.mp3",
+            "2026-11-29/53887dfd3346f972.mp3",
+            "2026-11-29/78d0e905fd14c1e3.mp3",
+            "2026-11-29/0a5a72b678c4a244.mp3",
+            "2026-11-29/3c4eaf1fe61ac998.mp3",
+            "2026-11-29/89b6154ee993c1cf.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-29/01b56c4c232d4f4f.mp3",
+          "2026-11-29/852811e112848483.mp3",
+          "2026-11-29/e806754c55c55dda.mp3",
+          "2026-11-29/d5887270628f7db8.mp3",
+          "2026-11-29/fbd65473e6797bd3.mp3",
+          "2026-11-29/900d41ca73877c16.mp3",
+          "2026-11-29/c1dcb341083ff9bf.mp3",
+          "2026-11-29/a848eb3002d07b94.mp3",
+          "2026-11-29/3177c484e17cef73.mp3",
+          "2026-11-29/23153d531815a477.mp3",
+          "2026-11-29/31919cfe871a64f9.mp3",
+          "2026-11-29/0e6c7a5e0c5ebec3.mp3",
+          "2026-11-29/52b6ac9ebb5ee0e9.mp3",
+          "2026-11-29/279a0175f431b6fb.mp3",
+          "2026-11-29/140997c141a4fe79.mp3",
+          "2026-11-29/bf0f7317498a9efa.mp3",
+          "2026-11-29/264f35b1b4e802a4.mp3",
+          "2026-11-29/4a928273fe336acb.mp3",
+          "2026-11-29/b872fd49204caa0d.mp3",
+          "2026-11-29/17486cfb51eb1f42.mp3",
+          "2026-11-29/be566f0ce00e0800.mp3",
+          "2026-11-29/7d3641c4a3a22a54.mp3",
+          "2026-11-29/42a586beb7422e1e.mp3",
+          "2026-11-29/e43acf2a941fe870.mp3",
+          "2026-11-29/54f5054f4c52cab7.mp3",
+          "2026-11-29/384bd0f727cf5499.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.043,
+              0.15,
+              0.362,
+              0.575,
+              0.681,
+              0.787
+            ],
+            [
+              0,
+              0.1,
+              0.2,
+              0.4,
+              0.5,
+              0.6,
+              0.8
+            ],
+            [
+              0,
+              0.189,
+              0.283,
+              0.377,
+              0.472,
+              0.566
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.056,
+              0.083,
+              0.167,
+              0.194,
+              0.222,
+              0.25,
+              0.333,
+              0.361,
+              0.389,
+              0.417,
+              0.472,
+              0.5,
+              0.528,
+              0.556,
+              0.583,
+              0.639,
+              0.722,
+              0.75,
+              0.806,
+              0.833,
+              0.861,
+              0.944
+            ],
+            [
+              0.038,
+              0.071,
+              0.171,
+              0.205,
+              0.238,
+              0.305,
+              0.405,
+              0.439,
+              0.472,
+              0.505,
+              0.539,
+              0.572,
+              0.605,
+              0.672,
+              0.706,
+              0.739,
+              0.772,
+              0.839,
+              0.906,
+              0.939
+            ],
+            [
+              0.019,
+              0.07,
+              0.122,
+              0.185,
+              0.205,
+              0.226,
+              0.247,
+              0.289,
+              0.309,
+              0.351,
+              0.393,
+              0.414,
+              0.434,
+              0.487,
+              0.517,
+              0.548,
+              0.608,
+              0.638,
+              0.668,
+              0.698,
+              0.789,
+              0.819,
+              0.879,
+              0.94
+            ],
+            [
+              0,
+              0.077,
+              0.103,
+              0.129,
+              0.154,
+              0.206,
+              0.231,
+              0.257,
+              0.283,
+              0.309,
+              0.334,
+              0.411,
+              0.569,
+              0.595,
+              0.671,
+              0.721,
+              0.747,
+              0.823,
+              0.848,
+              0.899
+            ],
+            [
+              0.021,
+              0.077,
+              0.114,
+              0.133,
+              0.151,
+              0.17,
+              0.225,
+              0.262,
+              0.299,
+              0.355,
+              0.373,
+              0.466,
+              0.484,
+              0.521,
+              0.558,
+              0.576,
+              0.595,
+              0.613,
+              0.632,
+              0.65,
+              0.724,
+              0.761,
+              0.816,
+              0.853,
+              0.871,
+              0.908
+            ],
+            [
+              0.043,
+              0.107,
+              0.14,
+              0.172,
+              0.306,
+              0.392,
+              0.435,
+              0.564,
+              0.606,
+              0.692,
+              0.735,
+              0.778,
+              0.821
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.094,
+              0.15,
+              0.318,
+              0.374,
+              0.43,
+              0.543,
+              0.599,
+              0.655,
+              0.879
+            ],
+            [
+              0.116,
+              0.2,
+              0.283,
+              0.367,
+              0.451,
+              0.535,
+              0.618,
+              0.702,
+              0.786,
+              0.87
+            ],
+            [
+              0.105,
+              0.156,
+              0.306,
+              0.357,
+              0.407,
+              0.507,
+              0.558,
+              0.608,
+              0.658,
+              0.859
+            ]
+          ],
+          "normal": [
+            [
+              0.029,
+              0.05,
+              0.113,
+              0.134,
+              0.155,
+              0.218,
+              0.239,
+              0.323,
+              0.345,
+              0.408,
+              0.429,
+              0.45,
+              0.471,
+              0.492,
+              0.513,
+              0.597,
+              0.642,
+              0.68,
+              0.699,
+              0.738,
+              0.757,
+              0.776,
+              0.814,
+              0.833,
+              0.852,
+              0.872,
+              0.891,
+              0.929
+            ],
+            [
+              0.035,
+              0.072,
+              0.183,
+              0.22,
+              0.331,
+              0.368,
+              0.405,
+              0.479,
+              0.553,
+              0.59,
+              0.627,
+              0.664,
+              0.701,
+              0.738,
+              0.775,
+              0.849,
+              0.886,
+              0.923
+            ],
+            [
+              0.066,
+              0.171,
+              0.19,
+              0.209,
+              0.228,
+              0.266,
+              0.285,
+              0.303,
+              0.322,
+              0.341,
+              0.398,
+              0.417,
+              0.435,
+              0.473,
+              0.577,
+              0.596,
+              0.615,
+              0.653,
+              0.709,
+              0.728,
+              0.785,
+              0.804,
+              0.841,
+              0.86
+            ],
+            [
+              0.051,
+              0.073,
+              0.137,
+              0.159,
+              0.18,
+              0.202,
+              0.245,
+              0.266,
+              0.31,
+              0.374,
+              0.417,
+              0.439,
+              0.569,
+              0.607,
+              0.625,
+              0.644,
+              0.699,
+              0.736,
+              0.755,
+              0.773,
+              0.811,
+              0.829,
+              0.848,
+              0.922,
+              0.94
+            ],
+            [
+              0.025,
+              0.04,
+              0.07,
+              0.1,
+              0.146,
+              0.161,
+              0.191,
+              0.206,
+              0.252,
+              0.282,
+              0.327,
+              0.343,
+              0.373,
+              0.388,
+              0.403,
+              0.471,
+              0.487,
+              0.503,
+              0.534,
+              0.55,
+              0.566,
+              0.581,
+              0.597,
+              0.613,
+              0.629,
+              0.676,
+              0.691,
+              0.754,
+              0.77,
+              0.786,
+              0.817,
+              0.833,
+              0.896,
+              0.927,
+              0.943,
+              0.959
+            ],
+            [
+              0.066,
+              0.118,
+              0.144,
+              0.248,
+              0.334,
+              0.362,
+              0.39,
+              0.475,
+              0.56,
+              0.588,
+              0.616,
+              0.729,
+              0.757,
+              0.785,
+              0.814,
+              0.842
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-29-02",
+      "category": "technology",
+      "region": {
+        "country": "BE",
+        "city": "Farciennes",
+        "lat": 50.42,
+        "lng": 4.55
+      },
+      "headline": {
+        "en": "Google Halts Construction of Belgian AI Data Centre Over Permit Row",
+        "ko": "구글, 벨기에 AI 데이터센터 공사 중단…건축 허가 논란",
+        "fr": "Google suspend la construction de son centre de données en Wallonie, faute de permis adéquat"
+      },
+      "hook": {
+        "en": "Why did Google stop building in Belgium?",
+        "ko": "구글은 왜 벨기에에서 공사를 멈췄을까요?",
+        "fr": "Pourquoi Google a-t-il arrêté son chantier en Belgique ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Google is building a data centre in Belgium.",
+            "Local officials say it lacks the right permit.",
+            "Google has paused the work."
+          ],
+          "easy_ko": [
+            "구글이 벨기에에 데이터센터를 짓고 있어요.",
+            "지역 당국은 올바른 허가가 없다고 해요.",
+            "구글은 공사를 멈췄어요."
+          ],
+          "normal": [
+            "Google has paused construction of an AI data centre in Farciennes, Belgium, after the regional government of Wallonia accused it of building without the correct planning permission.",
+            "A government spokesperson called it a major offence, while Google said it has operated in Belgium for over 15 years and remains committed to obeying local laws.",
+            "The project has been tied up in legal disputes for months, after Google asked to change the cooling system from air to one that would draw water from the River Sambre.",
+            "Regional officials refused the request, but work on the site continued, which worried nearby residents and environmental groups.",
+            "Greenpeace Belgium said building without a permit is disrespectful to the environment, local residents and the law.",
+            "The pause comes as a backlash grows against data centres over the energy they use, and a court is due to hear the case in the new year."
+          ],
+          "normal_ko": [
+            "구글이 벨기에 발로니아 지방 정부로부터 올바른 건축 허가 없이 공사한다는 비판을 받은 뒤, 파르시엔의 AI 데이터센터 공사를 중단했습니다.",
+            "정부 대변인은 중대한 위반이라고 말했고, 구글은 벨기에에서 15년 넘게 사업해 왔으며 현지 법을 지키겠다고 밝혔습니다.",
+            "이 사업은 구글이 냉각 방식을 공랭식에서 상브르강의 물을 끌어 쓰는 방식으로 바꿔 달라고 신청한 뒤 몇 달째 소송에 묶여 있습니다.",
+            "지방 당국은 신청을 거부했지만 현장 공사는 계속돼 인근 주민과 환경 단체가 걱정했습니다.",
+            "그린피스 벨기에는 허가 없이 짓는 것은 환경과 주민, 법에 대한 무례라고 말했습니다.",
+            "이번 중단은 데이터센터가 쓰는 에너지를 둘러싼 반발이 커지는 가운데 나왔고, 법원은 내년 초 이 사건을 심리할 예정입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Google construit un centre de données en Belgique.",
+            "Les autorités locales disent qu'il n'a pas le bon permis.",
+            "Google a suspendu les travaux."
+          ],
+          "normal": [
+            "Google a suspendu la construction d'un centre de données dédié à l'IA à Farciennes, en Belgique, après que le gouvernement régional wallon l'a accusé de construire sans le bon permis d'urbanisme.",
+            "Un porte-parole du gouvernement a parlé d'une infraction majeure, tandis que Google a dit être présent en Belgique depuis plus de 15 ans et rester attaché au respect des lois locales.",
+            "Le projet est englué dans des litiges depuis des mois, après que Google a demandé de remplacer le refroidissement par air par un système puisant l'eau de la Sambre.",
+            "Les autorités régionales ont refusé la demande, mais les travaux ont continué, ce qui a inquiété les riverains et les groupes écologistes.",
+            "Greenpeace Belgique a affirmé que construire sans permis est un manque de respect envers l'environnement, les habitants et la loi.",
+            "Cette suspension intervient alors que la contestation des centres de données grandit à cause de l'énergie qu'ils consomment, et un tribunal doit examiner l'affaire en début d'année prochaine."
+          ],
+          "normal_ko": [
+            "구글이 벨기에 발로니아 지방 정부로부터 올바른 건축 허가 없이 공사한다는 비판을 받은 뒤, 파르시엔의 AI 데이터센터 공사를 중단했습니다.",
+            "정부 대변인은 중대한 위반이라고 말했고, 구글은 벨기에에서 15년 넘게 사업해 왔으며 현지 법을 지키겠다고 밝혔습니다.",
+            "이 사업은 구글이 냉각 방식을 공랭식에서 상브르강의 물을 끌어 쓰는 방식으로 바꿔 달라고 신청한 뒤 몇 달째 소송에 묶여 있습니다.",
+            "지방 당국은 신청을 거부했지만 현장 공사는 계속돼 인근 주민과 환경 단체가 걱정했습니다.",
+            "그린피스 벨기에는 허가 없이 짓는 것은 환경과 주민, 법에 대한 무례라고 말했습니다.",
+            "이번 중단은 데이터센터가 쓰는 에너지를 둘러싼 반발이 커지는 가운데 나왔고, 법원은 내년 초 이 사건을 심리할 예정입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "데이터센터는 AI와 인터넷 서비스를 돌리는 컴퓨터를 모아 둔 큰 건물이에요. 전기와 냉각수를 많이 쓰기 때문에 세계 곳곳에서 주민과 환경 단체의 반발이 커지고 있습니다. 발로니아는 벨기에 남부의 프랑스어권 지방이고 건축 허가는 지방 정부가 맡아요. 냉각 방식 변경 신청은 BBC가 현지 언론을 인용해 전한 내용이고, 구글은 신청 이유를 따로 밝히지 않았어요. 구글이 허가 없이 지었다는 것은 지방 정부의 주장이며 법원 판단은 아직 나오지 않았습니다. 본문은 BBC를 읽었고 다른 매체는 제목으로 맞춰 봤어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "data centre",
+          "pos": "noun",
+          "ko": "데이터센터",
+          "example": "The data centre uses a lot of power.",
+          "example_ko": "그 데이터센터는 전기를 많이 써요.",
+          "note_ko": "미국식 철자 data center. 서버 컴퓨터를 모아 둔 건물."
+        },
+        {
+          "lang": "en",
+          "word": "pause",
+          "pos": "verb",
+          "ko": "일시 중단하다",
+          "example": "Google paused the work.",
+          "example_ko": "구글이 공사를 일시 중단했어요.",
+          "note_ko": "명사로도. stop(멈추다)보다 '다시 시작할 수 있는' 느낌."
+        },
+        {
+          "lang": "en",
+          "word": "accuse",
+          "pos": "verb",
+          "ko": "비난하다, 혐의를 제기하다",
+          "example": "Officials accused the firm.",
+          "example_ko": "당국이 그 회사를 비난했어요.",
+          "note_ko": "accuse A of -ing = A가 ~했다고 비난하다. 명사 accusation."
+        },
+        {
+          "lang": "en",
+          "word": "permission",
+          "pos": "noun",
+          "ko": "허가",
+          "example": "They had no permission to build.",
+          "example_ko": "그들은 지을 허가가 없었어요.",
+          "note_ko": "planning permission = 건축(개발) 허가(영국). 동사 permit."
+        },
+        {
+          "lang": "en",
+          "word": "offence",
+          "pos": "noun",
+          "ko": "위반, 범죄",
+          "example": "It was a major offence.",
+          "example_ko": "그것은 중대한 위반이었어요.",
+          "note_ko": "미국식 offense. take offence = 기분이 상하다 뜻도."
+        },
+        {
+          "lang": "en",
+          "word": "commit",
+          "pos": "verb",
+          "ko": "약속하다, 전념하다",
+          "example": "We remain committed to the law.",
+          "example_ko": "우리는 법을 지키는 데 전념해요.",
+          "note_ko": "be committed to + 명사/-ing. 범죄를 저지르다(commit a crime)도."
+        },
+        {
+          "lang": "en",
+          "word": "comply",
+          "pos": "verb",
+          "ko": "(규칙을) 따르다",
+          "example": "Firms must comply with local laws.",
+          "example_ko": "회사는 현지 법을 따라야 해요.",
+          "note_ko": "comply with + 규칙. 명사 compliance."
+        },
+        {
+          "lang": "en",
+          "word": "litigation",
+          "pos": "noun",
+          "ko": "소송",
+          "example": "The project is in litigation.",
+          "example_ko": "그 사업은 소송 중이에요.",
+          "note_ko": "lawsuit보다 격식. 소송 과정 전체를 가리켜요."
+        },
+        {
+          "lang": "en",
+          "word": "amend",
+          "pos": "verb",
+          "ko": "수정하다",
+          "example": "Google asked to amend its permit.",
+          "example_ko": "구글은 허가를 수정해 달라고 신청했어요.",
+          "note_ko": "법·계약을 고칠 때. 명사 amendment."
+        },
+        {
+          "lang": "en",
+          "word": "cooling",
+          "pos": "noun",
+          "ko": "냉각",
+          "example": "A new cooling system was proposed.",
+          "example_ko": "새 냉각 방식이 제안됐어요.",
+          "note_ko": "동사 cool. air cooling = 공랭, water cooling = 수랭."
+        },
+        {
+          "lang": "en",
+          "word": "resident",
+          "pos": "noun",
+          "ko": "주민",
+          "example": "Residents are worried.",
+          "example_ko": "주민들이 걱정해요.",
+          "note_ko": "local residents = 지역 주민. 동사 reside(거주하다)."
+        },
+        {
+          "lang": "en",
+          "word": "backlash",
+          "pos": "noun",
+          "ko": "강한 반발",
+          "example": "There is a backlash against data centres.",
+          "example_ko": "데이터센터에 대한 반발이 커요.",
+          "note_ko": "a backlash against + 대상. 갑작스럽고 강한 반대."
+        },
+        {
+          "lang": "en",
+          "word": "consume",
+          "pos": "verb",
+          "ko": "소비하다",
+          "example": "Data centres consume huge amounts of energy.",
+          "example_ko": "데이터센터는 엄청난 에너지를 소비해요.",
+          "note_ko": "명사 consumption. energy-guzzling = 에너지를 많이 먹는."
+        },
+        {
+          "lang": "fr",
+          "word": "un centre de données",
+          "pos": "nom masculin",
+          "ko": "데이터센터",
+          "example": "Un centre de données géant.",
+          "example_ko": "거대한 데이터센터예요.",
+          "note_ko": "영어 data centre. 줄여서 un data center라고도 해요."
+        },
+        {
+          "lang": "fr",
+          "word": "suspendre",
+          "pos": "verbe",
+          "ko": "일시 중단하다",
+          "example": "Google suspend les travaux.",
+          "example_ko": "구글이 공사를 중단해요.",
+          "note_ko": "arrêter보다 '잠시 멈춤' 느낌. 명사 la suspension."
+        },
+        {
+          "lang": "fr",
+          "word": "accuser",
+          "pos": "verbe",
+          "ko": "비난하다, 혐의를 제기하다",
+          "example": "On accuse l'entreprise.",
+          "example_ko": "그 회사를 비난해요.",
+          "note_ko": "accuser qqn de + 동사원형/명사."
+        },
+        {
+          "lang": "fr",
+          "word": "un permis",
+          "pos": "nom masculin",
+          "ko": "허가, 면허",
+          "example": "Il n'avait pas de permis d'urbanisme.",
+          "example_ko": "건축 허가가 없었어요.",
+          "note_ko": "un permis de conduire = 운전면허. permettre = 허용하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une infraction",
+          "pos": "nom féminin",
+          "ko": "위반",
+          "example": "Une infraction majeure.",
+          "example_ko": "중대한 위반이에요.",
+          "note_ko": "commettre une infraction = 위반을 저지르다."
+        },
+        {
+          "lang": "fr",
+          "word": "rester attaché à",
+          "pos": "locution",
+          "ko": "~에 변함없이 충실하다",
+          "example": "Google reste attaché au respect des lois.",
+          "example_ko": "구글은 법 준수에 충실하다고 해요.",
+          "note_ko": "attaché = 붙어 있는·애착을 가진."
+        },
+        {
+          "lang": "fr",
+          "word": "le respect",
+          "pos": "nom masculin",
+          "ko": "준수, 존중",
+          "example": "Le respect des lois locales.",
+          "example_ko": "현지 법을 지키는 것이에요.",
+          "note_ko": "respecter = 지키다·존중하다."
+        },
+        {
+          "lang": "fr",
+          "word": "un litige",
+          "pos": "nom masculin",
+          "ko": "분쟁, 소송",
+          "example": "Le projet est englué dans un litige.",
+          "example_ko": "그 사업은 분쟁에 묶여 있어요.",
+          "note_ko": "un procès = 재판. litige는 다툼 전반."
+        },
+        {
+          "lang": "fr",
+          "word": "remplacer",
+          "pos": "verbe",
+          "ko": "바꾸다, 대체하다",
+          "example": "Remplacer le refroidissement par air.",
+          "example_ko": "공랭식을 바꿔요.",
+          "note_ko": "remplacer A par B = A를 B로 바꾸다."
+        },
+        {
+          "lang": "fr",
+          "word": "le refroidissement",
+          "pos": "nom masculin",
+          "ko": "냉각",
+          "example": "Un système de refroidissement.",
+          "example_ko": "냉각 시스템이에요.",
+          "note_ko": "froid = 차가운. refroidir = 식히다."
+        },
+        {
+          "lang": "fr",
+          "word": "un riverain",
+          "pos": "nom masculin",
+          "ko": "인근 주민",
+          "example": "Les riverains s'inquiètent.",
+          "example_ko": "인근 주민들이 걱정해요.",
+          "note_ko": "원래 '강가 주민'. 공사·도로 근처 주민에게 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "la contestation",
+          "pos": "nom féminin",
+          "ko": "반발, 이의 제기",
+          "example": "La contestation grandit.",
+          "example_ko": "반발이 커져요.",
+          "note_ko": "contester = 이의를 제기하다."
+        },
+        {
+          "lang": "fr",
+          "word": "consommer",
+          "pos": "verbe",
+          "ko": "소비하다",
+          "example": "Ils consomment beaucoup d'énergie.",
+          "example_ko": "그들은 에너지를 많이 소비해요.",
+          "note_ko": "la consommation = 소비. un consommateur = 소비자."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a company 'pauses' a project, it…",
+          "choices": [
+            "stops it for now",
+            "finishes it",
+            "sells it"
+          ],
+          "answer": 0,
+          "explain_ko": "pause = 일시 중단."
+        },
+        {
+          "lang": "fr",
+          "q": "« Suspendre » des travaux, c'est…",
+          "choices": [
+            "les arrêter pour le moment",
+            "les terminer",
+            "les vendre"
+          ],
+          "answer": 0,
+          "explain_ko": "suspendre = 일시 중단하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
+          "accessed": "2026-11-30"
+        },
+        {
+          "name": "Tech media headlines via Google News (The Next Web, Techzine Global, Startup Fortune)",
+          "url": "https://news.google.com/search?q=Google+data+centre+Farciennes+Wallonia&hl=en-GB&gl=GB&ceid=GB:en",
+          "accessed": "2026-11-30"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-11-30",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-29/872db299f64cc7b5.mp3",
+            "2026-11-29/485756e0e9576c58.mp3",
+            "2026-11-29/c85515ca6e415bcc.mp3"
+          ],
+          "normal": [
+            "2026-11-29/726cac3ee16f7321.mp3",
+            "2026-11-29/b88f082cc1e33732.mp3",
+            "2026-11-29/a0a227b2fc6e6257.mp3",
+            "2026-11-29/797b633ebf89b2ea.mp3",
+            "2026-11-29/c483c8151dae3417.mp3",
+            "2026-11-29/d4442085bf9a36cd.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-29/0d4e32b24555e100.mp3",
+            "2026-11-29/35d171bd94c956f8.mp3",
+            "2026-11-29/78a7ac7f51180267.mp3"
+          ],
+          "normal": [
+            "2026-11-29/81acb8aa16209850.mp3",
+            "2026-11-29/e7ad6a2335e2ba59.mp3",
+            "2026-11-29/441ce346815c2ac8.mp3",
+            "2026-11-29/94417cd179faa208.mp3",
+            "2026-11-29/fb8a8f90c9e06032.mp3",
+            "2026-11-29/2cf033985679357f.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-29/8cc21af4261785f4.mp3",
+          "2026-11-29/9538f85ffe6a89aa.mp3",
+          "2026-11-29/48cb4952ad956633.mp3",
+          "2026-11-29/60ce90a9e8578bf1.mp3",
+          "2026-11-29/be3c9940c4af0fa7.mp3",
+          "2026-11-29/69af41ed30b0d3e2.mp3",
+          "2026-11-29/46f2839fe81f7a24.mp3",
+          "2026-11-29/2280bf6ebaa4e16f.mp3",
+          "2026-11-29/e46fa7a5c8475e8b.mp3",
+          "2026-11-29/940d47095a279123.mp3",
+          "2026-11-29/76d1bb7b070767ae.mp3",
+          "2026-11-29/10d83a3338a40545.mp3",
+          "2026-11-29/f35d46d97dbbf4d2.mp3",
+          "2026-11-29/76a2e5227e79f5fe.mp3",
+          "2026-11-29/a009f8cdeb75f781.mp3",
+          "2026-11-29/6891e63543646110.mp3",
+          "2026-11-29/ad0864237d674f2d.mp3",
+          "2026-11-29/7a86b9162d2ceb5d.mp3",
+          "2026-11-29/c1f1f17036c04c07.mp3",
+          "2026-11-29/99b098df40ab66ce.mp3",
+          "2026-11-29/c60fcb51a8a718a0.mp3",
+          "2026-11-29/5c109786fade1683.mp3",
+          "2026-11-29/2ca58ffe9394c5a2.mp3",
+          "2026-11-29/b416254888701b62.mp3",
+          "2026-11-29/238b8aa7b4e5e6bd.mp3",
+          "2026-11-29/4b670d3fe252f1db.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.091,
+              0.182,
+              0.364,
+              0.455,
+              0.636,
+              0.727,
+              0.818
+            ],
+            [
+              0,
+              0.156,
+              0.39,
+              0.468,
+              0.546,
+              0.624,
+              0.702,
+              0.78
+            ],
+            [
+              0,
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ]
+          ],
+          "normal": [
+            [
+              0.024,
+              0.046,
+              0.067,
+              0.088,
+              0.151,
+              0.172,
+              0.193,
+              0.215,
+              0.257,
+              0.278,
+              0.299,
+              0.355,
+              0.396,
+              0.436,
+              0.457,
+              0.517,
+              0.578,
+              0.598,
+              0.659,
+              0.7,
+              0.72,
+              0.74,
+              0.78,
+              0.821,
+              0.841,
+              0.882,
+              0.922
+            ],
+            [
+              0.049,
+              0.067,
+              0.122,
+              0.195,
+              0.214,
+              0.232,
+              0.25,
+              0.287,
+              0.368,
+              0.39,
+              0.412,
+              0.434,
+              0.456,
+              0.478,
+              0.543,
+              0.565,
+              0.609,
+              0.631,
+              0.675,
+              0.719,
+              0.74,
+              0.762,
+              0.806,
+              0.85,
+              0.872,
+              0.916,
+              0.959
+            ],
+            [
+              0.026,
+              0.048,
+              0.093,
+              0.115,
+              0.138,
+              0.16,
+              0.182,
+              0.205,
+              0.249,
+              0.294,
+              0.316,
+              0.369,
+              0.418,
+              0.442,
+              0.466,
+              0.49,
+              0.515,
+              0.539,
+              0.587,
+              0.636,
+              0.66,
+              0.684,
+              0.709,
+              0.733,
+              0.757,
+              0.781,
+              0.806,
+              0.854,
+              0.878,
+              0.903,
+              0.951
+            ],
+            [
+              0,
+              0.069,
+              0.139,
+              0.185,
+              0.208,
+              0.327,
+              0.351,
+              0.376,
+              0.4,
+              0.425,
+              0.449,
+              0.577,
+              0.605,
+              0.662,
+              0.718,
+              0.803,
+              0.831,
+              0.972
+            ],
+            [
+              0,
+              0.045,
+              0.091,
+              0.114,
+              0.159,
+              0.205,
+              0.227,
+              0.273,
+              0.296,
+              0.387,
+              0.409,
+              0.432,
+              0.543,
+              0.658,
+              0.829,
+              0.886,
+              0.943
+            ],
+            [
+              0,
+              0.029,
+              0.057,
+              0.086,
+              0.115,
+              0.143,
+              0.201,
+              0.229,
+              0.287,
+              0.344,
+              0.373,
+              0.43,
+              0.459,
+              0.545,
+              0.574,
+              0.656,
+              0.682,
+              0.709,
+              0.735,
+              0.762,
+              0.788,
+              0.815,
+              0.841,
+              0.868,
+              0.894,
+              0.921,
+              0.947,
+              0.974
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.115,
+              0.183,
+              0.319,
+              0.387,
+              0.455,
+              0.523,
+              0.659,
+              0.727
+            ],
+            [
+              0.228,
+              0.28,
+              0.486,
+              0.588,
+              0.64,
+              0.691,
+              0.743,
+              0.794,
+              0.846,
+              0.897
+            ],
+            [
+              0.158,
+              0.246,
+              0.334,
+              0.598,
+              0.686
+            ]
+          ],
+          "normal": [
+            [
+              0.036,
+              0.052,
+              0.068,
+              0.114,
+              0.13,
+              0.177,
+              0.193,
+              0.208,
+              0.224,
+              0.255,
+              0.287,
+              0.302,
+              0.318,
+              0.333,
+              0.365,
+              0.38,
+              0.46,
+              0.497,
+              0.516,
+              0.535,
+              0.591,
+              0.647,
+              0.684,
+              0.703,
+              0.759,
+              0.778,
+              0.815,
+              0.834,
+              0.853,
+              0.871,
+              0.909
+            ],
+            [
+              0.044,
+              0.06,
+              0.125,
+              0.142,
+              0.191,
+              0.207,
+              0.24,
+              0.256,
+              0.305,
+              0.385,
+              0.417,
+              0.432,
+              0.448,
+              0.463,
+              0.479,
+              0.494,
+              0.51,
+              0.525,
+              0.572,
+              0.603,
+              0.619,
+              0.634,
+              0.666,
+              0.681,
+              0.697,
+              0.728,
+              0.775,
+              0.79,
+              0.821,
+              0.837,
+              0.852
+            ],
+            [
+              0.085,
+              0.103,
+              0.14,
+              0.158,
+              0.195,
+              0.213,
+              0.231,
+              0.268,
+              0.305,
+              0.323,
+              0.379,
+              0.417,
+              0.436,
+              0.456,
+              0.475,
+              0.532,
+              0.551,
+              0.609,
+              0.628,
+              0.705,
+              0.724,
+              0.743,
+              0.762,
+              0.781,
+              0.82,
+              0.858,
+              0.877,
+              0.896,
+              0.915
+            ],
+            [
+              0.031,
+              0.051,
+              0.133,
+              0.194,
+              0.214,
+              0.276,
+              0.296,
+              0.384,
+              0.405,
+              0.427,
+              0.469,
+              0.491,
+              0.614,
+              0.634,
+              0.653,
+              0.673,
+              0.731,
+              0.751,
+              0.809,
+              0.829,
+              0.848,
+              0.868
+            ],
+            [
+              0.058,
+              0.107,
+              0.181,
+              0.206,
+              0.28,
+              0.305,
+              0.354,
+              0.379,
+              0.428,
+              0.453,
+              0.478,
+              0.527,
+              0.552,
+              0.601,
+              0.651,
+              0.78,
+              0.801,
+              0.864,
+              0.885,
+              0.906
+            ],
+            [
+              0.043,
+              0.061,
+              0.117,
+              0.173,
+              0.21,
+              0.229,
+              0.247,
+              0.322,
+              0.34,
+              0.359,
+              0.377,
+              0.415,
+              0.452,
+              0.47,
+              0.489,
+              0.508,
+              0.563,
+              0.582,
+              0.675,
+              0.691,
+              0.707,
+              0.755,
+              0.771,
+              0.836,
+              0.868,
+              0.884,
+              0.916,
+              0.948
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-29-03",
+      "category": "disaster",
+      "region": {
+        "country": "US",
+        "city": "Los Angeles",
+        "lat": 33.88,
+        "lng": -118.41
+      },
+      "headline": {
+        "en": "Magnitude 5.0 Earthquake Rattles Los Angeles, Shattering Windows at LAX",
+        "ko": "로스앤젤레스 규모 5.0 지진…공항 유리창 깨지고 여진 40회 넘어",
+        "fr": "Un séisme de magnitude 5,0 secoue Los Angeles et brise des vitres à l'aéroport"
+      },
+      "hook": {
+        "en": "Have you ever felt the ground suddenly shake?",
+        "ko": "땅이 갑자기 흔들리는 걸 느껴 본 적 있나요?",
+        "fr": "Avez-vous déjà senti le sol trembler soudainement ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "An earthquake shook Los Angeles on Saturday.",
+            "Windows broke at the airport.",
+            "Officials say no serious injuries were reported."
+          ],
+          "easy_ko": [
+            "토요일 로스앤젤레스에 지진이 났어요.",
+            "공항에서 유리창이 깨졌어요.",
+            "당국은 큰 부상은 보고되지 않았다고 해요."
+          ],
+          "normal": [
+            "A magnitude 5.0 earthquake struck about six miles off the coast of Manhattan Beach, near Los Angeles, on Saturday morning, according to the US Geological Survey.",
+            "It was followed by more than 40 aftershocks.",
+            "At Los Angeles airport, overhead windows shattered, and a Delta flight had to abort its landing during the shaking.",
+            "The tremors also caused unplanned flaring at oil refineries and set off car alarms, while residents reported pictures falling off their walls.",
+            "The fire department sent teams from 106 stations to check buildings and said no significant injuries or structural damage had been reported.",
+            "Seismologist Lucy Jones said the aftershocks were a bit more active than average but within the normal range, and officials warned that more could follow in the coming days or weeks."
+          ],
+          "normal_ko": [
+            "미국 지질조사국(USGS)에 따르면 토요일 아침 로스앤젤레스 인근 맨해튼비치 앞바다 약 10km 지점에서 규모 5.0 지진이 일어났습니다.",
+            "이어서 여진이 40번 넘게 이어졌습니다.",
+            "로스앤젤레스 공항에서는 높은 곳의 유리창이 깨졌고, 델타 항공기 한 대는 흔들리는 동안 착륙을 중단해야 했습니다.",
+            "진동으로 정유 시설에서 예정에 없던 가스 연소가 일어나고 차량 경보가 울렸으며, 주민들은 벽에서 액자가 떨어졌다고 전했습니다.",
+            "소방당국은 106개 소방서에서 팀을 보내 건물을 점검했고, 큰 부상이나 구조적 피해는 보고되지 않았다고 밝혔습니다.",
+            "지진학자 루시 존스는 여진이 평균보다 조금 활발하지만 정상 범위 안이라고 말했고, 당국은 앞으로 며칠에서 몇 주 사이 더 있을 수 있다고 경고했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un séisme a secoué Los Angeles samedi.",
+            "Des vitres ont cassé à l'aéroport.",
+            "Les autorités disent qu'aucun blessé grave n'est signalé."
+          ],
+          "normal": [
+            "Un séisme de magnitude 5,0 a frappé samedi matin, à environ dix kilomètres des côtes de Manhattan Beach, près de Los Angeles, selon l'Institut d'études géologiques des États-Unis.",
+            "Il a été suivi de plus de 40 répliques.",
+            "À l'aéroport de Los Angeles, des vitres en hauteur ont volé en éclats, et un avion de Delta a dû interrompre son atterrissage pendant les secousses.",
+            "Les secousses ont aussi provoqué des torchères imprévues dans des raffineries et déclenché des alarmes de voitures, tandis que des habitants ont vu des cadres tomber des murs.",
+            "Les pompiers ont envoyé des équipes de 106 casernes pour inspecter les bâtiments et ont indiqué qu'aucun blessé grave ni dégât structurel important n'avait été signalé.",
+            "Le sismologue Lucy Jones a dit que les répliques étaient un peu plus actives que la moyenne mais dans la normale, et les autorités ont prévenu que d'autres pouvaient survenir dans les jours ou semaines à venir."
+          ],
+          "normal_ko": [
+            "미국 지질조사국(USGS)에 따르면 토요일 아침 로스앤젤레스 인근 맨해튼비치 앞바다 약 10km 지점에서 규모 5.0 지진이 일어났습니다.",
+            "이어서 여진이 40번 넘게 이어졌습니다.",
+            "로스앤젤레스 공항에서는 높은 곳의 유리창이 깨졌고, 델타 항공기 한 대는 흔들리는 동안 착륙을 중단해야 했습니다.",
+            "진동으로 정유 시설에서 예정에 없던 가스 연소가 일어나고 차량 경보가 울렸으며, 주민들은 벽에서 액자가 떨어졌다고 전했습니다.",
+            "소방당국은 106개 소방서에서 팀을 보내 건물을 점검했고, 큰 부상이나 구조적 피해는 보고되지 않았다고 밝혔습니다.",
+            "지진학자 루시 존스는 여진이 평균보다 조금 활발하지만 정상 범위 안이라고 말했고, 당국은 앞으로 며칠에서 몇 주 사이 더 있을 수 있다고 경고했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "미국 캘리포니아는 큰 단층이 지나가서 지진이 잦은 곳이에요. 규모 5.0은 창문이 흔들리고 물건이 떨어질 수 있는 중간 정도 지진입니다. 여진은 큰 지진 뒤 같은 지역에서 이어지는 작은 지진으로, 며칠에서 몇 주 계속될 수 있어요. 인명 피해는 보도 시점까지 보고되지 않았고, 상황이 바뀔 수 있어서 BBC·Guardian이 전한 내용만 적었습니다. 기사의 피해 금액은 와인 가게 한 곳의 손실로, 전체 피해액이 아닙니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "earthquake",
+          "pos": "noun",
+          "ko": "지진",
+          "example": "An earthquake shook the city.",
+          "example_ko": "지진이 도시를 흔들었어요.",
+          "note_ko": "quake로 줄여 말해요. 지진 규모는 magnitude."
+        },
+        {
+          "lang": "en",
+          "word": "magnitude",
+          "pos": "noun",
+          "ko": "(지진의) 규모",
+          "example": "A magnitude 5.0 quake struck.",
+          "example_ko": "규모 5.0 지진이 일어났어요.",
+          "note_ko": "magnitude 5 = 규모 5. 일반적으론 '크기'."
+        },
+        {
+          "lang": "en",
+          "word": "strike",
+          "pos": "verb",
+          "ko": "(재난이) 덮치다",
+          "example": "A quake struck the coast.",
+          "example_ko": "지진이 해안을 덮쳤어요.",
+          "note_ko": "strike-struck-struck. 파업(strike)도 같은 단어."
+        },
+        {
+          "lang": "en",
+          "word": "aftershock",
+          "pos": "noun",
+          "ko": "여진",
+          "example": "Aftershocks followed the quake.",
+          "example_ko": "지진 뒤 여진이 이어졌어요.",
+          "note_ko": "after(뒤)+shock. 큰 지진 전의 작은 지진은 foreshock."
+        },
+        {
+          "lang": "en",
+          "word": "shatter",
+          "pos": "verb",
+          "ko": "산산이 깨지다",
+          "example": "The windows shattered.",
+          "example_ko": "유리창이 산산이 깨졌어요.",
+          "note_ko": "break보다 훨씬 세게 부서질 때. shatter hopes = 희망을 깨다."
+        },
+        {
+          "lang": "en",
+          "word": "overhead",
+          "pos": "adjective",
+          "ko": "머리 위의, 높은 곳의",
+          "example": "Overhead windows broke.",
+          "example_ko": "높은 곳의 유리창이 깨졌어요.",
+          "note_ko": "부사로도: planes flew overhead. 반대는 underfoot."
+        },
+        {
+          "lang": "en",
+          "word": "abort",
+          "pos": "verb",
+          "ko": "중단하다, 취소하다",
+          "example": "The pilot aborted the landing.",
+          "example_ko": "조종사가 착륙을 중단했어요.",
+          "note_ko": "abort a mission/landing. 도중에 그만두는 뜻."
+        },
+        {
+          "lang": "en",
+          "word": "tremor",
+          "pos": "noun",
+          "ko": "진동, 약한 지진",
+          "example": "Tremors were felt across the city.",
+          "example_ko": "진동이 도시 전역에서 느껴졌어요.",
+          "note_ko": "earthquake보다 작은 흔들림도. 몸이 떨리는 것도 tremor."
+        },
+        {
+          "lang": "en",
+          "word": "unplanned",
+          "pos": "adjective",
+          "ko": "예정에 없던",
+          "example": "There was unplanned flaring.",
+          "example_ko": "예정에 없던 가스 연소가 있었어요.",
+          "note_ko": "un-(아님)+planned. 반대는 planned/scheduled."
+        },
+        {
+          "lang": "en",
+          "word": "refinery",
+          "pos": "noun",
+          "ko": "정유 시설",
+          "example": "The refinery reported flaring.",
+          "example_ko": "정유 시설이 가스 연소를 보고했어요.",
+          "note_ko": "oil refinery. 동사 refine(정제하다)."
+        },
+        {
+          "lang": "en",
+          "word": "structural",
+          "pos": "adjective",
+          "ko": "구조적인",
+          "example": "No structural damage was reported.",
+          "example_ko": "구조적 피해는 보고되지 않았어요.",
+          "note_ko": "structure(구조)+-al. structural damage = 건물 뼈대의 피해."
+        },
+        {
+          "lang": "en",
+          "word": "seismologist",
+          "pos": "noun",
+          "ko": "지진학자",
+          "example": "A seismologist explained the aftershocks.",
+          "example_ko": "지진학자가 여진을 설명했어요.",
+          "note_ko": "seismic = 지진의. seismology = 지진학."
+        },
+        {
+          "lang": "en",
+          "word": "tsunami",
+          "pos": "noun",
+          "ko": "쓰나미(지진 해일)",
+          "example": "There was no tsunami threat.",
+          "example_ko": "쓰나미 위험은 없었어요.",
+          "note_ko": "일본어에서 온 말. tsunami threat/warning = 쓰나미 위협/경보."
+        },
+        {
+          "lang": "fr",
+          "word": "un séisme",
+          "pos": "nom masculin",
+          "ko": "지진",
+          "example": "Un séisme a secoué la ville.",
+          "example_ko": "지진이 도시를 흔들었어요.",
+          "note_ko": "un tremblement de terre와 같은 말. 보도에서는 séisme를 자주 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "une magnitude",
+          "pos": "nom féminin",
+          "ko": "(지진의) 규모",
+          "example": "Un séisme de magnitude 5,0.",
+          "example_ko": "규모 5.0 지진이에요.",
+          "note_ko": "프랑스어는 소수점에 쉼표(5,0)를 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "frapper",
+          "pos": "verbe",
+          "ko": "덮치다, 때리다",
+          "example": "Un séisme a frappé la côte.",
+          "example_ko": "지진이 해안을 덮쳤어요.",
+          "note_ko": "frapper à la porte = 문을 두드리다."
+        },
+        {
+          "lang": "fr",
+          "word": "une réplique",
+          "pos": "nom féminin",
+          "ko": "여진",
+          "example": "Plusieurs répliques ont suivi.",
+          "example_ko": "여러 번의 여진이 이어졌어요.",
+          "note_ko": "원래 '반응·대사'. 지진에서는 여진."
+        },
+        {
+          "lang": "fr",
+          "word": "voler en éclats",
+          "pos": "locution",
+          "ko": "산산조각 나다",
+          "example": "Les vitres ont volé en éclats.",
+          "example_ko": "유리창이 산산조각 났어요.",
+          "note_ko": "un éclat = 파편. 은유로 '(관계가) 깨지다'도."
+        },
+        {
+          "lang": "fr",
+          "word": "en hauteur",
+          "pos": "locution",
+          "ko": "높은 곳에",
+          "example": "Des vitres en hauteur.",
+          "example_ko": "높은 곳의 유리창이에요.",
+          "note_ko": "la hauteur = 높이. 반대는 en bas."
+        },
+        {
+          "lang": "fr",
+          "word": "interrompre",
+          "pos": "verbe",
+          "ko": "중단하다",
+          "example": "L'avion a interrompu son atterrissage.",
+          "example_ko": "비행기가 착륙을 중단했어요.",
+          "note_ko": "une interruption = 중단. 말을 끊는 것도 interrompre."
+        },
+        {
+          "lang": "fr",
+          "word": "une secousse",
+          "pos": "nom féminin",
+          "ko": "진동, 흔들림",
+          "example": "Des secousses ont été ressenties.",
+          "example_ko": "진동이 느껴졌어요.",
+          "note_ko": "secouer = 흔들다. 지진의 흔들림에 자주 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "imprévu",
+          "pos": "adjectif",
+          "ko": "예상치 못한",
+          "example": "Un incident imprévu.",
+          "example_ko": "예상치 못한 사고예요.",
+          "note_ko": "여성형 imprévue. prévoir = 예상하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une raffinerie",
+          "pos": "nom féminin",
+          "ko": "정유 시설",
+          "example": "Une raffinerie de pétrole.",
+          "example_ko": "정유 공장이에요.",
+          "note_ko": "raffiner = 정제하다."
+        },
+        {
+          "lang": "fr",
+          "word": "structurel",
+          "pos": "adjectif",
+          "ko": "구조적인",
+          "example": "Aucun dégât structurel.",
+          "example_ko": "구조적 피해는 없어요.",
+          "note_ko": "여성형 structurelle. une structure = 구조."
+        },
+        {
+          "lang": "fr",
+          "word": "un sismologue",
+          "pos": "nom masculin",
+          "ko": "지진학자",
+          "example": "Un sismologue américain.",
+          "example_ko": "미국 지진학자예요.",
+          "note_ko": "여성형 une sismologue. sismique = 지진의."
+        },
+        {
+          "lang": "fr",
+          "word": "un blessé",
+          "pos": "nom masculin",
+          "ko": "부상자",
+          "example": "Aucun blessé grave.",
+          "example_ko": "큰 부상자는 없어요.",
+          "note_ko": "blesser = 다치게 하다. 여성형 une blessée."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "An 'aftershock' is…",
+          "choices": [
+            "a smaller quake after a big one",
+            "a warning before a quake",
+            "a type of building"
+          ],
+          "answer": 0,
+          "explain_ko": "aftershock = 큰 지진 뒤에 오는 작은 지진(여진)."
+        },
+        {
+          "lang": "fr",
+          "q": "Une « réplique » sismique est…",
+          "choices": [
+            "une petite secousse après un gros séisme",
+            "un avertissement avant un séisme",
+            "un type de bâtiment"
+          ],
+          "answer": 0,
+          "explain_ko": "réplique = 여진."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+          "accessed": "2026-11-30"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "accessed": "2026-11-30"
+        },
+        {
+          "name": "France 24 (summary only)",
+          "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
+          "accessed": "2026-11-30"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-11-30",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-29/9f769fa7ed582134.mp3",
+            "2026-11-29/60e68f818be3a91d.mp3",
+            "2026-11-29/ec8a243bc02ae9c7.mp3"
+          ],
+          "normal": [
+            "2026-11-29/534b8786670c236a.mp3",
+            "2026-11-29/8d1c5626c829a5ee.mp3",
+            "2026-11-29/67d8786351b63dd5.mp3",
+            "2026-11-29/c6168d1f110f8a00.mp3",
+            "2026-11-29/c1fef97edf98a8ba.mp3",
+            "2026-11-29/6ba050c2cbd5d9d2.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-29/170042f06bdc86c5.mp3",
+            "2026-11-29/477d3b9c26edeea5.mp3",
+            "2026-11-29/1bbde8a50fda2a50.mp3"
+          ],
+          "normal": [
+            "2026-11-29/e23817e6c7cbe78b.mp3",
+            "2026-11-29/12193cfa40499aad.mp3",
+            "2026-11-29/7360fccbf0646ed3.mp3",
+            "2026-11-29/2f142d82ec05d259.mp3",
+            "2026-11-29/ccee31ad78742b71.mp3",
+            "2026-11-29/fcd08a8633c86866.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-29/2ce378bac93f5c5c.mp3",
+          "2026-11-29/e5e4e39e59233c76.mp3",
+          "2026-11-29/2e9034ca0a269c8e.mp3",
+          "2026-11-29/1142b1151e454fbb.mp3",
+          "2026-11-29/e03e518479a3065c.mp3",
+          "2026-11-29/047713d0cee026c0.mp3",
+          "2026-11-29/c5558e0d7de7c0fb.mp3",
+          "2026-11-29/4158f9247a115091.mp3",
+          "2026-11-29/6c1f99df340c6b1b.mp3",
+          "2026-11-29/88206c84557f36b4.mp3",
+          "2026-11-29/9acda6a7d5f27693.mp3",
+          "2026-11-29/46e1fc2c85574f65.mp3",
+          "2026-11-29/617ed676dcc494be.mp3",
+          "2026-11-29/a007649b18815a95.mp3",
+          "2026-11-29/ff98a7f985766276.mp3",
+          "2026-11-29/1db9715935ad08c3.mp3",
+          "2026-11-29/c1adfab2e697f562.mp3",
+          "2026-11-29/5d1f41b6b27fab0c.mp3",
+          "2026-11-29/7c6017a3fbe81f95.mp3",
+          "2026-11-29/b0203ff60373c996.mp3",
+          "2026-11-29/c6aa473a68e3c2ef.mp3",
+          "2026-11-29/01be94acbf708344.mp3",
+          "2026-11-29/f4b4ad6171aa3ec0.mp3",
+          "2026-11-29/ca306729953778ef.mp3",
+          "2026-11-29/bebf312657d645e9.mp3",
+          "2026-11-29/81dbb2dcd1207eec.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.091,
+              0.273,
+              0.364,
+              0.455,
+              0.636,
+              0.727
+            ],
+            [
+              0.206,
+              0.433,
+              0.546,
+              0.66,
+              0.773
+            ],
+            [
+              0.135,
+              0.335,
+              0.401,
+              0.468,
+              0.601,
+              0.8,
+              0.867
+            ]
+          ],
+          "normal": [
+            [
+              0.038,
+              0.06,
+              0.128,
+              0.173,
+              0.218,
+              0.241,
+              0.286,
+              0.308,
+              0.331,
+              0.353,
+              0.376,
+              0.398,
+              0.421,
+              0.489,
+              0.511,
+              0.534,
+              0.556,
+              0.601,
+              0.624,
+              0.692,
+              0.77,
+              0.823,
+              0.841,
+              0.859,
+              0.877,
+              0.949
+            ],
+            [
+              0,
+              0.077,
+              0.154,
+              0.308,
+              0.385,
+              0.462,
+              0.54,
+              0.694
+            ],
+            [
+              0,
+              0.035,
+              0.07,
+              0.141,
+              0.211,
+              0.317,
+              0.387,
+              0.524,
+              0.552,
+              0.58,
+              0.636,
+              0.664,
+              0.692,
+              0.72,
+              0.776,
+              0.804,
+              0.86,
+              0.916,
+              0.944
+            ],
+            [
+              0,
+              0.028,
+              0.084,
+              0.14,
+              0.168,
+              0.224,
+              0.28,
+              0.307,
+              0.335,
+              0.447,
+              0.475,
+              0.503,
+              0.531,
+              0.559,
+              0.65,
+              0.677,
+              0.757,
+              0.811,
+              0.865,
+              0.919,
+              0.946,
+              0.973
+            ],
+            [
+              0,
+              0.028,
+              0.056,
+              0.139,
+              0.167,
+              0.194,
+              0.222,
+              0.278,
+              0.333,
+              0.361,
+              0.389,
+              0.444,
+              0.472,
+              0.5,
+              0.528,
+              0.639,
+              0.722,
+              0.75,
+              0.833,
+              0.889,
+              0.917,
+              0.944
+            ],
+            [
+              0.039,
+              0.1,
+              0.131,
+              0.146,
+              0.161,
+              0.176,
+              0.222,
+              0.237,
+              0.253,
+              0.268,
+              0.283,
+              0.314,
+              0.329,
+              0.375,
+              0.39,
+              0.42,
+              0.436,
+              0.466,
+              0.517,
+              0.544,
+              0.625,
+              0.651,
+              0.678,
+              0.705,
+              0.732,
+              0.786,
+              0.813,
+              0.84,
+              0.894,
+              0.921,
+              0.948
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.163,
+              0.232,
+              0.301,
+              0.37,
+              0.508,
+              0.577,
+              0.715
+            ],
+            [
+              0.144,
+              0.225,
+              0.307,
+              0.389,
+              0.552,
+              0.633
+            ],
+            [
+              0.206,
+              0.255,
+              0.451,
+              0.5,
+              0.598,
+              0.696,
+              0.745,
+              0.794
+            ]
+          ],
+          "normal": [
+            [
+              0.047,
+              0.057,
+              0.068,
+              0.078,
+              0.11,
+              0.13,
+              0.141,
+              0.162,
+              0.193,
+              0.247,
+              0.265,
+              0.32,
+              0.338,
+              0.393,
+              0.411,
+              0.429,
+              0.448,
+              0.502,
+              0.521,
+              0.539,
+              0.557,
+              0.575,
+              0.638,
+              0.68,
+              0.743,
+              0.785,
+              0.87,
+              0.891
+            ],
+            [
+              0.242,
+              0.288,
+              0.333,
+              0.424,
+              0.514,
+              0.559,
+              0.605,
+              0.65,
+              0.741
+            ],
+            [
+              0.059,
+              0.082,
+              0.151,
+              0.174,
+              0.198,
+              0.281,
+              0.3,
+              0.319,
+              0.339,
+              0.377,
+              0.397,
+              0.435,
+              0.454,
+              0.532,
+              0.551,
+              0.57,
+              0.608,
+              0.627,
+              0.665,
+              0.684,
+              0.703,
+              0.76,
+              0.779,
+              0.855,
+              0.892,
+              0.911
+            ],
+            [
+              0.046,
+              0.064,
+              0.101,
+              0.12,
+              0.157,
+              0.212,
+              0.23,
+              0.267,
+              0.323,
+              0.341,
+              0.359,
+              0.433,
+              0.452,
+              0.507,
+              0.525,
+              0.562,
+              0.581,
+              0.677,
+              0.714,
+              0.733,
+              0.752,
+              0.808,
+              0.827,
+              0.845,
+              0.864,
+              0.883,
+              0.92,
+              0.939
+            ],
+            [
+              0.052,
+              0.07,
+              0.106,
+              0.125,
+              0.161,
+              0.179,
+              0.216,
+              0.234,
+              0.271,
+              0.307,
+              0.325,
+              0.38,
+              0.398,
+              0.453,
+              0.471,
+              0.49,
+              0.544,
+              0.581,
+              0.617,
+              0.635,
+              0.654,
+              0.69,
+              0.745,
+              0.8,
+              0.836,
+              0.873
+            ],
+            [
+              0.09,
+              0.105,
+              0.166,
+              0.196,
+              0.212,
+              0.227,
+              0.242,
+              0.257,
+              0.273,
+              0.319,
+              0.349,
+              0.364,
+              0.38,
+              0.395,
+              0.425,
+              0.441,
+              0.456,
+              0.471,
+              0.487,
+              0.502,
+              0.517,
+              0.579,
+              0.593,
+              0.607,
+              0.665,
+              0.679,
+              0.722,
+              0.736,
+              0.751,
+              0.779,
+              0.822,
+              0.837,
+              0.851,
+              0.865,
+              0.879,
+              0.908,
+              0.922
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-29-04",
+      "category": "politics",
+      "region": {
+        "country": "TW",
+        "city": "Taipei",
+        "lat": 25.03,
+        "lng": 121.57
+      },
+      "headline": {
+        "en": "Taiwan's Ruling Party Wins Best Local Election Result in a Decade, but Opposition Holds Taipei",
+        "ko": "대만 집권당, 지방선거서 10년 만에 최고 성적…타이베이는 야당이 지켜",
+        "fr": "Taïwan : le parti au pouvoir progresse aux élections locales, mais l'opposition garde Taipei"
+      },
+      "hook": {
+        "en": "Who won Taiwan's local elections?",
+        "ko": "대만 지방선거에서 누가 이겼을까요?",
+        "fr": "Qui a gagné les élections locales à Taïwan ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Taiwan held local elections on Saturday.",
+            "The ruling party had its best result in ten years.",
+            "The opposition kept the capital, Taipei."
+          ],
+          "easy_ko": [
+            "대만이 토요일에 지방선거를 치렀어요.",
+            "집권당이 10년 만에 가장 좋은 결과를 얻었어요.",
+            "야당은 수도 타이베이를 지켰어요."
+          ],
+          "normal": [
+            "Taiwan's ruling Democratic Progressive Party had its best local election result in a decade on Saturday, winning 10 of the 22 mayoral and county races, up from five four years ago.",
+            "The opposition Kuomintang, which favours closer ties with China, won 11 races, down from 14, but it kept control of Taipei and New Taipei.",
+            "In Taipei, the incumbent mayor Chiang Wan-an won nearly 54% of the vote against Puma Shen, a former activist whom Beijing has sanctioned, and Shen called the result a victory for democracy.",
+            "The campaigns focused mainly on everyday issues such as housing costs and public transport rather than relations with China.",
+            "China's Taiwan Affairs Office said it noted the result and insisted that reunification cannot be stopped, although most Taiwanese people reject Beijing's claim to the island.",
+            "The results will not change Taiwan's policy towards China, but they are seen as a gauge of party support ahead of the presidential election due in early 2028."
+          ],
+          "normal_ko": [
+            "대만 집권 민진당은 토요일 지방선거에서 22개 시장·현장 선거 중 10곳을 이겨, 4년 전 5곳보다 늘면서 10년 만에 가장 좋은 성적을 냈습니다.",
+            "중국과 더 가까운 관계를 지지하는 야당 국민당은 14곳에서 11곳으로 줄었지만 타이베이와 신베이시는 지켰습니다.",
+            "타이베이에서는 현직 시장 장완안이 약 54%를 얻어 중국이 제재한 전직 활동가 푸마 션을 이겼고, 션은 이 결과를 민주주의의 승리라고 말했습니다.",
+            "선거 운동은 중국과의 관계보다는 주거비와 대중교통 같은 생활 문제를 중심으로 이뤄졌습니다.",
+            "중국 대만판공실은 결과를 주목했다며 통일은 막을 수 없다고 주장했지만, 대부분의 대만인은 중국의 영유권 주장을 받아들이지 않습니다.",
+            "이번 결과가 대만의 대중 정책을 바꾸지는 않지만, 2028년 초 대선을 앞둔 정당 지지도를 가늠하는 지표로 여겨집니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Taïwan a tenu des élections locales samedi.",
+            "Le parti au pouvoir a obtenu son meilleur résultat en dix ans.",
+            "L'opposition a gardé la capitale, Taipei."
+          ],
+          "normal": [
+            "Le Parti démocrate progressiste, au pouvoir à Taïwan, a obtenu samedi son meilleur résultat local en dix ans, en remportant 10 des 22 mairies et exécutifs de comté, contre cinq il y a quatre ans.",
+            "Le Kouomintang, parti d'opposition favorable à un rapprochement avec la Chine, a gagné 11 scrutins, contre 14, mais il a gardé Taipei et New Taipei.",
+            "À Taipei, le maire sortant Chiang Wan-an a recueilli près de 54 % des voix face à Puma Shen, un ancien militant sanctionné par Pékin, qui a parlé d'une victoire pour la démocratie.",
+            "Les campagnes ont surtout porté sur des sujets du quotidien, comme le coût du logement et les transports publics, plutôt que sur les relations avec la Chine.",
+            "Le Bureau des affaires taïwanaises de Chine a dit avoir pris note du résultat et affirmé que la réunification ne peut être arrêtée, alors que la plupart des Taïwanais rejettent la revendication de Pékin sur l'île.",
+            "Les résultats ne changeront pas la politique de Taïwan envers la Chine, mais ils servent de baromètre du soutien aux partis avant l'élection présidentielle prévue début 2028."
+          ],
+          "normal_ko": [
+            "대만 집권 민진당은 토요일 지방선거에서 22개 시장·현장 선거 중 10곳을 이겨, 4년 전 5곳보다 늘면서 10년 만에 가장 좋은 성적을 냈습니다.",
+            "중국과 더 가까운 관계를 지지하는 야당 국민당은 14곳에서 11곳으로 줄었지만 타이베이와 신베이시는 지켰습니다.",
+            "타이베이에서는 현직 시장 장완안이 약 54%를 얻어 중국이 제재한 전직 활동가 푸마 션을 이겼고, 션은 이 결과를 민주주의의 승리라고 말했습니다.",
+            "선거 운동은 중국과의 관계보다는 주거비와 대중교통 같은 생활 문제를 중심으로 이뤄졌습니다.",
+            "중국 대만판공실은 결과를 주목했다며 통일은 막을 수 없다고 주장했지만, 대부분의 대만인은 중국의 영유권 주장을 받아들이지 않습니다.",
+            "이번 결과가 대만의 대중 정책을 바꾸지는 않지만, 2028년 초 대선을 앞둔 정당 지지도를 가늠하는 지표로 여겨집니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "대만은 스스로 통치하는 섬인데 중국은 자기 영토라고 주장합니다. 민진당은 중국과 거리를 두는 집권당(라이칭더 총통)이고, 국민당은 중국과의 교류를 늘리자는 야당이에요. 이번은 시장·현장을 뽑는 지방선거라서 곧바로 대중 정책을 바꾸진 않지만 2028년 대선을 가늠하는 시험대로 봅니다. BBC는 선거 전 민진당 후보와 총통을 겨냥한 AI 가짜 영상이 퍼졌다고 전했어요. 득표율과 의석 수는 BBC·Guardian 보도 기준이며 Le Monde는 요약만 확인했습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "ruling party",
+          "pos": "noun",
+          "ko": "집권당",
+          "example": "The ruling party won more seats.",
+          "example_ko": "집권당이 더 많은 자리를 얻었어요.",
+          "note_ko": "반대는 opposition party(야당)."
+        },
+        {
+          "lang": "en",
+          "word": "local election",
+          "pos": "noun",
+          "ko": "지방선거",
+          "example": "Local elections were held on Saturday.",
+          "example_ko": "지방선거가 토요일에 열렸어요.",
+          "note_ko": "general election(총선)이나 presidential election(대선)과 구분."
+        },
+        {
+          "lang": "en",
+          "word": "mayoral",
+          "pos": "adjective",
+          "ko": "시장의",
+          "example": "It was a close mayoral race.",
+          "example_ko": "접전이었던 시장 선거예요.",
+          "note_ko": "mayor(시장)의 형용사. mayoral race/election."
+        },
+        {
+          "lang": "en",
+          "word": "opposition",
+          "pos": "noun",
+          "ko": "야당, 반대",
+          "example": "The opposition kept the capital.",
+          "example_ko": "야당이 수도를 지켰어요.",
+          "note_ko": "the opposition = 야당 전체. oppose(반대하다)."
+        },
+        {
+          "lang": "en",
+          "word": "favour",
+          "pos": "verb",
+          "ko": "선호하다, 지지하다",
+          "example": "The party favours closer ties.",
+          "example_ko": "그 정당은 더 가까운 관계를 지지해요.",
+          "note_ko": "미국식 favor. in favour of = ~에 찬성."
+        },
+        {
+          "lang": "en",
+          "word": "incumbent",
+          "pos": "noun",
+          "ko": "현직자",
+          "example": "The incumbent mayor won again.",
+          "example_ko": "현직 시장이 다시 이겼어요.",
+          "note_ko": "형용사로도: the incumbent president. 반대는 challenger(도전자)."
+        },
+        {
+          "lang": "en",
+          "word": "sanction",
+          "pos": "verb",
+          "ko": "제재하다",
+          "example": "Beijing has sanctioned him.",
+          "example_ko": "베이징이 그를 제재했어요.",
+          "note_ko": "명사 sanctions(제재). 허가하다(sanction)는 반대 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "activist",
+          "pos": "noun",
+          "ko": "활동가",
+          "example": "He was a civil defence activist.",
+          "example_ko": "그는 민방위 활동가였어요.",
+          "note_ko": "동사 activate와 다름. 사회운동 하는 사람."
+        },
+        {
+          "lang": "en",
+          "word": "focus on",
+          "pos": "phrasal verb",
+          "ko": "~에 집중하다",
+          "example": "The campaign focused on housing.",
+          "example_ko": "선거 운동은 주거에 집중했어요.",
+          "note_ko": "focus on + 명사/-ing. 명사 focus."
+        },
+        {
+          "lang": "en",
+          "word": "reunification",
+          "pos": "noun",
+          "ko": "통일, 재통합",
+          "example": "China talks about reunification.",
+          "example_ko": "중국은 통일을 말해요.",
+          "note_ko": "re-(다시)+unification. 독일·한반도 문맥에서도."
+        },
+        {
+          "lang": "en",
+          "word": "claim",
+          "pos": "noun",
+          "ko": "(영유권 등의) 주장",
+          "example": "Beijing's claim to the island.",
+          "example_ko": "그 섬에 대한 베이징의 주장이에요.",
+          "note_ko": "동사로 claim. territorial claim = 영유권 주장."
+        },
+        {
+          "lang": "en",
+          "word": "gauge",
+          "pos": "noun",
+          "ko": "가늠하는 척도",
+          "example": "It is a gauge of party support.",
+          "example_ko": "그것은 정당 지지도의 척도예요.",
+          "note_ko": "동사 gauge(가늠하다). 발음 GAYJ."
+        },
+        {
+          "lang": "en",
+          "word": "presidential",
+          "pos": "adjective",
+          "ko": "대통령의",
+          "example": "A presidential election is due in 2028.",
+          "example_ko": "대통령 선거가 2028년에 있어요.",
+          "note_ko": "president의 형용사. be due = ~할 예정이다."
+        },
+        {
+          "lang": "fr",
+          "word": "le parti au pouvoir",
+          "pos": "nom masculin",
+          "ko": "집권당",
+          "example": "Le parti au pouvoir progresse.",
+          "example_ko": "집권당이 약진해요.",
+          "note_ko": "반대는 le parti d'opposition. pouvoir = 권력."
+        },
+        {
+          "lang": "fr",
+          "word": "les élections locales",
+          "pos": "nom féminin pluriel",
+          "ko": "지방선거",
+          "example": "Les élections locales ont eu lieu samedi.",
+          "example_ko": "지방선거가 토요일에 열렸어요.",
+          "note_ko": "les municipales = 시 선거. les législatives = 총선."
+        },
+        {
+          "lang": "fr",
+          "word": "une mairie",
+          "pos": "nom féminin",
+          "ko": "시청, 시장직",
+          "example": "Il garde la mairie de Taipei.",
+          "example_ko": "그는 타이베이 시장직을 지켜요.",
+          "note_ko": "un maire = 시장. 건물과 자리 둘 다 가리켜요."
+        },
+        {
+          "lang": "fr",
+          "word": "l'opposition",
+          "pos": "nom féminin",
+          "ko": "야당",
+          "example": "L'opposition garde la capitale.",
+          "example_ko": "야당이 수도를 지켜요.",
+          "note_ko": "un opposant = 반대자."
+        },
+        {
+          "lang": "fr",
+          "word": "favorable à",
+          "pos": "locution",
+          "ko": "~에 호의적인",
+          "example": "Un parti favorable à un rapprochement.",
+          "example_ko": "가까워지는 데 호의적인 정당이에요.",
+          "note_ko": "défavorable à = 반대하는. favorable은 남녀 형태가 같아요."
+        },
+        {
+          "lang": "fr",
+          "word": "sortant",
+          "pos": "adjectif",
+          "ko": "현직의",
+          "example": "Le maire sortant.",
+          "example_ko": "현직 시장이에요.",
+          "note_ko": "여성형 sortante. 새로 오는 사람은 entrant."
+        },
+        {
+          "lang": "fr",
+          "word": "sanctionner",
+          "pos": "verbe",
+          "ko": "제재하다",
+          "example": "Pékin l'a sanctionné.",
+          "example_ko": "베이징이 그를 제재했어요.",
+          "note_ko": "une sanction = 제재·처벌. 허가하다 뜻은 드물어요."
+        },
+        {
+          "lang": "fr",
+          "word": "un militant",
+          "pos": "nom masculin",
+          "ko": "활동가",
+          "example": "Un ancien militant.",
+          "example_ko": "전직 활동가예요.",
+          "note_ko": "여성형 une militante. militer = 활동하다."
+        },
+        {
+          "lang": "fr",
+          "word": "porter sur",
+          "pos": "locution",
+          "ko": "~을 대상으로 하다",
+          "example": "La campagne a porté sur le logement.",
+          "example_ko": "선거 운동은 주거를 다뤘어요.",
+          "note_ko": "porter sur = 다루다. 단순히 '들다'가 아니에요."
+        },
+        {
+          "lang": "fr",
+          "word": "la réunification",
+          "pos": "nom féminin",
+          "ko": "통일, 재통합",
+          "example": "La réunification ne peut être arrêtée.",
+          "example_ko": "통일은 막을 수 없다고 해요.",
+          "note_ko": "réunifier = 재통합하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une revendication",
+          "pos": "nom féminin",
+          "ko": "(영유권 등의) 주장, 요구",
+          "example": "Une revendication sur l'île.",
+          "example_ko": "섬에 대한 주장이에요.",
+          "note_ko": "revendiquer = 요구하다·(책임을) 주장하다."
+        },
+        {
+          "lang": "fr",
+          "word": "un baromètre",
+          "pos": "nom masculin",
+          "ko": "척도, 기압계",
+          "example": "Un baromètre du soutien aux partis.",
+          "example_ko": "정당 지지의 척도예요.",
+          "note_ko": "원래 기압계. 여론의 지표를 뜻하는 비유."
+        },
+        {
+          "lang": "fr",
+          "word": "présidentiel",
+          "pos": "adjectif",
+          "ko": "대통령의",
+          "example": "L'élection présidentielle.",
+          "example_ko": "대통령 선거예요.",
+          "note_ko": "여성형 présidentielle. 줄여서 la présidentielle."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "The 'incumbent' mayor is the one who…",
+          "choices": [
+            "currently holds the job",
+            "lost the election",
+            "wants to quit"
+          ],
+          "answer": 0,
+          "explain_ko": "incumbent = 현직자."
+        },
+        {
+          "lang": "fr",
+          "q": "Un maire « sortant » est celui qui…",
+          "choices": [
+            "occupe actuellement le poste",
+            "a perdu l'élection",
+            "veut démissionner"
+          ],
+          "answer": 0,
+          "explain_ko": "sortant = 현직의(임기를 마치고 재선거에 나서는)."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+          "accessed": "2026-11-30"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+          "accessed": "2026-11-30"
+        },
+        {
+          "name": "Le Monde (summary only)",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/a-taiwan-les-elections-locales-confirment-la-progression-du-dpp-oppose-a-pekin_6816355_3210.html",
+          "accessed": "2026-11-30"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-11-30",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-29/15a9d305b13ef037.mp3",
+            "2026-11-29/ee7d80835ddd1163.mp3",
+            "2026-11-29/4f232a3a62412ca3.mp3"
+          ],
+          "normal": [
+            "2026-11-29/aea7e080c2c4c60c.mp3",
+            "2026-11-29/4f8253eec2c6b326.mp3",
+            "2026-11-29/0b86345343873090.mp3",
+            "2026-11-29/2aeadbf82a03b771.mp3",
+            "2026-11-29/e5456d5eb34333a5.mp3",
+            "2026-11-29/e67846a45a00b9c2.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-29/5352bb14b4b8aaee.mp3",
+            "2026-11-29/c00c7e3daf48c560.mp3",
+            "2026-11-29/d874b4f1749c0f95.mp3"
+          ],
+          "normal": [
+            "2026-11-29/c773eddc3dfbaac8.mp3",
+            "2026-11-29/72147e42a827a4be.mp3",
+            "2026-11-29/8a5f7e9eba0353c9.mp3",
+            "2026-11-29/f2c6aca4f75ccd2e.mp3",
+            "2026-11-29/bb1cada9420c2d1e.mp3",
+            "2026-11-29/53cba3ca235019ea.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-29/29477e75311ed208.mp3",
+          "2026-11-29/0570999851291a7f.mp3",
+          "2026-11-29/7e021d89f9c663c8.mp3",
+          "2026-11-29/8b9a685e85e9d16e.mp3",
+          "2026-11-29/1f1d167428e285aa.mp3",
+          "2026-11-29/131aff0b81c02e6b.mp3",
+          "2026-11-29/f715b74024eaaa0e.mp3",
+          "2026-11-29/6ee4c9b572a5e78d.mp3",
+          "2026-11-29/18d850cf020d0187.mp3",
+          "2026-11-29/a5a149f3fdbc4ddf.mp3",
+          "2026-11-29/e352b3ee3331cdb6.mp3",
+          "2026-11-29/5b8bd27caec40c19.mp3",
+          "2026-11-29/9365906522b38bf7.mp3",
+          "2026-11-29/ad95c3e8414f56e7.mp3",
+          "2026-11-29/c3cabcff7b158acd.mp3",
+          "2026-11-29/ea0e92d1354f8047.mp3",
+          "2026-11-29/b13cf473af7fdfaa.mp3",
+          "2026-11-29/2970eec3ac63381d.mp3",
+          "2026-11-29/667b3b50e0a5bd7a.mp3",
+          "2026-11-29/9ce48ceb231ef790.mp3",
+          "2026-11-29/39019df1abc85adc.mp3",
+          "2026-11-29/19a58b83bec934cb.mp3",
+          "2026-11-29/9b0cfb93a2cc5c10.mp3",
+          "2026-11-29/2a1a4805e2aaa106.mp3",
+          "2026-11-29/48fa13dfe03f9bb5.mp3",
+          "2026-11-29/35ffc584f5cba862.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.12,
+              0.24,
+              0.3,
+              0.42,
+              0.6,
+              0.66
+            ],
+            [
+              0.219,
+              0.274,
+              0.383,
+              0.492,
+              0.546,
+              0.601,
+              0.655,
+              0.765,
+              0.819,
+              0.874
+            ],
+            [
+              0.166,
+              0.217,
+              0.42,
+              0.471,
+              0.522,
+              0.731
+            ]
+          ],
+          "normal": [
+            [
+              0.034,
+              0.065,
+              0.096,
+              0.158,
+              0.204,
+              0.235,
+              0.251,
+              0.266,
+              0.282,
+              0.313,
+              0.359,
+              0.39,
+              0.406,
+              0.421,
+              0.452,
+              0.468,
+              0.557,
+              0.593,
+              0.629,
+              0.647,
+              0.665,
+              0.701,
+              0.738,
+              0.756,
+              0.792,
+              0.845,
+              0.865,
+              0.884,
+              0.903,
+              0.922,
+              0.941
+            ],
+            [
+              0.037,
+              0.058,
+              0.14,
+              0.202,
+              0.222,
+              0.264,
+              0.305,
+              0.325,
+              0.346,
+              0.425,
+              0.452,
+              0.505,
+              0.549,
+              0.574,
+              0.6,
+              0.706,
+              0.727,
+              0.748,
+              0.769,
+              0.81,
+              0.831,
+              0.873,
+              0.893,
+              0.914
+            ],
+            [
+              0.033,
+              0.053,
+              0.094,
+              0.114,
+              0.175,
+              0.195,
+              0.216,
+              0.256,
+              0.277,
+              0.317,
+              0.358,
+              0.378,
+              0.398,
+              0.419,
+              0.459,
+              0.5,
+              0.56,
+              0.575,
+              0.607,
+              0.654,
+              0.669,
+              0.701,
+              0.716,
+              0.748,
+              0.763,
+              0.779,
+              0.794,
+              0.81,
+              0.841,
+              0.857,
+              0.904,
+              0.92
+            ],
+            [
+              0.045,
+              0.073,
+              0.128,
+              0.183,
+              0.238,
+              0.265,
+              0.375,
+              0.43,
+              0.458,
+              0.485,
+              0.54,
+              0.568,
+              0.595,
+              0.65,
+              0.705,
+              0.76,
+              0.788,
+              0.87,
+              0.897
+            ],
+            [
+              0.033,
+              0.074,
+              0.115,
+              0.155,
+              0.196,
+              0.216,
+              0.237,
+              0.257,
+              0.277,
+              0.318,
+              0.338,
+              0.379,
+              0.399,
+              0.5,
+              0.541,
+              0.561,
+              0.629,
+              0.672,
+              0.694,
+              0.758,
+              0.78,
+              0.823,
+              0.866,
+              0.887,
+              0.909,
+              0.93
+            ],
+            [
+              0.038,
+              0.06,
+              0.105,
+              0.127,
+              0.149,
+              0.171,
+              0.216,
+              0.282,
+              0.327,
+              0.412,
+              0.431,
+              0.449,
+              0.468,
+              0.486,
+              0.505,
+              0.523,
+              0.542,
+              0.56,
+              0.597,
+              0.635,
+              0.672,
+              0.69,
+              0.709,
+              0.783,
+              0.838,
+              0.857,
+              0.875,
+              0.912
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.248,
+              0.338,
+              0.384,
+              0.474,
+              0.52,
+              0.655,
+              0.746
+            ],
+            [
+              0.126,
+              0.169,
+              0.255,
+              0.298,
+              0.383,
+              0.426,
+              0.555,
+              0.598,
+              0.684,
+              0.813,
+              0.856,
+              0.899
+            ],
+            [
+              0.14,
+              0.322,
+              0.367,
+              0.457,
+              0.503,
+              0.708
+            ]
+          ],
+          "normal": [
+            [
+              0.015,
+              0.032,
+              0.066,
+              0.118,
+              0.182,
+              0.199,
+              0.233,
+              0.25,
+              0.312,
+              0.326,
+              0.366,
+              0.406,
+              0.419,
+              0.446,
+              0.486,
+              0.513,
+              0.526,
+              0.54,
+              0.578,
+              0.592,
+              0.635,
+              0.663,
+              0.677,
+              0.705,
+              0.734,
+              0.748,
+              0.804,
+              0.818,
+              0.872,
+              0.888,
+              0.903,
+              0.919,
+              0.935,
+              0.95,
+              0.966
+            ],
+            [
+              0.04,
+              0.063,
+              0.162,
+              0.195,
+              0.261,
+              0.31,
+              0.326,
+              0.343,
+              0.392,
+              0.425,
+              0.442,
+              0.498,
+              0.519,
+              0.56,
+              0.601,
+              0.641,
+              0.662,
+              0.746,
+              0.765,
+              0.785,
+              0.804,
+              0.843,
+              0.882,
+              0.902,
+              0.921
+            ],
+            [
+              0.05,
+              0.07,
+              0.154,
+              0.171,
+              0.188,
+              0.223,
+              0.24,
+              0.274,
+              0.292,
+              0.343,
+              0.36,
+              0.377,
+              0.412,
+              0.429,
+              0.446,
+              0.463,
+              0.481,
+              0.498,
+              0.532,
+              0.549,
+              0.567,
+              0.601,
+              0.652,
+              0.704,
+              0.721,
+              0.756,
+              0.773,
+              0.79,
+              0.824,
+              0.841,
+              0.876,
+              0.893,
+              0.91
+            ],
+            [
+              0.074,
+              0.095,
+              0.137,
+              0.157,
+              0.199,
+              0.241,
+              0.262,
+              0.283,
+              0.324,
+              0.345,
+              0.45,
+              0.47,
+              0.49,
+              0.51,
+              0.53,
+              0.569,
+              0.589,
+              0.609,
+              0.649,
+              0.723,
+              0.76,
+              0.779,
+              0.797,
+              0.816,
+              0.871,
+              0.908,
+              0.927
+            ],
+            [
+              0.066,
+              0.081,
+              0.112,
+              0.128,
+              0.158,
+              0.204,
+              0.22,
+              0.235,
+              0.251,
+              0.266,
+              0.297,
+              0.312,
+              0.327,
+              0.343,
+              0.389,
+              0.404,
+              0.45,
+              0.466,
+              0.481,
+              0.558,
+              0.573,
+              0.589,
+              0.604,
+              0.672,
+              0.7,
+              0.715,
+              0.729,
+              0.757,
+              0.772,
+              0.814,
+              0.843,
+              0.857,
+              0.929,
+              0.943,
+              0.971,
+              0.986
+            ],
+            [
+              0.043,
+              0.059,
+              0.105,
+              0.121,
+              0.168,
+              0.183,
+              0.199,
+              0.261,
+              0.277,
+              0.308,
+              0.339,
+              0.354,
+              0.408,
+              0.428,
+              0.447,
+              0.466,
+              0.485,
+              0.543,
+              0.562,
+              0.6,
+              0.619,
+              0.658,
+              0.696,
+              0.754,
+              0.83,
+              0.869,
+              0.907
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}
