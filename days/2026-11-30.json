@@ -1,0 +1,3282 @@
+{
+  "schema": 1,
+  "date": "2026-11-30",
+  "stories": [
+    {
+      "id": "2026-11-30-01",
+      "category": "politics",
+      "region": {
+        "country": "ES",
+        "city": "Madrid",
+        "lat": 40.42,
+        "lng": -3.7
+      },
+      "headline": {
+        "en": "Spain's Right Wins Election as Sánchez Steps Down as Socialist Leader",
+        "ko": "스페인 총선, 우파 승리…산체스 사회당 대표 사임",
+        "fr": "Espagne : la droite remporte les élections, Sánchez quitte la tête du parti socialiste"
+      },
+      "hook": {
+        "en": "Is Spain about to swing to the right?",
+        "ko": "스페인이 오른쪽으로 크게 움직일까요?",
+        "fr": "L'Espagne va-t-elle basculer à droite ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Spain's conservatives won the election.",
+            "They may need a far-right party to govern.",
+            "The prime minister resigned as party leader."
+          ],
+          "easy_ko": [
+            "스페인 보수 정당이 선거에서 이겼어요.",
+            "정부를 꾸리려면 극우 정당이 필요할 수 있어요.",
+            "총리는 당 대표에서 물러났어요."
+          ],
+          "normal": [
+            "Spain's conservative People's Party has won a snap election, ending eight years of rule by Prime Minister Pedro Sánchez's Socialists.",
+            "Together with the anti-immigration party Vox, the PP won more than 48% of the vote and is heading for a majority of about ten seats.",
+            "That means the PP will probably have to negotiate a coalition with Vox, which would give the far right a share of power for the first time in more than half a century.",
+            "Mr Sánchez, whose government was hit by corruption scandals, a migrant crisis and two deadly rail disasters, said his side had not been strong enough and resigned as leader of his party.",
+            "The PP's leader, Alberto Núñez Feijóo, promised to govern without fear and to build a million homes to tackle the housing crisis.",
+            "Vox's leader says his priorities in any deal include cutting taxes and changing migration policy, and many Europeans are watching closely."
+          ],
+          "normal_ko": [
+            "스페인의 보수 정당인 국민당(PP)이 조기 총선에서 이겨, 페드로 산체스 총리의 사회당이 8년간 이어 온 집권이 끝났습니다.",
+            "반이민 성향의 정당 복스(Vox)와 합쳐 국민당은 득표율 48% 이상을 얻었고 의석도 약 10석 차이의 과반을 향하고 있습니다.",
+            "그래서 국민당은 복스와 연립정부 협상을 해야 할 가능성이 큽니다. 성사되면 극우가 50여 년 만에 처음으로 권력 일부를 갖게 됩니다.",
+            "부패 스캔들, 이민 위기, 사망자가 많았던 두 번의 철도 사고로 타격을 입은 산체스 총리는 자기 진영이 충분히 강하지 못했다며 당 대표직에서 물러났습니다.",
+            "국민당 대표 알베르토 누녜스 페이호는 두려움 없이 통치하겠다고 약속하고 주거난을 풀기 위해 100만 가구를 짓겠다고 밝혔습니다.",
+            "복스 대표는 협상에서 세금 인하와 이민 정책 변경 등을 우선순위로 꼽았고, 많은 유럽 사람들이 이 상황을 주시하고 있습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Les conservateurs espagnols ont gagné les élections.",
+            "Ils ont peut-être besoin d'un parti d'extrême droite pour gouverner.",
+            "Le Premier ministre a quitté la tête de son parti."
+          ],
+          "normal": [
+            "Le Parti populaire, conservateur, a remporté des élections anticipées en Espagne, mettant fin à huit ans de pouvoir du Premier ministre socialiste Pedro Sánchez.",
+            "Avec le parti anti-immigration Vox, le PP a obtenu plus de 48 % des voix et se dirige vers une majorité d'environ dix sièges.",
+            "Cela signifie que le PP devra sans doute négocier une coalition avec Vox, ce qui donnerait à l'extrême droite une part du pouvoir pour la première fois depuis plus d'un demi-siècle.",
+            "M. Sánchez, dont le gouvernement a été frappé par des scandales de corruption, une crise migratoire et deux catastrophes ferroviaires meurtrières, a dit que son camp n'avait pas été assez fort et a quitté la direction de son parti.",
+            "Le chef du PP, Alberto Núñez Feijóo, a promis de gouverner sans peur et de construire un million de logements pour répondre à la crise du logement.",
+            "Le chef de Vox affirme que ses priorités dans tout accord incluent des baisses d'impôts et un changement de la politique migratoire, et de nombreux Européens suivent cela de près."
+          ],
+          "normal_ko": [
+            "스페인의 보수 정당인 국민당(PP)이 조기 총선에서 이겨, 페드로 산체스 총리의 사회당이 8년간 이어 온 집권이 끝났습니다.",
+            "반이민 성향의 정당 복스(Vox)와 합쳐 국민당은 득표율 48% 이상을 얻었고 의석도 약 10석 차이의 과반을 향하고 있습니다.",
+            "그래서 국민당은 복스와 연립정부 협상을 해야 할 가능성이 큽니다. 성사되면 극우가 50여 년 만에 처음으로 권력 일부를 갖게 됩니다.",
+            "부패 스캔들, 이민 위기, 사망자가 많았던 두 번의 철도 사고로 타격을 입은 산체스 총리는 자기 진영이 충분히 강하지 못했다며 당 대표직에서 물러났습니다.",
+            "국민당 대표 알베르토 누녜스 페이호는 두려움 없이 통치하겠다고 약속하고 주거난을 풀기 위해 100만 가구를 짓겠다고 밝혔습니다.",
+            "복스 대표는 협상에서 세금 인하와 이민 정책 변경 등을 우선순위로 꼽았고, 많은 유럽 사람들이 이 상황을 주시하고 있습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "스페인은 2023년 총선 이후 산체스 총리가 좌파·지역 정당과 손잡고 정부를 이끌어 왔어요. 이번 조기 총선에서는 우파가 이겼고, 11-27일 초안에서 다룬 주거 위기도 선거의 큰 쟁점이었습니다. 복스는 50여 년 만에 처음으로 중앙 정부 참여 가능성이 생긴 극우 정당이에요. 프랑스에서는 내년 봄 대선을 앞두고 극우 정당이 유리하다는 전망이 있어 유럽 전체가 이번 결과를 지켜보고 있습니다. 득표율 48% 이상과 10석 차이는 BBC 보도 수치이고 최종 확정 수치는 따로 확인하지 못했어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "conservative",
+          "pos": "adjective",
+          "ko": "보수적인, 보수 정당의",
+          "example": "A conservative party won the vote.",
+          "example_ko": "보수 정당이 선거에서 이겼어요.",
+          "note_ko": "명사로 '보수주의자'도 돼요. 반대편은 progressive, liberal, left-wing."
+        },
+        {
+          "lang": "en",
+          "word": "snap election",
+          "pos": "noun",
+          "ko": "조기 총선",
+          "example": "Spain held a snap election on Sunday.",
+          "example_ko": "스페인은 일요일에 조기 총선을 치렀어요.",
+          "note_ko": "snap = 갑작스러운. call a snap election = 갑자기 선거를 소집하다."
+        },
+        {
+          "lang": "en",
+          "word": "rule",
+          "pos": "noun",
+          "ko": "통치, 집권",
+          "example": "Eight years of Socialist rule ended.",
+          "example_ko": "8년간의 사회당 집권이 끝났어요.",
+          "note_ko": "동사로는 '다스리다'. 규칙(rule)과 같은 단어예요."
+        },
+        {
+          "lang": "en",
+          "word": "majority",
+          "pos": "noun",
+          "ko": "과반, 다수",
+          "example": "The right is heading for a majority.",
+          "example_ko": "우파가 과반을 향하고 있어요.",
+          "note_ko": "반대는 minority. an outright majority = 단독 과반."
+        },
+        {
+          "lang": "en",
+          "word": "coalition",
+          "pos": "noun",
+          "ko": "연립정부, 연합",
+          "example": "The parties may form a coalition.",
+          "example_ko": "정당들이 연립정부를 만들 수 있어요.",
+          "note_ko": "form a coalition = 연립을 꾸리다. coalition talks = 연정 협상."
+        },
+        {
+          "lang": "en",
+          "word": "far right",
+          "pos": "noun",
+          "ko": "극우",
+          "example": "The far right could share power.",
+          "example_ko": "극우가 권력을 나눌 수 있어요.",
+          "note_ko": "형용사로는 far-right. 반대는 far left(극좌)."
+        },
+        {
+          "lang": "en",
+          "word": "negotiate",
+          "pos": "verb",
+          "ko": "협상하다",
+          "example": "They will negotiate a deal.",
+          "example_ko": "그들은 합의를 협상할 거예요.",
+          "note_ko": "명사 negotiation. negotiate with + 사람, negotiate a deal."
+        },
+        {
+          "lang": "en",
+          "word": "corruption",
+          "pos": "noun",
+          "ko": "부패",
+          "example": "Corruption scandals hurt the government.",
+          "example_ko": "부패 스캔들이 정부에 타격을 줬어요.",
+          "note_ko": "동사 corrupt(부패시키다). a corruption scandal = 부패 스캔들."
+        },
+        {
+          "lang": "en",
+          "word": "resign",
+          "pos": "verb",
+          "ko": "사임하다",
+          "example": "He resigned as party leader.",
+          "example_ko": "그는 당 대표에서 사임했어요.",
+          "note_ko": "resign as + 직책. 명사 resignation. fire(해고하다)와 달리 스스로 물러나는 것."
+        },
+        {
+          "lang": "en",
+          "word": "deadly",
+          "pos": "adjective",
+          "ko": "치명적인, 사망자를 낸",
+          "example": "Two deadly rail disasters shook the country.",
+          "example_ko": "두 번의 치명적인 철도 사고가 나라를 흔들었어요.",
+          "note_ko": "deadly = 사람이 죽을 만큼. 비슷한 말 fatal."
+        },
+        {
+          "lang": "en",
+          "word": "promise",
+          "pos": "verb",
+          "ko": "약속하다",
+          "example": "He promised to build a million homes.",
+          "example_ko": "그는 100만 가구를 짓겠다고 약속했어요.",
+          "note_ko": "promise to + 동사원형. 명사로도 쓰여요(a promise)."
+        },
+        {
+          "lang": "en",
+          "word": "tackle",
+          "pos": "verb",
+          "ko": "(문제를) 해결하려 맞서다",
+          "example": "They want to tackle the housing crisis.",
+          "example_ko": "그들은 주거 위기를 해결하려 해요.",
+          "note_ko": "tackle a problem/issue. 럭비·축구의 '태클'과 같은 단어."
+        },
+        {
+          "lang": "en",
+          "word": "priority",
+          "pos": "noun",
+          "ko": "우선순위",
+          "example": "Tax cuts are a priority for Vox.",
+          "example_ko": "세금 인하는 복스의 우선순위예요.",
+          "note_ko": "top priority = 최우선. 동사 prioritise(우선시하다)."
+        },
+        {
+          "lang": "fr",
+          "word": "conservateur",
+          "pos": "adjectif",
+          "ko": "보수적인",
+          "example": "Un parti conservateur.",
+          "example_ko": "보수 정당이에요.",
+          "note_ko": "여성형 conservatrice. 반대는 progressiste."
+        },
+        {
+          "lang": "fr",
+          "word": "des élections anticipées",
+          "pos": "nom féminin pluriel",
+          "ko": "조기 선거",
+          "example": "L'Espagne a tenu des élections anticipées.",
+          "example_ko": "스페인이 조기 선거를 치렀어요.",
+          "note_ko": "anticiper = 앞당기다. 단수 une élection anticipée도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "le pouvoir",
+          "pos": "nom masculin",
+          "ko": "권력, 집권",
+          "example": "Huit ans de pouvoir socialiste.",
+          "example_ko": "사회당의 8년 집권이에요.",
+          "note_ko": "arriver au pouvoir = 집권하다. 동사로도 쓰는 pouvoir(할 수 있다)와 같은 단어."
+        },
+        {
+          "lang": "fr",
+          "word": "une majorité",
+          "pos": "nom féminin",
+          "ko": "과반, 다수",
+          "example": "Une majorité de dix sièges.",
+          "example_ko": "10석 차이의 과반이에요.",
+          "note_ko": "반대는 une minorité. la majorité absolue = 절대 과반."
+        },
+        {
+          "lang": "fr",
+          "word": "une coalition",
+          "pos": "nom féminin",
+          "ko": "연립, 연합",
+          "example": "Négocier une coalition.",
+          "example_ko": "연립을 협상해요.",
+          "note_ko": "un gouvernement de coalition = 연립정부."
+        },
+        {
+          "lang": "fr",
+          "word": "l'extrême droite",
+          "pos": "nom féminin",
+          "ko": "극우",
+          "example": "L'extrême droite aux portes du pouvoir.",
+          "example_ko": "극우가 권력의 문턱에 있어요.",
+          "note_ko": "반대는 l'extrême gauche. 형용사형 d'extrême droite."
+        },
+        {
+          "lang": "fr",
+          "word": "négocier",
+          "pos": "verbe",
+          "ko": "협상하다",
+          "example": "Ils vont négocier un accord.",
+          "example_ko": "그들은 합의를 협상할 거예요.",
+          "note_ko": "une négociation = 협상. négocier avec + 사람."
+        },
+        {
+          "lang": "fr",
+          "word": "la corruption",
+          "pos": "nom féminin",
+          "ko": "부패",
+          "example": "Des scandales de corruption.",
+          "example_ko": "부패 스캔들이에요.",
+          "note_ko": "un scandale = 스캔들. 동사 corrompre."
+        },
+        {
+          "lang": "fr",
+          "word": "démissionner",
+          "pos": "verbe",
+          "ko": "사임하다",
+          "example": "Il a démissionné de la tête du parti.",
+          "example_ko": "그는 당 대표에서 사임했어요.",
+          "note_ko": "une démission = 사임. démissionner de + 직책."
+        },
+        {
+          "lang": "fr",
+          "word": "meurtrier",
+          "pos": "adjectif",
+          "ko": "많은 인명을 앗아간",
+          "example": "Deux catastrophes ferroviaires meurtrières.",
+          "example_ko": "두 번의 치명적인 철도 사고예요.",
+          "note_ko": "여성형 meurtrière. 사고·공격이 많은 사상자를 낼 때 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "promettre",
+          "pos": "verbe",
+          "ko": "약속하다",
+          "example": "Il promet de construire un million de logements.",
+          "example_ko": "그는 100만 가구를 짓겠다고 약속해요.",
+          "note_ko": "promettre de + 동사원형. 명사 une promesse."
+        },
+        {
+          "lang": "fr",
+          "word": "répondre à",
+          "pos": "locution",
+          "ko": "~에 대응하다",
+          "example": "Répondre à la crise du logement.",
+          "example_ko": "주거 위기에 대응해요.",
+          "note_ko": "répondre à + 문제·질문. 대답하다는 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "une priorité",
+          "pos": "nom féminin",
+          "ko": "우선순위",
+          "example": "Les baisses d'impôts sont une priorité.",
+          "example_ko": "세금 인하가 우선순위예요.",
+          "note_ko": "en priorité = 우선적으로. prioritaire = 우선적인."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "In a 'coalition' government, …",
+          "choices": [
+            "several parties govern together",
+            "one party rules alone",
+            "the army rules"
+          ],
+          "answer": 0,
+          "explain_ko": "coalition = 여러 정당이 함께 꾸린 연립정부."
+        },
+        {
+          "lang": "fr",
+          "q": "Dans un gouvernement de « coalition », …",
+          "choices": [
+            "plusieurs partis gouvernent ensemble",
+            "un seul parti gouverne",
+            "l'armée gouverne"
+          ],
+          "answer": 0,
+          "explain_ko": "coalition = 여러 정당의 연합."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5g4lyp94no",
+          "accessed": "2026-12-01"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+          "accessed": "2026-12-01"
+        },
+        {
+          "name": "France 24 / Guardian live page (headlines and summaries only)",
+          "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-01",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-30/ae70caeaca7e506d.mp3",
+            "2026-11-30/823fa6bad1f63447.mp3",
+            "2026-11-30/8409724899c3c610.mp3"
+          ],
+          "normal": [
+            "2026-11-30/228319372262ea42.mp3",
+            "2026-11-30/62a479369c8aea9b.mp3",
+            "2026-11-30/45096b9bf03650dc.mp3",
+            "2026-11-30/4e4da162dd4d2348.mp3",
+            "2026-11-30/327627a3797601e4.mp3",
+            "2026-11-30/39e6417c1463c88e.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-30/c1cd08ba4b078179.mp3",
+            "2026-11-30/55e288942603d10b.mp3",
+            "2026-11-30/ecced17e7c1aaa56.mp3"
+          ],
+          "normal": [
+            "2026-11-30/6d05647c9a528529.mp3",
+            "2026-11-30/4ca82c4b53f02e88.mp3",
+            "2026-11-30/5f40e2d3ee22f38b.mp3",
+            "2026-11-30/479e8b91fd13c555.mp3",
+            "2026-11-30/164014f487a67a0b.mp3",
+            "2026-11-30/3807342351f930bc.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-30/4609dcf1eee5b854.mp3",
+          "2026-11-30/3f540ae8d35692bd.mp3",
+          "2026-11-30/1a8cf30ce80b3213.mp3",
+          "2026-11-30/c833ab9162bea723.mp3",
+          "2026-11-30/67f49f6913ad8076.mp3",
+          "2026-11-30/40dea1e76063f317.mp3",
+          "2026-11-30/5e9a4b6383eb6be3.mp3",
+          "2026-11-30/633dce72d425ee36.mp3",
+          "2026-11-30/13641a4620794c99.mp3",
+          "2026-11-30/e9c37066a84885c0.mp3",
+          "2026-11-30/0cbbf2a421a86479.mp3",
+          "2026-11-30/058e13203fb31037.mp3",
+          "2026-11-30/1729a93edcd0f997.mp3",
+          "2026-11-30/82e5632e411c75e1.mp3",
+          "2026-11-30/58922fb1ab565304.mp3",
+          "2026-11-30/22f39140976dc687.mp3",
+          "2026-11-30/a11a7bb6b0af3f85.mp3",
+          "2026-11-30/300e5fa00903fd0a.mp3",
+          "2026-11-30/67065ed045614b7a.mp3",
+          "2026-11-30/128ed71d5f2521bc.mp3",
+          "2026-11-30/949a03aa6b6a60af.mp3",
+          "2026-11-30/ac14b3a354d9c173.mp3",
+          "2026-11-30/7aff6574b01e9f65.mp3",
+          "2026-11-30/015a5ad91100b7ab.mp3",
+          "2026-11-30/fea7073b371ea085.mp3",
+          "2026-11-30/a0c2cf28841615a4.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.094,
+              0.469,
+              0.563,
+              0.657
+            ],
+            [
+              0.232,
+              0.298,
+              0.365,
+              0.431,
+              0.497,
+              0.63,
+              0.763,
+              0.829
+            ],
+            [
+              0.216,
+              0.281,
+              0.346,
+              0.543,
+              0.673,
+              0.739,
+              0.869
+            ]
+          ],
+          "normal": [
+            [
+              0.043,
+              0.069,
+              0.174,
+              0.2,
+              0.253,
+              0.279,
+              0.305,
+              0.331,
+              0.358,
+              0.495,
+              0.552,
+              0.581,
+              0.61,
+              0.638,
+              0.667,
+              0.696,
+              0.724,
+              0.81,
+              0.868,
+              0.897
+            ],
+            [
+              0.047,
+              0.118,
+              0.142,
+              0.166,
+              0.286,
+              0.334,
+              0.402,
+              0.425,
+              0.448,
+              0.472,
+              0.495,
+              0.518,
+              0.564,
+              0.587,
+              0.61,
+              0.633,
+              0.656,
+              0.679,
+              0.725,
+              0.748,
+              0.771,
+              0.863,
+              0.887,
+              0.933,
+              0.956
+            ],
+            [
+              0.037,
+              0.057,
+              0.077,
+              0.098,
+              0.118,
+              0.138,
+              0.199,
+              0.219,
+              0.239,
+              0.3,
+              0.32,
+              0.381,
+              0.401,
+              0.44,
+              0.462,
+              0.485,
+              0.508,
+              0.531,
+              0.554,
+              0.577,
+              0.6,
+              0.623,
+              0.646,
+              0.692,
+              0.715,
+              0.738,
+              0.761,
+              0.784,
+              0.807,
+              0.83,
+              0.853,
+              0.876,
+              0.898
+            ],
+            [
+              0.055,
+              0.074,
+              0.094,
+              0.113,
+              0.171,
+              0.19,
+              0.209,
+              0.229,
+              0.286,
+              0.36,
+              0.379,
+              0.415,
+              0.451,
+              0.469,
+              0.487,
+              0.524,
+              0.542,
+              0.66,
+              0.676,
+              0.693,
+              0.71,
+              0.727,
+              0.744,
+              0.761,
+              0.777,
+              0.811,
+              0.828,
+              0.862,
+              0.878,
+              0.912,
+              0.929,
+              0.946
+            ],
+            [
+              0.053,
+              0.08,
+              0.108,
+              0.205,
+              0.292,
+              0.321,
+              0.419,
+              0.471,
+              0.496,
+              0.548,
+              0.599,
+              0.625,
+              0.65,
+              0.676,
+              0.702,
+              0.727,
+              0.779,
+              0.804,
+              0.83,
+              0.856,
+              0.881,
+              0.933
+            ],
+            [
+              0.09,
+              0.113,
+              0.16,
+              0.183,
+              0.207,
+              0.277,
+              0.301,
+              0.347,
+              0.371,
+              0.418,
+              0.465,
+              0.488,
+              0.512,
+              0.558,
+              0.629,
+              0.751,
+              0.77,
+              0.808,
+              0.866,
+              0.885,
+              0.923
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.219,
+              0.265,
+              0.448,
+              0.585,
+              0.631,
+              0.722,
+              0.768
+            ],
+            [
+              0.091,
+              0.145,
+              0.199,
+              0.308,
+              0.416,
+              0.47,
+              0.579,
+              0.687,
+              0.741,
+              0.795
+            ],
+            [
+              0.113,
+              0.173,
+              0.291,
+              0.409,
+              0.469,
+              0.587,
+              0.646,
+              0.705,
+              0.765,
+              0.824
+            ]
+          ],
+          "normal": [
+            [
+              0.043,
+              0.06,
+              0.094,
+              0.181,
+              0.306,
+              0.321,
+              0.368,
+              0.383,
+              0.429,
+              0.491,
+              0.506,
+              0.582,
+              0.62,
+              0.639,
+              0.657,
+              0.676,
+              0.695,
+              0.714,
+              0.752,
+              0.771,
+              0.808,
+              0.846,
+              0.903,
+              0.94
+            ],
+            [
+              0.051,
+              0.099,
+              0.122,
+              0.17,
+              0.289,
+              0.347,
+              0.368,
+              0.39,
+              0.411,
+              0.476,
+              0.498,
+              0.519,
+              0.562,
+              0.584,
+              0.605,
+              0.627,
+              0.649,
+              0.67,
+              0.713,
+              0.735,
+              0.756,
+              0.843,
+              0.907,
+              0.929
+            ],
+            [
+              0.039,
+              0.075,
+              0.13,
+              0.148,
+              0.166,
+              0.185,
+              0.221,
+              0.239,
+              0.257,
+              0.312,
+              0.33,
+              0.385,
+              0.421,
+              0.483,
+              0.501,
+              0.519,
+              0.574,
+              0.593,
+              0.629,
+              0.648,
+              0.666,
+              0.684,
+              0.702,
+              0.739,
+              0.757,
+              0.776,
+              0.812,
+              0.83,
+              0.867,
+              0.885,
+              0.904
+            ],
+            [
+              0.05,
+              0.086,
+              0.146,
+              0.158,
+              0.171,
+              0.208,
+              0.22,
+              0.245,
+              0.27,
+              0.282,
+              0.294,
+              0.319,
+              0.332,
+              0.399,
+              0.413,
+              0.428,
+              0.472,
+              0.487,
+              0.501,
+              0.545,
+              0.589,
+              0.619,
+              0.633,
+              0.648,
+              0.663,
+              0.677,
+              0.692,
+              0.721,
+              0.736,
+              0.765,
+              0.794,
+              0.809,
+              0.824,
+              0.838,
+              0.868,
+              0.882,
+              0.926,
+              0.941,
+              0.956
+            ],
+            [
+              0.051,
+              0.078,
+              0.106,
+              0.133,
+              0.185,
+              0.257,
+              0.28,
+              0.388,
+              0.406,
+              0.443,
+              0.461,
+              0.515,
+              0.533,
+              0.552,
+              0.57,
+              0.588,
+              0.624,
+              0.642,
+              0.679,
+              0.697,
+              0.751,
+              0.77,
+              0.806,
+              0.824,
+              0.842,
+              0.86,
+              0.879
+            ],
+            [
+              0.046,
+              0.065,
+              0.085,
+              0.105,
+              0.125,
+              0.164,
+              0.184,
+              0.204,
+              0.263,
+              0.282,
+              0.302,
+              0.342,
+              0.381,
+              0.401,
+              0.421,
+              0.46,
+              0.48,
+              0.5,
+              0.539,
+              0.559,
+              0.578,
+              0.657,
+              0.762,
+              0.78,
+              0.797,
+              0.832,
+              0.884,
+              0.901,
+              0.936,
+              0.954
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-30-02",
+      "category": "health",
+      "region": {
+        "country": "US",
+        "city": "Washington",
+        "lat": 38.9,
+        "lng": -77.04
+      },
+      "headline": {
+        "en": "US Authorizes First Rapid Molecular Syphilis Test in a Four-Infection Swab Panel",
+        "ko": "미국, 매독 최초 분자검사 포함한 4종 감염 신속검사 긴급승인",
+        "fr": "États-Unis : autorisation d'urgence d'un test rapide à quatre agents, dont le premier test moléculaire de la syphilis"
+      },
+      "hook": {
+        "en": "Ever waited days for a medical test result?",
+        "ko": "검사 결과를 며칠씩 기다려 본 적 있나요?",
+        "fr": "Avez-vous déjà attendu des jours un résultat d'analyse ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A new swab test got US emergency approval.",
+            "It checks for four infections in minutes.",
+            "Doctors can use it right in the clinic."
+          ],
+          "easy_ko": [
+            "새로운 면봉 검사가 미국에서 긴급 승인을 받았어요.",
+            "몇 분 만에 감염 네 가지를 확인해요.",
+            "의사들이 진료실에서 바로 쓸 수 있어요."
+          ],
+          "normal": [
+            "The US Food and Drug Administration has granted emergency use authorization to a new test from the Swiss company Roche.",
+            "The test takes one swab from a skin sore and checks for syphilis, two types of herpes and mpox, with results in about 15 minutes.",
+            "Roche says it is the first molecular test for syphilis to receive this kind of authorization, and doctors can use it at the point of care, such as clinics and emergency departments.",
+            "Until now, syphilis has mostly been diagnosed with blood tests that look for antibodies, and two separate tests are needed to tell an active infection from an old one.",
+            "Roche's chief of diagnostics said doctors have lacked a fast, accurate way to tell these infections apart, which can lead to missed diagnoses or the wrong treatment.",
+            "The company also points to the rising number of syphilis cases in the United States, which one report put at about 190,000 a year."
+          ],
+          "normal_ko": [
+            "미국 식품의약국(FDA)이 스위스 기업 로슈의 새 검사에 긴급사용승인을 내줬습니다.",
+            "이 검사는 피부 상처에서 면봉으로 시료 하나를 채취해 매독, 두 종류의 단순포진, 엠폭스를 약 15분 만에 확인합니다.",
+            "로슈는 이런 승인을 받은 매독 분자 검사로는 처음이라고 하며, 의사들은 진료실이나 응급실 같은 현장에서 바로 쓸 수 있습니다.",
+            "지금까지 매독은 주로 항체를 찾는 혈액 검사로 진단했고, 현재 감염인지 과거 감염인지 가리려면 서로 다른 검사 두 가지가 필요했습니다.",
+            "로슈 진단 부문 대표는 이런 감염들을 빠르고 정확히 구분할 방법이 없어서 진단을 놓치거나 잘못 치료하는 일이 있었다고 말했습니다.",
+            "회사는 미국의 매독 환자가 늘고 있다고도 짚었는데, 한 보도는 연간 약 19만 건으로 전했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un nouveau test par écouvillon a reçu une autorisation d'urgence aux États-Unis.",
+            "Il détecte quatre infections en quelques minutes.",
+            "Les médecins peuvent l'utiliser directement au cabinet."
+          ],
+          "normal": [
+            "L'Agence américaine des médicaments (FDA) a accordé une autorisation d'utilisation d'urgence à un nouveau test de l'entreprise suisse Roche.",
+            "Le test prélève un seul écouvillon sur une lésion de la peau et cherche la syphilis, deux types d'herpès et la variole mpox, avec un résultat en environ 15 minutes.",
+            "Roche affirme qu'il s'agit du premier test moléculaire de la syphilis à recevoir ce type d'autorisation, et les médecins peuvent l'utiliser au chevet du patient, par exemple en cabinet ou aux urgences.",
+            "Jusqu'ici, la syphilis était surtout diagnostiquée par des analyses de sang qui cherchent des anticorps, et il faut deux tests distincts pour distinguer une infection active d'une ancienne.",
+            "Le responsable des diagnostics de Roche a dit que les médecins manquaient d'un moyen rapide et précis de distinguer ces infections, ce qui peut conduire à des diagnostics manqués ou à un mauvais traitement.",
+            "L'entreprise cite aussi la hausse des cas de syphilis aux États-Unis, qu'un rapport estime à environ 190 000 par an."
+          ],
+          "normal_ko": [
+            "미국 식품의약국(FDA)이 스위스 기업 로슈의 새 검사에 긴급사용승인을 내줬습니다.",
+            "이 검사는 피부 상처에서 면봉으로 시료 하나를 채취해 매독, 두 종류의 단순포진, 엠폭스를 약 15분 만에 확인합니다.",
+            "로슈는 이런 승인을 받은 매독 분자 검사로는 처음이라고 하며, 의사들은 진료실이나 응급실 같은 현장에서 바로 쓸 수 있습니다.",
+            "지금까지 매독은 주로 항체를 찾는 혈액 검사로 진단했고, 현재 감염인지 과거 감염인지 가리려면 서로 다른 검사 두 가지가 필요했습니다.",
+            "로슈 진단 부문 대표는 이런 감염들을 빠르고 정확히 구분할 방법이 없어서 진단을 놓치거나 잘못 치료하는 일이 있었다고 말했습니다.",
+            "회사는 미국의 매독 환자가 늘고 있다고도 짚었는데, 한 보도는 연간 약 19만 건으로 전했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "긴급사용승인(EUA)은 정식 허가와 달리 공중보건 위기에 쓸 수 있도록 FDA가 임시로 허용하는 제도예요. 이번 승인은 엠폭스 비상 상황에 근거한 것이어서, 같은 면봉으로 매독과 단순포진도 함께 확인하는 점이 특징입니다. 매독은 항생제로 치료할 수 있지만 오래 방치하면 뇌 등에 심각한 합병증이 생길 수 있어 빠른 진단이 중요해요. 검사 성능과 '최초'라는 표현은 로슈 보도자료의 설명이고, FDA 자체 발표와 임상 데이터는 확인하지 못했어요. 이 기사는 정보 전달용이며 증상이 있으면 의료진 진단이 필요합니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "authorize",
+          "pos": "verb",
+          "ko": "승인하다, 허가하다",
+          "example": "The agency authorized the test.",
+          "example_ko": "기관이 그 검사를 승인했어요.",
+          "note_ko": "명사 authorization. 같은 뜻 approve보다 공식적이고 법적인 느낌."
+        },
+        {
+          "lang": "en",
+          "word": "emergency use",
+          "pos": "noun",
+          "ko": "긴급 사용",
+          "example": "The test got emergency use authorization.",
+          "example_ko": "그 검사는 긴급사용승인을 받았어요.",
+          "note_ko": "emergency use authorization(EUA)은 정식 허가 전 임시 허용."
+        },
+        {
+          "lang": "en",
+          "word": "swab",
+          "pos": "noun",
+          "ko": "면봉, 검체 채취용 면봉",
+          "example": "One swab is enough for the test.",
+          "example_ko": "검사에는 면봉 하나면 충분해요.",
+          "note_ko": "동사로는 '면봉으로 닦다·채취하다'. nasal swab = 코 면봉 검사."
+        },
+        {
+          "lang": "en",
+          "word": "detect",
+          "pos": "verb",
+          "ko": "찾아내다, 검출하다",
+          "example": "The test can detect four infections.",
+          "example_ko": "그 검사는 감염 네 가지를 찾아낼 수 있어요.",
+          "note_ko": "명사 detection. 비슷한 말 find보다 장비·기술로 알아낼 때 써요."
+        },
+        {
+          "lang": "en",
+          "word": "infection",
+          "pos": "noun",
+          "ko": "감염",
+          "example": "Syphilis is a bacterial infection.",
+          "example_ko": "매독은 세균 감염이에요.",
+          "note_ko": "동사 infect. 형용사 infectious(전염성의)."
+        },
+        {
+          "lang": "en",
+          "word": "lesion",
+          "pos": "noun",
+          "ko": "병변, 피부 상처",
+          "example": "The swab is taken from a lesion.",
+          "example_ko": "면봉은 병변에서 채취해요.",
+          "note_ko": "의학 용어로 피부·장기의 비정상 부위. sore보다 전문적."
+        },
+        {
+          "lang": "en",
+          "word": "point of care",
+          "pos": "noun",
+          "ko": "현장 진료(검사) 장소",
+          "example": "Doctors can test at the point of care.",
+          "example_ko": "의사들이 진료 현장에서 검사할 수 있어요.",
+          "note_ko": "환자 옆에서 바로 하는 검사. 실험실로 보내는 것과 대비."
+        },
+        {
+          "lang": "en",
+          "word": "diagnose",
+          "pos": "verb",
+          "ko": "진단하다",
+          "example": "Doctors diagnose the illness quickly.",
+          "example_ko": "의사들이 병을 빠르게 진단해요.",
+          "note_ko": "명사 diagnosis. be diagnosed with + 병명."
+        },
+        {
+          "lang": "en",
+          "word": "antibody",
+          "pos": "noun",
+          "ko": "항체",
+          "example": "Blood tests look for antibodies.",
+          "example_ko": "혈액 검사는 항체를 찾아요.",
+          "note_ko": "복수형 antibodies. 몸이 병원체에 맞서 만드는 단백질."
+        },
+        {
+          "lang": "en",
+          "word": "accurate",
+          "pos": "adjective",
+          "ko": "정확한",
+          "example": "They want a fast and accurate test.",
+          "example_ko": "그들은 빠르고 정확한 검사를 원해요.",
+          "note_ko": "명사 accuracy. 반대는 inaccurate."
+        },
+        {
+          "lang": "en",
+          "word": "missed diagnosis",
+          "pos": "noun",
+          "ko": "놓친 진단",
+          "example": "A missed diagnosis can delay treatment.",
+          "example_ko": "진단을 놓치면 치료가 늦어질 수 있어요.",
+          "note_ko": "miss = 놓치다. misdiagnosis는 '오진'."
+        },
+        {
+          "lang": "en",
+          "word": "treatment",
+          "pos": "noun",
+          "ko": "치료",
+          "example": "The wrong treatment can cause harm.",
+          "example_ko": "잘못된 치료는 해가 될 수 있어요.",
+          "note_ko": "동사 treat. 치료법·치료 둘 다 가리켜요."
+        },
+        {
+          "lang": "en",
+          "word": "rising",
+          "pos": "adjective",
+          "ko": "늘어나는, 상승하는",
+          "example": "Rising cases worry health officials.",
+          "example_ko": "늘어나는 환자 수가 보건 당국을 걱정시켜요.",
+          "note_ko": "동사 rise(오르다). 비슷한 말 growing, increasing."
+        },
+        {
+          "lang": "fr",
+          "word": "autoriser",
+          "pos": "verbe",
+          "ko": "허가하다",
+          "example": "L'agence a autorisé le test.",
+          "example_ko": "기관이 그 검사를 허가했어요.",
+          "note_ko": "une autorisation = 허가. 비슷한 말 approuver."
+        },
+        {
+          "lang": "fr",
+          "word": "l'utilisation d'urgence",
+          "pos": "nom féminin",
+          "ko": "긴급 사용",
+          "example": "Une autorisation d'utilisation d'urgence.",
+          "example_ko": "긴급사용승인이에요.",
+          "note_ko": "une urgence = 응급·긴급. aux urgences = 응급실에서."
+        },
+        {
+          "lang": "fr",
+          "word": "un écouvillon",
+          "pos": "nom masculin",
+          "ko": "(검체 채취용) 면봉",
+          "example": "Un seul écouvillon suffit.",
+          "example_ko": "면봉 하나면 충분해요.",
+          "note_ko": "일상용 면봉은 un coton-tige. 의학 검사용은 écouvillon."
+        },
+        {
+          "lang": "fr",
+          "word": "détecter",
+          "pos": "verbe",
+          "ko": "검출하다",
+          "example": "Le test détecte quatre infections.",
+          "example_ko": "그 검사는 감염 네 가지를 검출해요.",
+          "note_ko": "une détection = 검출. 비슷한 말 repérer."
+        },
+        {
+          "lang": "fr",
+          "word": "une infection",
+          "pos": "nom féminin",
+          "ko": "감염",
+          "example": "Une infection bactérienne.",
+          "example_ko": "세균 감염이에요.",
+          "note_ko": "infecter = 감염시키다. infectieux = 전염성의."
+        },
+        {
+          "lang": "fr",
+          "word": "une lésion",
+          "pos": "nom féminin",
+          "ko": "병변",
+          "example": "Un prélèvement sur une lésion.",
+          "example_ko": "병변에서 채취한 검체예요.",
+          "note_ko": "une lésion cutanée = 피부 병변."
+        },
+        {
+          "lang": "fr",
+          "word": "au chevet du patient",
+          "pos": "locution",
+          "ko": "환자 곁에서(현장에서)",
+          "example": "Un test réalisé au chevet du patient.",
+          "example_ko": "환자 곁에서 하는 검사예요.",
+          "note_ko": "le chevet = 침대 머리맡. 현장 진단을 말할 때 자주 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "diagnostiquer",
+          "pos": "verbe",
+          "ko": "진단하다",
+          "example": "On diagnostique la maladie rapidement.",
+          "example_ko": "병을 빠르게 진단해요.",
+          "note_ko": "un diagnostic = 진단. diagnostiquer + 병."
+        },
+        {
+          "lang": "fr",
+          "word": "un anticorps",
+          "pos": "nom masculin",
+          "ko": "항체",
+          "example": "Les analyses cherchent des anticorps.",
+          "example_ko": "분석이 항체를 찾아요.",
+          "note_ko": "anti(반대)+corps(몸). 복수 des anticorps."
+        },
+        {
+          "lang": "fr",
+          "word": "précis",
+          "pos": "adjectif",
+          "ko": "정확한",
+          "example": "Un test rapide et précis.",
+          "example_ko": "빠르고 정확한 검사예요.",
+          "note_ko": "여성형 précise. 명사 la précision."
+        },
+        {
+          "lang": "fr",
+          "word": "un diagnostic manqué",
+          "pos": "nom masculin",
+          "ko": "놓친 진단",
+          "example": "Un diagnostic manqué retarde les soins.",
+          "example_ko": "진단을 놓치면 치료가 늦어요.",
+          "note_ko": "manquer = 놓치다·부족하다. un diagnostic erroné = 오진."
+        },
+        {
+          "lang": "fr",
+          "word": "un traitement",
+          "pos": "nom masculin",
+          "ko": "치료",
+          "example": "Un mauvais traitement.",
+          "example_ko": "잘못된 치료예요.",
+          "note_ko": "traiter = 치료하다·다루다."
+        },
+        {
+          "lang": "fr",
+          "word": "en hausse",
+          "pos": "locution",
+          "ko": "늘어나는",
+          "example": "Les cas sont en hausse.",
+          "example_ko": "환자 수가 늘고 있어요.",
+          "note_ko": "반대는 en baisse. une hausse = 상승."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'swab' is…",
+          "choices": [
+            "a small stick with soft cotton used to take a sample",
+            "a type of blood test",
+            "a kind of medicine"
+          ],
+          "answer": 0,
+          "explain_ko": "swab = 시료를 채취하는 면봉."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « écouvillon » sert à…",
+          "choices": [
+            "prélever un échantillon",
+            "mesurer la température",
+            "soigner une plaie"
+          ],
+          "answer": 0,
+          "explain_ko": "écouvillon = 검체 채취용 면봉."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Roche press release",
+          "url": "https://www.roche.com/media/releases/med-cor-2026-11-30",
+          "accessed": "2026-12-01"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/healthcare/articles/roche-receives-fda-emergency-authorization-112422710.html",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-01",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-30/d090a8780615ce9b.mp3",
+            "2026-11-30/948dac31938cd873.mp3",
+            "2026-11-30/f056c00cabef8868.mp3"
+          ],
+          "normal": [
+            "2026-11-30/d01209d7057f29e5.mp3",
+            "2026-11-30/bcb07dc67aa85854.mp3",
+            "2026-11-30/e10a80dbc71be8a0.mp3",
+            "2026-11-30/25fac6abaa1a370e.mp3",
+            "2026-11-30/694bde9fd7487bff.mp3",
+            "2026-11-30/423f8aa0627c6b98.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-30/1c99654bd1bda601.mp3",
+            "2026-11-30/582ef6dbf6467b52.mp3",
+            "2026-11-30/6b135ab22f6490bd.mp3"
+          ],
+          "normal": [
+            "2026-11-30/bf52005344c7c533.mp3",
+            "2026-11-30/8b271bf13e5aa0fd.mp3",
+            "2026-11-30/95cc8da8db090a80.mp3",
+            "2026-11-30/5444e93a4d2b00cf.mp3",
+            "2026-11-30/789cce6f98bd2033.mp3",
+            "2026-11-30/ca820c6f71823a6d.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-30/4cdd464c260dd734.mp3",
+          "2026-11-30/3d5b773093616dda.mp3",
+          "2026-11-30/a797510c5f926072.mp3",
+          "2026-11-30/55deeb8db501c5f6.mp3",
+          "2026-11-30/b4a6eb989bd8d1d7.mp3",
+          "2026-11-30/1267902537277ccc.mp3",
+          "2026-11-30/8ade2f464236ff3c.mp3",
+          "2026-11-30/2af4ac1bd920680c.mp3",
+          "2026-11-30/72addcd3c80eadb8.mp3",
+          "2026-11-30/af4194e98f73da8a.mp3",
+          "2026-11-30/866c838cda8092db.mp3",
+          "2026-11-30/5a07e70173f91ec7.mp3",
+          "2026-11-30/768e0c5be2452e82.mp3",
+          "2026-11-30/e4481988146a38fd.mp3",
+          "2026-11-30/52cd8f5d8a241a63.mp3",
+          "2026-11-30/906982a40f84c62a.mp3",
+          "2026-11-30/949d1227d8e39117.mp3",
+          "2026-11-30/2f7de14e21199bca.mp3",
+          "2026-11-30/3d57f6f7ef38b7e4.mp3",
+          "2026-11-30/b2236c5be9b00613.mp3",
+          "2026-11-30/a43aec2fe85757a4.mp3",
+          "2026-11-30/191613c541c1c149.mp3",
+          "2026-11-30/025300dade7f96f0.mp3",
+          "2026-11-30/8ea0a2ca4c55f29f.mp3",
+          "2026-11-30/5b0881de05b02a9d.mp3",
+          "2026-11-30/61afb68aa1030c8a.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.121,
+              0.185,
+              0.25,
+              0.314,
+              0.378,
+              0.442,
+              0.506,
+              0.762
+            ],
+            [
+              0.151,
+              0.229,
+              0.307,
+              0.385,
+              0.463,
+              0.697,
+              0.775
+            ],
+            [
+              0.188,
+              0.35,
+              0.432,
+              0.513,
+              0.594,
+              0.675,
+              0.756,
+              0.838
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.03,
+              0.061,
+              0.091,
+              0.121,
+              0.152,
+              0.303,
+              0.333,
+              0.364,
+              0.485,
+              0.515,
+              0.667,
+              0.697,
+              0.727,
+              0.758,
+              0.788,
+              0.818,
+              0.848,
+              0.879,
+              0.97
+            ],
+            [
+              0,
+              0.03,
+              0.061,
+              0.091,
+              0.121,
+              0.152,
+              0.182,
+              0.212,
+              0.243,
+              0.273,
+              0.303,
+              0.334,
+              0.364,
+              0.495,
+              0.526,
+              0.558,
+              0.589,
+              0.621,
+              0.653,
+              0.684,
+              0.716,
+              0.779,
+              0.81,
+              0.874,
+              0.937
+            ],
+            [
+              0.064,
+              0.081,
+              0.098,
+              0.115,
+              0.132,
+              0.149,
+              0.166,
+              0.234,
+              0.251,
+              0.268,
+              0.319,
+              0.336,
+              0.37,
+              0.387,
+              0.404,
+              0.421,
+              0.555,
+              0.571,
+              0.604,
+              0.621,
+              0.637,
+              0.654,
+              0.67,
+              0.687,
+              0.703,
+              0.72,
+              0.78,
+              0.797,
+              0.814,
+              0.848,
+              0.865,
+              0.933
+            ],
+            [
+              0.027,
+              0.07,
+              0.092,
+              0.158,
+              0.18,
+              0.223,
+              0.245,
+              0.289,
+              0.311,
+              0.333,
+              0.355,
+              0.376,
+              0.398,
+              0.42,
+              0.56,
+              0.581,
+              0.602,
+              0.664,
+              0.684,
+              0.705,
+              0.726,
+              0.746,
+              0.767,
+              0.788,
+              0.829,
+              0.891,
+              0.911,
+              0.932,
+              0.953
+            ],
+            [
+              0.025,
+              0.047,
+              0.07,
+              0.092,
+              0.16,
+              0.182,
+              0.227,
+              0.25,
+              0.272,
+              0.295,
+              0.335,
+              0.407,
+              0.43,
+              0.454,
+              0.478,
+              0.502,
+              0.574,
+              0.669,
+              0.695,
+              0.72,
+              0.746,
+              0.772,
+              0.797,
+              0.849,
+              0.875,
+              0.9,
+              0.926
+            ],
+            [
+              0,
+              0.023,
+              0.092,
+              0.137,
+              0.16,
+              0.183,
+              0.206,
+              0.252,
+              0.298,
+              0.32,
+              0.389,
+              0.412,
+              0.435,
+              0.458,
+              0.504,
+              0.585,
+              0.615,
+              0.644,
+              0.704,
+              0.733,
+              0.763,
+              0.822,
+              0.941,
+              0.97
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.066,
+              0.1,
+              0.168,
+              0.201,
+              0.235,
+              0.37,
+              0.404,
+              0.471,
+              0.505,
+              0.673,
+              0.741,
+              0.775
+            ],
+            [
+              0.101,
+              0.168,
+              0.302,
+              0.37,
+              0.571,
+              0.638,
+              0.772
+            ],
+            [
+              0.117,
+              0.173,
+              0.338,
+              0.393,
+              0.614,
+              0.779,
+              0.835
+            ]
+          ],
+          "normal": [
+            [
+              0.05,
+              0.083,
+              0.148,
+              0.164,
+              0.23,
+              0.269,
+              0.294,
+              0.366,
+              0.39,
+              0.512,
+              0.633,
+              0.681,
+              0.705,
+              0.729,
+              0.778,
+              0.802,
+              0.826,
+              0.899,
+              0.923
+            ],
+            [
+              0.023,
+              0.042,
+              0.06,
+              0.097,
+              0.116,
+              0.134,
+              0.208,
+              0.227,
+              0.245,
+              0.282,
+              0.301,
+              0.319,
+              0.338,
+              0.356,
+              0.375,
+              0.393,
+              0.482,
+              0.502,
+              0.521,
+              0.56,
+              0.579,
+              0.599,
+              0.638,
+              0.657,
+              0.696,
+              0.715,
+              0.773,
+              0.793,
+              0.851,
+              0.89
+            ],
+            [
+              0.024,
+              0.04,
+              0.072,
+              0.088,
+              0.12,
+              0.137,
+              0.169,
+              0.185,
+              0.25,
+              0.266,
+              0.282,
+              0.33,
+              0.347,
+              0.395,
+              0.411,
+              0.427,
+              0.558,
+              0.571,
+              0.585,
+              0.624,
+              0.638,
+              0.691,
+              0.704,
+              0.73,
+              0.743,
+              0.804,
+              0.82,
+              0.854,
+              0.87,
+              0.92,
+              0.936,
+              0.953
+            ],
+            [
+              0.042,
+              0.139,
+              0.156,
+              0.207,
+              0.241,
+              0.275,
+              0.343,
+              0.36,
+              0.377,
+              0.429,
+              0.446,
+              0.463,
+              0.48,
+              0.497,
+              0.514,
+              0.608,
+              0.627,
+              0.645,
+              0.663,
+              0.682,
+              0.7,
+              0.736,
+              0.755,
+              0.81,
+              0.828,
+              0.883,
+              0.919,
+              0.937
+            ],
+            [
+              0.034,
+              0.052,
+              0.106,
+              0.123,
+              0.177,
+              0.195,
+              0.212,
+              0.23,
+              0.248,
+              0.266,
+              0.284,
+              0.337,
+              0.373,
+              0.39,
+              0.408,
+              0.444,
+              0.462,
+              0.497,
+              0.515,
+              0.568,
+              0.586,
+              0.679,
+              0.695,
+              0.711,
+              0.726,
+              0.758,
+              0.773,
+              0.789,
+              0.836,
+              0.868,
+              0.883,
+              0.899,
+              0.915,
+              0.946
+            ],
+            [
+              0.055,
+              0.123,
+              0.145,
+              0.19,
+              0.213,
+              0.235,
+              0.258,
+              0.281,
+              0.303,
+              0.371,
+              0.393,
+              0.543,
+              0.566,
+              0.612,
+              0.658,
+              0.68,
+              0.749,
+              0.795,
+              0.841,
+              0.864
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-30-03",
+      "category": "education",
+      "region": {
+        "country": "GB",
+        "city": "London",
+        "lat": 51.5,
+        "lng": -0.13
+      },
+      "headline": {
+        "en": "England to Scrap Spelling and Grammar Test and Cut GCSE Exam Time",
+        "ko": "잉글랜드, 철자·문법 시험 폐지 추진…GCSE 시험 시간도 단축",
+        "fr": "Angleterre : fin du test d'orthographe et de grammaire en primaire et moins d'heures d'examen au GCSE"
+      },
+      "hook": {
+        "en": "Do you remember how stressful school tests felt?",
+        "ko": "학교 시험이 얼마나 스트레스였는지 기억나세요?",
+        "fr": "Vous souvenez-vous du stress des examens à l'école ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "England plans fewer school exams.",
+            "A spelling and grammar test may end.",
+            "Teenagers will sit exams for less time."
+          ],
+          "easy_ko": [
+            "잉글랜드는 학교 시험을 줄일 계획이에요.",
+            "철자·문법 시험이 사라질 수 있어요.",
+            "십 대 학생들은 시험을 보는 시간이 줄어요."
+          ],
+          "normal": [
+            "England's government has announced the biggest changes to the national curriculum in over a decade.",
+            "It plans to scrap the compulsory spelling and grammar test for primary school leavers, and a consultation will ask whether to make it optional from 2027-28.",
+            "Teenagers will also spend about three hours less sitting GCSE exams, which currently can add up to around 30 hours.",
+            "The education secretary, Lucy Powell, says she wants more practical learning and less pressure, because many teachers report that exam anxiety keeps pupils out of school.",
+            "Head teachers' unions welcomed scrapping the test, but critics fear the changes could lower standards or steer some pupils away from academic subjects.",
+            "The new curriculum would be taught from September 2028 and applies only to schools in England."
+          ],
+          "normal_ko": [
+            "잉글랜드 정부가 10년 넘게 만에 가장 큰 폭의 국가 교육과정 변경을 발표했습니다.",
+            "초등 졸업생이 보는 의무 철자·문법 시험을 없애는 방안이 포함돼 있으며, 2027-28학년도부터 선택 시험으로 바꿀지 의견 수렴을 합니다.",
+            "십 대 학생들이 보는 GCSE 시험 시간도 약 3시간 줄입니다. 현재는 전부 합치면 30시간 가까이 되는 경우도 있습니다.",
+            "교육부 장관 루시 파월은 더 실습 중심의 학습과 더 적은 압박을 원한다고 말했고, 많은 교사가 시험 불안 때문에 학생들이 학교에 못 나온다고 답했다는 자료를 근거로 들었습니다.",
+            "교장 단체들은 시험 폐지를 환영했지만, 비판하는 쪽은 수준이 낮아지거나 일부 학생이 학문 과목에서 멀어질까 걱정합니다.",
+            "새 교육과정은 2028년 9월부터 가르칠 예정이며 잉글랜드 학교에만 적용됩니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "L'Angleterre prévoit moins d'examens à l'école.",
+            "Un test d'orthographe et de grammaire pourrait disparaître.",
+            "Les adolescents passeront moins de temps en examen."
+          ],
+          "normal": [
+            "Le gouvernement anglais a annoncé les plus grands changements du programme national depuis plus de dix ans.",
+            "Il prévoit de supprimer le test obligatoire d'orthographe et de grammaire à la fin de l'école primaire, et une consultation demandera s'il faut le rendre facultatif à partir de 2027-2028.",
+            "Les adolescents passeront aussi environ trois heures de moins en examens du GCSE, qui peuvent aujourd'hui atteindre environ 30 heures.",
+            "La ministre de l'Éducation, Lucy Powell, dit vouloir plus d'apprentissage pratique et moins de pression, car de nombreux enseignants disent que l'anxiété liée aux examens éloigne des élèves de l'école.",
+            "Les syndicats de chefs d'établissement ont salué la suppression du test, mais des critiques craignent que les changements fassent baisser le niveau ou éloignent certains élèves des matières académiques.",
+            "Le nouveau programme serait enseigné à partir de septembre 2028 et ne concerne que les écoles d'Angleterre."
+          ],
+          "normal_ko": [
+            "잉글랜드 정부가 10년 넘게 만에 가장 큰 폭의 국가 교육과정 변경을 발표했습니다.",
+            "초등 졸업생이 보는 의무 철자·문법 시험을 없애는 방안이 포함돼 있으며, 2027-28학년도부터 선택 시험으로 바꿀지 의견 수렴을 합니다.",
+            "십 대 학생들이 보는 GCSE 시험 시간도 약 3시간 줄입니다. 현재는 전부 합치면 30시간 가까이 되는 경우도 있습니다.",
+            "교육부 장관 루시 파월은 더 실습 중심의 학습과 더 적은 압박을 원한다고 말했고, 많은 교사가 시험 불안 때문에 학생들이 학교에 못 나온다고 답했다는 자료를 근거로 들었습니다.",
+            "교장 단체들은 시험 폐지를 환영했지만, 비판하는 쪽은 수준이 낮아지거나 일부 학생이 학문 과목에서 멀어질까 걱정합니다.",
+            "새 교육과정은 2028년 9월부터 가르칠 예정이며 잉글랜드 학교에만 적용됩니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "영국은 잉글랜드·스코틀랜드·웨일스·북아일랜드의 교육 제도가 서로 달라, 이번 발표는 잉글랜드에만 해당해요. GCSE는 만 16세 학생이 보는 중등 졸업 시험이고, 초등 6학년(만 11세)은 철자·문법 시험을 봐 왔어요. 시험 시간을 줄이는 것이 학생 부담을 줄이는 좋은 방법인지는 의견이 갈려서, 기사에서도 '수준을 낮추는 것'이라는 비판과 '덜어 내도 기준은 낮아지지 않는다'는 반론이 함께 나와요. 철자·문법 시험은 '선택으로 바꾸는 안을 의견 수렴한다'는 단계이므로, 아직 확정된 폐지는 아닙니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "curriculum",
+          "pos": "noun",
+          "ko": "교육과정",
+          "example": "The curriculum is changing.",
+          "example_ko": "교육과정이 바뀌고 있어요.",
+          "note_ko": "복수형 curricula 또는 curriculums. national curriculum = 국가 교육과정."
+        },
+        {
+          "lang": "en",
+          "word": "scrap",
+          "pos": "verb",
+          "ko": "폐지하다, 없애다",
+          "example": "They plan to scrap the test.",
+          "example_ko": "그들은 그 시험을 없앨 계획이에요.",
+          "note_ko": "scrap a plan/rule = 계획·규칙을 폐기하다. 고철(scrap)과 같은 단어."
+        },
+        {
+          "lang": "en",
+          "word": "compulsory",
+          "pos": "adjective",
+          "ko": "의무의, 필수의",
+          "example": "Maths is compulsory.",
+          "example_ko": "수학은 필수예요.",
+          "note_ko": "반대는 optional. 명사 compulsion은 '강박'."
+        },
+        {
+          "lang": "en",
+          "word": "primary school",
+          "pos": "noun",
+          "ko": "초등학교",
+          "example": "He is in primary school.",
+          "example_ko": "그는 초등학교에 다녀요.",
+          "note_ko": "미국식은 elementary school. 중등은 secondary school."
+        },
+        {
+          "lang": "en",
+          "word": "consultation",
+          "pos": "noun",
+          "ko": "의견 수렴, 자문",
+          "example": "A consultation will be held.",
+          "example_ko": "의견 수렴이 열릴 거예요.",
+          "note_ko": "정부가 공식 의견을 묻는 절차. 동사 consult."
+        },
+        {
+          "lang": "en",
+          "word": "optional",
+          "pos": "adjective",
+          "ko": "선택적인",
+          "example": "The test may become optional.",
+          "example_ko": "그 시험은 선택이 될 수 있어요.",
+          "note_ko": "반대는 compulsory·mandatory. option = 선택(지)."
+        },
+        {
+          "lang": "en",
+          "word": "assessment",
+          "pos": "noun",
+          "ko": "평가",
+          "example": "The assessment will be strengthened.",
+          "example_ko": "평가가 강화될 거예요.",
+          "note_ko": "동사 assess. 시험(exam)보다 넓은 평가 전반."
+        },
+        {
+          "lang": "en",
+          "word": "pupil",
+          "pos": "noun",
+          "ko": "학생(주로 영국, 초중등)",
+          "example": "Pupils sit fewer exams.",
+          "example_ko": "학생들이 시험을 덜 봐요.",
+          "note_ko": "미국식은 student. 영국에서는 어린 학생에 pupil을 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "sit an exam",
+          "pos": "verb",
+          "ko": "시험을 치르다",
+          "example": "Pupils sit exams at 16.",
+          "example_ko": "학생들은 16세에 시험을 쳐요.",
+          "note_ko": "영국식 표현. 미국식은 take an exam."
+        },
+        {
+          "lang": "en",
+          "word": "practical",
+          "pos": "adjective",
+          "ko": "실용적인, 실습의",
+          "example": "She wants more practical learning.",
+          "example_ko": "그녀는 더 실습 중심의 학습을 원해요.",
+          "note_ko": "명사 practice. practical skills = 실무 능력."
+        },
+        {
+          "lang": "en",
+          "word": "anxiety",
+          "pos": "noun",
+          "ko": "불안",
+          "example": "Exam anxiety is a growing problem.",
+          "example_ko": "시험 불안이 커지는 문제예요.",
+          "note_ko": "형용사 anxious. 발음 [aŋˈzaɪəti]."
+        },
+        {
+          "lang": "en",
+          "word": "dumb down",
+          "pos": "phrasal verb",
+          "ko": "수준을 낮추다",
+          "example": "Critics say it dumbs down education.",
+          "example_ko": "비판하는 사람들은 교육 수준을 낮춘다고 말해요.",
+          "note_ko": "dumbing down 형태로도 써요. 다소 비판적인 말투."
+        },
+        {
+          "lang": "en",
+          "word": "disadvantaged",
+          "pos": "adjective",
+          "ko": "불리한 환경의",
+          "example": "Disadvantaged pupils may lose out.",
+          "example_ko": "불리한 환경의 학생들이 손해 볼 수 있어요.",
+          "note_ko": "disadvantage = 불리함. the disadvantaged = 취약 계층."
+        },
+        {
+          "lang": "fr",
+          "word": "un programme scolaire",
+          "pos": "nom masculin",
+          "ko": "교육과정",
+          "example": "Le programme scolaire change.",
+          "example_ko": "교육과정이 바뀌어요.",
+          "note_ko": "un programme = 프로그램·계획. 학교 교육과정은 le programme."
+        },
+        {
+          "lang": "fr",
+          "word": "supprimer",
+          "pos": "verbe",
+          "ko": "없애다, 폐지하다",
+          "example": "Ils veulent supprimer le test.",
+          "example_ko": "그들은 그 시험을 없애고 싶어 해요.",
+          "note_ko": "une suppression = 폐지. 컴퓨터에서 '삭제하다'도 supprimer."
+        },
+        {
+          "lang": "fr",
+          "word": "obligatoire",
+          "pos": "adjectif",
+          "ko": "의무의",
+          "example": "Le test est obligatoire.",
+          "example_ko": "그 시험은 의무예요.",
+          "note_ko": "반대는 facultatif. 남녀 형태가 같아요."
+        },
+        {
+          "lang": "fr",
+          "word": "l'école primaire",
+          "pos": "nom féminin",
+          "ko": "초등학교",
+          "example": "Les élèves de l'école primaire.",
+          "example_ko": "초등학교 학생들이에요.",
+          "note_ko": "중학교는 le collège, 고등학교는 le lycée."
+        },
+        {
+          "lang": "fr",
+          "word": "une consultation",
+          "pos": "nom féminin",
+          "ko": "의견 수렴, 진찰",
+          "example": "Une consultation sera lancée.",
+          "example_ko": "의견 수렴이 시작될 거예요.",
+          "note_ko": "병원의 '진찰'도 une consultation. 문맥으로 구분해요."
+        },
+        {
+          "lang": "fr",
+          "word": "facultatif",
+          "pos": "adjectif",
+          "ko": "선택의",
+          "example": "Le test deviendrait facultatif.",
+          "example_ko": "그 시험은 선택이 될 거예요.",
+          "note_ko": "여성형 facultative. 반대는 obligatoire."
+        },
+        {
+          "lang": "fr",
+          "word": "une évaluation",
+          "pos": "nom féminin",
+          "ko": "평가",
+          "example": "Renforcer l'évaluation.",
+          "example_ko": "평가를 강화해요.",
+          "note_ko": "évaluer = 평가하다. 시험·평가 전반을 말해요."
+        },
+        {
+          "lang": "fr",
+          "word": "un élève",
+          "pos": "nom masculin",
+          "ko": "학생",
+          "example": "Les élèves passent moins d'examens.",
+          "example_ko": "학생들이 시험을 덜 쳐요.",
+          "note_ko": "여성형 une élève. 대학생은 un étudiant."
+        },
+        {
+          "lang": "fr",
+          "word": "passer un examen",
+          "pos": "locution",
+          "ko": "시험을 치르다",
+          "example": "Ils passent un examen à seize ans.",
+          "example_ko": "그들은 열여섯 살에 시험을 쳐요.",
+          "note_ko": "함정: passer un examen은 '합격하다'가 아니라 '치르다'. 합격은 réussir."
+        },
+        {
+          "lang": "fr",
+          "word": "pratique",
+          "pos": "adjectif",
+          "ko": "실용적인",
+          "example": "Un apprentissage plus pratique.",
+          "example_ko": "더 실습 중심의 학습이에요.",
+          "note_ko": "명사로 une pratique = 실행·관행. 남녀 형태가 같아요."
+        },
+        {
+          "lang": "fr",
+          "word": "l'anxiété",
+          "pos": "nom féminin",
+          "ko": "불안",
+          "example": "L'anxiété liée aux examens.",
+          "example_ko": "시험으로 인한 불안이에요.",
+          "note_ko": "anxieux = 불안한. lié(e) à = ~와 관련된."
+        },
+        {
+          "lang": "fr",
+          "word": "niveler par le bas",
+          "pos": "locution",
+          "ko": "수준을 끌어내리다",
+          "example": "Certains craignent de niveler par le bas.",
+          "example_ko": "일부는 수준이 낮아질까 걱정해요.",
+          "note_ko": "un nivellement par le bas = 하향 평준화."
+        },
+        {
+          "lang": "fr",
+          "word": "défavorisé",
+          "pos": "adjectif",
+          "ko": "취약한 환경의",
+          "example": "Les élèves défavorisés.",
+          "example_ko": "취약한 환경의 학생들이에요.",
+          "note_ko": "여성형 défavorisée. favorisé = 유리한 환경의."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a test is 'optional', pupils…",
+          "choices": [
+            "can choose whether to take it",
+            "must always take it",
+            "cannot take it"
+          ],
+          "answer": 0,
+          "explain_ko": "optional = 선택할 수 있는."
+        },
+        {
+          "lang": "fr",
+          "q": "Un test « facultatif » est un test que l'on…",
+          "choices": [
+            "peut choisir de passer",
+            "doit toujours passer",
+            "ne peut pas passer"
+          ],
+          "answer": 0,
+          "explain_ko": "facultatif = 선택의."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+          "accessed": "2026-12-01"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-01",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-30/471d42276e479d38.mp3",
+            "2026-11-30/d228cec27b74bdc0.mp3",
+            "2026-11-30/ec8295bb1846ec6f.mp3"
+          ],
+          "normal": [
+            "2026-11-30/7c27e48fda28640e.mp3",
+            "2026-11-30/52b7cf0cdc6a3eb8.mp3",
+            "2026-11-30/7b8523513d542f36.mp3",
+            "2026-11-30/d25bfe87fb8d5d27.mp3",
+            "2026-11-30/d73ce0115d4ef76c.mp3",
+            "2026-11-30/53e03bf03fad2d6a.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-30/0ac79fab0ccd2a57.mp3",
+            "2026-11-30/6050e59c6c65cfea.mp3",
+            "2026-11-30/f513cae7b5379d42.mp3"
+          ],
+          "normal": [
+            "2026-11-30/aecb13a52941ae1b.mp3",
+            "2026-11-30/c311c4ed753639ec.mp3",
+            "2026-11-30/1c544ba4a05175af.mp3",
+            "2026-11-30/ee6bfe4cf677463c.mp3",
+            "2026-11-30/dce1e8ab6f6ebd1b.mp3",
+            "2026-11-30/05836ebb6746689c.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-30/478fa9c2c9cdf7a3.mp3",
+          "2026-11-30/58152a646508465b.mp3",
+          "2026-11-30/2a71facb0ec1f507.mp3",
+          "2026-11-30/c21639e804c6f6a0.mp3",
+          "2026-11-30/7a38204f3eb4c6ba.mp3",
+          "2026-11-30/6d1207c26d41ff82.mp3",
+          "2026-11-30/e05c01229cd829e6.mp3",
+          "2026-11-30/b1cedc60e57de2df.mp3",
+          "2026-11-30/ff73f996e1e4c214.mp3",
+          "2026-11-30/0d39e6aae696fcf1.mp3",
+          "2026-11-30/9c6da57e134714dc.mp3",
+          "2026-11-30/99c1afd1f37b7ab1.mp3",
+          "2026-11-30/21cf1c75387da0f0.mp3",
+          "2026-11-30/34fec2d32875258e.mp3",
+          "2026-11-30/c58ecc42cb034d0e.mp3",
+          "2026-11-30/3163e26e638a51aa.mp3",
+          "2026-11-30/bec9f0b3967f8a78.mp3",
+          "2026-11-30/109755483edfc45c.mp3",
+          "2026-11-30/25c8f632ddd1e898.mp3",
+          "2026-11-30/8b05b1514ecf3015.mp3",
+          "2026-11-30/660c522095d6af1f.mp3",
+          "2026-11-30/56698b1b8c63afa0.mp3",
+          "2026-11-30/6512dc7f25241d30.mp3",
+          "2026-11-30/4785efefbaae2b83.mp3",
+          "2026-11-30/39d83561566e7ab2.mp3",
+          "2026-11-30/4213de9efc4e9a47.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.25,
+              0.375,
+              0.625,
+              0.75
+            ],
+            [
+              0.182,
+              0.273,
+              0.455,
+              0.546,
+              0.727,
+              0.818,
+              0.909
+            ],
+            [
+              0.231,
+              0.443,
+              0.514,
+              0.584,
+              0.726,
+              0.796,
+              0.867
+            ]
+          ],
+          "normal": [
+            [
+              0.078,
+              0.142,
+              0.238,
+              0.27,
+              0.334,
+              0.366,
+              0.43,
+              0.462,
+              0.494,
+              0.525,
+              0.621,
+              0.749,
+              0.781,
+              0.845,
+              0.877
+            ],
+            [
+              0.027,
+              0.048,
+              0.069,
+              0.091,
+              0.112,
+              0.133,
+              0.219,
+              0.261,
+              0.283,
+              0.325,
+              0.347,
+              0.368,
+              0.432,
+              0.453,
+              0.533,
+              0.554,
+              0.575,
+              0.659,
+              0.68,
+              0.7,
+              0.742,
+              0.763,
+              0.784,
+              0.805,
+              0.868,
+              0.889
+            ],
+            [
+              0.03,
+              0.134,
+              0.168,
+              0.237,
+              0.271,
+              0.34,
+              0.375,
+              0.409,
+              0.443,
+              0.512,
+              0.547,
+              0.668,
+              0.694,
+              0.77,
+              0.796,
+              0.821,
+              0.847,
+              0.872,
+              0.923,
+              0.974
+            ],
+            [
+              0.023,
+              0.038,
+              0.097,
+              0.175,
+              0.214,
+              0.293,
+              0.313,
+              0.332,
+              0.352,
+              0.371,
+              0.43,
+              0.469,
+              0.488,
+              0.508,
+              0.605,
+              0.642,
+              0.68,
+              0.717,
+              0.755,
+              0.774,
+              0.811,
+              0.867,
+              0.886,
+              0.924,
+              0.942,
+              0.961
+            ],
+            [
+              0,
+              0.032,
+              0.096,
+              0.159,
+              0.223,
+              0.287,
+              0.319,
+              0.383,
+              0.408,
+              0.457,
+              0.482,
+              0.506,
+              0.531,
+              0.556,
+              0.605,
+              0.654,
+              0.679,
+              0.704,
+              0.728,
+              0.778,
+              0.827,
+              0.852,
+              0.951
+            ],
+            [
+              0.065,
+              0.099,
+              0.134,
+              0.272,
+              0.307,
+              0.341,
+              0.376,
+              0.41,
+              0.514,
+              0.617,
+              0.652,
+              0.721,
+              0.79,
+              0.825,
+              0.859,
+              0.894
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.163,
+              0.349,
+              0.473,
+              0.535,
+              0.721,
+              0.783
+            ],
+            [
+              0.134,
+              0.19,
+              0.247,
+              0.415,
+              0.472,
+              0.528,
+              0.641,
+              0.753
+            ],
+            [
+              0.139,
+              0.191,
+              0.397,
+              0.551,
+              0.603,
+              0.654,
+              0.706,
+              0.757
+            ]
+          ],
+          "normal": [
+            [
+              0.181,
+              0.208,
+              0.291,
+              0.346,
+              0.374,
+              0.457,
+              0.484,
+              0.512,
+              0.539,
+              0.622,
+              0.65,
+              0.705,
+              0.788,
+              0.843,
+              0.87,
+              0.898,
+              0.925
+            ],
+            [
+              0.055,
+              0.07,
+              0.1,
+              0.116,
+              0.161,
+              0.176,
+              0.192,
+              0.252,
+              0.298,
+              0.313,
+              0.328,
+              0.359,
+              0.374,
+              0.389,
+              0.404,
+              0.42,
+              0.45,
+              0.519,
+              0.536,
+              0.552,
+              0.618,
+              0.684,
+              0.701,
+              0.717,
+              0.734,
+              0.75,
+              0.816,
+              0.832,
+              0.865,
+              0.882
+            ],
+            [
+              0.066,
+              0.091,
+              0.189,
+              0.262,
+              0.311,
+              0.385,
+              0.41,
+              0.434,
+              0.459,
+              0.483,
+              0.508,
+              0.581,
+              0.606,
+              0.673,
+              0.693,
+              0.714,
+              0.777,
+              0.818,
+              0.881,
+              0.923
+            ],
+            [
+              0.068,
+              0.086,
+              0.12,
+              0.138,
+              0.207,
+              0.242,
+              0.296,
+              0.311,
+              0.342,
+              0.357,
+              0.419,
+              0.465,
+              0.481,
+              0.496,
+              0.511,
+              0.586,
+              0.602,
+              0.617,
+              0.649,
+              0.696,
+              0.711,
+              0.727,
+              0.774,
+              0.79,
+              0.805,
+              0.852,
+              0.883,
+              0.899,
+              0.93,
+              0.946
+            ],
+            [
+              0.066,
+              0.083,
+              0.134,
+              0.151,
+              0.167,
+              0.235,
+              0.252,
+              0.286,
+              0.303,
+              0.354,
+              0.371,
+              0.399,
+              0.416,
+              0.434,
+              0.486,
+              0.504,
+              0.521,
+              0.538,
+              0.591,
+              0.608,
+              0.643,
+              0.661,
+              0.695,
+              0.713,
+              0.748,
+              0.783,
+              0.817,
+              0.835,
+              0.87
+            ],
+            [
+              0.075,
+              0.104,
+              0.162,
+              0.219,
+              0.277,
+              0.364,
+              0.393,
+              0.451,
+              0.479,
+              0.537,
+              0.624,
+              0.653,
+              0.682,
+              0.739,
+              0.768,
+              0.797,
+              0.855
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-30-04",
+      "category": "politics",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.86,
+        "lng": 2.35
+      },
+      "headline": {
+        "en": "Paris Appeals Court Upholds Sarkozy's Five-Year Sentence in Libya Funding Case",
+        "ko": "파리 항소법원, 사르코지 리비아 자금 사건 징역 5년 유지",
+        "fr": "Affaire libyenne : la cour d'appel de Paris confirme la peine de cinq ans de prison de Sarkozy"
+      },
+      "hook": {
+        "en": "Can a former president still go to prison?",
+        "ko": "전직 대통령도 감옥에 갈 수 있을까요?",
+        "fr": "Un ancien président peut-il encore aller en prison ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A Paris court rejected Sarkozy's appeal.",
+            "He keeps a five-year prison sentence.",
+            "He will take his case to the top court."
+          ],
+          "easy_ko": [
+            "파리의 법원이 사르코지의 항소를 기각했어요.",
+            "그는 징역 5년 판결을 그대로 받아요.",
+            "그는 최고 법원에 사건을 가져갈 거예요."
+          ],
+          "normal": [
+            "A Paris appeals court has upheld former French president Nicolas Sarkozy's conviction for criminal conspiracy and his five-year prison sentence.",
+            "The case is about money that his campaign team allegedly sought from the Libyan government of Muammar Gaddafi before the 2007 presidential election.",
+            "The court said Sarkozy played a leading role by making sure his aides went to Libya to ask for financial support.",
+            "However, he was cleared of some charges, including illegal campaign financing, and the court did not order him back to jail.",
+            "His lawyers said the fight continues and they will appeal to France's highest court, the Court of Cassation, so he can stay free for now.",
+            "Last year Sarkozy became the first former head of state of an EU country to be jailed, but he served only 20 days."
+          ],
+          "normal_ko": [
+            "파리 항소법원이 니콜라 사르코지 전 프랑스 대통령의 범죄 공모 유죄와 징역 5년형을 그대로 유지했습니다.",
+            "이 사건은 2007년 대선 전에 그의 선거 캠프가 무아마르 카다피의 리비아 정부에서 자금을 구하려 했다는 의혹에 관한 것입니다.",
+            "법원은 사르코지가 보좌진을 리비아에 보내 재정 지원을 요청하게 하는 등 핵심 역할을 했다고 판단했습니다.",
+            "다만 불법 선거 자금 조달 등 일부 혐의는 무죄였고, 법원은 그를 다시 수감하라고 명령하지는 않았습니다.",
+            "변호인들은 싸움은 계속된다며 프랑스 최고 법원인 파기원에 상고하겠다고 했고, 그래서 그는 당분간 자유의 몸입니다.",
+            "사르코지는 작년에 EU 국가의 전직 국가 원수로는 처음 수감됐지만 20일만 복역했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un tribunal de Paris a rejeté l'appel de Sarkozy.",
+            "Il garde sa peine de cinq ans de prison.",
+            "Il va porter son affaire devant la plus haute juridiction."
+          ],
+          "normal": [
+            "La cour d'appel de Paris a confirmé la condamnation de l'ancien président Nicolas Sarkozy pour association de malfaiteurs et sa peine de cinq ans de prison.",
+            "L'affaire porte sur de l'argent que son équipe de campagne aurait cherché à obtenir auprès du gouvernement libyen de Mouammar Kadhafi avant l'élection présidentielle de 2007.",
+            "La cour a estimé que Sarkozy avait joué un rôle déterminant en veillant à ce que ses collaborateurs se rendent en Libye pour demander un soutien financier.",
+            "Il a toutefois été relaxé de certaines accusations, dont le financement illégal de campagne, et la cour n'a pas ordonné son retour en prison.",
+            "Ses avocats disent que le combat continue et qu'ils se pourvoiront devant la plus haute juridiction française, la Cour de cassation, si bien qu'il reste libre pour l'instant.",
+            "L'an dernier, Sarkozy est devenu le premier ancien chef d'État d'un pays de l'UE à être incarcéré, mais il n'a passé que 20 jours en prison."
+          ],
+          "normal_ko": [
+            "파리 항소법원이 니콜라 사르코지 전 프랑스 대통령의 범죄 공모 유죄와 징역 5년형을 그대로 유지했습니다.",
+            "이 사건은 2007년 대선 전에 그의 선거 캠프가 무아마르 카다피의 리비아 정부에서 자금을 구하려 했다는 의혹에 관한 것입니다.",
+            "법원은 사르코지가 보좌진을 리비아에 보내 재정 지원을 요청하게 하는 등 핵심 역할을 했다고 판단했습니다.",
+            "다만 불법 선거 자금 조달 등 일부 혐의는 무죄였고, 법원은 그를 다시 수감하라고 명령하지는 않았습니다.",
+            "변호인들은 싸움은 계속된다며 프랑스 최고 법원인 파기원에 상고하겠다고 했고, 그래서 그는 당분간 자유의 몸입니다.",
+            "사르코지는 작년에 EU 국가의 전직 국가 원수로는 처음 수감됐지만 20일만 복역했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "사르코지는 2007~2012년 프랑스 대통령을 지낸 인물이에요. 이 사건은 리비아의 카다피 정권으로부터 선거 자금을 받으려 했다는 의혹으로, 1심에서 이미 유죄가 나왔고 이번이 항소심입니다. 프랑스에서는 상고(파기원 상고)를 하면 판결이 확정되지 않아 당분간 자유로운 상태로 기다릴 수 있어요. 이 기사의 본문은 CBC에서 읽었고, France 24는 접속이 막혀 제목·요약만 확인했습니다. 형량과 혐의 내용은 법원의 판단이며 최종 확정은 아닙니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "appeals court",
+          "pos": "noun",
+          "ko": "항소법원",
+          "example": "An appeals court heard the case.",
+          "example_ko": "항소법원이 사건을 심리했어요.",
+          "note_ko": "appeal = 항소하다·항소. 1심 다음 단계."
+        },
+        {
+          "lang": "en",
+          "word": "uphold",
+          "pos": "verb",
+          "ko": "(판결을) 유지하다",
+          "example": "The court upheld the sentence.",
+          "example_ko": "법원이 형량을 유지했어요.",
+          "note_ko": "uphold - upheld - upheld. 반대는 overturn(뒤집다)."
+        },
+        {
+          "lang": "en",
+          "word": "conviction",
+          "pos": "noun",
+          "ko": "유죄 판결",
+          "example": "He lost his bid to overturn the conviction.",
+          "example_ko": "그는 유죄 판결을 뒤집으려다 실패했어요.",
+          "note_ko": "동사 convict. 반대는 acquittal(무죄 선고)."
+        },
+        {
+          "lang": "en",
+          "word": "conspiracy",
+          "pos": "noun",
+          "ko": "공모, 음모",
+          "example": "He was convicted of conspiracy.",
+          "example_ko": "그는 공모죄로 유죄를 받았어요.",
+          "note_ko": "동사 conspire. criminal conspiracy = 범죄 공모."
+        },
+        {
+          "lang": "en",
+          "word": "sentence",
+          "pos": "noun",
+          "ko": "형량, 판결",
+          "example": "He faces a five-year sentence.",
+          "example_ko": "그는 5년형을 받아요.",
+          "note_ko": "문장(sentence)과 같은 단어. 동사로 '선고하다'."
+        },
+        {
+          "lang": "en",
+          "word": "campaign",
+          "pos": "noun",
+          "ko": "(선거) 운동",
+          "example": "The campaign needed money.",
+          "example_ko": "선거 운동에 돈이 필요했어요.",
+          "note_ko": "동사로도 쓰임(campaign for/against)."
+        },
+        {
+          "lang": "en",
+          "word": "funding",
+          "pos": "noun",
+          "ko": "자금 지원",
+          "example": "They sought funding from abroad.",
+          "example_ko": "그들은 해외에서 자금을 구했어요.",
+          "note_ko": "셀 수 없는 명사. fund(기금·자금을 대다)."
+        },
+        {
+          "lang": "en",
+          "word": "allegedly",
+          "pos": "adverb",
+          "ko": "~했다고 알려진, 주장에 따르면",
+          "example": "He allegedly sought money.",
+          "example_ko": "그가 돈을 구하려 했다는 주장이 있어요.",
+          "note_ko": "형용사 alleged. 확정되지 않은 사실에 써요."
+        },
+        {
+          "lang": "en",
+          "word": "acquit",
+          "pos": "verb",
+          "ko": "무죄를 선고하다",
+          "example": "The court acquitted him of two charges.",
+          "example_ko": "법원이 그에게 두 혐의는 무죄를 선고했어요.",
+          "note_ko": "명사 acquittal. be acquitted of + 혐의."
+        },
+        {
+          "lang": "en",
+          "word": "custody",
+          "pos": "noun",
+          "ko": "구금",
+          "example": "He was not returned to custody.",
+          "example_ko": "그는 다시 구금되지 않았어요.",
+          "note_ko": "in custody = 구금 중. '양육권'의 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "challenge",
+          "pos": "verb",
+          "ko": "이의를 제기하다",
+          "example": "His lawyers will challenge the ruling.",
+          "example_ko": "그의 변호인들이 판결에 이의를 제기할 거예요.",
+          "note_ko": "challenge a decision. 명사로 '도전'."
+        },
+        {
+          "lang": "en",
+          "word": "pending",
+          "pos": "preposition",
+          "ko": "~가 나올 때까지",
+          "example": "He stays free pending the decision.",
+          "example_ko": "그는 결정이 나올 때까지 자유예요.",
+          "note_ko": "형용사로 '미결인'. pending approval = 승인 대기 중."
+        },
+        {
+          "lang": "en",
+          "word": "head of state",
+          "pos": "noun",
+          "ko": "국가 원수",
+          "example": "He was a former head of state.",
+          "example_ko": "그는 전직 국가 원수였어요.",
+          "note_ko": "head of government(정부 수반)와 구분. 프랑스는 둘 다 대통령·총리가 나눠요."
+        },
+        {
+          "lang": "fr",
+          "word": "la cour d'appel",
+          "pos": "nom féminin",
+          "ko": "항소법원",
+          "example": "La cour d'appel de Paris.",
+          "example_ko": "파리 항소법원이에요.",
+          "note_ko": "faire appel = 항소하다. 1심 다음 단계."
+        },
+        {
+          "lang": "fr",
+          "word": "confirmer",
+          "pos": "verbe",
+          "ko": "(판결을) 확정·유지하다",
+          "example": "La cour confirme la peine.",
+          "example_ko": "법원이 형량을 유지해요.",
+          "note_ko": "반대는 infirmer(뒤집다). 확인하다 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "une condamnation",
+          "pos": "nom féminin",
+          "ko": "유죄 판결",
+          "example": "Une condamnation confirmée.",
+          "example_ko": "유지된 유죄 판결이에요.",
+          "note_ko": "condamner = 유죄를 선고하다. 반대는 une relaxe·un acquittement."
+        },
+        {
+          "lang": "fr",
+          "word": "une association de malfaiteurs",
+          "pos": "nom féminin",
+          "ko": "범죄 공모(범죄 단체 조직죄)",
+          "example": "Condamné pour association de malfaiteurs.",
+          "example_ko": "범죄 공모로 유죄를 받았어요.",
+          "note_ko": "프랑스 형법의 죄명. 영어 criminal conspiracy와 비슷하게 옮겨요."
+        },
+        {
+          "lang": "fr",
+          "word": "une peine",
+          "pos": "nom féminin",
+          "ko": "형벌, 형량",
+          "example": "Une peine de cinq ans.",
+          "example_ko": "5년의 형이에요.",
+          "note_ko": "une peine de prison = 징역형. 슬픔의 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "une campagne",
+          "pos": "nom féminin",
+          "ko": "(선거) 운동",
+          "example": "Le financement de la campagne.",
+          "example_ko": "선거 운동의 자금 조달이에요.",
+          "note_ko": "시골(la campagne)과 같은 단어. 문맥으로 구분해요."
+        },
+        {
+          "lang": "fr",
+          "word": "un financement",
+          "pos": "nom masculin",
+          "ko": "자금 조달",
+          "example": "Un financement libyen.",
+          "example_ko": "리비아의 자금이에요.",
+          "note_ko": "financer = 자금을 대다. 형용사 financier."
+        },
+        {
+          "lang": "fr",
+          "word": "présumé",
+          "pos": "adjectif",
+          "ko": "~로 추정되는",
+          "example": "Un financement présumé.",
+          "example_ko": "추정되는 자금 지원이에요.",
+          "note_ko": "présumer = 추정하다. la présomption d'innocence = 무죄 추정."
+        },
+        {
+          "lang": "fr",
+          "word": "relaxer",
+          "pos": "verbe",
+          "ko": "무죄를 선고하다",
+          "example": "Il a été relaxé de plusieurs chefs.",
+          "example_ko": "그는 여러 혐의에서 무죄를 받았어요.",
+          "note_ko": "relaxer는 형사재판의 무죄 선고. 편히 쉬다 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "la détention",
+          "pos": "nom féminin",
+          "ko": "구금",
+          "example": "Il n'est pas remis en détention.",
+          "example_ko": "그는 다시 구금되지 않았어요.",
+          "note_ko": "en détention = 구금 중. 영어 custody에 해당."
+        },
+        {
+          "lang": "fr",
+          "word": "se pourvoir en cassation",
+          "pos": "locution",
+          "ko": "상고하다(파기원에 불복)",
+          "example": "Il va se pourvoir en cassation.",
+          "example_ko": "그는 파기원에 상고할 거예요.",
+          "note_ko": "la Cour de cassation = 프랑스 최고 사법 법원. 사실 재심리는 하지 않고 법 적용을 봐요."
+        },
+        {
+          "lang": "fr",
+          "word": "en attendant",
+          "pos": "locution",
+          "ko": "~할 때까지",
+          "example": "Il reste libre en attendant la décision.",
+          "example_ko": "결정이 나올 때까지 그는 자유예요.",
+          "note_ko": "en attendant que + 접속법. 그동안에 = en attendant."
+        },
+        {
+          "lang": "fr",
+          "word": "un chef d'État",
+          "pos": "nom masculin",
+          "ko": "국가 원수",
+          "example": "Un ancien chef d'État.",
+          "example_ko": "전직 국가 원수예요.",
+          "note_ko": "un chef de gouvernement = 정부 수반."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a court 'upholds' a sentence, it…",
+          "choices": [
+            "keeps the sentence as it was",
+            "cancels the sentence",
+            "makes the sentence longer"
+          ],
+          "answer": 0,
+          "explain_ko": "uphold = 판결을 그대로 유지하다."
+        },
+        {
+          "lang": "fr",
+          "q": "Quand une cour « confirme » une peine, elle…",
+          "choices": [
+            "la maintient telle quelle",
+            "l'annule",
+            "l'allonge"
+          ],
+          "answer": 0,
+          "explain_ko": "confirmer = 판결을 유지하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/nicolas-sarkozy-jail-sentence-upheld-9.7441554",
+          "accessed": "2026-12-01"
+        },
+        {
+          "name": "BBC News (summary only)",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o",
+          "accessed": "2026-12-01"
+        },
+        {
+          "name": "France 24 (summary only, page blocked)",
+          "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-01",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-11-30/05b0be8ef43e3213.mp3",
+            "2026-11-30/700e5eea13fa762d.mp3",
+            "2026-11-30/c64367e7e070b170.mp3"
+          ],
+          "normal": [
+            "2026-11-30/a096de798b545652.mp3",
+            "2026-11-30/14ba70c74ff49536.mp3",
+            "2026-11-30/b24c169719afbf78.mp3",
+            "2026-11-30/1b674a93c19c43a7.mp3",
+            "2026-11-30/a1deb5988168831a.mp3",
+            "2026-11-30/e2108d9ac83b1895.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-11-30/b47b053e4de5a3a1.mp3",
+            "2026-11-30/4051f9c260b2676e.mp3",
+            "2026-11-30/ee702883452dbd22.mp3"
+          ],
+          "normal": [
+            "2026-11-30/5ae826bf30a7ab91.mp3",
+            "2026-11-30/25023906179de430.mp3",
+            "2026-11-30/43906454850450ef.mp3",
+            "2026-11-30/fe82cedb09d8f20f.mp3",
+            "2026-11-30/40596faa3693f233.mp3",
+            "2026-11-30/aa1e7abbfc11b61e.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-11-30/27aac259fb62383c.mp3",
+          "2026-11-30/d75caf6f1aabf598.mp3",
+          "2026-11-30/fd48c987cc33863e.mp3",
+          "2026-11-30/e59d438762b8474c.mp3",
+          "2026-11-30/7fb657890ed680f1.mp3",
+          "2026-11-30/b0b3e45bdb40c90c.mp3",
+          "2026-11-30/d0702656d1a2db5a.mp3",
+          "2026-11-30/ba95a8399dd041b1.mp3",
+          "2026-11-30/6333d3267111eed0.mp3",
+          "2026-11-30/4e50a806e8642c1d.mp3",
+          "2026-11-30/7f415e310ebfc11e.mp3",
+          "2026-11-30/65c22c1fd50e44e2.mp3",
+          "2026-11-30/10a952f9c0e9d9ec.mp3",
+          "2026-11-30/11bde2125ead7835.mp3",
+          "2026-11-30/0abab9e343a80259.mp3",
+          "2026-11-30/3c15d907060adc1d.mp3",
+          "2026-11-30/8fa4ec0f5bbd1f56.mp3",
+          "2026-11-30/25c6c334b77028e8.mp3",
+          "2026-11-30/d21834e29cf67d4c.mp3",
+          "2026-11-30/17be41cd6397c985.mp3",
+          "2026-11-30/500f4684a031f54d.mp3",
+          "2026-11-30/e88271822f9d2aca.mp3",
+          "2026-11-30/8826912bbeef605f.mp3",
+          "2026-11-30/1e09a7eb64dd0408.mp3",
+          "2026-11-30/4f914da6a5de2d9b.mp3",
+          "2026-11-30/e1b2ad2bc5f003f7.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.148,
+              0.212,
+              0.34,
+              0.403,
+              0.531,
+              0.722
+            ],
+            [
+              0.252,
+              0.33,
+              0.408,
+              0.486,
+              0.641,
+              0.797
+            ],
+            [
+              0.153,
+              0.239,
+              0.325,
+              0.412,
+              0.498,
+              0.584,
+              0.67,
+              0.757,
+              0.843
+            ]
+          ],
+          "normal": [
+            [
+              0.039,
+              0.062,
+              0.109,
+              0.156,
+              0.179,
+              0.202,
+              0.249,
+              0.296,
+              0.319,
+              0.389,
+              0.459,
+              0.529,
+              0.6,
+              0.623,
+              0.693,
+              0.786,
+              0.81,
+              0.833,
+              0.88,
+              0.927
+            ],
+            [
+              0.041,
+              0.063,
+              0.085,
+              0.107,
+              0.151,
+              0.195,
+              0.217,
+              0.239,
+              0.283,
+              0.305,
+              0.393,
+              0.415,
+              0.437,
+              0.459,
+              0.503,
+              0.569,
+              0.591,
+              0.635,
+              0.701,
+              0.745,
+              0.767,
+              0.833,
+              0.921
+            ],
+            [
+              0.06,
+              0.091,
+              0.123,
+              0.155,
+              0.25,
+              0.282,
+              0.314,
+              0.377,
+              0.409,
+              0.441,
+              0.504,
+              0.536,
+              0.568,
+              0.599,
+              0.631,
+              0.663,
+              0.726,
+              0.758,
+              0.79,
+              0.822,
+              0.917
+            ],
+            [
+              0.044,
+              0.153,
+              0.182,
+              0.211,
+              0.241,
+              0.27,
+              0.3,
+              0.363,
+              0.441,
+              0.519,
+              0.571,
+              0.717,
+              0.74,
+              0.762,
+              0.785,
+              0.808,
+              0.83,
+              0.876,
+              0.899,
+              0.921,
+              0.944
+            ],
+            [
+              0.062,
+              0.088,
+              0.141,
+              0.167,
+              0.193,
+              0.22,
+              0.299,
+              0.325,
+              0.351,
+              0.377,
+              0.43,
+              0.456,
+              0.483,
+              0.535,
+              0.595,
+              0.619,
+              0.643,
+              0.667,
+              0.771,
+              0.797,
+              0.823,
+              0.849,
+              0.875,
+              0.901,
+              0.927
+            ],
+            [
+              0.05,
+              0.079,
+              0.109,
+              0.198,
+              0.257,
+              0.286,
+              0.316,
+              0.375,
+              0.404,
+              0.434,
+              0.463,
+              0.493,
+              0.522,
+              0.552,
+              0.611,
+              0.641,
+              0.67,
+              0.738,
+              0.766,
+              0.794,
+              0.821,
+              0.877,
+              0.933
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.22,
+              0.259,
+              0.375,
+              0.414,
+              0.492,
+              0.531,
+              0.647,
+              0.725,
+              0.764
+            ],
+            [
+              0.215,
+              0.28,
+              0.345,
+              0.41,
+              0.474,
+              0.539,
+              0.604,
+              0.669,
+              0.734
+            ],
+            [
+              0.134,
+              0.18,
+              0.226,
+              0.318,
+              0.364,
+              0.456,
+              0.547,
+              0.593,
+              0.639,
+              0.685
+            ]
+          ],
+          "normal": [
+            [
+              0.08,
+              0.1,
+              0.12,
+              0.159,
+              0.179,
+              0.219,
+              0.239,
+              0.298,
+              0.318,
+              0.398,
+              0.417,
+              0.457,
+              0.497,
+              0.556,
+              0.616,
+              0.636,
+              0.715,
+              0.735,
+              0.794,
+              0.814,
+              0.834,
+              0.854,
+              0.874,
+              0.893,
+              0.913,
+              0.933
+            ],
+            [
+              0.04,
+              0.079,
+              0.099,
+              0.118,
+              0.137,
+              0.157,
+              0.176,
+              0.196,
+              0.234,
+              0.254,
+              0.293,
+              0.331,
+              0.37,
+              0.39,
+              0.448,
+              0.487,
+              0.506,
+              0.564,
+              0.603,
+              0.622,
+              0.661,
+              0.719,
+              0.758,
+              0.816,
+              0.894,
+              0.913
+            ],
+            [
+              0.083,
+              0.102,
+              0.122,
+              0.141,
+              0.199,
+              0.218,
+              0.276,
+              0.315,
+              0.334,
+              0.353,
+              0.373,
+              0.45,
+              0.469,
+              0.508,
+              0.527,
+              0.546,
+              0.566,
+              0.585,
+              0.681,
+              0.701,
+              0.72,
+              0.739,
+              0.778,
+              0.797,
+              0.855,
+              0.875,
+              0.913
+            ],
+            [
+              0.064,
+              0.082,
+              0.1,
+              0.155,
+              0.192,
+              0.246,
+              0.265,
+              0.301,
+              0.4,
+              0.421,
+              0.442,
+              0.506,
+              0.569,
+              0.59,
+              0.675,
+              0.693,
+              0.711,
+              0.728,
+              0.746,
+              0.763,
+              0.816,
+              0.834,
+              0.869,
+              0.886
+            ],
+            [
+              0.062,
+              0.081,
+              0.138,
+              0.156,
+              0.175,
+              0.194,
+              0.232,
+              0.288,
+              0.307,
+              0.326,
+              0.345,
+              0.401,
+              0.439,
+              0.458,
+              0.477,
+              0.495,
+              0.571,
+              0.637,
+              0.656,
+              0.675,
+              0.694,
+              0.79,
+              0.814,
+              0.837,
+              0.861,
+              0.884,
+              0.908,
+              0.931
+            ],
+            [
+              0.031,
+              0.057,
+              0.156,
+              0.222,
+              0.243,
+              0.309,
+              0.33,
+              0.374,
+              0.417,
+              0.439,
+              0.483,
+              0.504,
+              0.526,
+              0.548,
+              0.57,
+              0.591,
+              0.613,
+              0.741,
+              0.76,
+              0.778,
+              0.796,
+              0.833,
+              0.852,
+              0.888,
+              0.907,
+              0.925
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}

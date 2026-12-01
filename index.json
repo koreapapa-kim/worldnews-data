@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-11-30",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-11-30-01",
+          "ko": "스페인 총선, 우파 승리…산체스 사회당 대표 사임",
+          "en": "Spain's Right Wins Election as Sánchez Steps Down as Socialist Leader",
+          "fr": "Espagne : la droite remporte les élections, Sánchez quitte la tête du parti socialiste",
+          "category": "politics",
+          "country": "ES"
+        },
+        {
+          "id": "2026-11-30-02",
+          "ko": "미국, 매독 최초 분자검사 포함한 4종 감염 신속검사 긴급승인",
+          "en": "US Authorizes First Rapid Molecular Syphilis Test in a Four-Infection Swab Panel",
+          "fr": "États-Unis : autorisation d'urgence d'un test rapide à quatre agents, dont le premier test moléculaire de la syphilis",
+          "category": "health",
+          "country": "US"
+        },
+        {
+          "id": "2026-11-30-03",
+          "ko": "잉글랜드, 철자·문법 시험 폐지 추진…GCSE 시험 시간도 단축",
+          "en": "England to Scrap Spelling and Grammar Test and Cut GCSE Exam Time",
+          "fr": "Angleterre : fin du test d'orthographe et de grammaire en primaire et moins d'heures d'examen au GCSE",
+          "category": "education",
+          "country": "GB"
+        },
+        {
+          "id": "2026-11-30-04",
+          "ko": "파리 항소법원, 사르코지 리비아 자금 사건 징역 5년 유지",
+          "en": "Paris Appeals Court Upholds Sarkozy's Five-Year Sentence in Libya Funding Case",
+          "fr": "Affaire libyenne : la cour d'appel de Paris confirme la peine de cinq ans de prison de Sarkozy",
+          "category": "politics",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "count": 4,
       "headlines": [
@@ -1282,6 +1320,6 @@
       ]
     }
   ],
-  "latest": "2026-11-29",
-  "updated_at": "2026-11-29T15:41:03.847Z"
+  "latest": "2026-11-30",
+  "updated_at": "2026-12-01T01:27:59.123Z"
 }
