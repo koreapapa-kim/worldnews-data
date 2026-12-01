@@ -1,0 +1,1658 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "stories": [
+    {
+      "id": "2026-12-01-01",
+      "category": "politics",
+      "region": {
+        "country": "CN",
+        "city": "Beijing",
+        "lat": 39.9,
+        "lng": 116.4
+      },
+      "headline": {
+        "en": "Kim Jong Un Arrives in Beijing by Armoured Train for First State Visit to China",
+        "ko": "김정은, 장갑 열차로 베이징 도착…첫 중국 국빈 방문",
+        "fr": "Kim Jong-un arrive à Pékin en train blindé pour sa première visite d'État en Chine"
+      },
+      "hook": {
+        "en": "Would you take an armoured train just to visit a neighbour?",
+        "ko": "이웃을 만나러 장갑 열차를 타시겠어요?",
+        "fr": "Prendriez-vous un train blindé pour rendre visite à un voisin ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "North Korea's leader visited Beijing by train.",
+            "It was his first state visit to China.",
+            "Xi promised firm support and closer ties."
+          ],
+          "easy_ko": [
+            "북한 지도자가 열차를 타고 베이징을 방문했어요.",
+            "중국에 대한 첫 국빈 방문이었어요.",
+            "시진핑은 확고한 지지와 더 가까운 관계를 약속했어요."
+          ],
+          "normal": [
+            "North Korean leader Kim Jong Un has arrived in Beijing aboard his armoured train for a two-day state visit, the first by a North Korean leader to China in 44 years.",
+            "He was given a red-carpet welcome and held talks with Chinese President Xi Jinping, who promised that China's firm support for Pyongyang would not change.",
+            "According to Chinese state media, Kim called developing ties with China his most steadfast strategic choice, and both sides spoke of expanding economic cooperation.",
+            "The visit comes after Xi, US President Donald Trump and Russia's Vladimir Putin met in China last month, and shortly before Xi is due to meet Trump at the G20 summit.",
+            "Trump has said he would like to meet Kim again, and analysts say Beijing may want to act as a go-between.",
+            "Kim has leaned towards Russia in recent years, so the lavish welcome also shows how much China values its old ally."
+          ],
+          "normal_ko": [
+            "북한의 김정은 국무위원장이 장갑 열차를 타고 베이징에 도착해 2일간의 국빈 방문을 시작했습니다. 북한 지도자의 중국 국빈 방문은 44년 만에 처음입니다.",
+            "그는 레드카펫 환영을 받았고 시진핑 주석과 회담했는데, 시 주석은 북한에 대한 중국의 확고한 지지는 변하지 않을 것이라고 말했습니다.",
+            "중국 관영 매체에 따르면 김정은은 중국과의 관계 발전이 가장 변함없는 전략적 선택이라고 했고, 양측은 경제 협력 확대를 이야기했습니다.",
+            "이번 방문은 지난달 중국에서 시진핑, 트럼프 미국 대통령, 푸틴 러시아 대통령이 만난 뒤에 이뤄졌고, 시 주석이 G20에서 트럼프를 만나기 얼마 전입니다.",
+            "트럼프는 김정은을 다시 만나고 싶다고 말해 왔고, 분석가들은 베이징이 중재자 역할을 하려 할 수 있다고 봅니다.",
+            "김정은은 최근 몇 년 러시아 쪽으로 기울었기 때문에, 화려한 환영은 중국이 오랜 동맹을 얼마나 중요하게 여기는지도 보여 줍니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le dirigeant nord-coréen est venu à Pékin en train.",
+            "C'était sa première visite d'État en Chine.",
+            "Xi a promis un soutien ferme et des liens plus étroits."
+          ],
+          "normal": [
+            "Le dirigeant nord-coréen Kim Jong-un est arrivé à Pékin à bord de son train blindé pour une visite d'État de deux jours, la première d'un dirigeant nord-coréen en Chine depuis 44 ans.",
+            "Il a été accueilli en grande pompe et s'est entretenu avec le président chinois Xi Jinping, qui a promis que le soutien ferme de la Chine à Pyongyang ne changerait pas.",
+            "Selon les médias d'État chinois, Kim a qualifié le développement des liens avec la Chine de choix stratégique le plus constant, et les deux parties ont parlé d'élargir la coopération économique.",
+            "La visite intervient après la rencontre en Chine, le mois dernier, de Xi, du président américain Donald Trump et du Russe Vladimir Poutine, et peu avant que Xi doive rencontrer Trump au sommet du G20.",
+            "Trump a dit vouloir rencontrer Kim de nouveau, et des analystes estiment que Pékin voudrait jouer les intermédiaires.",
+            "Kim s'est rapproché de la Russie ces dernières années, donc cet accueil fastueux montre aussi combien la Chine tient à son vieil allié."
+          ],
+          "normal_ko": [
+            "북한의 김정은 국무위원장이 장갑 열차를 타고 베이징에 도착해 2일간의 국빈 방문을 시작했습니다. 북한 지도자의 중국 국빈 방문은 44년 만에 처음입니다.",
+            "그는 레드카펫 환영을 받았고 시진핑 주석과 회담했는데, 시 주석은 북한에 대한 중국의 확고한 지지는 변하지 않을 것이라고 말했습니다.",
+            "중국 관영 매체에 따르면 김정은은 중국과의 관계 발전이 가장 변함없는 전략적 선택이라고 했고, 양측은 경제 협력 확대를 이야기했습니다.",
+            "이번 방문은 지난달 중국에서 시진핑, 트럼프 미국 대통령, 푸틴 러시아 대통령이 만난 뒤에 이뤄졌고, 시 주석이 G20에서 트럼프를 만나기 얼마 전입니다.",
+            "트럼프는 김정은을 다시 만나고 싶다고 말해 왔고, 분석가들은 베이징이 중재자 역할을 하려 할 수 있다고 봅니다.",
+            "김정은은 최근 몇 년 러시아 쪽으로 기울었기 때문에, 화려한 환영은 중국이 오랜 동맹을 얼마나 중요하게 여기는지도 보여 줍니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "북한 지도자의 중국 방문은 지금까지 '비공식 방문'(비밀리에 하고 돌아온 뒤 발표)이 많았어요. 이번에는 처음으로 '국빈 방문' 형식이라 환영식과 연회까지 열렸습니다. 중국은 북한의 가장 큰 교역 상대이자 오랜 후원국이고, 김정은이 최근 러시아와 가까워진 사이에 관계를 다시 다지려는 모습입니다. 한국에서는 이 방문이 북·미 대화나 한반도 정세에 어떤 영향을 줄지가 관심사예요. 시진핑과 김정은의 발언은 중국 관영 매체(CCTV)가 전한 내용이고, 실제 합의 내용은 아직 자세히 공개되지 않았습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "armoured",
+          "pos": "adjective",
+          "ko": "장갑을 두른, 방탄의",
+          "example": "He travels in an armoured train.",
+          "example_ko": "그는 장갑 열차로 이동해요.",
+          "note_ko": "미국식 철자는 armored. 비슷한 말 bulletproof(방탄의)."
+        },
+        {
+          "lang": "en",
+          "word": "state visit",
+          "pos": "noun",
+          "ko": "국빈 방문",
+          "example": "It was his first state visit to China.",
+          "example_ko": "중국 첫 국빈 방문이었어요.",
+          "note_ko": "공식 초청·의전이 가장 높은 방문. working visit(실무 방문)보다 격이 높아요."
+        },
+        {
+          "lang": "en",
+          "word": "red carpet",
+          "pos": "noun",
+          "ko": "레드카펫(성대한 환영)",
+          "example": "He got a red-carpet welcome.",
+          "example_ko": "그는 성대한 환영을 받았어요.",
+          "note_ko": "roll out the red carpet = 극진히 환대하다."
+        },
+        {
+          "lang": "en",
+          "word": "talks",
+          "pos": "noun",
+          "ko": "회담",
+          "example": "The two leaders held talks.",
+          "example_ko": "두 지도자가 회담했어요.",
+          "note_ko": "복수형으로 써요. hold talks = 회담하다. conversation보다 공식적."
+        },
+        {
+          "lang": "en",
+          "word": "firm",
+          "pos": "adjective",
+          "ko": "확고한",
+          "example": "China promised firm support.",
+          "example_ko": "중국은 확고한 지지를 약속했어요.",
+          "note_ko": "a firm stance = 단호한 입장. 반대는 weak, uncertain."
+        },
+        {
+          "lang": "en",
+          "word": "pledge",
+          "pos": "verb",
+          "ko": "약속하다, 공약하다",
+          "example": "Both sides pledged closer ties.",
+          "example_ko": "양측은 더 가까운 관계를 약속했어요.",
+          "note_ko": "명사로도 pledge. promise보다 공식적이고 무거운 약속."
+        },
+        {
+          "lang": "en",
+          "word": "ties",
+          "pos": "noun",
+          "ko": "관계, 유대",
+          "example": "He wants stronger ties with China.",
+          "example_ko": "그는 중국과 더 강한 관계를 원해요.",
+          "note_ko": "복수형으로 자주 써요. economic ties = 경제적 유대."
+        },
+        {
+          "lang": "en",
+          "word": "steadfast",
+          "pos": "adjective",
+          "ko": "변함없는, 확고한",
+          "example": "It was his most steadfast choice.",
+          "example_ko": "그것은 가장 변함없는 선택이었어요.",
+          "note_ko": "격식 있는 단어. steadfast support = 흔들림 없는 지지."
+        },
+        {
+          "lang": "en",
+          "word": "cooperation",
+          "pos": "noun",
+          "ko": "협력",
+          "example": "They want to expand cooperation.",
+          "example_ko": "그들은 협력을 넓히고 싶어 해요.",
+          "note_ko": "동사 cooperate. 반대는 conflict(갈등)."
+        },
+        {
+          "lang": "en",
+          "word": "trilateral",
+          "pos": "adjective",
+          "ko": "3자 간의",
+          "example": "A trilateral meeting took place in Shenzhen.",
+          "example_ko": "선전에서 3자 회담이 열렸어요.",
+          "note_ko": "tri(셋)+lateral(편). 둘은 bilateral."
+        },
+        {
+          "lang": "en",
+          "word": "broker",
+          "pos": "verb",
+          "ko": "중재하다, 성사시키다",
+          "example": "China may broker a meeting.",
+          "example_ko": "중국이 만남을 중재할 수 있어요.",
+          "note_ko": "원래는 '중개인'(명사). broker a deal = 합의를 성사시키다."
+        },
+        {
+          "lang": "en",
+          "word": "pivot",
+          "pos": "verb",
+          "ko": "방향을 바꾸다",
+          "example": "Kim has pivoted towards Russia.",
+          "example_ko": "김정은은 러시아 쪽으로 방향을 틀었어요.",
+          "note_ko": "pivot to/towards. 명사로 '축'이라는 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "lavish",
+          "pos": "adjective",
+          "ko": "화려한, 후한",
+          "example": "He received a lavish welcome.",
+          "example_ko": "그는 화려한 환영을 받았어요.",
+          "note_ko": "a lavish party/gift. 돈을 아낌없이 쓴 느낌."
+        },
+        {
+          "lang": "fr",
+          "word": "blindé",
+          "pos": "adjectif",
+          "ko": "장갑을 두른",
+          "example": "Un train blindé.",
+          "example_ko": "장갑 열차예요.",
+          "note_ko": "여성형 blindée. un véhicule blindé = 장갑차."
+        },
+        {
+          "lang": "fr",
+          "word": "une visite d'État",
+          "pos": "nom féminin",
+          "ko": "국빈 방문",
+          "example": "Sa première visite d'État en Chine.",
+          "example_ko": "중국 첫 국빈 방문이에요.",
+          "note_ko": "une visite officielle보다 격이 높아요."
+        },
+        {
+          "lang": "fr",
+          "word": "le tapis rouge",
+          "pos": "nom masculin",
+          "ko": "레드카펫",
+          "example": "On déroule le tapis rouge.",
+          "example_ko": "극진히 맞이해요.",
+          "note_ko": "dérouler le tapis rouge = 극진히 환대하다."
+        },
+        {
+          "lang": "fr",
+          "word": "des entretiens",
+          "pos": "nom masculin pluriel",
+          "ko": "회담",
+          "example": "Les deux dirigeants ont eu des entretiens.",
+          "example_ko": "두 지도자가 회담했어요.",
+          "note_ko": "s'entretenir avec = ~와 이야기를 나누다."
+        },
+        {
+          "lang": "fr",
+          "word": "ferme",
+          "pos": "adjectif",
+          "ko": "확고한",
+          "example": "Un soutien ferme.",
+          "example_ko": "확고한 지지예요.",
+          "note_ko": "남녀 형태가 같아요. 명사 une ferme(농장)과 다른 뜻."
+        },
+        {
+          "lang": "fr",
+          "word": "promettre",
+          "pos": "verbe",
+          "ko": "약속하다",
+          "example": "Xi a promis son soutien.",
+          "example_ko": "시진핑이 지지를 약속했어요.",
+          "note_ko": "une promesse = 약속. promettre de + 동사원형."
+        },
+        {
+          "lang": "fr",
+          "word": "des liens",
+          "pos": "nom masculin pluriel",
+          "ko": "관계, 유대",
+          "example": "Des liens plus étroits.",
+          "example_ko": "더 가까운 관계예요.",
+          "note_ko": "un lien = 끈·관계. resserrer les liens = 관계를 다지다."
+        },
+        {
+          "lang": "fr",
+          "word": "constant",
+          "pos": "adjectif",
+          "ko": "변함없는",
+          "example": "Un choix stratégique constant.",
+          "example_ko": "변함없는 전략적 선택이에요.",
+          "note_ko": "여성형 constante. 명사 la constance."
+        },
+        {
+          "lang": "fr",
+          "word": "la coopération",
+          "pos": "nom féminin",
+          "ko": "협력",
+          "example": "Élargir la coopération économique.",
+          "example_ko": "경제 협력을 넓혀요.",
+          "note_ko": "coopérer = 협력하다."
+        },
+        {
+          "lang": "fr",
+          "word": "trilatéral",
+          "pos": "adjectif",
+          "ko": "3자 간의",
+          "example": "Une rencontre trilatérale.",
+          "example_ko": "3자 회담이에요.",
+          "note_ko": "bilatéral = 양자 간. 여성형 trilatérale."
+        },
+        {
+          "lang": "fr",
+          "word": "un intermédiaire",
+          "pos": "nom masculin",
+          "ko": "중재자",
+          "example": "Pékin joue les intermédiaires.",
+          "example_ko": "베이징이 중재자 노릇을 해요.",
+          "note_ko": "jouer les intermédiaires = 중재자 역할을 하다."
+        },
+        {
+          "lang": "fr",
+          "word": "se rapprocher de",
+          "pos": "locution",
+          "ko": "~와 가까워지다",
+          "example": "Kim s'est rapproché de la Russie.",
+          "example_ko": "김정은은 러시아와 가까워졌어요.",
+          "note_ko": "proche = 가까운. se rapprocher의 반대는 s'éloigner de."
+        },
+        {
+          "lang": "fr",
+          "word": "fastueux",
+          "pos": "adjectif",
+          "ko": "호화로운",
+          "example": "Un accueil fastueux.",
+          "example_ko": "호화로운 환영이에요.",
+          "note_ko": "여성형 fastueuse. 비슷한 말 somptueux."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'state visit' is…",
+          "choices": [
+            "a formal, high-level visit by a country's leader",
+            "a short private trip",
+            "a school trip"
+          ],
+          "answer": 0,
+          "explain_ko": "state visit = 국가 원수의 공식 국빈 방문."
+        },
+        {
+          "lang": "fr",
+          "q": "Une « visite d'État » est…",
+          "choices": [
+            "une visite officielle de haut niveau d'un chef d'État",
+            "un voyage privé",
+            "une sortie scolaire"
+          ],
+          "answer": 0,
+          "explain_ko": "visite d'État = 국빈 방문."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+          "accessed": "2026-12-02"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+          "accessed": "2026-12-02"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/kim-jong-un-visit-china-9.7442859",
+          "accessed": "2026-12-02"
+        },
+        {
+          "name": "France 24 (summary only)",
+          "url": "https://www.france24.com/en/video/20261201-red-carpet-rolled-out-for-north-korea-s-kim-on-first-china-state-visit",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-02",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-01/ec9a365ce131e35d.mp3",
+            "2026-12-01/6c218c3c7272bc0f.mp3",
+            "2026-12-01/1ab77d756a2e96be.mp3"
+          ],
+          "normal": [
+            "2026-12-01/4a4244225d413152.mp3",
+            "2026-12-01/0394111afe7a0905.mp3",
+            "2026-12-01/954cea0d88973484.mp3",
+            "2026-12-01/50f949746cb87baa.mp3",
+            "2026-12-01/7141d8f292de89a8.mp3",
+            "2026-12-01/82e744c71ce560bd.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-01/93e36c022bea4e2e.mp3",
+            "2026-12-01/8d409b8d313d2045.mp3",
+            "2026-12-01/2df75e85f84a1ee5.mp3"
+          ],
+          "normal": [
+            "2026-12-01/7dcc71a9b34708e6.mp3",
+            "2026-12-01/bf6ed3fb3ee3cc4f.mp3",
+            "2026-12-01/1b3eb9292f57a295.mp3",
+            "2026-12-01/8575b93d9477ffb7.mp3",
+            "2026-12-01/4cf39ea5d50bd356.mp3",
+            "2026-12-01/c8b46059aba394ae.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-01/27c76d3bbd6186d2.mp3",
+          "2026-12-01/703aa692361fc11d.mp3",
+          "2026-12-01/45f05941f67a3b54.mp3",
+          "2026-12-01/1207e911373a1090.mp3",
+          "2026-12-01/e52344fbc7f1bc8a.mp3",
+          "2026-12-01/bc4a268a6368bdf3.mp3",
+          "2026-12-01/cd069c660734293d.mp3",
+          "2026-12-01/0130e69c627776b3.mp3",
+          "2026-12-01/7aeb3a9676daeaf3.mp3",
+          "2026-12-01/e912e84df8d19251.mp3",
+          "2026-12-01/4fa158f1e9ac3817.mp3",
+          "2026-12-01/6779b5d0a073e384.mp3",
+          "2026-12-01/4e9000126239cf89.mp3",
+          "2026-12-01/030055bc1fae1880.mp3",
+          "2026-12-01/b599e41c3e22b5e8.mp3",
+          "2026-12-01/2f5af6c9486ba355.mp3",
+          "2026-12-01/7ac4011ef7c3d255.mp3",
+          "2026-12-01/068d88774d83da27.mp3",
+          "2026-12-01/8111e4b2c898559b.mp3",
+          "2026-12-01/24ee57c5cb0ad237.mp3",
+          "2026-12-01/7b3ff7fdda6307c5.mp3",
+          "2026-12-01/35dc634de80c9c4c.mp3",
+          "2026-12-01/0f2d21a83ed4972d.mp3",
+          "2026-12-01/a7e2a1f29e751899.mp3",
+          "2026-12-01/b0bdb2ebbaba92db.mp3",
+          "2026-12-01/3040353479ac5657.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.091,
+              0.273,
+              0.455,
+              0.636,
+              0.818,
+              0.909
+            ],
+            [
+              0,
+              0.095,
+              0.19,
+              0.285,
+              0.38,
+              0.475,
+              0.665,
+              0.76
+            ],
+            [
+              0.142,
+              0.223,
+              0.384,
+              0.464,
+              0.625,
+              0.706,
+              0.867
+            ]
+          ],
+          "normal": [
+            [
+              0.025,
+              0.047,
+              0.092,
+              0.136,
+              0.159,
+              0.181,
+              0.203,
+              0.226,
+              0.271,
+              0.293,
+              0.338,
+              0.382,
+              0.405,
+              0.449,
+              0.472,
+              0.494,
+              0.516,
+              0.561,
+              0.584,
+              0.674,
+              0.693,
+              0.712,
+              0.731,
+              0.75,
+              0.769,
+              0.807,
+              0.845,
+              0.864,
+              0.901,
+              0.92,
+              0.958
+            ],
+            [
+              0.037,
+              0.06,
+              0.082,
+              0.127,
+              0.15,
+              0.217,
+              0.262,
+              0.285,
+              0.307,
+              0.33,
+              0.352,
+              0.397,
+              0.465,
+              0.487,
+              0.596,
+              0.623,
+              0.677,
+              0.704,
+              0.758,
+              0.785,
+              0.839,
+              0.865,
+              0.919,
+              0.946,
+              0.973
+            ],
+            [
+              0.045,
+              0.1,
+              0.118,
+              0.155,
+              0.173,
+              0.249,
+              0.262,
+              0.276,
+              0.33,
+              0.344,
+              0.357,
+              0.385,
+              0.398,
+              0.412,
+              0.439,
+              0.48,
+              0.506,
+              0.536,
+              0.566,
+              0.596,
+              0.626,
+              0.656,
+              0.746,
+              0.866
+            ],
+            [
+              0.043,
+              0.061,
+              0.096,
+              0.114,
+              0.15,
+              0.212,
+              0.232,
+              0.292,
+              0.332,
+              0.352,
+              0.373,
+              0.413,
+              0.473,
+              0.513,
+              0.533,
+              0.553,
+              0.593,
+              0.613,
+              0.674,
+              0.694,
+              0.732,
+              0.771,
+              0.79,
+              0.809,
+              0.828,
+              0.847,
+              0.867,
+              0.886,
+              0.905,
+              0.924,
+              0.944
+            ],
+            [
+              0.064,
+              0.094,
+              0.125,
+              0.156,
+              0.186,
+              0.217,
+              0.247,
+              0.278,
+              0.308,
+              0.339,
+              0.495,
+              0.525,
+              0.616,
+              0.646,
+              0.706,
+              0.736,
+              0.766,
+              0.796,
+              0.826,
+              0.856,
+              0.887
+            ],
+            [
+              0.039,
+              0.069,
+              0.098,
+              0.127,
+              0.186,
+              0.245,
+              0.274,
+              0.333,
+              0.416,
+              0.445,
+              0.474,
+              0.532,
+              0.59,
+              0.648,
+              0.677,
+              0.706,
+              0.736,
+              0.794,
+              0.852,
+              0.881,
+              0.91
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.102,
+              0.158,
+              0.327,
+              0.495,
+              0.551,
+              0.664,
+              0.72,
+              0.832,
+              0.888
+            ],
+            [
+              0.121,
+              0.27,
+              0.345,
+              0.494,
+              0.644,
+              0.794,
+              0.868
+            ],
+            [
+              0.103,
+              0.162,
+              0.222,
+              0.342,
+              0.402,
+              0.522,
+              0.582,
+              0.642,
+              0.702,
+              0.762,
+              0.821
+            ]
+          ],
+          "normal": [
+            [
+              0.035,
+              0.052,
+              0.105,
+              0.158,
+              0.176,
+              0.211,
+              0.229,
+              0.281,
+              0.299,
+              0.334,
+              0.352,
+              0.37,
+              0.387,
+              0.405,
+              0.423,
+              0.458,
+              0.475,
+              0.493,
+              0.528,
+              0.564,
+              0.581,
+              0.599,
+              0.64,
+              0.659,
+              0.697,
+              0.716,
+              0.773,
+              0.829,
+              0.848,
+              0.867,
+              0.905,
+              0.943
+            ],
+            [
+              0.043,
+              0.062,
+              0.08,
+              0.117,
+              0.173,
+              0.191,
+              0.21,
+              0.228,
+              0.247,
+              0.266,
+              0.34,
+              0.377,
+              0.395,
+              0.432,
+              0.469,
+              0.488,
+              0.563,
+              0.581,
+              0.599,
+              0.636,
+              0.654,
+              0.672,
+              0.709,
+              0.727,
+              0.746,
+              0.764,
+              0.782,
+              0.8,
+              0.837,
+              0.855,
+              0.91
+            ],
+            [
+              0.039,
+              0.07,
+              0.086,
+              0.117,
+              0.148,
+              0.219,
+              0.234,
+              0.249,
+              0.294,
+              0.309,
+              0.368,
+              0.383,
+              0.398,
+              0.428,
+              0.443,
+              0.458,
+              0.473,
+              0.488,
+              0.547,
+              0.562,
+              0.577,
+              0.67,
+              0.684,
+              0.699,
+              0.714,
+              0.744,
+              0.759,
+              0.788,
+              0.833,
+              0.848,
+              0.907
+            ],
+            [
+              0.017,
+              0.033,
+              0.064,
+              0.111,
+              0.143,
+              0.158,
+              0.19,
+              0.206,
+              0.221,
+              0.237,
+              0.253,
+              0.314,
+              0.332,
+              0.35,
+              0.367,
+              0.403,
+              0.474,
+              0.509,
+              0.527,
+              0.545,
+              0.563,
+              0.58,
+              0.634,
+              0.702,
+              0.72,
+              0.737,
+              0.771,
+              0.789,
+              0.806,
+              0.823,
+              0.875,
+              0.892,
+              0.909,
+              0.944,
+              0.961
+            ],
+            [
+              0.063,
+              0.093,
+              0.122,
+              0.152,
+              0.211,
+              0.3,
+              0.33,
+              0.359,
+              0.475,
+              0.503,
+              0.53,
+              0.612,
+              0.666,
+              0.693,
+              0.748,
+              0.802,
+              0.83,
+              0.857
+            ],
+            [
+              0.099,
+              0.124,
+              0.15,
+              0.227,
+              0.253,
+              0.279,
+              0.33,
+              0.356,
+              0.407,
+              0.459,
+              0.484,
+              0.51,
+              0.562,
+              0.613,
+              0.639,
+              0.69,
+              0.742,
+              0.767,
+              0.793,
+              0.819,
+              0.845,
+              0.87,
+              0.896
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-01-02",
+      "category": "society",
+      "region": {
+        "country": "BF",
+        "city": "Ouagadougou",
+        "lat": 12.37,
+        "lng": -1.52
+      },
+      "headline": {
+        "en": "Why Online Content Creators Are Flocking to Burkina Faso",
+        "ko": "왜 콘텐츠 제작자들이 부르키나파소로 몰려갈까",
+        "fr": "Pourquoi les créateurs de contenu se rendent au Burkina Faso"
+      },
+      "hook": {
+        "en": "Would you travel somewhere risky just to make a video?",
+        "ko": "영상을 찍으려고 위험하다는 곳까지 가시겠어요?",
+        "fr": "Iriez-vous dans un endroit risqué juste pour tourner une vidéo ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Many video makers are visiting Burkina Faso.",
+            "Their videos praise the country's military leader.",
+            "Some viral clips are misleading, critics say."
+          ],
+          "easy_ko": [
+            "많은 영상 제작자들이 부르키나파소를 찾아가고 있어요.",
+            "그들의 영상은 이 나라 군정 지도자를 칭찬해요.",
+            "일부 화제 영상은 오해를 부른다고 비판하는 사람들은 말해요."
+          ],
+          "normal": [
+            "According to the BBC, content creators from around the world are travelling to Burkina Faso, despite official travel warnings.",
+            "Their videos show hospitals, roads and shopping malls, and many praise Ibrahim Traoré, the military leader who took power in 2022.",
+            "Traoré is hugely popular online, especially with young Africans who are frustrated with their own leaders, and his clips have been viewed hundreds of millions of times.",
+            "However, some viral videos are misleading, because they use footage from other countries and label it as Burkina Faso.",
+            "Human rights groups say his government punishes critics and arrests journalists, and the country still faces violence from Islamist groups outside the capital.",
+            "One creator told the BBC he shows a country on the path of growth, so viewers have to decide whom to trust."
+          ],
+          "normal_ko": [
+            "BBC에 따르면 세계 각지의 콘텐츠 제작자들이 공식 여행 경고에도 불구하고 부르키나파소를 찾아가고 있습니다.",
+            "그들의 영상에는 병원, 도로, 쇼핑몰이 나오고, 많은 영상이 2022년에 권력을 잡은 군정 지도자 이브라힘 트라오레를 칭찬합니다.",
+            "트라오레는 특히 자국 지도자에게 불만이 있는 젊은 아프리카인들 사이에서 온라인 인기가 높고, 그의 영상은 수억 번 조회됐습니다.",
+            "하지만 다른 나라 영상을 가져와 부르키나파소라고 표시한 것처럼 오해를 부르는 화제 영상도 있습니다.",
+            "인권 단체들은 그의 정부가 비판자를 처벌하고 기자를 체포한다고 말하며, 수도 밖에서는 이슬람 무장 세력의 폭력도 계속됩니다.",
+            "한 제작자는 BBC에 성장하는 나라를 보여 주는 것이라고 말했고, 그래서 시청자는 누구를 믿을지 스스로 판단해야 합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "De nombreux vidéastes se rendent au Burkina Faso.",
+            "Leurs vidéos font l'éloge du chef militaire du pays.",
+            "Des critiques disent que certaines vidéos virales sont trompeuses."
+          ],
+          "normal": [
+            "Selon la BBC, des créateurs de contenu du monde entier se rendent au Burkina Faso, malgré les avertissements aux voyageurs.",
+            "Leurs vidéos montrent des hôpitaux, des routes et des centres commerciaux, et beaucoup font l'éloge d'Ibrahim Traoré, le chef militaire arrivé au pouvoir en 2022.",
+            "Traoré est très populaire en ligne, surtout auprès de jeunes Africains frustrés par leurs propres dirigeants, et ses vidéos ont été vues des centaines de millions de fois.",
+            "Cependant, certaines vidéos virales sont trompeuses, car elles utilisent des images d'autres pays présentées comme venant du Burkina Faso.",
+            "Des organisations de défense des droits humains disent que son gouvernement punit les critiques et arrête des journalistes, et le pays fait encore face à la violence de groupes islamistes en dehors de la capitale.",
+            "Un créateur a dit à la BBC qu'il montre un pays sur la voie de la croissance, si bien que les spectateurs doivent décider à qui faire confiance."
+          ],
+          "normal_ko": [
+            "BBC에 따르면 세계 각지의 콘텐츠 제작자들이 공식 여행 경고에도 불구하고 부르키나파소를 찾아가고 있습니다.",
+            "그들의 영상에는 병원, 도로, 쇼핑몰이 나오고, 많은 영상이 2022년에 권력을 잡은 군정 지도자 이브라힘 트라오레를 칭찬합니다.",
+            "트라오레는 특히 자국 지도자에게 불만이 있는 젊은 아프리카인들 사이에서 온라인 인기가 높고, 그의 영상은 수억 번 조회됐습니다.",
+            "하지만 다른 나라 영상을 가져와 부르키나파소라고 표시한 것처럼 오해를 부르는 화제 영상도 있습니다.",
+            "인권 단체들은 그의 정부가 비판자를 처벌하고 기자를 체포한다고 말하며, 수도 밖에서는 이슬람 무장 세력의 폭력도 계속됩니다.",
+            "한 제작자는 BBC에 성장하는 나라를 보여 주는 것이라고 말했고, 그래서 시청자는 누구를 믿을지 스스로 판단해야 합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "부르키나파소는 서아프리카 내륙의 프랑스어권 나라로, 2022년 군인들이 정권을 잡은 뒤 트라오레 대위가 이끌고 있어요. 이 나라는 세계에서 가장 가난한 나라 중 하나이고 이슬람 무장 세력과의 분쟁도 이어지고 있습니다. 기사의 핵심은 '유튜브 영상이 한 나라의 이미지를 어떻게 바꾸는가'이고, 영상이 사실인지 연출인지 가려 보는 눈이 필요하다는 이야기예요. 오늘 본문은 BBC 한 곳만 확인했기 때문에 수치와 인용은 BBC가 전한 것으로 읽어 주세요. 정부는 BBC의 질문에 답하지 않았다고 합니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "content creator",
+          "pos": "noun",
+          "ko": "콘텐츠 제작자",
+          "example": "Content creators are visiting the country.",
+          "example_ko": "콘텐츠 제작자들이 그 나라를 찾아가요.",
+          "note_ko": "유튜버·틱톡커 등을 아우르는 말. 줄여서 creator."
+        },
+        {
+          "lang": "en",
+          "word": "travel warning",
+          "pos": "noun",
+          "ko": "여행 경고",
+          "example": "Despite travel warnings, they went.",
+          "example_ko": "여행 경고에도 그들은 갔어요.",
+          "note_ko": "travel advisory라고도 해요. despite = ~에도 불구하고."
+        },
+        {
+          "lang": "en",
+          "word": "military leader",
+          "pos": "noun",
+          "ko": "군 지도자",
+          "example": "The military leader is popular online.",
+          "example_ko": "군 지도자는 온라인에서 인기가 있어요.",
+          "note_ko": "junta(군사 정부)는 군인들이 세운 정부를 뜻해요."
+        },
+        {
+          "lang": "en",
+          "word": "seize power",
+          "pos": "verb",
+          "ko": "권력을 장악하다",
+          "example": "He seized power in 2022.",
+          "example_ko": "그는 2022년에 권력을 잡았어요.",
+          "note_ko": "seize - seized - seized. 보통 쿠데타 등 비정상 방식."
+        },
+        {
+          "lang": "en",
+          "word": "sovereignty",
+          "pos": "noun",
+          "ko": "주권",
+          "example": "The government talks about economic sovereignty.",
+          "example_ko": "정부는 경제 주권을 말해요.",
+          "note_ko": "형용사 sovereign. 발음 [ˈsɒvrənti]."
+        },
+        {
+          "lang": "en",
+          "word": "admire",
+          "pos": "verb",
+          "ko": "존경하다, 감탄하다",
+          "example": "Many young people admire him.",
+          "example_ko": "많은 젊은이들이 그를 존경해요.",
+          "note_ko": "admire + 사람. 명사 admiration. be admired by = ~에게 존경받다."
+        },
+        {
+          "lang": "en",
+          "word": "frustrated",
+          "pos": "adjective",
+          "ko": "좌절한, 불만이 쌓인",
+          "example": "Young people are frustrated with their leaders.",
+          "example_ko": "젊은이들은 자기 지도자들에게 불만이 있어요.",
+          "note_ko": "frustrated with/about. 명사 frustration."
+        },
+        {
+          "lang": "en",
+          "word": "viral",
+          "pos": "adjective",
+          "ko": "입소문이 난, 확 퍼진",
+          "example": "The clip went viral.",
+          "example_ko": "그 영상은 확 퍼졌어요.",
+          "note_ko": "go viral = 입소문을 타다. 원래 '바이러스의'."
+        },
+        {
+          "lang": "en",
+          "word": "misleading",
+          "pos": "adjective",
+          "ko": "오해를 부르는",
+          "example": "Some clips are misleading.",
+          "example_ko": "일부 영상은 오해를 부르게 해요.",
+          "note_ko": "동사 mislead(잘못 이끌다). 거짓말은 아니어도 오해하게 만들 때."
+        },
+        {
+          "lang": "en",
+          "word": "footage",
+          "pos": "noun",
+          "ko": "(촬영된) 영상",
+          "example": "They use footage from other countries.",
+          "example_ko": "그들은 다른 나라의 영상을 써요.",
+          "note_ko": "셀 수 없는 명사. a piece of footage."
+        },
+        {
+          "lang": "en",
+          "word": "criticise",
+          "pos": "verb",
+          "ko": "비판하다",
+          "example": "Groups criticise the government.",
+          "example_ko": "단체들이 정부를 비판해요.",
+          "note_ko": "미국식 criticize. 명사 criticism. critic = 비평가·비판자."
+        },
+        {
+          "lang": "en",
+          "word": "press freedom",
+          "pos": "noun",
+          "ko": "언론의 자유",
+          "example": "Press freedom groups raised concerns.",
+          "example_ko": "언론 자유 단체들이 우려를 나타냈어요.",
+          "note_ko": "freedom of the press와 같은 뜻. 단체 이름에 자주 나와요."
+        },
+        {
+          "lang": "en",
+          "word": "trust",
+          "pos": "verb",
+          "ko": "믿다, 신뢰하다",
+          "example": "Who do you trust?",
+          "example_ko": "누구를 믿으세요?",
+          "note_ko": "명사로도 trust(신뢰). trust A to + 동사 = A가 ~할 거라 믿다."
+        },
+        {
+          "lang": "fr",
+          "word": "un créateur de contenu",
+          "pos": "nom masculin",
+          "ko": "콘텐츠 제작자",
+          "example": "Des créateurs de contenu se rendent au pays.",
+          "example_ko": "콘텐츠 제작자들이 그 나라로 가요.",
+          "note_ko": "여성형 une créatrice de contenu. 유튜버는 un vidéaste."
+        },
+        {
+          "lang": "fr",
+          "word": "un avertissement aux voyageurs",
+          "pos": "nom masculin",
+          "ko": "여행 경고",
+          "example": "Malgré les avertissements aux voyageurs.",
+          "example_ko": "여행 경고에도 불구하고예요.",
+          "note_ko": "malgré = ~에도 불구하고. 외교부 안내는 les conseils aux voyageurs."
+        },
+        {
+          "lang": "fr",
+          "word": "un chef militaire",
+          "pos": "nom masculin",
+          "ko": "군 지도자",
+          "example": "Le chef militaire est populaire.",
+          "example_ko": "군 지도자는 인기가 있어요.",
+          "note_ko": "une junte = 군사 정부."
+        },
+        {
+          "lang": "fr",
+          "word": "prendre le pouvoir",
+          "pos": "locution",
+          "ko": "권력을 잡다",
+          "example": "Il a pris le pouvoir en 2022.",
+          "example_ko": "그는 2022년에 권력을 잡았어요.",
+          "note_ko": "le pouvoir = 권력. 쿠데타는 un coup d'État."
+        },
+        {
+          "lang": "fr",
+          "word": "la souveraineté",
+          "pos": "nom féminin",
+          "ko": "주권",
+          "example": "La souveraineté économique.",
+          "example_ko": "경제 주권이에요.",
+          "note_ko": "souverain = 주권을 가진."
+        },
+        {
+          "lang": "fr",
+          "word": "admirer",
+          "pos": "verbe",
+          "ko": "존경하다",
+          "example": "Beaucoup de jeunes l'admirent.",
+          "example_ko": "많은 젊은이들이 그를 존경해요.",
+          "note_ko": "l'admiration = 감탄·존경."
+        },
+        {
+          "lang": "fr",
+          "word": "frustré",
+          "pos": "adjectif",
+          "ko": "좌절한",
+          "example": "Des jeunes frustrés par leurs dirigeants.",
+          "example_ko": "지도자들에게 불만이 있는 젊은이들이에요.",
+          "note_ko": "여성형 frustrée. frustrer = 좌절시키다."
+        },
+        {
+          "lang": "fr",
+          "word": "viral",
+          "pos": "adjectif",
+          "ko": "입소문이 난",
+          "example": "Une vidéo virale.",
+          "example_ko": "화제가 된 영상이에요.",
+          "note_ko": "남성 복수 viraux. devenir viral = 입소문을 타다."
+        },
+        {
+          "lang": "fr",
+          "word": "trompeur",
+          "pos": "adjectif",
+          "ko": "오해를 부르는, 기만적인",
+          "example": "Des vidéos trompeuses.",
+          "example_ko": "오해를 부르는 영상이에요.",
+          "note_ko": "여성형 trompeuse. tromper = 속이다."
+        },
+        {
+          "lang": "fr",
+          "word": "des images",
+          "pos": "nom féminin pluriel",
+          "ko": "영상, 화면",
+          "example": "Des images d'autres pays.",
+          "example_ko": "다른 나라의 영상이에요.",
+          "note_ko": "복수로 영상 자료를 가리켜요. 단수 une image = 그림·이미지."
+        },
+        {
+          "lang": "fr",
+          "word": "critiquer",
+          "pos": "verbe",
+          "ko": "비판하다",
+          "example": "Des ONG critiquent le gouvernement.",
+          "example_ko": "여러 단체가 정부를 비판해요.",
+          "note_ko": "une critique = 비판·비평. un critique = 비평가."
+        },
+        {
+          "lang": "fr",
+          "word": "la liberté de la presse",
+          "pos": "nom féminin",
+          "ko": "언론의 자유",
+          "example": "La liberté de la presse est limitée.",
+          "example_ko": "언론의 자유가 제한돼요.",
+          "note_ko": "la presse = 언론·신문. 국제 단체 Reporters sans frontières도 자주 등장."
+        },
+        {
+          "lang": "fr",
+          "word": "faire confiance à",
+          "pos": "locution",
+          "ko": "~를 믿다",
+          "example": "À qui faire confiance ?",
+          "example_ko": "누구를 믿어야 할까요?",
+          "note_ko": "la confiance = 신뢰. se fier à도 비슷한 뜻."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A video that is 'misleading'…",
+          "choices": [
+            "can make people believe something untrue",
+            "is always very short",
+            "is always funny"
+          ],
+          "answer": 0,
+          "explain_ko": "misleading = 오해를 불러일으키는."
+        },
+        {
+          "lang": "fr",
+          "q": "Une vidéo « trompeuse » peut…",
+          "choices": [
+            "faire croire quelque chose de faux",
+            "être très courte",
+            "être drôle"
+          ],
+          "answer": 0,
+          "explain_ko": "trompeur = 오해를 부르는."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo",
+          "accessed": "2026-12-02"
+        },
+        {
+          "name": "France 24 The Observers (2025 background, headline only)",
+          "url": "https://news.google.com/search?q=Burkina+Faso+deepfake+Traor%C3%A9+France+24+Observers&hl=en-GB&gl=GB&ceid=GB:en",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-02",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-01/2419b71ef8c9ce8b.mp3",
+            "2026-12-01/daffd8553f9c9d96.mp3",
+            "2026-12-01/e66d1ee41d93732e.mp3"
+          ],
+          "normal": [
+            "2026-12-01/69dc7e0241c2b70d.mp3",
+            "2026-12-01/79d93f65a63f9007.mp3",
+            "2026-12-01/173aabcd53e6551c.mp3",
+            "2026-12-01/7cfec27aba550f14.mp3",
+            "2026-12-01/4a769be61828f51b.mp3",
+            "2026-12-01/7797ecabea6abe6c.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-01/1c3d17b1de2d6554.mp3",
+            "2026-12-01/a76ab2d5f8541d48.mp3",
+            "2026-12-01/37b995d42ea634ee.mp3"
+          ],
+          "normal": [
+            "2026-12-01/756ac9d2ef99a2c0.mp3",
+            "2026-12-01/fc6b1931449c2e29.mp3",
+            "2026-12-01/46f91568b80e05a6.mp3",
+            "2026-12-01/54eef641a97b60f2.mp3",
+            "2026-12-01/77998b29ee2a5f92.mp3",
+            "2026-12-01/1225b9b27ca4aed7.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-01/e6a50ccc280db9f0.mp3",
+          "2026-12-01/3929867d63555eaa.mp3",
+          "2026-12-01/a90590fcdce57ff0.mp3",
+          "2026-12-01/e05988a4e625b554.mp3",
+          "2026-12-01/8548f6ce1ffab7e4.mp3",
+          "2026-12-01/0bb2f3398b541210.mp3",
+          "2026-12-01/f80b5fd9abec2aa8.mp3",
+          "2026-12-01/5f7dad4674367495.mp3",
+          "2026-12-01/81fa87c4b2b92b8d.mp3",
+          "2026-12-01/3ac332b37a6f5878.mp3",
+          "2026-12-01/053428981cb08a3b.mp3",
+          "2026-12-01/7544bddb630e4336.mp3",
+          "2026-12-01/20fd4e7de3bc9611.mp3",
+          "2026-12-01/9b6bdb139d514643.mp3",
+          "2026-12-01/d272d96560beef08.mp3",
+          "2026-12-01/351c71219dba0277.mp3",
+          "2026-12-01/fd12a28a0127baeb.mp3",
+          "2026-12-01/a87825df3364fcce.mp3",
+          "2026-12-01/2a93a954f609038f.mp3",
+          "2026-12-01/c41f94b5ad47b78d.mp3",
+          "2026-12-01/192b8806d52a5acc.mp3",
+          "2026-12-01/10b8fa65c8f20d38.mp3",
+          "2026-12-01/5e89f3d8fd1a998b.mp3",
+          "2026-12-01/1f62e6caaaed8657.mp3",
+          "2026-12-01/0a72a8f691334317.mp3",
+          "2026-12-01/c2ca7c695aa9bc3f.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.133,
+              0.267,
+              0.4,
+              0.467,
+              0.667,
+              0.867
+            ],
+            [
+              0,
+              0.077,
+              0.231,
+              0.308,
+              0.385,
+              0.538,
+              0.846
+            ],
+            [
+              0,
+              0.091,
+              0.273,
+              0.364,
+              0.455,
+              0.727,
+              0.909
+            ]
+          ],
+          "normal": [
+            [
+              0.036,
+              0.117,
+              0.144,
+              0.171,
+              0.263,
+              0.311,
+              0.36,
+              0.384,
+              0.432,
+              0.457,
+              0.481,
+              0.505,
+              0.578,
+              0.602,
+              0.674,
+              0.784,
+              0.825,
+              0.887,
+              0.928
+            ],
+            [
+              0,
+              0.026,
+              0.078,
+              0.104,
+              0.217,
+              0.246,
+              0.276,
+              0.336,
+              0.418,
+              0.442,
+              0.489,
+              0.512,
+              0.583,
+              0.63,
+              0.654,
+              0.748,
+              0.796,
+              0.819,
+              0.843,
+              0.89,
+              0.913
+            ],
+            [
+              0,
+              0.046,
+              0.069,
+              0.139,
+              0.208,
+              0.273,
+              0.348,
+              0.367,
+              0.386,
+              0.442,
+              0.461,
+              0.48,
+              0.518,
+              0.537,
+              0.555,
+              0.574,
+              0.664,
+              0.69,
+              0.716,
+              0.742,
+              0.767,
+              0.793,
+              0.819,
+              0.871,
+              0.897,
+              0.948,
+              0.974
+            ],
+            [
+              0,
+              0.078,
+              0.103,
+              0.155,
+              0.207,
+              0.233,
+              0.395,
+              0.453,
+              0.481,
+              0.51,
+              0.568,
+              0.597,
+              0.654,
+              0.712,
+              0.741,
+              0.798,
+              0.827,
+              0.856,
+              0.942
+            ],
+            [
+              0,
+              0.052,
+              0.078,
+              0.104,
+              0.13,
+              0.156,
+              0.233,
+              0.285,
+              0.337,
+              0.363,
+              0.415,
+              0.527,
+              0.551,
+              0.576,
+              0.626,
+              0.651,
+              0.676,
+              0.726,
+              0.751,
+              0.826,
+              0.85,
+              0.9,
+              0.925
+            ],
+            [
+              0,
+              0.037,
+              0.11,
+              0.146,
+              0.183,
+              0.219,
+              0.256,
+              0.292,
+              0.329,
+              0.402,
+              0.439,
+              0.475,
+              0.512,
+              0.548,
+              0.656,
+              0.691,
+              0.759,
+              0.794,
+              0.828,
+              0.897,
+              0.931,
+              0.966
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.227,
+              0.284,
+              0.397,
+              0.51,
+              0.566,
+              0.623,
+              0.679,
+              0.849
+            ],
+            [
+              0.119,
+              0.184,
+              0.312,
+              0.377,
+              0.505,
+              0.569,
+              0.634,
+              0.827,
+              0.891
+            ],
+            [
+              0.096,
+              0.157,
+              0.337,
+              0.398,
+              0.458,
+              0.578,
+              0.699,
+              0.819,
+              0.88
+            ]
+          ],
+          "normal": [
+            [
+              0.094,
+              0.154,
+              0.184,
+              0.28,
+              0.301,
+              0.344,
+              0.365,
+              0.429,
+              0.45,
+              0.472,
+              0.514,
+              0.536,
+              0.557,
+              0.578,
+              0.642,
+              0.685,
+              0.728,
+              0.749,
+              0.856,
+              0.877
+            ],
+            [
+              0.031,
+              0.053,
+              0.096,
+              0.117,
+              0.139,
+              0.218,
+              0.241,
+              0.264,
+              0.287,
+              0.31,
+              0.333,
+              0.439,
+              0.458,
+              0.497,
+              0.516,
+              0.554,
+              0.612,
+              0.685,
+              0.704,
+              0.723,
+              0.781,
+              0.838,
+              0.857,
+              0.896,
+              0.915
+            ],
+            [
+              0.029,
+              0.071,
+              0.092,
+              0.113,
+              0.177,
+              0.198,
+              0.239,
+              0.283,
+              0.328,
+              0.35,
+              0.373,
+              0.44,
+              0.485,
+              0.507,
+              0.529,
+              0.552,
+              0.66,
+              0.679,
+              0.698,
+              0.736,
+              0.755,
+              0.793,
+              0.812,
+              0.831,
+              0.869,
+              0.888,
+              0.926,
+              0.945
+            ],
+            [
+              0.056,
+              0.175,
+              0.227,
+              0.279,
+              0.33,
+              0.356,
+              0.454,
+              0.476,
+              0.497,
+              0.561,
+              0.582,
+              0.624,
+              0.646,
+              0.667,
+              0.731,
+              0.752,
+              0.795,
+              0.816,
+              0.88
+            ],
+            [
+              0.031,
+              0.048,
+              0.129,
+              0.145,
+              0.178,
+              0.194,
+              0.211,
+              0.243,
+              0.259,
+              0.276,
+              0.292,
+              0.341,
+              0.373,
+              0.39,
+              0.438,
+              0.455,
+              0.487,
+              0.504,
+              0.595,
+              0.611,
+              0.627,
+              0.643,
+              0.659,
+              0.691,
+              0.708,
+              0.724,
+              0.74,
+              0.772,
+              0.788,
+              0.804,
+              0.853,
+              0.869,
+              0.901,
+              0.917,
+              0.933
+            ],
+            [
+              0.059,
+              0.084,
+              0.133,
+              0.158,
+              0.182,
+              0.207,
+              0.231,
+              0.256,
+              0.281,
+              0.305,
+              0.33,
+              0.354,
+              0.379,
+              0.403,
+              0.428,
+              0.453,
+              0.477,
+              0.579,
+              0.602,
+              0.624,
+              0.646,
+              0.669,
+              0.736,
+              0.758,
+              0.825,
+              0.848,
+              0.87,
+              0.892
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}

@@ -2,6 +2,28 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-01",
+      "count": 2,
+      "headlines": [
+        {
+          "id": "2026-12-01-01",
+          "ko": "김정은, 장갑 열차로 베이징 도착…첫 중국 국빈 방문",
+          "en": "Kim Jong Un Arrives in Beijing by Armoured Train for First State Visit to China",
+          "fr": "Kim Jong-un arrive à Pékin en train blindé pour sa première visite d'État en Chine",
+          "category": "politics",
+          "country": "CN"
+        },
+        {
+          "id": "2026-12-01-02",
+          "ko": "왜 콘텐츠 제작자들이 부르키나파소로 몰려갈까",
+          "en": "Why Online Content Creators Are Flocking to Burkina Faso",
+          "fr": "Pourquoi les créateurs de contenu se rendent au Burkina Faso",
+          "category": "society",
+          "country": "BF"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "count": 4,
       "headlines": [
@@ -1320,6 +1342,6 @@
       ]
     }
   ],
-  "latest": "2026-11-30",
-  "updated_at": "2026-12-01T01:27:59.123Z"
+  "latest": "2026-12-01",
+  "updated_at": "2026-12-01T15:23:02.130Z"
 }
