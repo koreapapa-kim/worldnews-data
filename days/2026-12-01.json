@@ -1652,6 +1652,1499 @@
           ]
         }
       }
+    },
+    {
+      "id": "2026-12-01-03",
+      "category": "economy",
+      "region": {
+        "country": "DE",
+        "city": "Cologne",
+        "lat": 50.94,
+        "lng": 6.96
+      },
+      "headline": {
+        "en": "Ford to End Car Production in Germany With Cologne Plant Closure",
+        "ko": "포드, 쾰른 공장 닫고 독일 내 승용차 생산 중단",
+        "fr": "Ford va arrêter la production de voitures en Allemagne avec la fermeture de l'usine de Cologne"
+      },
+      "hook": {
+        "en": "Why is Ford leaving German car production?",
+        "ko": "포드는 왜 독일 자동차 생산을 접을까요?",
+        "fr": "Pourquoi Ford quitte-t-il la production automobile en Allemagne ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Ford will stop making cars in Germany.",
+            "The Cologne factory costs too much to run.",
+            "About 2,300 workers will lose their jobs."
+          ],
+          "easy_ko": [
+            "포드가 독일에서 자동차 생산을 멈출 거예요.",
+            "쾰른 공장은 운영비가 너무 많이 들어요.",
+            "노동자 약 2,300명이 일자리를 잃게 돼요."
+          ],
+          "normal": [
+            "The US carmaker Ford has announced that it will stop building cars at its flagship factory in Cologne, Germany, in mid-2028.",
+            "The plant opened in 1931 and once made the popular Fiesta, but Ford says it cannot find a way to make it profitable.",
+            "About 2,300 jobs are affected, and the company expects one-off costs of up to 2.2 billion dollars.",
+            "Ford blames high labour, energy and regulatory costs, as well as cheaper Chinese competitors that receive government support.",
+            "A union representative called the decision a devastating blow and said workers would fight back.",
+            "The closure is another blow for Germany's car industry, which has also seen Volkswagen close its Dresden factory."
+          ],
+          "normal_ko": [
+            "미국 자동차 회사 포드가 독일 쾰른의 주력 공장에서 2028년 중반에 승용차 생산을 멈추겠다고 발표했습니다.",
+            "이 공장은 1931년에 문을 열어 인기 모델 피에스타를 만들었지만, 포드는 수익을 낼 방법을 찾지 못했다고 합니다.",
+            "일자리 약 2,300개가 영향을 받고, 회사는 최대 22억 달러의 일회성 비용을 예상합니다.",
+            "포드는 높은 인건비·에너지·규제 비용과, 정부 지원을 받는 값싼 중국 경쟁사를 이유로 들었습니다.",
+            "노조 대표는 이 결정을 치명적인 타격이라고 부르며 노동자들이 맞서 싸울 것이라고 말했습니다.",
+            "폭스바겐이 드레스덴 공장을 닫은 데 이어 이번 폐쇄는 독일 자동차 산업에 또 하나의 타격입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Ford va arrêter de fabriquer des voitures en Allemagne.",
+            "L'usine de Cologne coûte trop cher à exploiter.",
+            "Environ 2 300 salariés vont perdre leur emploi."
+          ],
+          "normal": [
+            "Le constructeur américain Ford a annoncé qu'il va cesser de fabriquer des voitures dans son usine phare de Cologne, en Allemagne, mi-2028.",
+            "L'usine a ouvert en 1931 et a produit la populaire Fiesta, mais Ford dit ne pas voir comment la rendre rentable.",
+            "Environ 2 300 emplois sont touchés, et l'entreprise prévoit des coûts exceptionnels pouvant atteindre 2,2 milliards de dollars.",
+            "Ford met en cause des coûts élevés de main-d'œuvre, d'énergie et de réglementation, ainsi que des concurrents chinois moins chers et soutenus par leur gouvernement.",
+            "Un représentant syndical a qualifié la décision de coup dévastateur et a dit que les salariés se battraient.",
+            "Cette fermeture est un nouveau coup pour l'industrie automobile allemande, qui a déjà vu Volkswagen fermer son usine de Dresde."
+          ],
+          "normal_ko": [
+            "미국 자동차 회사 포드가 독일 쾰른의 주력 공장에서 2028년 중반에 승용차 생산을 멈추겠다고 발표했습니다.",
+            "이 공장은 1931년에 문을 열어 인기 모델 피에스타를 만들었지만, 포드는 수익을 낼 방법을 찾지 못했다고 합니다.",
+            "일자리 약 2,300개가 영향을 받고, 회사는 최대 22억 달러의 일회성 비용을 예상합니다.",
+            "포드는 높은 인건비·에너지·규제 비용과, 정부 지원을 받는 값싼 중국 경쟁사를 이유로 들었습니다.",
+            "노조 대표는 이 결정을 치명적인 타격이라고 부르며 노동자들이 맞서 싸울 것이라고 말했습니다.",
+            "폭스바겐이 드레스덴 공장을 닫은 데 이어 이번 폐쇄는 독일 자동차 산업에 또 하나의 타격입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "독일 자동차 산업은 전기차 전환 비용, 높은 인건비와 에너지 값, 값싼 중국 전기차(BYD 등)의 유럽 진출로 어려움을 겪고 있어요. 포드는 쾰른에서 전기차를 만들려고 약 15억 파운드를 들여 공장을 새로 고쳤지만 결국 손실을 이기지 못했다고 밝혔습니다. 부품·엔지니어링 부서는 쾰른에 남기로 했어요. '약 2,300개 일자리', '2028년 6월' 같은 수치는 BBC와 Guardian 보도이고, 구체적인 구조조정 방식은 아직 노조와 협의가 남아 있습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "carmaker",
+          "pos": "noun",
+          "ko": "자동차 제조사",
+          "example": "The carmaker is closing a plant.",
+          "example_ko": "그 자동차 회사가 공장을 닫아요.",
+          "note_ko": "car manufacturer와 같은 뜻. 줄여서 automaker라고도 해요."
+        },
+        {
+          "lang": "en",
+          "word": "flagship",
+          "pos": "adjective",
+          "ko": "대표적인, 주력의",
+          "example": "It is the company's flagship factory.",
+          "example_ko": "그곳은 회사의 주력 공장이에요.",
+          "note_ko": "원래 함대의 기함. flagship store/product 등으로 써요."
+        },
+        {
+          "lang": "en",
+          "word": "profitable",
+          "pos": "adjective",
+          "ko": "수익이 나는",
+          "example": "The plant is not profitable.",
+          "example_ko": "그 공장은 수익이 나지 않아요.",
+          "note_ko": "명사 profit(이익). 반대는 unprofitable, loss-making."
+        },
+        {
+          "lang": "en",
+          "word": "plant",
+          "pos": "noun",
+          "ko": "공장",
+          "example": "The plant opened in 1931.",
+          "example_ko": "그 공장은 1931년에 문을 열었어요.",
+          "note_ko": "식물(plant)과 같은 단어. a car plant = 자동차 공장."
+        },
+        {
+          "lang": "en",
+          "word": "production",
+          "pos": "noun",
+          "ko": "생산",
+          "example": "Production will stop in 2028.",
+          "example_ko": "생산은 2028년에 멈춰요.",
+          "note_ko": "동사 produce. production line = 생산 라인."
+        },
+        {
+          "lang": "en",
+          "word": "job losses",
+          "pos": "noun",
+          "ko": "일자리 감소",
+          "example": "The closure means job losses.",
+          "example_ko": "폐쇄는 일자리 감소를 뜻해요.",
+          "note_ko": "lose a job = 일자리를 잃다. cut jobs = 일자리를 줄이다."
+        },
+        {
+          "lang": "en",
+          "word": "labour",
+          "pos": "noun",
+          "ko": "노동, 노동력",
+          "example": "Labour costs are high in Germany.",
+          "example_ko": "독일은 인건비가 높아요.",
+          "note_ko": "영국식 철자. 미국식은 labor. labour costs = 인건비."
+        },
+        {
+          "lang": "en",
+          "word": "regulatory",
+          "pos": "adjective",
+          "ko": "규제의",
+          "example": "Regulatory costs make it expensive.",
+          "example_ko": "규제 비용이 비용을 높여요.",
+          "note_ko": "regulation = 규제. regulator = 규제 기관."
+        },
+        {
+          "lang": "en",
+          "word": "competition",
+          "pos": "noun",
+          "ko": "경쟁",
+          "example": "Chinese competition is growing.",
+          "example_ko": "중국과의 경쟁이 커지고 있어요.",
+          "note_ko": "competitor = 경쟁자. 동사 compete."
+        },
+        {
+          "lang": "en",
+          "word": "market share",
+          "pos": "noun",
+          "ko": "시장 점유율",
+          "example": "BYD is gaining market share.",
+          "example_ko": "BYD가 시장 점유율을 늘리고 있어요.",
+          "note_ko": "gain/lose market share = 점유율을 얻다/잃다."
+        },
+        {
+          "lang": "en",
+          "word": "one-off",
+          "pos": "adjective",
+          "ko": "일회성의",
+          "example": "There will be one-off charges.",
+          "example_ko": "일회성 비용이 생길 거예요.",
+          "note_ko": "영국식 표현. 미국식은 one-time."
+        },
+        {
+          "lang": "en",
+          "word": "devastating",
+          "pos": "adjective",
+          "ko": "치명적인, 엄청난 타격을 주는",
+          "example": "It was a devastating blow.",
+          "example_ko": "그것은 치명적인 타격이었어요.",
+          "note_ko": "동사 devastate. a devastating blow = 큰 타격."
+        },
+        {
+          "lang": "en",
+          "word": "closure",
+          "pos": "noun",
+          "ko": "폐쇄",
+          "example": "The closure shocked workers.",
+          "example_ko": "폐쇄는 노동자들에게 충격을 줬어요.",
+          "note_ko": "동사 close. plant closure = 공장 폐쇄."
+        },
+        {
+          "lang": "fr",
+          "word": "un constructeur",
+          "pos": "nom masculin",
+          "ko": "(자동차) 제조사",
+          "example": "Un constructeur américain.",
+          "example_ko": "미국 자동차 회사예요.",
+          "note_ko": "un constructeur automobile = 자동차 제조사."
+        },
+        {
+          "lang": "fr",
+          "word": "phare",
+          "pos": "adjectif",
+          "ko": "대표적인",
+          "example": "Une usine phare.",
+          "example_ko": "대표 공장이에요.",
+          "note_ko": "원래 명사 un phare(등대·헤드라이트). 형용사로 '간판'이라는 뜻."
+        },
+        {
+          "lang": "fr",
+          "word": "rentable",
+          "pos": "adjectif",
+          "ko": "수익성 있는",
+          "example": "L'usine n'est pas rentable.",
+          "example_ko": "그 공장은 수익이 나지 않아요.",
+          "note_ko": "la rentabilité = 수익성. 남녀 형태가 같아요."
+        },
+        {
+          "lang": "fr",
+          "word": "une usine",
+          "pos": "nom féminin",
+          "ko": "공장",
+          "example": "L'usine a ouvert en 1931.",
+          "example_ko": "그 공장은 1931년에 열었어요.",
+          "note_ko": "un usine가 아니라 une usine. un ouvrier = 노동자."
+        },
+        {
+          "lang": "fr",
+          "word": "la production",
+          "pos": "nom féminin",
+          "ko": "생산",
+          "example": "La production s'arrête en 2028.",
+          "example_ko": "생산은 2028년에 멈춰요.",
+          "note_ko": "produire = 생산하다."
+        },
+        {
+          "lang": "fr",
+          "word": "des suppressions d'emplois",
+          "pos": "nom féminin pluriel",
+          "ko": "일자리 감축",
+          "example": "2 300 suppressions d'emplois.",
+          "example_ko": "일자리 2,300개 감축이에요.",
+          "note_ko": "supprimer = 없애다. un emploi = 일자리."
+        },
+        {
+          "lang": "fr",
+          "word": "la main-d'œuvre",
+          "pos": "nom féminin",
+          "ko": "노동력, 인건비",
+          "example": "Les coûts de main-d'œuvre sont élevés.",
+          "example_ko": "인건비가 높아요.",
+          "note_ko": "직역하면 '일하는 손'. le coût du travail도 비슷한 뜻."
+        },
+        {
+          "lang": "fr",
+          "word": "la réglementation",
+          "pos": "nom féminin",
+          "ko": "규제",
+          "example": "Les coûts de réglementation.",
+          "example_ko": "규제 비용이에요.",
+          "note_ko": "réglementer = 규제하다. 형용사 réglementaire."
+        },
+        {
+          "lang": "fr",
+          "word": "la concurrence",
+          "pos": "nom féminin",
+          "ko": "경쟁",
+          "example": "La concurrence chinoise.",
+          "example_ko": "중국과의 경쟁이에요.",
+          "note_ko": "un concurrent = 경쟁자. faire concurrence à = ~와 경쟁하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une part de marché",
+          "pos": "nom féminin",
+          "ko": "시장 점유율",
+          "example": "Des parts de marché en hausse.",
+          "example_ko": "점유율이 늘어요.",
+          "note_ko": "gagner/perdre des parts de marché. 복수로 자주 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "exceptionnel",
+          "pos": "adjectif",
+          "ko": "일회성의, 이례적인",
+          "example": "Des coûts exceptionnels.",
+          "example_ko": "일회성 비용이에요.",
+          "note_ko": "여성형 exceptionnelle. 회계에서는 일회성 비용·수익."
+        },
+        {
+          "lang": "fr",
+          "word": "dévastateur",
+          "pos": "adjectif",
+          "ko": "치명적인",
+          "example": "Un coup dévastateur.",
+          "example_ko": "치명적인 타격이에요.",
+          "note_ko": "여성형 dévastatrice. dévaster = 황폐화하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une fermeture",
+          "pos": "nom féminin",
+          "ko": "폐쇄",
+          "example": "La fermeture de l'usine.",
+          "example_ko": "공장 폐쇄예요.",
+          "note_ko": "fermer = 닫다. la fermeture éclair는 지퍼."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a factory is not 'profitable', it…",
+          "choices": [
+            "does not make enough money",
+            "makes too many cars",
+            "is very new"
+          ],
+          "answer": 0,
+          "explain_ko": "profitable = 수익이 나는. not profitable = 돈을 못 번다."
+        },
+        {
+          "lang": "fr",
+          "q": "Une usine qui n'est pas « rentable »…",
+          "choices": [
+            "ne gagne pas assez d'argent",
+            "fabrique trop de voitures",
+            "est toute neuve"
+          ],
+          "answer": 0,
+          "explain_ko": "rentable = 수익성 있는."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
+          "accessed": "2026-12-02"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+          "accessed": "2026-12-02"
+        },
+        {
+          "name": "Le Monde (summary only)",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/01/l-americain-ford-arretera-la-production-de-voitures-en-allemagne-en-2028_6817201_3234.html",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-02",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-01/2a1dcb63faa91fd3.mp3",
+            "2026-12-01/55022b1f4bff98d1.mp3",
+            "2026-12-01/290cfafb1d2d647e.mp3"
+          ],
+          "normal": [
+            "2026-12-01/045a4a673adc8b66.mp3",
+            "2026-12-01/6fa4e323a980fc62.mp3",
+            "2026-12-01/622234a7e0c78a57.mp3",
+            "2026-12-01/017475e2af7c1aef.mp3",
+            "2026-12-01/4fba01e16425e051.mp3",
+            "2026-12-01/0299a898e05e48ce.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-01/93ef8218ba70d033.mp3",
+            "2026-12-01/5dc5194002f96e9c.mp3",
+            "2026-12-01/7c8f10401ff081d3.mp3"
+          ],
+          "normal": [
+            "2026-12-01/1a838c911ea07239.mp3",
+            "2026-12-01/1875da7741d549c9.mp3",
+            "2026-12-01/f485730e3b25fc57.mp3",
+            "2026-12-01/45a0167759a6456b.mp3",
+            "2026-12-01/92b2bf0a451a333a.mp3",
+            "2026-12-01/85bf31db3d28428d.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-01/363bfa6f4628574a.mp3",
+          "2026-12-01/fbe6228d7bbaebfb.mp3",
+          "2026-12-01/ba2ec6a108a0ec93.mp3",
+          "2026-12-01/49d57fe5856627ff.mp3",
+          "2026-12-01/6a2acc7a21e62055.mp3",
+          "2026-12-01/db65b32b44c68315.mp3",
+          "2026-12-01/db7c172c5892357a.mp3",
+          "2026-12-01/9f85288d17d67a7b.mp3",
+          "2026-12-01/a745d96756aa4b21.mp3",
+          "2026-12-01/3ab0d0027bf7eee1.mp3",
+          "2026-12-01/798b5e9c69ebde05.mp3",
+          "2026-12-01/c0aac9001a334e6a.mp3",
+          "2026-12-01/1800325c73206da3.mp3",
+          "2026-12-01/9c3e99ea1baec51b.mp3",
+          "2026-12-01/440297659c1a0bec.mp3",
+          "2026-12-01/181466d245a9ff16.mp3",
+          "2026-12-01/b80bb160809b6e90.mp3",
+          "2026-12-01/0f3c32e86bb10b83.mp3",
+          "2026-12-01/d10c88256463d630.mp3",
+          "2026-12-01/989f6821eb38646e.mp3",
+          "2026-12-01/dd79cd574dd75750.mp3",
+          "2026-12-01/09e4d681da3b0b9e.mp3",
+          "2026-12-01/1f72ea859014191e.mp3",
+          "2026-12-01/f24dd4c5436d2202.mp3",
+          "2026-12-01/c06d89258881fdeb.mp3",
+          "2026-12-01/4f2e98f7b0f49eb5.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.1,
+              0.2,
+              0.3,
+              0.5,
+              0.6,
+              0.7
+            ],
+            [
+              0,
+              0.091,
+              0.273,
+              0.545,
+              0.636,
+              0.727,
+              0.818,
+              0.909
+            ],
+            [
+              0.095,
+              0.251,
+              0.485,
+              0.64,
+              0.718,
+              0.796,
+              0.874
+            ]
+          ],
+          "normal": [
+            [
+              0.039,
+              0.065,
+              0.092,
+              0.171,
+              0.198,
+              0.225,
+              0.278,
+              0.304,
+              0.331,
+              0.358,
+              0.384,
+              0.437,
+              0.464,
+              0.491,
+              0.517,
+              0.57,
+              0.65,
+              0.677,
+              0.764,
+              0.89,
+              0.932
+            ],
+            [
+              0,
+              0.034,
+              0.067,
+              0.134,
+              0.168,
+              0.268,
+              0.302,
+              0.335,
+              0.369,
+              0.403,
+              0.503,
+              0.627,
+              0.652,
+              0.677,
+              0.702,
+              0.726,
+              0.776,
+              0.801,
+              0.826,
+              0.851,
+              0.876,
+              0.901,
+              0.925
+            ],
+            [
+              0.06,
+              0.132,
+              0.241,
+              0.277,
+              0.313,
+              0.432,
+              0.46,
+              0.487,
+              0.57,
+              0.625,
+              0.68,
+              0.708,
+              0.735,
+              0.763,
+              0.791,
+              0.846,
+              0.901
+            ],
+            [
+              0.056,
+              0.096,
+              0.136,
+              0.176,
+              0.307,
+              0.366,
+              0.386,
+              0.484,
+              0.526,
+              0.551,
+              0.576,
+              0.601,
+              0.651,
+              0.701,
+              0.8,
+              0.825,
+              0.875,
+              0.95
+            ],
+            [
+              0.09,
+              0.125,
+              0.195,
+              0.37,
+              0.405,
+              0.44,
+              0.545,
+              0.58,
+              0.72,
+              0.755,
+              0.79,
+              0.825,
+              0.895,
+              0.93,
+              0.965
+            ],
+            [
+              0,
+              0.028,
+              0.084,
+              0.111,
+              0.195,
+              0.223,
+              0.251,
+              0.334,
+              0.362,
+              0.503,
+              0.537,
+              0.57,
+              0.636,
+              0.669,
+              0.768,
+              0.801,
+              0.834,
+              0.901
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.139,
+              0.189,
+              0.239,
+              0.389,
+              0.439,
+              0.589,
+              0.639,
+              0.739,
+              0.789
+            ],
+            [
+              0.142,
+              0.27,
+              0.334,
+              0.463,
+              0.527,
+              0.591,
+              0.655,
+              0.719
+            ],
+            [
+              0.137,
+              0.307,
+              0.363,
+              0.476,
+              0.645,
+              0.702,
+              0.758,
+              0.815
+            ]
+          ],
+          "normal": [
+            [
+              0.051,
+              0.071,
+              0.13,
+              0.21,
+              0.23,
+              0.249,
+              0.309,
+              0.329,
+              0.348,
+              0.388,
+              0.408,
+              0.467,
+              0.487,
+              0.527,
+              0.546,
+              0.566,
+              0.606,
+              0.626,
+              0.645,
+              0.705,
+              0.724,
+              0.809
+            ],
+            [
+              0.057,
+              0.108,
+              0.134,
+              0.186,
+              0.212,
+              0.289,
+              0.315,
+              0.341,
+              0.393,
+              0.419,
+              0.496,
+              0.612,
+              0.641,
+              0.67,
+              0.698,
+              0.727,
+              0.756,
+              0.784,
+              0.813,
+              0.842,
+              0.87
+            ],
+            [
+              0.082,
+              0.157,
+              0.182,
+              0.232,
+              0.281,
+              0.306,
+              0.415,
+              0.44,
+              0.513,
+              0.562,
+              0.587,
+              0.611,
+              0.709,
+              0.758,
+              0.807,
+              0.856,
+              0.905,
+              0.93
+            ],
+            [
+              0.07,
+              0.089,
+              0.109,
+              0.128,
+              0.147,
+              0.166,
+              0.185,
+              0.242,
+              0.261,
+              0.323,
+              0.377,
+              0.394,
+              0.412,
+              0.556,
+              0.597,
+              0.617,
+              0.637,
+              0.698,
+              0.739,
+              0.759,
+              0.78,
+              0.8,
+              0.861,
+              0.881,
+              0.902
+            ],
+            [
+              0.068,
+              0.094,
+              0.201,
+              0.28,
+              0.307,
+              0.387,
+              0.413,
+              0.493,
+              0.519,
+              0.546,
+              0.652,
+              0.679,
+              0.705,
+              0.732,
+              0.758,
+              0.785,
+              0.864,
+              0.891
+            ],
+            [
+              0.094,
+              0.116,
+              0.181,
+              0.203,
+              0.225,
+              0.268,
+              0.29,
+              0.312,
+              0.378,
+              0.465,
+              0.572,
+              0.598,
+              0.624,
+              0.675,
+              0.701,
+              0.778,
+              0.83,
+              0.855,
+              0.907,
+              0.933
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-01-04",
+      "category": "sports",
+      "region": {
+        "country": "CN",
+        "city": "Beijing",
+        "lat": 39.9,
+        "lng": 116.4
+      },
+      "headline": {
+        "en": "Léon Marchand Smashes His Own World Record in the 200m Medley in Beijing",
+        "ko": "레옹 마르샹, 베이징에서 개인혼영 200m 세계기록 경신",
+        "fr": "Léon Marchand pulvérise son record du monde du 200 m 4 nages à Pékin"
+      },
+      "hook": {
+        "en": "Can a swimmer beat his own world record?",
+        "ko": "수영 선수가 자기 세계기록을 깰 수 있을까요?",
+        "fr": "Un nageur peut-il battre son propre record du monde ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "French swimmer Léon Marchand won gold.",
+            "He broke his own world record.",
+            "It happened on the first day in Beijing."
+          ],
+          "easy_ko": [
+            "프랑스 수영 선수 레옹 마르샹이 금메달을 땄어요.",
+            "그는 자기 세계기록을 깼어요.",
+            "베이징 대회 첫날에 있었던 일이에요."
+          ],
+          "normal": [
+            "French swimmer Léon Marchand has won the 200m individual medley at the short-course world championships in Beijing.",
+            "He broke his own world record by almost two seconds, finishing in one minute 46.98 seconds.",
+            "It was his first world title in a short-course pool, which is 25 metres long instead of the Olympic size of 50 metres.",
+            "The race took place on the first day of the championships, which opened on Tuesday.",
+            "Headlines say that three European records also fell that day, and that six world records were set at the meet in total.",
+            "Marchand told reporters that the race pushed him to dig deeper, according to an Olympics.com headline."
+          ],
+          "normal_ko": [
+            "프랑스 수영 선수 레옹 마르샹이 베이징 25m 단거리 수영장 세계선수권 남자 개인혼영 200m에서 우승했습니다.",
+            "그는 자기 세계기록을 2초 가까이 줄여 1분 46초 98로 들어왔습니다.",
+            "올림픽 규격 50m 수영장이 아닌 25m 수영장에서 딴 첫 세계 타이틀입니다.",
+            "이 경기는 화요일에 시작한 대회 첫날에 열렸습니다.",
+            "제목들에 따르면 그날 유럽 신기록 3개도 나왔고, 대회 전체로는 세계기록이 6개 나왔습니다.",
+            "올림픽닷컴 제목에 따르면 마르샹은 이 경기가 자신을 더 깊이 파고들게 했다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le nageur français Léon Marchand a gagné l'or.",
+            "Il a battu son propre record du monde.",
+            "C'était le premier jour à Pékin."
+          ],
+          "normal": [
+            "Le nageur français Léon Marchand a remporté le 200 m 4 nages aux Championnats du monde en petit bassin à Pékin.",
+            "Il a battu son propre record du monde de presque deux secondes, en 1 min 46 s 98.",
+            "C'est son premier titre mondial en petit bassin, un bassin de 25 mètres au lieu des 50 mètres olympiques.",
+            "La course a eu lieu le premier jour des championnats, qui ont commencé mardi.",
+            "Des titres de presse indiquent que trois records d'Europe sont aussi tombés ce jour-là, et que six records du monde ont été battus pendant la compétition.",
+            "Marchand a dit que la course l'a poussé à se dépasser, selon un titre d'Olympics.com."
+          ],
+          "normal_ko": [
+            "프랑스 수영 선수 레옹 마르샹이 베이징 25m 단거리 수영장 세계선수권 남자 개인혼영 200m에서 우승했습니다.",
+            "그는 자기 세계기록을 2초 가까이 줄여 1분 46초 98로 들어왔습니다.",
+            "올림픽 규격 50m 수영장이 아닌 25m 수영장에서 딴 첫 세계 타이틀입니다.",
+            "이 경기는 화요일에 시작한 대회 첫날에 열렸습니다.",
+            "제목들에 따르면 그날 유럽 신기록 3개도 나왔고, 대회 전체로는 세계기록이 6개 나왔습니다.",
+            "올림픽닷컴 제목에 따르면 마르샹은 이 경기가 자신을 더 깊이 파고들게 했다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "수영장에는 올림픽 규격인 50m(장수로)와 25m(단수로, 쇼트코스) 두 종류가 있어요. 25m 수영장은 벽에서 턴을 자주 해서 기록이 더 빠르게 나옵니다. 개인혼영(medley)은 한 선수가 접영·배영·평영·자유형을 차례로 헤엄치는 종목이에요. 마르샹은 프랑스의 대표 수영 선수로 2024 파리 올림픽에서 여러 금메달을 땄습니다. 이 기사는 France 24와 Le Monde 본문을 읽지 못하고 제목·요약만 확인했기 때문에, 이전 기록 등 세부 수치는 확인하지 못했어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "swimmer",
+          "pos": "noun",
+          "ko": "수영 선수",
+          "example": "The swimmer won gold.",
+          "example_ko": "그 수영 선수가 금메달을 땄어요.",
+          "note_ko": "동사 swim. 수영장은 swimming pool 또는 pool."
+        },
+        {
+          "lang": "en",
+          "word": "individual medley",
+          "pos": "noun",
+          "ko": "개인혼영",
+          "example": "He won the individual medley.",
+          "example_ko": "그는 개인혼영에서 우승했어요.",
+          "note_ko": "줄여서 IM 또는 medley. 한 선수가 네 가지 영법을 모두 헤엄쳐요."
+        },
+        {
+          "lang": "en",
+          "word": "short-course",
+          "pos": "adjective",
+          "ko": "단수로(25m)의",
+          "example": "It was a short-course championship.",
+          "example_ko": "단수로 선수권 대회였어요.",
+          "note_ko": "반대는 long-course(50m). course = 수영장의 길이 규격."
+        },
+        {
+          "lang": "en",
+          "word": "world championships",
+          "pos": "noun",
+          "ko": "세계선수권대회",
+          "example": "The world championships began on Tuesday.",
+          "example_ko": "세계선수권이 화요일에 시작했어요.",
+          "note_ko": "복수형으로 써요. world champion = 세계 챔피언."
+        },
+        {
+          "lang": "en",
+          "word": "break a record",
+          "pos": "verb",
+          "ko": "기록을 깨다",
+          "example": "He broke his own record.",
+          "example_ko": "그는 자기 기록을 깼어요.",
+          "note_ko": "break - broke - broken. 신기록 = a new record. smash a record는 큰 폭 경신."
+        },
+        {
+          "lang": "en",
+          "word": "world record",
+          "pos": "noun",
+          "ko": "세계기록",
+          "example": "He set a new world record.",
+          "example_ko": "그는 새 세계기록을 세웠어요.",
+          "note_ko": "set a world record = 세계기록을 세우다."
+        },
+        {
+          "lang": "en",
+          "word": "smash",
+          "pos": "verb",
+          "ko": "산산이 부수다, 크게 경신하다",
+          "example": "He smashed the record.",
+          "example_ko": "그는 기록을 크게 깼어요.",
+          "note_ko": "기록을 큰 폭으로 깰 때 흔히 써요. 비슷한 말 shatter."
+        },
+        {
+          "lang": "en",
+          "word": "gold medal",
+          "pos": "noun",
+          "ko": "금메달",
+          "example": "She won a gold medal.",
+          "example_ko": "그녀는 금메달을 땄어요.",
+          "note_ko": "silver(은), bronze(동). gold는 gold로 줄여 써요."
+        },
+        {
+          "lang": "en",
+          "word": "title",
+          "pos": "noun",
+          "ko": "타이틀, 우승",
+          "example": "It was his first world title.",
+          "example_ko": "그것은 그의 첫 세계 타이틀이었어요.",
+          "note_ko": "win a title = 타이틀을 따다. 제목이라는 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "dig deeper",
+          "pos": "phrase",
+          "ko": "더 깊이 파고들다, 더 힘을 내다",
+          "example": "That pushed me to dig deeper.",
+          "example_ko": "그것이 나를 더 힘내게 했어요.",
+          "note_ko": "dig deep = 있는 힘을 다 쏟다. 숙어."
+        },
+        {
+          "lang": "en",
+          "word": "finish",
+          "pos": "verb",
+          "ko": "(어떤 기록으로) 들어오다, 끝내다",
+          "example": "He finished in under two minutes.",
+          "example_ko": "그는 2분 안에 들어왔어요.",
+          "note_ko": "finish first = 1등으로 들어오다. 명사 finish = 결승선."
+        },
+        {
+          "lang": "en",
+          "word": "pool",
+          "pos": "noun",
+          "ko": "수영장",
+          "example": "The pool is 25 metres long.",
+          "example_ko": "그 수영장은 길이가 25미터예요.",
+          "note_ko": "swimming pool의 줄임말. 당구(pool)·웅덩이 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "European record",
+          "pos": "noun",
+          "ko": "유럽 신기록",
+          "example": "Three European records fell.",
+          "example_ko": "유럽 신기록 3개가 나왔어요.",
+          "note_ko": "record이 fall(무너지다)한다고 표현. records fall = 기록이 깨지다."
+        },
+        {
+          "lang": "fr",
+          "word": "un nageur",
+          "pos": "nom masculin",
+          "ko": "수영 선수",
+          "example": "Le nageur français a gagné.",
+          "example_ko": "프랑스 수영 선수가 이겼어요.",
+          "note_ko": "여성형 une nageuse. nager = 수영하다."
+        },
+        {
+          "lang": "fr",
+          "word": "le 200 m 4 nages",
+          "pos": "nom masculin",
+          "ko": "개인혼영 200m",
+          "example": "Il a gagné le 200 m 4 nages.",
+          "example_ko": "그는 개인혼영 200m에서 우승했어요.",
+          "note_ko": "4 nages = 네 가지 영법. nage = 수영법."
+        },
+        {
+          "lang": "fr",
+          "word": "le petit bassin",
+          "pos": "nom masculin",
+          "ko": "단수로(25m 수영장)",
+          "example": "Les Mondiaux en petit bassin.",
+          "example_ko": "단수로 세계선수권이에요.",
+          "note_ko": "반대는 le grand bassin(50m). un bassin = 수영장·대야."
+        },
+        {
+          "lang": "fr",
+          "word": "les championnats du monde",
+          "pos": "nom masculin pluriel",
+          "ko": "세계선수권",
+          "example": "Les championnats du monde ont commencé.",
+          "example_ko": "세계선수권이 시작됐어요.",
+          "note_ko": "줄여서 les Mondiaux. un champion du monde = 세계 챔피언."
+        },
+        {
+          "lang": "fr",
+          "word": "battre un record",
+          "pos": "locution",
+          "ko": "기록을 깨다",
+          "example": "Il bat son propre record.",
+          "example_ko": "그는 자기 기록을 깨요.",
+          "note_ko": "battre = 이기다·치다. un record battu = 깨진 기록."
+        },
+        {
+          "lang": "fr",
+          "word": "un record du monde",
+          "pos": "nom masculin",
+          "ko": "세계기록",
+          "example": "Un record du monde pulvérisé.",
+          "example_ko": "세계기록이 크게 깨졌어요.",
+          "note_ko": "établir un record = 기록을 세우다."
+        },
+        {
+          "lang": "fr",
+          "word": "pulvériser",
+          "pos": "verbe",
+          "ko": "산산이 부수다, 크게 경신하다",
+          "example": "Il pulvérise le record.",
+          "example_ko": "그는 기록을 크게 깨요.",
+          "note_ko": "원래 '가루로 만들다'. 기록을 큰 폭으로 깰 때 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "la médaille d'or",
+          "pos": "nom féminin",
+          "ko": "금메달",
+          "example": "Il décroche la médaille d'or.",
+          "example_ko": "그는 금메달을 따요.",
+          "note_ko": "d'argent(은), de bronze(동). décrocher = (상을) 따내다."
+        },
+        {
+          "lang": "fr",
+          "word": "un titre",
+          "pos": "nom masculin",
+          "ko": "타이틀",
+          "example": "Son premier titre mondial.",
+          "example_ko": "그의 첫 세계 타이틀이에요.",
+          "note_ko": "titre는 '제목'이라는 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "se dépasser",
+          "pos": "verbe",
+          "ko": "자기 한계를 넘다",
+          "example": "La course l'a poussé à se dépasser.",
+          "example_ko": "그 경주가 그를 한계 이상으로 이끌었어요.",
+          "note_ko": "dépasser = 넘다·추월하다. 재귀형은 한계 돌파."
+        },
+        {
+          "lang": "fr",
+          "word": "parcourir",
+          "pos": "verbe",
+          "ko": "(거리를) 가다, 헤엄쳐 가다",
+          "example": "Il parcourt la distance en moins de deux minutes.",
+          "example_ko": "그는 2분 안에 그 거리를 가요.",
+          "note_ko": "parcourir une distance = 거리를 가다."
+        },
+        {
+          "lang": "fr",
+          "word": "un bassin",
+          "pos": "nom masculin",
+          "ko": "수영장 레인, 풀",
+          "example": "Un bassin de 25 mètres.",
+          "example_ko": "25미터 풀이에요.",
+          "note_ko": "la piscine = 수영장 시설 전체."
+        },
+        {
+          "lang": "fr",
+          "word": "tomber",
+          "pos": "verbe",
+          "ko": "(기록이) 깨지다, 떨어지다",
+          "example": "Les records sont tombés.",
+          "example_ko": "기록들이 깨졌어요.",
+          "note_ko": "tomber는 être 동사로 복합과거를 만들어요. 'les records tombent'는 기록 경신 표현."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'short-course' pool is…",
+          "choices": [
+            "25 metres long",
+            "50 metres long",
+            "very deep"
+          ],
+          "answer": 0,
+          "explain_ko": "short-course = 25m 수영장."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « petit bassin » mesure…",
+          "choices": [
+            "25 mètres",
+            "50 mètres",
+            "10 mètres"
+          ],
+          "answer": 0,
+          "explain_ko": "petit bassin = 25m 수영장."
+        }
+      ],
+      "sources": [
+        {
+          "name": "France 24 FR (summary only, page blocked)",
+          "url": "https://www.france24.com/fr/sports/20261201-mondiaux-en-petit-bassin-l%C3%A9on-marchand-en-or-avec-un-record-du-monde-sur-200-m-4-nages",
+          "accessed": "2026-12-02"
+        },
+        {
+          "name": "Le Monde (headline and summary only)",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/01/leon-marchand-pulverise-son-record-du-monde-sur-200-m-4-nages-et-s-offre-un-premier-titre-mondial-en-petit-bassin_6817196_3242.html",
+          "accessed": "2026-12-02"
+        },
+        {
+          "name": "English headlines via Google News (Olympics.com, European Aquatics, AFP)",
+          "url": "https://news.google.com/search?q=Leon+Marchand+world+record+200m+individual+medley+Beijing&hl=en-GB&gl=GB&ceid=GB:en",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-02",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-01/9a3dedab8c0e5167.mp3",
+            "2026-12-01/18972486fd79c9e7.mp3",
+            "2026-12-01/e8b62914b8461fc7.mp3"
+          ],
+          "normal": [
+            "2026-12-01/6d3c67eac04d3b19.mp3",
+            "2026-12-01/117a536f911042a7.mp3",
+            "2026-12-01/71be79c926d070b2.mp3",
+            "2026-12-01/4fae966a088b7ee4.mp3",
+            "2026-12-01/20a0df9d8dca0133.mp3",
+            "2026-12-01/583d66ac63291cfe.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-01/8065206faa07a4c2.mp3",
+            "2026-12-01/ea53eec46e20741c.mp3",
+            "2026-12-01/4df9b4d6700aab22.mp3"
+          ],
+          "normal": [
+            "2026-12-01/ccd6b12e564393cf.mp3",
+            "2026-12-01/f9581a2edb867db9.mp3",
+            "2026-12-01/beefb3d8c0ce9f44.mp3",
+            "2026-12-01/d0ffccd23e9d465f.mp3",
+            "2026-12-01/25b3f61790d26833.mp3",
+            "2026-12-01/83022ae7817dfd87.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-01/e3ea1fab9787619e.mp3",
+          "2026-12-01/88c895d28e657aa3.mp3",
+          "2026-12-01/e6e3a0b1a71b4420.mp3",
+          "2026-12-01/2ea4842fd041c38a.mp3",
+          "2026-12-01/51594d69071fb8c1.mp3",
+          "2026-12-01/a893acd59dbe42af.mp3",
+          "2026-12-01/70ada52925f52b06.mp3",
+          "2026-12-01/4b8b03c8d7502b1f.mp3",
+          "2026-12-01/a42df8c19ce54f50.mp3",
+          "2026-12-01/d2b197d43475753e.mp3",
+          "2026-12-01/36db355f0b531abe.mp3",
+          "2026-12-01/f4d255ffc362a1aa.mp3",
+          "2026-12-01/57be0d9233f16d36.mp3",
+          "2026-12-01/ba0f2ea5a9c5e946.mp3",
+          "2026-12-01/4a2e8135d02f02f4.mp3",
+          "2026-12-01/b48640babe25a07e.mp3",
+          "2026-12-01/aab50b46922b7ef3.mp3",
+          "2026-12-01/2117f1ab6bb1b187.mp3",
+          "2026-12-01/634be1429179c0c8.mp3",
+          "2026-12-01/524283a6dcf49d53.mp3",
+          "2026-12-01/2a3cb4b2adfa4252.mp3",
+          "2026-12-01/5e9b3d7142b0f034.mp3",
+          "2026-12-01/5df98f71c2701dda.mp3",
+          "2026-12-01/36346f573c715e5e.mp3",
+          "2026-12-01/bc8bf309fd5745fd.mp3",
+          "2026-12-01/21d77b54d3caf6d4.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.132,
+              0.22,
+              0.397,
+              0.486,
+              0.663,
+              0.752
+            ],
+            [
+              0.277,
+              0.364,
+              0.452,
+              0.54,
+              0.628,
+              0.715
+            ],
+            [
+              0.215,
+              0.294,
+              0.451,
+              0.529,
+              0.608,
+              0.686,
+              0.765,
+              0.843
+            ]
+          ],
+          "normal": [
+            [
+              0.065,
+              0.099,
+              0.166,
+              0.199,
+              0.266,
+              0.299,
+              0.333,
+              0.366,
+              0.4,
+              0.533,
+              0.6,
+              0.634,
+              0.667,
+              0.734,
+              0.768,
+              0.868,
+              0.901
+            ],
+            [
+              0.067,
+              0.098,
+              0.129,
+              0.161,
+              0.192,
+              0.223,
+              0.286,
+              0.318,
+              0.38,
+              0.412,
+              0.511,
+              0.623,
+              0.661,
+              0.698,
+              0.773,
+              0.884
+            ],
+            [
+              0.053,
+              0.08,
+              0.108,
+              0.136,
+              0.163,
+              0.191,
+              0.219,
+              0.246,
+              0.274,
+              0.329,
+              0.374,
+              0.406,
+              0.439,
+              0.503,
+              0.535,
+              0.568,
+              0.632,
+              0.664,
+              0.697,
+              0.794,
+              0.826,
+              0.858,
+              0.923
+            ],
+            [
+              0.082,
+              0.124,
+              0.165,
+              0.207,
+              0.248,
+              0.29,
+              0.331,
+              0.373,
+              0.414,
+              0.456,
+              0.497,
+              0.659,
+              0.7,
+              0.78,
+              0.821
+            ],
+            [
+              0.049,
+              0.111,
+              0.141,
+              0.172,
+              0.203,
+              0.296,
+              0.357,
+              0.419,
+              0.45,
+              0.481,
+              0.588,
+              0.615,
+              0.642,
+              0.669,
+              0.696,
+              0.75,
+              0.777,
+              0.804,
+              0.831,
+              0.858,
+              0.885,
+              0.913
+            ],
+            [
+              0.061,
+              0.126,
+              0.159,
+              0.256,
+              0.289,
+              0.322,
+              0.354,
+              0.387,
+              0.419,
+              0.452,
+              0.485,
+              0.617,
+              0.712,
+              0.744,
+              0.776,
+              0.904
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.205,
+              0.261,
+              0.373,
+              0.484,
+              0.54,
+              0.652,
+              0.708,
+              0.82
+            ],
+            [
+              0.252,
+              0.311,
+              0.37,
+              0.487,
+              0.546,
+              0.605,
+              0.723,
+              0.782
+            ],
+            [
+              0.284,
+              0.404,
+              0.464,
+              0.584,
+              0.644,
+              0.704
+            ]
+          ],
+          "normal": [
+            [
+              0.072,
+              0.1,
+              0.155,
+              0.211,
+              0.239,
+              0.294,
+              0.322,
+              0.405,
+              0.433,
+              0.489,
+              0.517,
+              0.544,
+              0.572,
+              0.6,
+              0.683,
+              0.711,
+              0.739,
+              0.767,
+              0.822,
+              0.878,
+              0.906
+            ],
+            [
+              0.079,
+              0.107,
+              0.136,
+              0.193,
+              0.222,
+              0.251,
+              0.308,
+              0.337,
+              0.365,
+              0.394,
+              0.451,
+              0.48,
+              0.588,
+              0.63,
+              0.673,
+              0.716,
+              0.802,
+              0.844
+            ],
+            [
+              0.071,
+              0.098,
+              0.126,
+              0.181,
+              0.209,
+              0.264,
+              0.292,
+              0.347,
+              0.456,
+              0.485,
+              0.544,
+              0.574,
+              0.632,
+              0.662,
+              0.691,
+              0.721,
+              0.75,
+              0.809,
+              0.838
+            ],
+            [
+              0.077,
+              0.118,
+              0.158,
+              0.199,
+              0.24,
+              0.28,
+              0.321,
+              0.402,
+              0.443,
+              0.484,
+              0.686,
+              0.721,
+              0.756,
+              0.863
+            ],
+            [
+              0.084,
+              0.106,
+              0.127,
+              0.149,
+              0.17,
+              0.235,
+              0.257,
+              0.278,
+              0.321,
+              0.364,
+              0.386,
+              0.429,
+              0.472,
+              0.494,
+              0.588,
+              0.607,
+              0.626,
+              0.645,
+              0.682,
+              0.701,
+              0.72,
+              0.738,
+              0.776,
+              0.813,
+              0.851,
+              0.87
+            ],
+            [
+              0.061,
+              0.125,
+              0.157,
+              0.189,
+              0.221,
+              0.253,
+              0.285,
+              0.317,
+              0.381,
+              0.413,
+              0.446,
+              0.597,
+              0.68,
+              0.722,
+              0.764
+            ]
+          ]
+        }
+      }
     }
   ],
   "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
