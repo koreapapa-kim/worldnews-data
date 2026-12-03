@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-02",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-02-01",
+          "ko": "미국, 학교 급식 기준 대폭 개편 제안…단백질 늘리고 당 줄인다",
+          "en": "US Proposes Overhaul of School Lunch Standards: More Protein, Less Sugar",
+          "fr": "Les États-Unis proposent une refonte des repas scolaires : plus de protéines, moins de sucre",
+          "category": "health",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-02-02",
+          "ko": "MLB 직장폐쇄 시작…구단과 선수노조 합의 불발",
+          "en": "MLB Lockout Begins After Owners and Players Fail to Agree on a Deal",
+          "fr": "Le lock-out de la MLB commence après l'échec des négociations entre propriétaires et joueurs",
+          "category": "sports",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-02-03",
+          "ko": "칠레 법원, 아타카마 유적에서 사진 찍은 프랑스 선수 14명 석방",
+          "en": "Chile Frees 14 French Runners Held Over Posing at Atacama Giant Site",
+          "fr": "Le Chili libère 14 coureurs français arrêtés après une pose sur le site du Géant d'Atacama",
+          "category": "society",
+          "country": "CL"
+        },
+        {
+          "id": "2026-12-02-04",
+          "ko": "억만장자 투자자이자 자선가 워런 버핏, 96세로 별세",
+          "en": "Warren Buffett, Billionaire Investor and Philanthropist, Dies Aged 96",
+          "fr": "Warren Buffett, milliardaire, investisseur et philanthrope, meurt à 96 ans",
+          "category": "economy",
+          "country": "US"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "count": 4,
       "headlines": [
@@ -1358,6 +1396,6 @@
       ]
     }
   ],
-  "latest": "2026-12-01",
-  "updated_at": "2026-12-02T13:43:52.627Z"
+  "latest": "2026-12-02",
+  "updated_at": "2026-12-03T01:01:10.830Z"
 }

@@ -1,0 +1,3091 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "stories": [
+    {
+      "id": "2026-12-02-01",
+      "category": "health",
+      "region": {
+        "country": "US",
+        "city": "Washington",
+        "lat": 38.9,
+        "lng": -77.04
+      },
+      "headline": {
+        "en": "US Proposes Overhaul of School Lunch Standards: More Protein, Less Sugar",
+        "ko": "미국, 학교 급식 기준 대폭 개편 제안…단백질 늘리고 당 줄인다",
+        "fr": "Les États-Unis proposent une refonte des repas scolaires : plus de protéines, moins de sucre"
+      },
+      "hook": {
+        "en": "Would you trade ultra-processed snacks for real food at lunch?",
+        "ko": "점심에 초가공 간식 대신 진짜 음식을 먹겠어요?",
+        "fr": "Échangeriez-vous des en-cas ultratransformés contre de vrais aliments à la cantine ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The US wants healthier school lunches.",
+            "There would be more protein and less sugar.",
+            "People can share their opinions for a month."
+          ],
+          "easy_ko": [
+            "미국이 더 건강한 학교 급식을 원해요.",
+            "단백질은 늘고 설탕은 줄어요.",
+            "사람들은 한 달 동안 의견을 낼 수 있어요."
+          ],
+          "normal": [
+            "The Trump administration has proposed an overhaul of US school meal standards, calling for more protein, stricter limits on added sugar and fewer ultra-processed foods.",
+            "The plan, announced by Agriculture Secretary Brooke Rollins and Health Secretary Robert F. Kennedy Jr., would affect more than nine billion meals a year served through federal child nutrition programs.",
+            "It would promote whole foods, prohibit deep-fat frying and improve snack options in school cafeterias.",
+            "Officials also unveiled a draft definition of ultra-processed foods to guide scientific research on how food processing affects health.",
+            "Both proposals will be open for public comment for thirty days before they are finalized.",
+            "The announcement comes as enrollment in the Snap food-aid program is declining after tighter restrictions, and more than a million children have lost benefits."
+          ],
+          "normal_ko": [
+            "트럼프 행정부가 미국 학교 급식 기준을 대폭 개편하자고 제안했습니다. 단백질은 늘리고, 첨가당은 더 엄격하게 제한하고, 초가공식품은 줄이자는 내용입니다.",
+            "이 계획은 브룩 롤린스 농무장관과 로버트 F. 케네디 주니어 보건장관이 발표했고, 연방 아동 영양 프로그램을 통해 매년 제공되는 90억 끼 넘는 급식에 영향을 줍니다.",
+            "통곡물·채소 같은 자연식품을 장려하고, 기름에 튀기는 조리를 금지하며, 학교 매점의 간식 선택지를 개선합니다.",
+            "당국은 식품 가공이 건강에 어떤 영향을 주는지 연구하는 데 쓰도록 초가공식품의 정의 초안도 함께 공개했습니다.",
+            "두 제안 모두 30일 동안 의견을 받은 뒤에 확정됩니다.",
+            "이번 발표는 강화된 제한 이후 식비 지원 프로그램(Snap) 가입자가 줄고 있고, 100만 명이 넘는 아동이 혜택을 잃은 시점에 나왔습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Les États-Unis veulent des repas scolaires plus sains.",
+            "Il y aurait plus de protéines et moins de sucre.",
+            "Le public peut donner son avis pendant un mois."
+          ],
+          "normal": [
+            "L'administration Trump a proposé une refonte des normes des repas scolaires américains, avec plus de protéines, des limites plus strictes sur les sucres ajoutés et moins d'aliments ultratransformés.",
+            "Le plan, annoncé par la secrétaire à l'Agriculture Brooke Rollins et le secrétaire à la Santé Robert F. Kennedy Jr., toucherait plus de neuf milliards de repas par an servis dans le cadre de programmes fédéraux de nutrition infantile.",
+            "Il favoriserait les aliments complets, interdirait la friture et améliorerait les en-cas dans les cantines scolaires.",
+            "Les responsables ont aussi dévoilé un projet de définition des aliments ultratransformés, destiné à guider la recherche scientifique sur l'effet de la transformation des aliments sur la santé.",
+            "Les deux propositions seront ouvertes aux commentaires du public pendant trente jours avant d'être finalisées.",
+            "L'annonce intervient alors que les inscriptions au programme d'aide alimentaire Snap reculent après un durcissement des restrictions, et que plus d'un million d'enfants ont perdu leurs aides."
+          ],
+          "normal_ko": [
+            "트럼프 행정부가 미국 학교 급식 기준을 대폭 개편하자고 제안했습니다. 단백질은 늘리고, 첨가당은 더 엄격하게 제한하고, 초가공식품은 줄이자는 내용입니다.",
+            "이 계획은 브룩 롤린스 농무장관과 로버트 F. 케네디 주니어 보건장관이 발표했고, 연방 아동 영양 프로그램을 통해 매년 제공되는 90억 끼 넘는 급식에 영향을 줍니다.",
+            "통곡물·채소 같은 자연식품을 장려하고, 기름에 튀기는 조리를 금지하며, 학교 매점의 간식 선택지를 개선합니다.",
+            "당국은 식품 가공이 건강에 어떤 영향을 주는지 연구하는 데 쓰도록 초가공식품의 정의 초안도 함께 공개했습니다.",
+            "두 제안 모두 30일 동안 의견을 받은 뒤에 확정됩니다.",
+            "이번 발표는 강화된 제한 이후 식비 지원 프로그램(Snap) 가입자가 줄고 있고, 100만 명이 넘는 아동이 혜택을 잃은 시점에 나왔습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "'초가공식품(ultra-processed food)'은 공장에서 첨가물과 여러 단계의 가공을 거쳐 만든 과자·탄산음료·즉석식품 같은 것을 말해요. 이번 정의 초안은 연구의 기준을 만들기 위한 것이고, 아직 확정된 규칙이 아닙니다. Snap은 저소득층 식비 지원 제도로, 급식 개편과는 별개이지만 같은 날 함께 지적된 배경이에요. 본문은 Guardian 한 곳만 읽었고, 수치(90억 끼, 30일, 62%)는 Guardian이 인용한 자료입니다. 학교급식협회의 반응은 아직 실리지 않았습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "overhaul",
+          "pos": "noun",
+          "ko": "대대적인 개편",
+          "example": "The plan is an overhaul of school meals.",
+          "example_ko": "그 계획은 학교 급식의 대대적 개편이에요.",
+          "note_ko": "동사로도 overhaul(철저히 점검·개혁하다). 원래 기계를 분해 점검한다는 뜻."
+        },
+        {
+          "lang": "en",
+          "word": "added sugar",
+          "pos": "noun",
+          "ko": "첨가당",
+          "example": "They want stricter limits on added sugar.",
+          "example_ko": "그들은 첨가당에 더 엄격한 제한을 원해요.",
+          "note_ko": "과일 속 자연당과 달리 제조 때 따로 넣은 설탕."
+        },
+        {
+          "lang": "en",
+          "word": "ultra-processed",
+          "pos": "adjective",
+          "ko": "초가공의",
+          "example": "Fewer ultra-processed foods are planned.",
+          "example_ko": "초가공식품을 줄일 계획이에요.",
+          "note_ko": "과자·즉석식품 등. process = 가공하다."
+        },
+        {
+          "lang": "en",
+          "word": "federal",
+          "pos": "adjective",
+          "ko": "연방의",
+          "example": "It is a federal program.",
+          "example_ko": "연방 정부 프로그램이에요.",
+          "note_ko": "미국에서 state(주)와 구분되는 중앙 정부 차원."
+        },
+        {
+          "lang": "en",
+          "word": "nutrition",
+          "pos": "noun",
+          "ko": "영양",
+          "example": "Child nutrition programs serve meals.",
+          "example_ko": "아동 영양 프로그램이 급식을 제공해요.",
+          "note_ko": "형용사 nutritious(영양가 있는), nutritional(영양의)."
+        },
+        {
+          "lang": "en",
+          "word": "whole foods",
+          "pos": "noun",
+          "ko": "자연식품, 가공을 최소화한 식품",
+          "example": "The plan promotes whole foods.",
+          "example_ko": "계획은 자연식품을 장려해요.",
+          "note_ko": "채소·과일·통곡물처럼 가공을 거의 안 한 식품."
+        },
+        {
+          "lang": "en",
+          "word": "prohibit",
+          "pos": "verb",
+          "ko": "금지하다",
+          "example": "It would prohibit deep-fat frying.",
+          "example_ko": "기름에 튀기는 조리를 금지할 거예요.",
+          "note_ko": "ban보다 격식 있는 말. 명사 prohibition."
+        },
+        {
+          "lang": "en",
+          "word": "deep-fat frying",
+          "pos": "noun",
+          "ko": "기름에 푹 담가 튀기기",
+          "example": "Deep-fat frying would be banned.",
+          "example_ko": "튀김 조리가 금지될 거예요.",
+          "note_ko": "deep-frying이라고도 해요. fry = 튀기다·볶다."
+        },
+        {
+          "lang": "en",
+          "word": "cafeteria",
+          "pos": "noun",
+          "ko": "(학교) 식당",
+          "example": "Snacks in school cafeterias would improve.",
+          "example_ko": "학교 식당의 간식이 나아질 거예요.",
+          "note_ko": "셀프서비스 식당. 영국식은 canteen."
+        },
+        {
+          "lang": "en",
+          "word": "unveil",
+          "pos": "verb",
+          "ko": "공개하다, 발표하다",
+          "example": "Officials unveiled a draft definition.",
+          "example_ko": "당국은 정의 초안을 공개했어요.",
+          "note_ko": "원래 덮개(veil)를 벗기다. 새 계획·제품 공개에 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "draft",
+          "pos": "noun",
+          "ko": "초안",
+          "example": "A draft definition was released.",
+          "example_ko": "정의 초안이 공개됐어요.",
+          "note_ko": "아직 확정 전의 문서. 동사로 '초안을 쓰다'도 돼요."
+        },
+        {
+          "lang": "en",
+          "word": "finalize",
+          "pos": "verb",
+          "ko": "확정하다",
+          "example": "They will finalize the rules later.",
+          "example_ko": "그들은 나중에 규칙을 확정할 거예요.",
+          "note_ko": "영국식 철자 finalise. final = 마지막의."
+        },
+        {
+          "lang": "en",
+          "word": "enrollment",
+          "pos": "noun",
+          "ko": "등록, 가입자 수",
+          "example": "Enrollment in the program is declining.",
+          "example_ko": "프로그램 가입자 수가 줄고 있어요.",
+          "note_ko": "enroll = 등록하다. 영국식 enrolment."
+        },
+        {
+          "lang": "fr",
+          "word": "une refonte",
+          "pos": "nom féminin",
+          "ko": "대대적 개편",
+          "example": "Une refonte des repas scolaires.",
+          "example_ko": "학교 급식의 대대적 개편이에요.",
+          "note_ko": "refondre = 다시 만들다. réforme보다 전체를 뜯어고치는 느낌."
+        },
+        {
+          "lang": "fr",
+          "word": "les sucres ajoutés",
+          "pos": "nom masculin pluriel",
+          "ko": "첨가당",
+          "example": "Limiter les sucres ajoutés.",
+          "example_ko": "첨가당을 제한해요.",
+          "note_ko": "le sucre = 설탕. ajouter = 더하다."
+        },
+        {
+          "lang": "fr",
+          "word": "ultratransformé",
+          "pos": "adjectif",
+          "ko": "초가공의",
+          "example": "Des aliments ultratransformés.",
+          "example_ko": "초가공식품이에요.",
+          "note_ko": "여성형 ultratransformée. transformer = 가공하다·바꾸다."
+        },
+        {
+          "lang": "fr",
+          "word": "fédéral",
+          "pos": "adjectif",
+          "ko": "연방의",
+          "example": "Un programme fédéral.",
+          "example_ko": "연방 프로그램이에요.",
+          "note_ko": "남성 복수 fédéraux. 여성형 fédérale."
+        },
+        {
+          "lang": "fr",
+          "word": "la nutrition",
+          "pos": "nom féminin",
+          "ko": "영양",
+          "example": "La nutrition infantile.",
+          "example_ko": "아동 영양이에요.",
+          "note_ko": "nutritif = 영양가 있는."
+        },
+        {
+          "lang": "fr",
+          "word": "des aliments complets",
+          "pos": "nom masculin pluriel",
+          "ko": "가공을 덜 한 식품",
+          "example": "Favoriser les aliments complets.",
+          "example_ko": "가공을 덜 한 식품을 장려해요.",
+          "note_ko": "le pain complet = 통밀빵. complet = 완전한·전체의."
+        },
+        {
+          "lang": "fr",
+          "word": "interdire",
+          "pos": "verbe",
+          "ko": "금지하다",
+          "example": "Interdire la friture.",
+          "example_ko": "튀김을 금지해요.",
+          "note_ko": "interdit = 금지된. une interdiction = 금지."
+        },
+        {
+          "lang": "fr",
+          "word": "la friture",
+          "pos": "nom féminin",
+          "ko": "튀김(조리)",
+          "example": "La friture serait interdite.",
+          "example_ko": "튀김 조리가 금지될 거예요.",
+          "note_ko": "frire = 튀기다. une friteuse = 튀김기."
+        },
+        {
+          "lang": "fr",
+          "word": "une cantine",
+          "pos": "nom féminin",
+          "ko": "(학교) 급식 식당",
+          "example": "Les cantines scolaires.",
+          "example_ko": "학교 급식 식당이에요.",
+          "note_ko": "la cantine scolaire = 학교 급식. déjeuner à la cantine = 급식 먹다."
+        },
+        {
+          "lang": "fr",
+          "word": "dévoiler",
+          "pos": "verbe",
+          "ko": "공개하다",
+          "example": "Les responsables ont dévoilé un projet.",
+          "example_ko": "당국이 계획을 공개했어요.",
+          "note_ko": "le voile = 베일. 원래 베일을 벗기다."
+        },
+        {
+          "lang": "fr",
+          "word": "un projet",
+          "pos": "nom masculin",
+          "ko": "초안, 계획",
+          "example": "Un projet de définition.",
+          "example_ko": "정의 초안이에요.",
+          "note_ko": "un projet de loi = 법안. 문맥에 따라 계획·초안."
+        },
+        {
+          "lang": "fr",
+          "word": "finaliser",
+          "pos": "verbe",
+          "ko": "확정하다, 마무리하다",
+          "example": "Avant d'être finalisées.",
+          "example_ko": "확정되기 전에요.",
+          "note_ko": "finalisé(e)는 과거분사. 비슷한 말 achever."
+        },
+        {
+          "lang": "fr",
+          "word": "une inscription",
+          "pos": "nom féminin",
+          "ko": "등록, 가입",
+          "example": "Les inscriptions reculent.",
+          "example_ko": "가입이 줄어요.",
+          "note_ko": "s'inscrire = 등록하다. reculer = 뒷걸음치다·줄다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If something is 'ultra-processed', it…",
+          "choices": [
+            "has been heavily changed in a factory",
+            "grows in a garden",
+            "is always cold"
+          ],
+          "answer": 0,
+          "explain_ko": "ultra-processed = 공장에서 여러 단계 가공된."
+        },
+        {
+          "lang": "fr",
+          "q": "Un aliment « ultratransformé »…",
+          "choices": [
+            "a été très transformé en usine",
+            "pousse dans un jardin",
+            "est toujours froid"
+          ],
+          "answer": 0,
+          "explain_ko": "ultratransformé = 초가공의."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-03",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-02/29c0eb39ca904786.mp3",
+            "2026-12-02/02c2927184d3ae2f.mp3",
+            "2026-12-02/738f4d7c2c302c50.mp3"
+          ],
+          "normal": [
+            "2026-12-02/6bba9378cd2fce91.mp3",
+            "2026-12-02/f877ca6c8fcd0528.mp3",
+            "2026-12-02/6414ed2e8054ab1f.mp3",
+            "2026-12-02/08033ef9a05aa09e.mp3",
+            "2026-12-02/e6d3143b69dbcd3e.mp3",
+            "2026-12-02/1e3ad0bc2f3588e0.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-02/635662ffbe2536fb.mp3",
+            "2026-12-02/5d7af508cc7cfc23.mp3",
+            "2026-12-02/3ff2a2b20831dedd.mp3"
+          ],
+          "normal": [
+            "2026-12-02/d4aecbc15dd0a15d.mp3",
+            "2026-12-02/41bac8a38a216520.mp3",
+            "2026-12-02/7fb9c9e8080f71d6.mp3",
+            "2026-12-02/3e9d82467e85e2ae.mp3",
+            "2026-12-02/520aceb2f34e409c.mp3",
+            "2026-12-02/bcbe6cca1a79b7c6.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-02/5d1899f3c45466e9.mp3",
+          "2026-12-02/fc98d0a899555fc6.mp3",
+          "2026-12-02/4aa164841323e9f9.mp3",
+          "2026-12-02/df64d9ede86154f3.mp3",
+          "2026-12-02/15fbbcb3c6af39b6.mp3",
+          "2026-12-02/03204e80bbe90b5d.mp3",
+          "2026-12-02/cb5bf359b0d1514f.mp3",
+          "2026-12-02/dce1748a9cb5b0ec.mp3",
+          "2026-12-02/34527e9489274f5e.mp3",
+          "2026-12-02/d7b97bbe70f9499b.mp3",
+          "2026-12-02/f98a364dc739ed64.mp3",
+          "2026-12-02/1f9b92d2298519ad.mp3",
+          "2026-12-02/e75862aa9a4f2358.mp3",
+          "2026-12-02/760397b314c14118.mp3",
+          "2026-12-02/1476573f865fc532.mp3",
+          "2026-12-02/c9b896e31ce6cf06.mp3",
+          "2026-12-02/eb927fd54bf0abad.mp3",
+          "2026-12-02/051a675854e983d5.mp3",
+          "2026-12-02/199b32d3fe28bdb1.mp3",
+          "2026-12-02/f5be1057563b5239.mp3",
+          "2026-12-02/d91554eca493922d.mp3",
+          "2026-12-02/6ab0cec9b97c2347.mp3",
+          "2026-12-02/2caa952860829071.mp3",
+          "2026-12-02/da02022a11add1af.mp3",
+          "2026-12-02/27a02acd22053d80.mp3",
+          "2026-12-02/677ca07d47829a46.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.143,
+              0.286,
+              0.429,
+              0.714,
+              0.857
+            ],
+            [
+              0.189,
+              0.27,
+              0.351,
+              0.433,
+              0.514,
+              0.676,
+              0.757,
+              0.838
+            ],
+            [
+              0,
+              0.093,
+              0.187,
+              0.28,
+              0.373,
+              0.653,
+              0.746,
+              0.839
+            ]
+          ],
+          "normal": [
+            [
+              0.038,
+              0.059,
+              0.079,
+              0.18,
+              0.201,
+              0.241,
+              0.261,
+              0.322,
+              0.343,
+              0.363,
+              0.383,
+              0.403,
+              0.478,
+              0.494,
+              0.502,
+              0.51,
+              0.537,
+              0.593,
+              0.649,
+              0.677,
+              0.705,
+              0.761,
+              0.789,
+              0.845,
+              0.957
+            ],
+            [
+              0,
+              0.028,
+              0.072,
+              0.104,
+              0.12,
+              0.184,
+              0.247,
+              0.263,
+              0.295,
+              0.311,
+              0.327,
+              0.391,
+              0.423,
+              0.451,
+              0.506,
+              0.562,
+              0.582,
+              0.622,
+              0.642,
+              0.662,
+              0.682,
+              0.721,
+              0.741,
+              0.761,
+              0.781,
+              0.801,
+              0.821,
+              0.881,
+              0.901,
+              0.96
+            ],
+            [
+              0.112,
+              0.133,
+              0.153,
+              0.195,
+              0.216,
+              0.253,
+              0.374,
+              0.455,
+              0.495,
+              0.536,
+              0.616,
+              0.657,
+              0.738,
+              0.778,
+              0.819
+            ],
+            [
+              0.022,
+              0.104,
+              0.159,
+              0.213,
+              0.241,
+              0.268,
+              0.377,
+              0.404,
+              0.514,
+              0.541,
+              0.568,
+              0.595,
+              0.677,
+              0.732,
+              0.759,
+              0.786,
+              0.814,
+              0.896,
+              0.95
+            ],
+            [
+              0.05,
+              0.088,
+              0.202,
+              0.24,
+              0.278,
+              0.355,
+              0.393,
+              0.469,
+              0.545,
+              0.583,
+              0.659,
+              0.697,
+              0.773,
+              0.811,
+              0.849
+            ],
+            [
+              0.03,
+              0.053,
+              0.143,
+              0.166,
+              0.188,
+              0.256,
+              0.279,
+              0.301,
+              0.324,
+              0.369,
+              0.414,
+              0.437,
+              0.505,
+              0.55,
+              0.595,
+              0.703,
+              0.725,
+              0.746,
+              0.768,
+              0.789,
+              0.832,
+              0.875,
+              0.896,
+              0.917
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.124,
+              0.186,
+              0.435,
+              0.498,
+              0.56,
+              0.684,
+              0.809,
+              0.871
+            ],
+            [
+              0.229,
+              0.287,
+              0.344,
+              0.459,
+              0.517,
+              0.574,
+              0.689,
+              0.746,
+              0.804,
+              0.861
+            ],
+            [
+              0.173,
+              0.231,
+              0.345,
+              0.403,
+              0.517,
+              0.574,
+              0.689,
+              0.804,
+              0.861
+            ]
+          ],
+          "normal": [
+            [
+              0.045,
+              0.126,
+              0.142,
+              0.158,
+              0.206,
+              0.223,
+              0.255,
+              0.271,
+              0.287,
+              0.303,
+              0.335,
+              0.367,
+              0.464,
+              0.5,
+              0.518,
+              0.536,
+              0.61,
+              0.629,
+              0.666,
+              0.684,
+              0.703,
+              0.721,
+              0.74,
+              0.759,
+              0.814,
+              0.833,
+              0.851,
+              0.907
+            ],
+            [
+              0.034,
+              0.053,
+              0.093,
+              0.134,
+              0.147,
+              0.161,
+              0.201,
+              0.215,
+              0.268,
+              0.282,
+              0.309,
+              0.322,
+              0.336,
+              0.376,
+              0.39,
+              0.403,
+              0.43,
+              0.457,
+              0.471,
+              0.511,
+              0.56,
+              0.601,
+              0.614,
+              0.628,
+              0.641,
+              0.668,
+              0.682,
+              0.709,
+              0.722,
+              0.736,
+              0.763,
+              0.777,
+              0.79,
+              0.804,
+              0.817,
+              0.844,
+              0.885,
+              0.898,
+              0.939
+            ],
+            [
+              0.053,
+              0.078,
+              0.199,
+              0.223,
+              0.296,
+              0.399,
+              0.498,
+              0.523,
+              0.572,
+              0.597,
+              0.721,
+              0.746,
+              0.796,
+              0.821,
+              0.845,
+              0.895
+            ],
+            [
+              0.085,
+              0.1,
+              0.145,
+              0.16,
+              0.19,
+              0.235,
+              0.25,
+              0.28,
+              0.295,
+              0.355,
+              0.37,
+              0.416,
+              0.532,
+              0.576,
+              0.591,
+              0.621,
+              0.636,
+              0.665,
+              0.725,
+              0.74,
+              0.769,
+              0.784,
+              0.799,
+              0.859,
+              0.873,
+              0.918,
+              0.933,
+              0.948
+            ],
+            [
+              0.064,
+              0.096,
+              0.127,
+              0.254,
+              0.317,
+              0.381,
+              0.412,
+              0.507,
+              0.539,
+              0.602,
+              0.666,
+              0.697,
+              0.729,
+              0.792,
+              0.824
+            ],
+            [
+              0.027,
+              0.069,
+              0.131,
+              0.173,
+              0.193,
+              0.214,
+              0.277,
+              0.297,
+              0.339,
+              0.36,
+              0.443,
+              0.464,
+              0.505,
+              0.547,
+              0.568,
+              0.63,
+              0.651,
+              0.738,
+              0.756,
+              0.775,
+              0.794,
+              0.813,
+              0.851,
+              0.888,
+              0.907,
+              0.945,
+              0.964
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-02-02",
+      "category": "sports",
+      "region": {
+        "country": "US",
+        "city": "New York",
+        "lat": 40.75,
+        "lng": -73.99
+      },
+      "headline": {
+        "en": "MLB Lockout Begins After Owners and Players Fail to Agree on a Deal",
+        "ko": "MLB 직장폐쇄 시작…구단과 선수노조 합의 불발",
+        "fr": "Le lock-out de la MLB commence après l'échec des négociations entre propriétaires et joueurs"
+      },
+      "hook": {
+        "en": "Imagine being locked out of your own workplace.",
+        "ko": "내 일터에서 문 밖으로 쫓겨난다고 상상해 보세요.",
+        "fr": "Imaginez-vous interdit d'accès à votre propre lieu de travail."
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Baseball team owners stopped the players from working.",
+            "They could not agree on a new contract.",
+            "The new season might start late."
+          ],
+          "easy_ko": [
+            "야구단 구단주들이 선수들이 일하지 못하게 막았어요.",
+            "새 계약에 합의하지 못했어요.",
+            "새 시즌이 늦게 시작될 수도 있어요."
+          ],
+          "normal": [
+            "Major League Baseball owners have begun a lockout after talks with the players' union failed to produce a new collective bargaining agreement.",
+            "The previous agreement expired at midnight on Wednesday, and a proposed salary cap is the main sticking point.",
+            "During a lockout, players cannot contact their teams or use club facilities.",
+            "Commissioner Rob Manfred said the move was designed to motivate both sides to move towards each other at the bargaining table.",
+            "The players' union accused the owners of holding the game and the fans hostage to their desire for a salary cap.",
+            "It is baseball's tenth work stoppage since 1972, and the start of the 2027 season is now in doubt."
+          ],
+          "normal_ko": [
+            "미국 프로야구(MLB) 구단주들이 선수노조와의 협상에서 새 노사협약을 끌어내지 못하자 직장폐쇄에 들어갔습니다.",
+            "기존 협약은 수요일 자정에 끝났고, 제안된 연봉 상한제가 가장 큰 쟁점입니다.",
+            "직장폐쇄 중에는 선수들이 소속 구단에 연락하거나 구단 시설을 쓸 수 없습니다.",
+            "롭 맨프레드 커미셔너는 이 조치가 협상 테이블에서 양측이 서로 다가서도록 하기 위한 것이라고 말했습니다.",
+            "선수노조는 구단주들이 연봉 상한제를 얻으려고 경기와 팬들을 볼모로 잡고 있다고 비난했습니다.",
+            "1972년 이후 야구계의 열 번째 노사 분규이고, 2027시즌 개막은 이제 불투명해졌습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Les propriétaires des clubs de baseball ont interdit aux joueurs de travailler.",
+            "Ils n'ont pas trouvé d'accord sur un nouveau contrat.",
+            "La nouvelle saison pourrait commencer en retard."
+          ],
+          "normal": [
+            "Les propriétaires de la Ligue majeure de baseball ont déclenché un lock-out après l'échec des discussions avec le syndicat des joueurs sur une nouvelle convention collective.",
+            "L'ancienne convention a expiré à minuit mercredi, et un plafond salarial proposé est le principal point de blocage.",
+            "Pendant un lock-out, les joueurs ne peuvent pas contacter leurs équipes ni utiliser les installations des clubs.",
+            "Le commissaire Rob Manfred a dit que cette mesure visait à pousser les deux camps à se rapprocher à la table des négociations.",
+            "Le syndicat des joueurs a accusé les propriétaires de prendre en otage le jeu et les fans pour imposer un plafond salarial.",
+            "C'est le dixième conflit social du baseball depuis 1972, et le début de la saison 2027 est désormais incertain."
+          ],
+          "normal_ko": [
+            "미국 프로야구(MLB) 구단주들이 선수노조와의 협상에서 새 노사협약을 끌어내지 못하자 직장폐쇄에 들어갔습니다.",
+            "기존 협약은 수요일 자정에 끝났고, 제안된 연봉 상한제가 가장 큰 쟁점입니다.",
+            "직장폐쇄 중에는 선수들이 소속 구단에 연락하거나 구단 시설을 쓸 수 없습니다.",
+            "롭 맨프레드 커미셔너는 이 조치가 협상 테이블에서 양측이 서로 다가서도록 하기 위한 것이라고 말했습니다.",
+            "선수노조는 구단주들이 연봉 상한제를 얻으려고 경기와 팬들을 볼모로 잡고 있다고 비난했습니다.",
+            "1972년 이후 야구계의 열 번째 노사 분규이고, 2027시즌 개막은 이제 불투명해졌습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "직장폐쇄(lockout)는 파업(strike)과 반대로, 회사 쪽이 일터 문을 닫아 노동자가 일하지 못하게 하는 것이에요. MLB는 구단주와 선수노조가 몇 년마다 노사협약(CBA)을 새로 맺는데, 이번에는 연봉 상한제를 두고 맞서고 있습니다. 구단 측은 협상을 움직이게 하려는 조치라고 하고, 노조는 구단이 오래전부터 계획했다고 비판합니다. 스프링캠프는 2월 19일, 개막은 3월 24일 예정이며 합의되면 시즌은 정상적으로 열릴 수 있어요. 인용은 BBC가 전한 것입니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "lockout",
+          "pos": "noun",
+          "ko": "직장폐쇄",
+          "example": "A lockout has begun.",
+          "example_ko": "직장폐쇄가 시작됐어요.",
+          "note_ko": "회사가 노동자를 못 들어오게 막는 것. 노동자가 일을 멈추는 strike(파업)와 반대."
+        },
+        {
+          "lang": "en",
+          "word": "union",
+          "pos": "noun",
+          "ko": "노동조합",
+          "example": "The players' union rejected the offer.",
+          "example_ko": "선수노조가 제안을 거절했어요.",
+          "note_ko": "trade union이라고도 해요. 미국에선 labor union."
+        },
+        {
+          "lang": "en",
+          "word": "collective bargaining agreement",
+          "pos": "noun",
+          "ko": "단체협약, 노사협약",
+          "example": "They failed to reach a collective bargaining agreement.",
+          "example_ko": "그들은 노사협약에 이르지 못했어요.",
+          "note_ko": "약칭 CBA. 노조와 회사가 협상해 맺는 근로 조건 계약."
+        },
+        {
+          "lang": "en",
+          "word": "expire",
+          "pos": "verb",
+          "ko": "만료되다",
+          "example": "The old agreement expired at midnight.",
+          "example_ko": "옛 협약이 자정에 만료됐어요.",
+          "note_ko": "명사 expiry/expiration. 여권·쿠폰·계약에 모두 써요."
+        },
+        {
+          "lang": "en",
+          "word": "salary cap",
+          "pos": "noun",
+          "ko": "연봉 상한(제)",
+          "example": "A salary cap is the main issue.",
+          "example_ko": "연봉 상한이 핵심 쟁점이에요.",
+          "note_ko": "팀이 선수 연봉에 쓸 수 있는 최대 금액. cap = 상한."
+        },
+        {
+          "lang": "en",
+          "word": "sticking point",
+          "pos": "noun",
+          "ko": "(협상의) 걸림돌, 쟁점",
+          "example": "The cap is the main sticking point.",
+          "example_ko": "상한제가 가장 큰 걸림돌이에요.",
+          "note_ko": "합의가 안 되게 막는 문제. stick = 걸려 붙다."
+        },
+        {
+          "lang": "en",
+          "word": "facilities",
+          "pos": "noun",
+          "ko": "시설",
+          "example": "Players cannot use team facilities.",
+          "example_ko": "선수들은 구단 시설을 쓸 수 없어요.",
+          "note_ko": "복수형으로 써요. training facilities = 훈련 시설."
+        },
+        {
+          "lang": "en",
+          "word": "commissioner",
+          "pos": "noun",
+          "ko": "(프로 스포츠) 커미셔너, 위원장",
+          "example": "The commissioner wrote a letter.",
+          "example_ko": "커미셔너가 편지를 썼어요.",
+          "note_ko": "리그의 최고 책임자. 일반적으로는 위원·청장 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "bargaining table",
+          "pos": "noun",
+          "ko": "협상 테이블",
+          "example": "Both sides sit at the bargaining table.",
+          "example_ko": "양측이 협상 테이블에 앉아요.",
+          "note_ko": "bargain = 흥정·교섭하다. 노사 협상에서 자주 쓰는 표현."
+        },
+        {
+          "lang": "en",
+          "word": "accuse",
+          "pos": "verb",
+          "ko": "비난하다, 고발하다",
+          "example": "The union accused the owners of bad faith.",
+          "example_ko": "노조는 구단주들을 비난했어요.",
+          "note_ko": "accuse A of B = A를 B로 비난하다. 명사 accusation."
+        },
+        {
+          "lang": "en",
+          "word": "hostage",
+          "pos": "noun",
+          "ko": "인질, 볼모",
+          "example": "They hold the fans hostage.",
+          "example_ko": "그들은 팬들을 볼모로 잡고 있어요.",
+          "note_ko": "hold ~ hostage = ~을 인질로 잡다. 비유로도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "work stoppage",
+          "pos": "noun",
+          "ko": "작업 중단, 노사 분규",
+          "example": "It is the tenth work stoppage since 1972.",
+          "example_ko": "1972년 이후 열 번째 분규예요.",
+          "note_ko": "파업과 직장폐쇄를 아우르는 말."
+        },
+        {
+          "lang": "en",
+          "word": "in doubt",
+          "pos": "phrase",
+          "ko": "불확실한",
+          "example": "The season is in doubt.",
+          "example_ko": "시즌이 불투명해요.",
+          "note_ko": "be in doubt = 확실하지 않다. without doubt = 틀림없이."
+        },
+        {
+          "lang": "fr",
+          "word": "un lock-out",
+          "pos": "nom masculin",
+          "ko": "직장폐쇄",
+          "example": "Un lock-out a commencé.",
+          "example_ko": "직장폐쇄가 시작됐어요.",
+          "note_ko": "영어에서 온 말. 파업은 une grève."
+        },
+        {
+          "lang": "fr",
+          "word": "un syndicat",
+          "pos": "nom masculin",
+          "ko": "노동조합",
+          "example": "Le syndicat des joueurs refuse.",
+          "example_ko": "선수노조가 거부해요.",
+          "note_ko": "syndical = 노조의. un syndiqué = 조합원."
+        },
+        {
+          "lang": "fr",
+          "word": "une convention collective",
+          "pos": "nom féminin",
+          "ko": "단체협약",
+          "example": "Une nouvelle convention collective.",
+          "example_ko": "새 단체협약이에요.",
+          "note_ko": "convention = 협약·합의. collectif = 집단의."
+        },
+        {
+          "lang": "fr",
+          "word": "expirer",
+          "pos": "verbe",
+          "ko": "만료되다",
+          "example": "La convention a expiré.",
+          "example_ko": "협약이 만료됐어요.",
+          "note_ko": "l'expiration = 만료. 비슷한 말 arriver à échéance."
+        },
+        {
+          "lang": "fr",
+          "word": "un plafond salarial",
+          "pos": "nom masculin",
+          "ko": "연봉 상한",
+          "example": "Un plafond salarial est proposé.",
+          "example_ko": "연봉 상한이 제안됐어요.",
+          "note_ko": "un plafond = 천장·상한. le salaire = 급여."
+        },
+        {
+          "lang": "fr",
+          "word": "un point de blocage",
+          "pos": "nom masculin",
+          "ko": "걸림돌",
+          "example": "Le principal point de blocage.",
+          "example_ko": "가장 큰 걸림돌이에요.",
+          "note_ko": "bloquer = 막다. un point d'accroche와 달리 부정적."
+        },
+        {
+          "lang": "fr",
+          "word": "des installations",
+          "pos": "nom féminin pluriel",
+          "ko": "시설",
+          "example": "Les installations des clubs.",
+          "example_ko": "구단 시설이에요.",
+          "note_ko": "installer = 설치하다. 스포츠 시설은 les équipements sportifs도."
+        },
+        {
+          "lang": "fr",
+          "word": "un commissaire",
+          "pos": "nom masculin",
+          "ko": "위원, 커미셔너",
+          "example": "Le commissaire de la ligue.",
+          "example_ko": "리그의 커미셔너예요.",
+          "note_ko": "경찰서장 un commissaire de police 같은 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "la table des négociations",
+          "pos": "nom féminin",
+          "ko": "협상 테이블",
+          "example": "Revenir à la table des négociations.",
+          "example_ko": "협상 테이블로 돌아와요.",
+          "note_ko": "négocier = 협상하다. une négociation = 협상."
+        },
+        {
+          "lang": "fr",
+          "word": "accuser",
+          "pos": "verbe",
+          "ko": "비난하다, 고발하다",
+          "example": "Le syndicat accuse les propriétaires.",
+          "example_ko": "노조가 구단주들을 비난해요.",
+          "note_ko": "accuser qqn de + 명사/동사. une accusation = 비난·기소."
+        },
+        {
+          "lang": "fr",
+          "word": "un otage",
+          "pos": "nom masculin",
+          "ko": "인질",
+          "example": "Prendre le jeu en otage.",
+          "example_ko": "경기를 볼모로 잡아요.",
+          "note_ko": "prendre en otage = 인질로 잡다. 비유로도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "un conflit social",
+          "pos": "nom masculin",
+          "ko": "노사 분규",
+          "example": "Un nouveau conflit social.",
+          "example_ko": "또 하나의 노사 분규예요.",
+          "note_ko": "social = 사회의·노사의. une grève = 파업."
+        },
+        {
+          "lang": "fr",
+          "word": "incertain",
+          "pos": "adjectif",
+          "ko": "불확실한",
+          "example": "Le début de la saison est incertain.",
+          "example_ko": "시즌 시작이 불확실해요.",
+          "note_ko": "여성형 incertaine. certain의 반대."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'lockout' is when…",
+          "choices": [
+            "a company stops workers from coming to work",
+            "workers choose to stop working",
+            "a stadium is built"
+          ],
+          "answer": 0,
+          "explain_ko": "lockout = 회사가 노동자를 못 일하게 막는 직장폐쇄."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « lock-out », c'est quand…",
+          "choices": [
+            "l'entreprise empêche les salariés de travailler",
+            "les salariés arrêtent de travailler",
+            "on construit un stade"
+          ],
+          "answer": 0,
+          "explain_ko": "lock-out = 직장폐쇄."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo",
+          "accessed": "2026-12-03"
+        },
+        {
+          "name": "Wikipedia Current events (cites CBS Sports, MLB)",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-03",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-02/388643736646d5aa.mp3",
+            "2026-12-02/e35e5d35b4c1c9dc.mp3",
+            "2026-12-02/b6bc70a1d90c44c3.mp3"
+          ],
+          "normal": [
+            "2026-12-02/8bcd313660a8e981.mp3",
+            "2026-12-02/a7470fe4703383e5.mp3",
+            "2026-12-02/5d6f555d0e2dff40.mp3",
+            "2026-12-02/6db11b5954bbf95d.mp3",
+            "2026-12-02/53e111e03161ae5d.mp3",
+            "2026-12-02/ee4e17580773108f.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-02/b466a3786e3f6adf.mp3",
+            "2026-12-02/4fd168dac3b4d877.mp3",
+            "2026-12-02/0e44d555f8c8ee08.mp3"
+          ],
+          "normal": [
+            "2026-12-02/08998d12c9e79085.mp3",
+            "2026-12-02/67631644df301a4d.mp3",
+            "2026-12-02/b85b63a68f9f49c6.mp3",
+            "2026-12-02/ac7bfe868d34ce6f.mp3",
+            "2026-12-02/12bae26770b639fb.mp3",
+            "2026-12-02/c1083cf3d7f5afaf.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-02/8c2f9540319729ef.mp3",
+          "2026-12-02/6aa4b9f9a765c991.mp3",
+          "2026-12-02/6ccb0b1d2774e5e4.mp3",
+          "2026-12-02/0ec5eddbea753001.mp3",
+          "2026-12-02/9a01e2d85067ad58.mp3",
+          "2026-12-02/60b76482d8975792.mp3",
+          "2026-12-02/708deb2d4e5ac937.mp3",
+          "2026-12-02/f76f3c058c9ad939.mp3",
+          "2026-12-02/3f90c81b19a66aa1.mp3",
+          "2026-12-02/b8a9ad397ec8a3a7.mp3",
+          "2026-12-02/0e659fc6a9c90c37.mp3",
+          "2026-12-02/b172a0f693b133f7.mp3",
+          "2026-12-02/57ff222cfca1a374.mp3",
+          "2026-12-02/da4def301baea5f4.mp3",
+          "2026-12-02/8ee5ec689110ce83.mp3",
+          "2026-12-02/48aac8f64193858b.mp3",
+          "2026-12-02/d7adaafa18a6ecde.mp3",
+          "2026-12-02/5948d57309c53d9a.mp3",
+          "2026-12-02/67e7cff52a7d696b.mp3",
+          "2026-12-02/247fe2cf7237c1a7.mp3",
+          "2026-12-02/675d3decf7ce4212.mp3",
+          "2026-12-02/93740cd94499ca42.mp3",
+          "2026-12-02/3d1e2ab93be1c67c.mp3",
+          "2026-12-02/056bef2dfd27408f.mp3",
+          "2026-12-02/77af63b152f0a8bd.mp3",
+          "2026-12-02/ec415c1658b2d95d.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.142,
+              0.335,
+              0.4,
+              0.529,
+              0.593,
+              0.657,
+              0.722,
+              0.786
+            ],
+            [
+              0,
+              0.093,
+              0.186,
+              0.279,
+              0.466,
+              0.559,
+              0.652,
+              0.745
+            ],
+            [
+              0,
+              0.143,
+              0.286,
+              0.571,
+              0.714,
+              0.857
+            ]
+          ],
+          "normal": [
+            [
+              0.016,
+              0.066,
+              0.117,
+              0.192,
+              0.242,
+              0.267,
+              0.317,
+              0.343,
+              0.393,
+              0.443,
+              0.468,
+              0.493,
+              0.518,
+              0.543,
+              0.594,
+              0.619,
+              0.644,
+              0.694,
+              0.719,
+              0.744,
+              0.82,
+              0.895
+            ],
+            [
+              0,
+              0.031,
+              0.094,
+              0.189,
+              0.251,
+              0.283,
+              0.346,
+              0.377,
+              0.536,
+              0.567,
+              0.598,
+              0.661,
+              0.755,
+              0.786,
+              0.817,
+              0.849,
+              0.88,
+              0.942
+            ],
+            [
+              0.099,
+              0.163,
+              0.194,
+              0.301,
+              0.346,
+              0.438,
+              0.53,
+              0.575,
+              0.621,
+              0.667,
+              0.713,
+              0.759
+            ],
+            [
+              0.069,
+              0.185,
+              0.214,
+              0.243,
+              0.272,
+              0.301,
+              0.33,
+              0.359,
+              0.417,
+              0.446,
+              0.533,
+              0.562,
+              0.591,
+              0.62,
+              0.649,
+              0.707,
+              0.736,
+              0.794,
+              0.823,
+              0.852,
+              0.939
+            ],
+            [
+              0.106,
+              0.136,
+              0.166,
+              0.225,
+              0.284,
+              0.314,
+              0.374,
+              0.403,
+              0.463,
+              0.493,
+              0.522,
+              0.552,
+              0.582,
+              0.612,
+              0.671,
+              0.701,
+              0.73,
+              0.79,
+              0.82,
+              0.849,
+              0.939
+            ],
+            [
+              0.064,
+              0.097,
+              0.13,
+              0.229,
+              0.262,
+              0.295,
+              0.361,
+              0.394,
+              0.552,
+              0.582,
+              0.612,
+              0.641,
+              0.671,
+              0.701,
+              0.79,
+              0.849,
+              0.879,
+              0.908,
+              0.938
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.078,
+              0.121,
+              0.249,
+              0.292,
+              0.335,
+              0.378,
+              0.507,
+              0.55,
+              0.679,
+              0.722,
+              0.765,
+              0.808
+            ],
+            [
+              0.222,
+              0.269,
+              0.316,
+              0.364,
+              0.458,
+              0.553,
+              0.6,
+              0.647,
+              0.742
+            ],
+            [
+              0.249,
+              0.298,
+              0.397,
+              0.495,
+              0.593,
+              0.741,
+              0.79
+            ]
+          ],
+          "normal": [
+            [
+              0.044,
+              0.063,
+              0.12,
+              0.14,
+              0.159,
+              0.197,
+              0.235,
+              0.254,
+              0.311,
+              0.33,
+              0.388,
+              0.407,
+              0.445,
+              0.483,
+              0.521,
+              0.54,
+              0.598,
+              0.636,
+              0.655,
+              0.712,
+              0.731,
+              0.75,
+              0.769,
+              0.788,
+              0.827,
+              0.884
+            ],
+            [
+              0.07,
+              0.12,
+              0.196,
+              0.221,
+              0.296,
+              0.321,
+              0.371,
+              0.506,
+              0.53,
+              0.554,
+              0.602,
+              0.674,
+              0.746,
+              0.77,
+              0.794,
+              0.866,
+              0.89,
+              0.913
+            ],
+            [
+              0.1,
+              0.16,
+              0.189,
+              0.296,
+              0.325,
+              0.354,
+              0.383,
+              0.412,
+              0.44,
+              0.527,
+              0.556,
+              0.614,
+              0.643,
+              0.759,
+              0.788,
+              0.903,
+              0.932
+            ],
+            [
+              0.069,
+              0.092,
+              0.161,
+              0.184,
+              0.23,
+              0.253,
+              0.276,
+              0.299,
+              0.322,
+              0.367,
+              0.413,
+              0.436,
+              0.482,
+              0.505,
+              0.528,
+              0.551,
+              0.574,
+              0.597,
+              0.665,
+              0.688,
+              0.711,
+              0.734,
+              0.757
+            ],
+            [
+              0.068,
+              0.094,
+              0.171,
+              0.197,
+              0.223,
+              0.249,
+              0.326,
+              0.352,
+              0.429,
+              0.455,
+              0.48,
+              0.506,
+              0.558,
+              0.583,
+              0.609,
+              0.635,
+              0.661,
+              0.686,
+              0.712,
+              0.789,
+              0.815,
+              0.867
+            ],
+            [
+              0.06,
+              0.087,
+              0.115,
+              0.169,
+              0.223,
+              0.278,
+              0.305,
+              0.387,
+              0.441,
+              0.59,
+              0.611,
+              0.633,
+              0.675,
+              0.696,
+              0.717,
+              0.76,
+              0.824,
+              0.845,
+              0.908
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-02-03",
+      "category": "society",
+      "region": {
+        "country": "CL",
+        "city": "Atacama Desert",
+        "lat": -20.07,
+        "lng": -69.8
+      },
+      "headline": {
+        "en": "Chile Frees 14 French Runners Held Over Posing at Atacama Giant Site",
+        "ko": "칠레 법원, 아타카마 유적에서 사진 찍은 프랑스 선수 14명 석방",
+        "fr": "Le Chili libère 14 coureurs français arrêtés après une pose sur le site du Géant d'Atacama"
+      },
+      "hook": {
+        "en": "Would a photo be worth three years banned from a country?",
+        "ko": "사진 한 장 때문에 3년간 입국이 금지된다면 가치가 있을까요?",
+        "fr": "Une photo vaut-elle trois ans d'interdiction de territoire ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A court in Chile freed 14 French runners.",
+            "They filmed a video at a protected ancient site.",
+            "They must pay a fine and stay away for three years."
+          ],
+          "easy_ko": [
+            "칠레 법원이 프랑스 달리기 선수 14명을 풀어줬어요.",
+            "그들은 보호되는 고대 유적에서 영상을 찍었어요.",
+            "벌금을 내야 하고 3년간 들어올 수 없어요."
+          ],
+          "normal": [
+            "A court in Chile has freed 14 French long-distance runners who were arrested after police accused them of trespassing at an out-of-bounds archaeological site in the Atacama desert.",
+            "The site is home to the Atacama Giant, a geoglyph etched into the sand by indigenous people hundreds of years ago.",
+            "The judge said they may go home if they apologise publicly and pay a collective fine of 50 million pesos, about 49,000 dollars, within two weeks.",
+            "They will also be banned from returning to Chile for three years.",
+            "Chile's culture minister called their behaviour unacceptable and said footsteps can cause lasting damage to the fragile site.",
+            "The athletes said they had not understood the signage, and their Paris-based sportswear sponsor apologised and removed the video."
+          ],
+          "normal_ko": [
+            "칠레 법원이 아타카마 사막의 출입금지 유적지에 무단으로 들어갔다는 혐의로 붙잡혔던 프랑스 장거리 달리기 선수 14명을 풀어줬습니다.",
+            "이곳에는 수백 년 전 원주민들이 모래 위에 새긴 거대 그림 '아타카마 거인'이 있습니다.",
+            "판사는 이들이 공개 사과하고 2주 안에 5천만 페소(약 4만 9천 달러)의 공동 벌금을 내면 귀국할 수 있다고 밝혔습니다.",
+            "이들은 3년 동안 칠레에 다시 들어오지 못합니다.",
+            "칠레 문화부 장관은 이들의 행동이 용납할 수 없다며, 발걸음만으로도 이 약한 유적에 오래가는 손상을 줄 수 있다고 말했습니다.",
+            "선수들은 안내 표지를 이해하지 못했다고 했고, 파리에 본사를 둔 후원 스포츠 브랜드는 사과하며 영상을 내렸습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un tribunal chilien a libéré 14 coureurs français.",
+            "Ils ont filmé une vidéo sur un site ancien protégé.",
+            "Ils doivent payer une amende et rester à l'écart trois ans."
+          ],
+          "normal": [
+            "Un tribunal chilien a libéré 14 coureurs de fond français arrêtés après que la police les a accusés de s'être introduits sans autorisation sur un site archéologique interdit d'accès du désert d'Atacama.",
+            "Le site abrite le Géant d'Atacama, un géoglyphe gravé dans le sable par des peuples autochtones il y a des centaines d'années.",
+            "Le juge a dit qu'ils pouvaient rentrer chez eux s'ils présentaient des excuses publiques et payaient une amende collective de 50 millions de pesos, soit environ 49 000 dollars, sous deux semaines.",
+            "Ils seront aussi interdits de retour au Chili pendant trois ans.",
+            "Le ministre chilien de la Culture a jugé leur comportement inacceptable et a dit que les pas peuvent causer des dégâts durables sur ce site fragile.",
+            "Les athlètes ont dit ne pas avoir compris la signalisation, et leur sponsor, une marque de sport parisienne, a présenté ses excuses et supprimé la vidéo."
+          ],
+          "normal_ko": [
+            "칠레 법원이 아타카마 사막의 출입금지 유적지에 무단으로 들어갔다는 혐의로 붙잡혔던 프랑스 장거리 달리기 선수 14명을 풀어줬습니다.",
+            "이곳에는 수백 년 전 원주민들이 모래 위에 새긴 거대 그림 '아타카마 거인'이 있습니다.",
+            "판사는 이들이 공개 사과하고 2주 안에 5천만 페소(약 4만 9천 달러)의 공동 벌금을 내면 귀국할 수 있다고 밝혔습니다.",
+            "이들은 3년 동안 칠레에 다시 들어오지 못합니다.",
+            "칠레 문화부 장관은 이들의 행동이 용납할 수 없다며, 발걸음만으로도 이 약한 유적에 오래가는 손상을 줄 수 있다고 말했습니다.",
+            "선수들은 안내 표지를 이해하지 못했다고 했고, 파리에 본사를 둔 후원 스포츠 브랜드는 사과하며 영상을 내렸습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "지상화(geoglyph)는 땅 위에 돌이나 흙으로 크게 그린 그림이에요. 아타카마 사막은 건조해서 수백 년 된 그림이 남아 있지만 발자국 같은 작은 충격에도 쉽게 훼손돼요. 선수들은 유적 위를 걷지 않았다고 주장하지만, 칠레 문화부 장관은 발자국이 손상을 줬다고 주장해 양쪽 말이 다릅니다. 이번 결정은 형사 판결이 아니라 석방 조건이고, 실제 손상 정도는 BBC 본문에도 확정되어 있지 않았어요. 벌금은 BBC 기준 약 4만 9천 달러, 위키백과 기준 약 4만 8천 5백 달러로 환율 표기 차이입니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "trespass",
+          "pos": "verb",
+          "ko": "(무단으로) 침입하다",
+          "example": "They were accused of trespassing.",
+          "example_ko": "그들은 무단 침입 혐의를 받았어요.",
+          "note_ko": "명사 trespass/trespasser. no trespassing = 출입금지."
+        },
+        {
+          "lang": "en",
+          "word": "out-of-bounds",
+          "pos": "adjective",
+          "ko": "출입금지의",
+          "example": "The site was out-of-bounds.",
+          "example_ko": "그곳은 출입금지 구역이었어요.",
+          "note_ko": "원래 스포츠 용어(경기장 밖). 접근이 허락 안 된 곳."
+        },
+        {
+          "lang": "en",
+          "word": "archaeological",
+          "pos": "adjective",
+          "ko": "고고학의",
+          "example": "It is an archaeological site.",
+          "example_ko": "그곳은 고고학 유적지예요.",
+          "note_ko": "archaeology(고고학), archaeologist(고고학자). 미국식 archeological."
+        },
+        {
+          "lang": "en",
+          "word": "geoglyph",
+          "pos": "noun",
+          "ko": "지상화(땅 위의 거대한 그림)",
+          "example": "The geoglyph is hundreds of years old.",
+          "example_ko": "그 지상화는 수백 년 되었어요.",
+          "note_ko": "geo(땅)+glyph(새긴 그림)."
+        },
+        {
+          "lang": "en",
+          "word": "etch",
+          "pos": "verb",
+          "ko": "새기다, 파다",
+          "example": "The figure was etched into the sand.",
+          "example_ko": "그 형상은 모래에 새겨졌어요.",
+          "note_ko": "etch - etched. 산이나 도구로 선을 새길 때. 기억에 새기다로도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "indigenous",
+          "pos": "adjective",
+          "ko": "토착의, 원주민의",
+          "example": "Indigenous people made the figure.",
+          "example_ko": "원주민들이 그 형상을 만들었어요.",
+          "note_ko": "indigenous peoples = 토착 민족. native와 비슷."
+        },
+        {
+          "lang": "en",
+          "word": "apologise",
+          "pos": "verb",
+          "ko": "사과하다",
+          "example": "They must apologise publicly.",
+          "example_ko": "그들은 공개적으로 사과해야 해요.",
+          "note_ko": "미국식 apologize. 명사 apology. apologise to + 사람 for + 이유."
+        },
+        {
+          "lang": "en",
+          "word": "collective",
+          "pos": "adjective",
+          "ko": "공동의, 집단의",
+          "example": "They pay a collective fine.",
+          "example_ko": "그들은 공동 벌금을 내요.",
+          "note_ko": "collective decision = 공동 결정. 명사 collective(집단)도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "fine",
+          "pos": "noun",
+          "ko": "벌금",
+          "example": "The fine is 50 million pesos.",
+          "example_ko": "벌금은 5천만 페소예요.",
+          "note_ko": "형용사 fine(좋은)과 같은 철자. pay a fine = 벌금을 내다."
+        },
+        {
+          "lang": "en",
+          "word": "ban",
+          "pos": "verb",
+          "ko": "금지하다",
+          "example": "They are banned from returning.",
+          "example_ko": "그들은 돌아오는 게 금지됐어요.",
+          "note_ko": "ban - banned. be banned from + 장소·활동. 명사로도 ban."
+        },
+        {
+          "lang": "en",
+          "word": "unacceptable",
+          "pos": "adjective",
+          "ko": "용납할 수 없는",
+          "example": "The minister called it unacceptable.",
+          "example_ko": "장관은 그것을 용납할 수 없다고 했어요.",
+          "note_ko": "accept(받아들이다)의 부정형. 비슷한 말 intolerable."
+        },
+        {
+          "lang": "en",
+          "word": "fragile",
+          "pos": "adjective",
+          "ko": "깨지기 쉬운, 연약한",
+          "example": "The site is very fragile.",
+          "example_ko": "그 유적은 아주 연약해요.",
+          "note_ko": "택배 상자의 'Fragile' 스티커가 대표적. 비슷한 말 delicate."
+        },
+        {
+          "lang": "en",
+          "word": "signage",
+          "pos": "noun",
+          "ko": "안내 표지(표지판들)",
+          "example": "They did not understand the signage.",
+          "example_ko": "그들은 안내 표지를 이해하지 못했어요.",
+          "note_ko": "sign(표지판)의 집합명사. 셀 수 없어요."
+        },
+        {
+          "lang": "fr",
+          "word": "s'introduire sans autorisation",
+          "pos": "locution",
+          "ko": "무단으로 들어가다",
+          "example": "Ils s'étaient introduits sans autorisation.",
+          "example_ko": "그들은 무단으로 들어갔어요.",
+          "note_ko": "introduire = 들여보내다. 재귀형은 안으로 들어가다. 비슷한 말 pénétrer."
+        },
+        {
+          "lang": "fr",
+          "word": "interdit d'accès",
+          "pos": "locution",
+          "ko": "출입금지의",
+          "example": "Un site interdit d'accès.",
+          "example_ko": "출입이 금지된 유적이에요.",
+          "note_ko": "l'accès = 접근. accès interdit 표지도 자주 봐요."
+        },
+        {
+          "lang": "fr",
+          "word": "archéologique",
+          "pos": "adjectif",
+          "ko": "고고학의",
+          "example": "Un site archéologique.",
+          "example_ko": "고고학 유적지예요.",
+          "note_ko": "l'archéologie = 고고학. un archéologue = 고고학자."
+        },
+        {
+          "lang": "fr",
+          "word": "un géoglyphe",
+          "pos": "nom masculin",
+          "ko": "지상화",
+          "example": "Un géoglyphe géant.",
+          "example_ko": "거대한 지상화예요.",
+          "note_ko": "géo = 땅. 영어 geoglyph와 거의 같아요."
+        },
+        {
+          "lang": "fr",
+          "word": "graver",
+          "pos": "verbe",
+          "ko": "새기다",
+          "example": "Gravé dans le sable.",
+          "example_ko": "모래에 새겨졌어요.",
+          "note_ko": "gravé(e)는 과거분사. une gravure = 판화·새긴 그림."
+        },
+        {
+          "lang": "fr",
+          "word": "autochtone",
+          "pos": "adjectif",
+          "ko": "토착의",
+          "example": "Des peuples autochtones.",
+          "example_ko": "토착 민족이에요.",
+          "note_ko": "남녀 형태가 같아요. 비슷한 말 indigène, natif."
+        },
+        {
+          "lang": "fr",
+          "word": "présenter des excuses",
+          "pos": "locution",
+          "ko": "사과하다",
+          "example": "Ils doivent présenter des excuses publiques.",
+          "example_ko": "그들은 공개 사과를 해야 해요.",
+          "note_ko": "s'excuser도 같은 뜻. des excuses는 복수형으로."
+        },
+        {
+          "lang": "fr",
+          "word": "collectif",
+          "pos": "adjectif",
+          "ko": "공동의",
+          "example": "Une amende collective.",
+          "example_ko": "공동 벌금이에요.",
+          "note_ko": "여성형 collective. 남성 명사 un collectif = 단체."
+        },
+        {
+          "lang": "fr",
+          "word": "une amende",
+          "pos": "nom féminin",
+          "ko": "벌금",
+          "example": "Une amende de 50 millions de pesos.",
+          "example_ko": "5천만 페소의 벌금이에요.",
+          "note_ko": "payer une amende = 벌금을 내다. 주차 위반 딱지도 une amende."
+        },
+        {
+          "lang": "fr",
+          "word": "interdit de retour",
+          "pos": "locution",
+          "ko": "재입국 금지",
+          "example": "Interdits de retour pendant trois ans.",
+          "example_ko": "3년간 재입국이 금지돼요.",
+          "note_ko": "interdire = 금지하다. un interdit de territoire = 입국금지자."
+        },
+        {
+          "lang": "fr",
+          "word": "inacceptable",
+          "pos": "adjectif",
+          "ko": "용납할 수 없는",
+          "example": "Un comportement inacceptable.",
+          "example_ko": "용납할 수 없는 행동이에요.",
+          "note_ko": "남녀 형태가 같아요. accepter = 받아들이다."
+        },
+        {
+          "lang": "fr",
+          "word": "fragile",
+          "pos": "adjectif",
+          "ko": "연약한",
+          "example": "Un site très fragile.",
+          "example_ko": "아주 연약한 유적이에요.",
+          "note_ko": "영어와 철자가 같고 남녀 형태도 같아요."
+        },
+        {
+          "lang": "fr",
+          "word": "la signalisation",
+          "pos": "nom féminin",
+          "ko": "안내 표지, 표지판 체계",
+          "example": "Ils n'ont pas compris la signalisation.",
+          "example_ko": "그들은 안내 표지를 이해하지 못했어요.",
+          "note_ko": "un panneau = 표지판 하나. 도로 표지도 la signalisation routière."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'fragile' place is…",
+          "choices": [
+            "easy to damage",
+            "very large",
+            "always crowded"
+          ],
+          "answer": 0,
+          "explain_ko": "fragile = 깨지기 쉬운, 손상되기 쉬운."
+        },
+        {
+          "lang": "fr",
+          "q": "Un site « fragile » est…",
+          "choices": [
+            "facile à abîmer",
+            "très grand",
+            "toujours bondé"
+          ],
+          "answer": 0,
+          "explain_ko": "fragile = 연약한."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo",
+          "accessed": "2026-12-03"
+        },
+        {
+          "name": "Wikipedia Current events (cites AP, Reuters)",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-03",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-02/d1cd0fda65aa20be.mp3",
+            "2026-12-02/829e4bac6b4d2b7a.mp3",
+            "2026-12-02/409e2c05f12b4e32.mp3"
+          ],
+          "normal": [
+            "2026-12-02/9cd71b2d4fd39027.mp3",
+            "2026-12-02/5518ecf286784b1f.mp3",
+            "2026-12-02/2b3e4ce2b670c7fd.mp3",
+            "2026-12-02/aee66ef6378af4fc.mp3",
+            "2026-12-02/6b32c5c53c7e3fe7.mp3",
+            "2026-12-02/e7a7a31ea4b7a265.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-02/0aa0a2db3da503ef.mp3",
+            "2026-12-02/a3781bb5b519235b.mp3",
+            "2026-12-02/fdf27af8bb9234ea.mp3"
+          ],
+          "normal": [
+            "2026-12-02/c1c952f3438d9734.mp3",
+            "2026-12-02/60d1f640d1977af2.mp3",
+            "2026-12-02/e052f177fd32d975.mp3",
+            "2026-12-02/4aad3697f6073d8b.mp3",
+            "2026-12-02/8670d4ba3032866b.mp3",
+            "2026-12-02/b4e8ed59f2d4b517.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-02/065bee3490d6396f.mp3",
+          "2026-12-02/c9349dc1da8bc493.mp3",
+          "2026-12-02/c7a3cbbc16798d81.mp3",
+          "2026-12-02/5c17b561e605c296.mp3",
+          "2026-12-02/d72444480018aaf3.mp3",
+          "2026-12-02/689a2dbb0a2bc02b.mp3",
+          "2026-12-02/a4ae72fd7a0da196.mp3",
+          "2026-12-02/411a48e8fa081ba4.mp3",
+          "2026-12-02/f772fc8eb25888d9.mp3",
+          "2026-12-02/199e9bf558e06d41.mp3",
+          "2026-12-02/6e66bf01a13ef5e6.mp3",
+          "2026-12-02/8bcb2b9ce0667648.mp3",
+          "2026-12-02/15038f2acf37dc55.mp3",
+          "2026-12-02/513c9b5e7fff165b.mp3",
+          "2026-12-02/6300ae7adf3f5d4f.mp3",
+          "2026-12-02/00bda0ab6e71e2f6.mp3",
+          "2026-12-02/2e7bb4eea3fa9efa.mp3",
+          "2026-12-02/bbb9ecaf2f94a00f.mp3",
+          "2026-12-02/c0da842216d0df03.mp3",
+          "2026-12-02/f44aa6ecbd4f490e.mp3",
+          "2026-12-02/52331aed6821e362.mp3",
+          "2026-12-02/4690ec5902d31289.mp3",
+          "2026-12-02/5ddbe7a899a6166c.mp3",
+          "2026-12-02/d12d4fd758c69ca7.mp3",
+          "2026-12-02/d955a172aa78bb53.mp3",
+          "2026-12-02/a4f0da931b41fe36.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.1,
+              0.2,
+              0.3,
+              0.4,
+              0.5,
+              0.7,
+              0.8
+            ],
+            [
+              0.149,
+              0.22,
+              0.291,
+              0.361,
+              0.503,
+              0.574,
+              0.645,
+              0.787,
+              0.929
+            ],
+            [
+              0,
+              0.083,
+              0.167,
+              0.25,
+              0.333,
+              0.417,
+              0.5,
+              0.583,
+              0.75,
+              0.833,
+              0.917
+            ]
+          ],
+          "normal": [
+            [
+              0.021,
+              0.041,
+              0.061,
+              0.081,
+              0.101,
+              0.121,
+              0.141,
+              0.181,
+              0.202,
+              0.262,
+              0.302,
+              0.322,
+              0.342,
+              0.382,
+              0.422,
+              0.462,
+              0.502,
+              0.522,
+              0.542,
+              0.602,
+              0.622,
+              0.642,
+              0.703,
+              0.803,
+              0.823,
+              0.843,
+              0.863,
+              0.943
+            ],
+            [
+              0.1,
+              0.126,
+              0.152,
+              0.178,
+              0.203,
+              0.229,
+              0.255,
+              0.358,
+              0.433,
+              0.46,
+              0.515,
+              0.542,
+              0.596,
+              0.623,
+              0.651,
+              0.678,
+              0.787,
+              0.814,
+              0.868,
+              0.895,
+              0.922
+            ],
+            [
+              0.023,
+              0.039,
+              0.055,
+              0.071,
+              0.087,
+              0.103,
+              0.119,
+              0.135,
+              0.151,
+              0.167,
+              0.231,
+              0.279,
+              0.295,
+              0.311,
+              0.327,
+              0.374,
+              0.39,
+              0.406,
+              0.438,
+              0.47,
+              0.515,
+              0.558,
+              0.645,
+              0.709,
+              0.843,
+              0.91
+            ],
+            [
+              0.114,
+              0.17,
+              0.225,
+              0.337,
+              0.392,
+              0.448,
+              0.503,
+              0.67,
+              0.726,
+              0.781,
+              0.837,
+              0.892
+            ],
+            [
+              0.034,
+              0.065,
+              0.127,
+              0.221,
+              0.252,
+              0.283,
+              0.376,
+              0.501,
+              0.532,
+              0.563,
+              0.625,
+              0.656,
+              0.688,
+              0.75,
+              0.812,
+              0.843,
+              0.874,
+              0.937
+            ],
+            [
+              0.032,
+              0.058,
+              0.109,
+              0.135,
+              0.16,
+              0.186,
+              0.212,
+              0.289,
+              0.314,
+              0.401,
+              0.431,
+              0.461,
+              0.551,
+              0.611,
+              0.671,
+              0.791,
+              0.821,
+              0.881,
+              0.911
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.185,
+              0.23,
+              0.363,
+              0.452,
+              0.497,
+              0.63,
+              0.719,
+              0.808
+            ],
+            [
+              0.141,
+              0.191,
+              0.241,
+              0.341,
+              0.392,
+              0.492,
+              0.542,
+              0.592,
+              0.642,
+              0.743
+            ],
+            [
+              0.133,
+              0.19,
+              0.247,
+              0.304,
+              0.36,
+              0.474,
+              0.531,
+              0.644,
+              0.701,
+              0.815,
+              0.871
+            ]
+          ],
+          "normal": [
+            [
+              0.042,
+              0.056,
+              0.099,
+              0.128,
+              0.142,
+              0.185,
+              0.214,
+              0.242,
+              0.257,
+              0.271,
+              0.3,
+              0.343,
+              0.372,
+              0.386,
+              0.4,
+              0.429,
+              0.443,
+              0.458,
+              0.501,
+              0.515,
+              0.53,
+              0.573,
+              0.587,
+              0.659,
+              0.673,
+              0.687,
+              0.702,
+              0.773,
+              0.817,
+              0.845,
+              0.86,
+              0.888
+            ],
+            [
+              0.072,
+              0.097,
+              0.123,
+              0.174,
+              0.199,
+              0.225,
+              0.382,
+              0.409,
+              0.462,
+              0.515,
+              0.541,
+              0.568,
+              0.594,
+              0.621,
+              0.648,
+              0.674,
+              0.754,
+              0.78,
+              0.807,
+              0.833,
+              0.86,
+              0.913
+            ],
+            [
+              0.066,
+              0.082,
+              0.099,
+              0.115,
+              0.132,
+              0.148,
+              0.181,
+              0.214,
+              0.231,
+              0.247,
+              0.264,
+              0.314,
+              0.33,
+              0.363,
+              0.413,
+              0.429,
+              0.446,
+              0.462,
+              0.496,
+              0.545,
+              0.562,
+              0.595,
+              0.628,
+              0.644,
+              0.716,
+              0.733,
+              0.785,
+              0.819,
+              0.854,
+              0.888,
+              0.905,
+              0.922
+            ],
+            [
+              0.121,
+              0.166,
+              0.256,
+              0.346,
+              0.481,
+              0.526,
+              0.616,
+              0.661,
+              0.75,
+              0.84,
+              0.885
+            ],
+            [
+              0.068,
+              0.09,
+              0.134,
+              0.178,
+              0.2,
+              0.222,
+              0.266,
+              0.288,
+              0.331,
+              0.353,
+              0.419,
+              0.507,
+              0.529,
+              0.551,
+              0.573,
+              0.595,
+              0.616,
+              0.638,
+              0.66,
+              0.704,
+              0.726,
+              0.77,
+              0.814,
+              0.836,
+              0.858,
+              0.879
+            ],
+            [
+              0.067,
+              0.083,
+              0.115,
+              0.131,
+              0.147,
+              0.163,
+              0.179,
+              0.211,
+              0.243,
+              0.259,
+              0.382,
+              0.404,
+              0.426,
+              0.519,
+              0.538,
+              0.576,
+              0.596,
+              0.615,
+              0.673,
+              0.692,
+              0.749,
+              0.769,
+              0.807,
+              0.826,
+              0.884,
+              0.903
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-02-04",
+      "category": "economy",
+      "region": {
+        "country": "US",
+        "city": "Omaha",
+        "lat": 41.26,
+        "lng": -95.94
+      },
+      "headline": {
+        "en": "Warren Buffett, Billionaire Investor and Philanthropist, Dies Aged 96",
+        "ko": "억만장자 투자자이자 자선가 워런 버핏, 96세로 별세",
+        "fr": "Warren Buffett, milliardaire, investisseur et philanthrope, meurt à 96 ans"
+      },
+      "hook": {
+        "en": "How does a man who promised to give away almost everything become so rich?",
+        "ko": "재산 거의 전부를 내놓겠다고 약속한 사람은 어떻게 그렇게 부자가 됐을까요?",
+        "fr": "Comment devient-on très riche en promettant de presque tout donner ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Warren Buffett, a famous investor, has died.",
+            "He was 96 years old.",
+            "Many leaders praised him."
+          ],
+          "easy_ko": [
+            "유명한 투자자 워런 버핏이 세상을 떠났어요.",
+            "향년 96세예요.",
+            "많은 지도자들이 그를 칭찬했어요."
+          ],
+          "normal": [
+            "Warren Buffett, the billionaire investor and philanthropist, has died at the age of 96, his company Berkshire Hathaway said.",
+            "He died peacefully on Tuesday, a few months after he stepped down as chairman and became chairman emeritus.",
+            "Former US presidents Barack Obama and Bill Clinton led tributes, with Obama praising his integrity and humility and saying his mind and spirit remained undiminished.",
+            "Buffett bought his first shares at 11 and turned Berkshire from a failing textile mill into a company worth more than a trillion dollars.",
+            "He was known for value investing and promised to give away 99 percent of his fortune.",
+            "Ukraine's President Volodymyr Zelensky offered condolences and thanked the family for supporting humanitarian relief."
+          ],
+          "normal_ko": [
+            "억만장자 투자자이자 자선가인 워런 버핏이 96세로 세상을 떠났다고 그의 회사 버크셔 해서웨이가 밝혔습니다.",
+            "그는 화요일에 평온하게 숨을 거뒀고, 이는 회장직에서 물러나 명예 회장이 된 지 몇 달 뒤였습니다.",
+            "버락 오바마와 빌 클린턴 전 미국 대통령이 추모를 이끌었고, 오바마는 그의 정직함과 겸손을 칭찬하며 정신과 마음이 여전히 흔들림이 없었다고 말했습니다.",
+            "버핏은 11세에 첫 주식을 샀고, 버크셔를 망해 가던 섬유 공장에서 시가총액 1조 달러가 넘는 회사로 키웠습니다.",
+            "그는 가치 투자로 유명했고, 재산의 99%를 기부하겠다고 약속했습니다.",
+            "볼로디미르 젤렌스키 우크라이나 대통령도 애도를 전하며 인도주의 지원을 도운 유족에게 감사했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Warren Buffett, un célèbre investisseur, est mort.",
+            "Il avait 96 ans.",
+            "De nombreux dirigeants lui ont rendu hommage."
+          ],
+          "normal": [
+            "Warren Buffett, milliardaire, investisseur et philanthrope, est mort à 96 ans, a annoncé son entreprise Berkshire Hathaway.",
+            "Il est mort paisiblement mardi, quelques mois après avoir quitté la présidence et être devenu président honoraire.",
+            "Les anciens présidents américains Barack Obama et Bill Clinton ont rendu hommage, Obama saluant son intégrité et son humilité et disant que son esprit était resté intact.",
+            "Buffett a acheté ses premières actions à 11 ans et a transformé Berkshire, une usine textile en difficulté, en une entreprise valant plus de mille milliards de dollars.",
+            "Il était connu pour l'investissement « value » et avait promis de donner 99 % de sa fortune.",
+            "Le président ukrainien Volodymyr Zelensky a présenté ses condoléances et remercié la famille pour son aide humanitaire."
+          ],
+          "normal_ko": [
+            "억만장자 투자자이자 자선가인 워런 버핏이 96세로 세상을 떠났다고 그의 회사 버크셔 해서웨이가 밝혔습니다.",
+            "그는 화요일에 평온하게 숨을 거뒀고, 이는 회장직에서 물러나 명예 회장이 된 지 몇 달 뒤였습니다.",
+            "버락 오바마와 빌 클린턴 전 미국 대통령이 추모를 이끌었고, 오바마는 그의 정직함과 겸손을 칭찬하며 정신과 마음이 여전히 흔들림이 없었다고 말했습니다.",
+            "버핏은 11세에 첫 주식을 샀고, 버크셔를 망해 가던 섬유 공장에서 시가총액 1조 달러가 넘는 회사로 키웠습니다.",
+            "그는 가치 투자로 유명했고, 재산의 99%를 기부하겠다고 약속했습니다.",
+            "볼로디미르 젤렌스키 우크라이나 대통령도 애도를 전하며 인도주의 지원을 도운 유족에게 감사했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "버핏은 '오마하의 현인'이라 불린 미국의 투자자로, 좋은 회사를 싸게 사서 오래 보유하는 '가치 투자'로 유명해요. 재산의 대부분을 사후에 기부하겠다고 약속했고, 이는 '더 기빙 플레지' 운동에도 이어졌습니다. 버크셔 해서웨이는 보험·철도·소비재 회사를 거느린 지주회사예요. 오늘 본문은 BBC 한 곳만 확인했고, 사망 원인은 보도에 나오지 않았습니다. 아들 하워드의 우크라이나 지원 금액(13억 달러)은 BBC가 '보도에 따르면'이라고 전한 수치입니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "philanthropist",
+          "pos": "noun",
+          "ko": "자선가",
+          "example": "He was a philanthropist.",
+          "example_ko": "그는 자선가였어요.",
+          "note_ko": "philanthropy(자선 활동). philo(사랑)+anthropos(사람)."
+        },
+        {
+          "lang": "en",
+          "word": "step down",
+          "pos": "phrasal verb",
+          "ko": "물러나다, 사임하다",
+          "example": "He stepped down as chairman.",
+          "example_ko": "그는 회장직에서 물러났어요.",
+          "note_ko": "step down from + 직위. 비슷한 말 resign."
+        },
+        {
+          "lang": "en",
+          "word": "emeritus",
+          "pos": "adjective",
+          "ko": "명예 은퇴의",
+          "example": "He became chairman emeritus.",
+          "example_ko": "그는 명예 회장이 됐어요.",
+          "note_ko": "직함 뒤에 붙여요. professor emeritus = 명예 교수."
+        },
+        {
+          "lang": "en",
+          "word": "tribute",
+          "pos": "noun",
+          "ko": "찬사, 추모의 말",
+          "example": "Leaders paid tribute to him.",
+          "example_ko": "지도자들이 그를 추모했어요.",
+          "note_ko": "pay tribute to = 경의를 표하다. lead tributes = 추모를 이끌다."
+        },
+        {
+          "lang": "en",
+          "word": "integrity",
+          "pos": "noun",
+          "ko": "진실성, 정직함",
+          "example": "Obama praised his integrity.",
+          "example_ko": "오바마는 그의 정직함을 칭찬했어요.",
+          "note_ko": "도덕적으로 일관된 성품. 비슷한 말 honesty보다 무게가 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "humility",
+          "pos": "noun",
+          "ko": "겸손",
+          "example": "He was known for his humility.",
+          "example_ko": "그는 겸손함으로 알려졌어요.",
+          "note_ko": "형용사 humble. 반대 arrogance(오만)."
+        },
+        {
+          "lang": "en",
+          "word": "undiminished",
+          "pos": "adjective",
+          "ko": "줄어들지 않은, 여전한",
+          "example": "His spirit remained undiminished.",
+          "example_ko": "그의 정신은 여전했어요.",
+          "note_ko": "diminish(줄이다)의 부정형. 격식 있는 글에서 써요."
+        },
+        {
+          "lang": "en",
+          "word": "failing",
+          "pos": "adjective",
+          "ko": "쇠락하는, 망해 가는",
+          "example": "It was a failing company.",
+          "example_ko": "그곳은 망해 가는 회사였어요.",
+          "note_ko": "fail의 현재분사 형태 형용사. a failing business = 위기에 처한 사업."
+        },
+        {
+          "lang": "en",
+          "word": "textile mill",
+          "pos": "noun",
+          "ko": "섬유 공장",
+          "example": "Berkshire was a textile mill.",
+          "example_ko": "버크셔는 섬유 공장이었어요.",
+          "note_ko": "textile = 직물. mill = 공장·방앗간."
+        },
+        {
+          "lang": "en",
+          "word": "value investing",
+          "pos": "noun",
+          "ko": "가치 투자",
+          "example": "He was known for value investing.",
+          "example_ko": "그는 가치 투자로 유명했어요.",
+          "note_ko": "회사 가치보다 싸게 거래되는 주식을 사서 오래 보유하는 방식."
+        },
+        {
+          "lang": "en",
+          "word": "fortune",
+          "pos": "noun",
+          "ko": "재산, 큰돈",
+          "example": "He promised to give away his fortune.",
+          "example_ko": "그는 재산을 내놓겠다고 약속했어요.",
+          "note_ko": "행운이라는 뜻도 있어요. make a fortune = 큰돈을 벌다."
+        },
+        {
+          "lang": "en",
+          "word": "humanitarian",
+          "pos": "adjective",
+          "ko": "인도주의의",
+          "example": "They support humanitarian relief.",
+          "example_ko": "그들은 인도주의 구호를 지원해요.",
+          "note_ko": "humanitarian aid = 인도적 지원. 명사 humanitarianism."
+        },
+        {
+          "lang": "en",
+          "word": "condolences",
+          "pos": "noun",
+          "ko": "애도, 조의",
+          "example": "He offered his condolences.",
+          "example_ko": "그는 조의를 표했어요.",
+          "note_ko": "항상 복수형. offer one's condolences = 조의를 표하다."
+        },
+        {
+          "lang": "fr",
+          "word": "un philanthrope",
+          "pos": "nom masculin",
+          "ko": "자선가",
+          "example": "Un milliardaire et philanthrope.",
+          "example_ko": "억만장자이자 자선가예요.",
+          "note_ko": "la philanthropie = 자선. 여성에게도 un/une philanthrope."
+        },
+        {
+          "lang": "fr",
+          "word": "quitter la présidence",
+          "pos": "locution",
+          "ko": "회장직에서 물러나다",
+          "example": "Il a quitté la présidence en septembre.",
+          "example_ko": "그는 9월에 회장직에서 물러났어요.",
+          "note_ko": "démissionner = 사임하다. quitter un poste = 자리를 떠나다."
+        },
+        {
+          "lang": "fr",
+          "word": "honoraire",
+          "pos": "adjectif",
+          "ko": "명예의",
+          "example": "Président honoraire.",
+          "example_ko": "명예 회장이에요.",
+          "note_ko": "남녀 형태가 같아요. un professeur honoraire도 가능."
+        },
+        {
+          "lang": "fr",
+          "word": "un hommage",
+          "pos": "nom masculin",
+          "ko": "경의, 추모",
+          "example": "Les dirigeants rendent hommage.",
+          "example_ko": "지도자들이 경의를 표해요.",
+          "note_ko": "rendre hommage à = ~에게 경의를 표하다."
+        },
+        {
+          "lang": "fr",
+          "word": "l'intégrité",
+          "pos": "nom féminin",
+          "ko": "정직함, 온전함",
+          "example": "Obama salue son intégrité.",
+          "example_ko": "오바마가 그의 정직함을 칭찬해요.",
+          "note_ko": "intègre = 청렴한. 영어 integrity와 같은 뿌리."
+        },
+        {
+          "lang": "fr",
+          "word": "l'humilité",
+          "pos": "nom féminin",
+          "ko": "겸손",
+          "example": "Il était connu pour son humilité.",
+          "example_ko": "그는 겸손함으로 알려졌어요.",
+          "note_ko": "humble = 겸손한. 반대 l'orgueil(자만)."
+        },
+        {
+          "lang": "fr",
+          "word": "intact",
+          "pos": "adjectif",
+          "ko": "손상되지 않은, 여전한",
+          "example": "Son esprit est resté intact.",
+          "example_ko": "그의 정신은 여전했어요.",
+          "note_ko": "여성형 intacte. 영어 intact와 같은 말."
+        },
+        {
+          "lang": "fr",
+          "word": "en difficulté",
+          "pos": "locution",
+          "ko": "어려움에 처한",
+          "example": "Une usine en difficulté.",
+          "example_ko": "어려움에 처한 공장이에요.",
+          "note_ko": "être en difficulté = 곤란에 빠지다. 기업·학생에게도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "une usine textile",
+          "pos": "nom féminin",
+          "ko": "섬유 공장",
+          "example": "Une usine textile en difficulté.",
+          "example_ko": "망해 가는 섬유 공장이에요.",
+          "note_ko": "le textile = 직물 산업. une usine = 공장."
+        },
+        {
+          "lang": "fr",
+          "word": "l'investissement « value »",
+          "pos": "nom masculin",
+          "ko": "가치 투자",
+          "example": "Il prône l'investissement « value ».",
+          "example_ko": "그는 가치 투자를 내세워요.",
+          "note_ko": "value는 영어를 그대로 써요. investir = 투자하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une fortune",
+          "pos": "nom féminin",
+          "ko": "재산",
+          "example": "Donner 99 % de sa fortune.",
+          "example_ko": "재산의 99%를 내놓아요.",
+          "note_ko": "faire fortune = 큰돈을 벌다. 행운은 la chance 또는 la fortune."
+        },
+        {
+          "lang": "fr",
+          "word": "humanitaire",
+          "pos": "adjectif",
+          "ko": "인도주의의",
+          "example": "L'aide humanitaire.",
+          "example_ko": "인도적 지원이에요.",
+          "note_ko": "남녀 형태가 같아요. un humanitaire = 구호 활동가."
+        },
+        {
+          "lang": "fr",
+          "word": "des condoléances",
+          "pos": "nom féminin pluriel",
+          "ko": "애도",
+          "example": "Présenter ses condoléances.",
+          "example_ko": "조의를 표해요.",
+          "note_ko": "항상 복수형. offrir ses condoléances와 달리 présenter를 써요."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'philanthropist' is someone who…",
+          "choices": [
+            "gives money to help others",
+            "collects old coins",
+            "builds ships"
+          ],
+          "answer": 0,
+          "explain_ko": "philanthropist = 자선가."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « philanthrope » est quelqu'un qui…",
+          "choices": [
+            "donne de l'argent pour aider les autres",
+            "collectionne des pièces",
+            "construit des bateaux"
+          ],
+          "answer": 0,
+          "explain_ko": "philanthrope = 자선가."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-03",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-02/2f774af2a4e79433.mp3",
+            "2026-12-02/ea60de1d5961a752.mp3",
+            "2026-12-02/1bbd6ad419e003e0.mp3"
+          ],
+          "normal": [
+            "2026-12-02/ee3bf5e94cf83fa9.mp3",
+            "2026-12-02/056e83f7249c7607.mp3",
+            "2026-12-02/cfc2cf04e0fb2e18.mp3",
+            "2026-12-02/4c8f27c7e4f090ea.mp3",
+            "2026-12-02/cd092699b06bf570.mp3",
+            "2026-12-02/d1669359a3548947.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-02/428cbe48e4e41d4b.mp3",
+            "2026-12-02/da9a9d360e0e1d82.mp3",
+            "2026-12-02/9a0b573113278d11.mp3"
+          ],
+          "normal": [
+            "2026-12-02/46c1a8ac6d43a795.mp3",
+            "2026-12-02/e73033af7019bf80.mp3",
+            "2026-12-02/286ee9d4a700fc82.mp3",
+            "2026-12-02/2cf67d7ed18b44d4.mp3",
+            "2026-12-02/5bb270ed8d307a4c.mp3",
+            "2026-12-02/6d586cceeabf4167.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-02/4d63e94f52d1dfb1.mp3",
+          "2026-12-02/a9d2ceb59f21204f.mp3",
+          "2026-12-02/a34409f06879f131.mp3",
+          "2026-12-02/976791e41d0cb889.mp3",
+          "2026-12-02/91f8f888860fbc1b.mp3",
+          "2026-12-02/126c0797d4794470.mp3",
+          "2026-12-02/dc7e6547ab2a9169.mp3",
+          "2026-12-02/9e4671ef7a2aa857.mp3",
+          "2026-12-02/4b79e1e4ab453e94.mp3",
+          "2026-12-02/fb2672f32977a70e.mp3",
+          "2026-12-02/e313e88cd962c674.mp3",
+          "2026-12-02/c78f76fb010f8359.mp3",
+          "2026-12-02/70672aad2334440b.mp3",
+          "2026-12-02/8e4a298ebab9e729.mp3",
+          "2026-12-02/54f01cd8b6235279.mp3",
+          "2026-12-02/f93ec7bcca31aefc.mp3",
+          "2026-12-02/c026b09a341bb17d.mp3",
+          "2026-12-02/6adba95fd5ef7b92.mp3",
+          "2026-12-02/5279e8fcedb8ca0b.mp3",
+          "2026-12-02/a3a859e67dea10de.mp3",
+          "2026-12-02/bb325f62a3127c51.mp3",
+          "2026-12-02/bacefe9f32dfdc1c.mp3",
+          "2026-12-02/1cbee4520b360732.mp3",
+          "2026-12-02/c7b8c1bb6ea0b7e2.mp3",
+          "2026-12-02/8db33e2039e54a30.mp3",
+          "2026-12-02/c384f3516a5c0fb8.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.119,
+              0.215,
+              0.446,
+              0.485,
+              0.564,
+              0.831,
+              0.899
+            ],
+            [
+              0.195,
+              0.313,
+              0.431,
+              0.667,
+              0.786
+            ],
+            [
+              0.235,
+              0.49,
+              0.745,
+              0.873
+            ]
+          ],
+          "normal": [
+            [
+              0.055,
+              0.099,
+              0.144,
+              0.166,
+              0.233,
+              0.3,
+              0.323,
+              0.47,
+              0.5,
+              0.53,
+              0.56,
+              0.59,
+              0.62,
+              0.65,
+              0.749,
+              0.77,
+              0.834,
+              0.877,
+              0.942
+            ],
+            [
+              0.057,
+              0.086,
+              0.114,
+              0.229,
+              0.257,
+              0.339,
+              0.37,
+              0.4,
+              0.431,
+              0.493,
+              0.523,
+              0.554,
+              0.585,
+              0.616,
+              0.677,
+              0.708,
+              0.769,
+              0.831
+            ],
+            [
+              0.06,
+              0.102,
+              0.123,
+              0.187,
+              0.229,
+              0.292,
+              0.313,
+              0.334,
+              0.376,
+              0.397,
+              0.456,
+              0.474,
+              0.528,
+              0.564,
+              0.582,
+              0.653,
+              0.671,
+              0.743,
+              0.761,
+              0.779,
+              0.797,
+              0.815,
+              0.833,
+              0.869,
+              0.905
+            ],
+            [
+              0.047,
+              0.099,
+              0.125,
+              0.15,
+              0.176,
+              0.202,
+              0.227,
+              0.279,
+              0.304,
+              0.33,
+              0.381,
+              0.407,
+              0.433,
+              0.484,
+              0.536,
+              0.561,
+              0.613,
+              0.638,
+              0.715,
+              0.741,
+              0.767,
+              0.792,
+              0.818,
+              0.869
+            ],
+            [
+              0.084,
+              0.12,
+              0.155,
+              0.191,
+              0.227,
+              0.298,
+              0.405,
+              0.441,
+              0.512,
+              0.547,
+              0.583,
+              0.654,
+              0.726,
+              0.797,
+              0.833,
+              0.868
+            ],
+            [
+              0.06,
+              0.111,
+              0.189,
+              0.292,
+              0.37,
+              0.422,
+              0.499,
+              0.525,
+              0.551,
+              0.577,
+              0.654,
+              0.68,
+              0.757,
+              0.887
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.142,
+              0.242,
+              0.452,
+              0.49,
+              0.566,
+              0.799,
+              0.834
+            ],
+            [
+              0.367,
+              0.449,
+              0.615,
+              0.781
+            ],
+            [
+              0.136,
+              0.184,
+              0.282,
+              0.428,
+              0.477,
+              0.525,
+              0.623
+            ]
+          ],
+          "normal": [
+            [
+              0.054,
+              0.111,
+              0.167,
+              0.292,
+              0.369,
+              0.389,
+              0.488,
+              0.511,
+              0.533,
+              0.555,
+              0.6,
+              0.676,
+              0.696,
+              0.757,
+              0.778,
+              0.839,
+              0.88
+            ],
+            [
+              0.094,
+              0.119,
+              0.145,
+              0.171,
+              0.248,
+              0.355,
+              0.4,
+              0.423,
+              0.469,
+              0.515,
+              0.56,
+              0.583,
+              0.652,
+              0.675,
+              0.697,
+              0.766,
+              0.812
+            ],
+            [
+              0.069,
+              0.081,
+              0.107,
+              0.145,
+              0.195,
+              0.22,
+              0.258,
+              0.271,
+              0.284,
+              0.309,
+              0.322,
+              0.347,
+              0.394,
+              0.454,
+              0.495,
+              0.515,
+              0.596,
+              0.616,
+              0.636,
+              0.717,
+              0.737,
+              0.777,
+              0.797,
+              0.817,
+              0.858,
+              0.898,
+              0.938
+            ],
+            [
+              0.027,
+              0.065,
+              0.084,
+              0.142,
+              0.162,
+              0.2,
+              0.239,
+              0.258,
+              0.297,
+              0.316,
+              0.335,
+              0.355,
+              0.412,
+              0.476,
+              0.495,
+              0.533,
+              0.571,
+              0.59,
+              0.702,
+              0.72,
+              0.737,
+              0.79,
+              0.825,
+              0.843,
+              0.86,
+              0.878,
+              0.913,
+              0.931
+            ],
+            [
+              0.069,
+              0.092,
+              0.139,
+              0.185,
+              0.209,
+              0.301,
+              0.325,
+              0.371,
+              0.476,
+              0.508,
+              0.572,
+              0.636,
+              0.669,
+              0.733,
+              0.797,
+              0.829,
+              0.861,
+              0.893
+            ],
+            [
+              0.063,
+              0.088,
+              0.137,
+              0.212,
+              0.311,
+              0.386,
+              0.411,
+              0.485,
+              0.51,
+              0.585,
+              0.609,
+              0.684,
+              0.709,
+              0.759,
+              0.783,
+              0.808,
+              0.833
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}
