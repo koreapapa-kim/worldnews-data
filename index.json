@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-03",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-03-01",
+          "ko": "판사, 워싱턴주 여학생 스포츠 '성별 확인법' 시행 일단 중지",
+          "en": "Judge Pauses Washington State's Sex-Verification Law for Girls' Sports",
+          "fr": "Un juge suspend la loi de l'État de Washington sur la vérification du sexe dans le sport féminin",
+          "category": "politics",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-03-02",
+          "ko": "전 나사 계약업체 직원, 달 탐사 로버 바퀴 훔쳐 온라인에 팔려다 유죄 인정",
+          "en": "Former Nasa Contractor Pleads Guilty to Selling a Stolen Moon-Rover Wheel Online",
+          "fr": "Un ancien sous-traitant de la Nasa plaide coupable d'avoir tenté de vendre en ligne une roue volée d'un rover lunaire",
+          "category": "crime",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-03-03",
+          "ko": "프랑스 국회, 아이티에 물렸던 1825년 배상금 검토 법안 통과",
+          "en": "French Lawmakers Back Bill to Examine the 1825 Indemnity Imposed on Haiti",
+          "fr": "Les députés français adoptent un texte pour examiner la dette de 1825 imposée à Haïti",
+          "category": "politics",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-03-04",
+          "ko": "인도 의회, 하원 확대·선거구 재획정 법안 통과",
+          "en": "India's Parliament Passes Bills to Expand the Lower House and Redraw Electoral Map",
+          "fr": "Le Parlement indien adopte des textes pour élargir la chambre basse et redessiner la carte électorale",
+          "category": "politics",
+          "country": "IN"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "count": 4,
       "headlines": [
@@ -1396,6 +1434,6 @@
       ]
     }
   ],
-  "latest": "2026-12-02",
-  "updated_at": "2026-12-03T01:01:10.830Z"
+  "latest": "2026-12-03",
+  "updated_at": "2026-12-04T00:49:45.196Z"
 }

@@ -1,0 +1,3149 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "stories": [
+    {
+      "id": "2026-12-03-01",
+      "category": "politics",
+      "region": {
+        "country": "US",
+        "city": "Seattle",
+        "lat": 47.61,
+        "lng": -122.33
+      },
+      "headline": {
+        "en": "Judge Pauses Washington State's Sex-Verification Law for Girls' Sports",
+        "ko": "판사, 워싱턴주 여학생 스포츠 '성별 확인법' 시행 일단 중지",
+        "fr": "Un juge suspend la loi de l'État de Washington sur la vérification du sexe dans le sport féminin"
+      },
+      "hook": {
+        "en": "Can one judge freeze a law that voters just approved?",
+        "ko": "판사 한 명이 유권자가 방금 통과시킨 법을 멈출 수 있을까요?",
+        "fr": "Un seul juge peut-il suspendre une loi que les électeurs viennent d'approuver ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A judge paused a new law in Washington state.",
+            "The law was about girls' school sports.",
+            "The court case will decide what happens next."
+          ],
+          "easy_ko": [
+            "판사가 워싱턴주의 새 법을 일단 멈췄어요.",
+            "이 법은 여학생 학교 스포츠에 관한 것이었어요.",
+            "다음에 어떻게 될지는 재판이 정해요."
+          ],
+          "normal": [
+            "A county judge in Seattle has ordered a pause on the enforcement of Washington's Initiative 638, a ballot initiative that bans transgender girls from taking part in girls' school sports.",
+            "Nearly 56 percent of voters approved it in November, and it was due to take effect on Thursday.",
+            "It would require every girl to verify her biological sex through a medical professional's attestation in order to play.",
+            "In granting the injunction, Judge Maureen McKee wrote that the plaintiffs would likely prevail on their arguments that the law is unconstitutional, and she called the verification methods invasive and intrusive.",
+            "The state's lawyer argued that doctors can simply consult existing medical records, but the judge said this assumes every girl can see a provider who holds her records from birth.",
+            "The injunction stays in place pending the outcome of the lawsuit."
+          ],
+          "normal_ko": [
+            "시애틀의 카운티 판사가 워싱턴주 'Initiative 638'의 시행을 일단 멈추라고 명령했습니다. 트랜스젠더 여학생의 여학생 학교 스포츠 참여를 금지하는 주민발의안입니다.",
+            "지난 11월 유권자의 약 56%가 찬성했고, 목요일에 발효될 예정이었습니다.",
+            "이 법은 모든 여학생이 경기에 나가려면 의료 전문가의 확인서로 생물학적 성별을 증명하도록 요구합니다.",
+            "집행 정지 명령을 내리며 모린 맥키 판사는 원고 측이 위헌이라는 주장에서 이길 가능성이 높다고 썼고, 확인 방법이 침해적이고 개인 영역에 대한 간섭이라고 평가했습니다.",
+            "주 정부 변호인은 의사가 기존 진료 기록을 확인하면 된다고 주장했지만, 판사는 모든 여학생이 태어날 때부터의 기록을 가진 의사를 만날 수 있다고 전제한 주장이라고 말했습니다.",
+            "집행 정지는 소송 결과가 나올 때까지 유지됩니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un juge a suspendu une nouvelle loi dans l'État de Washington.",
+            "La loi concernait le sport scolaire féminin.",
+            "Le procès décidera de la suite."
+          ],
+          "normal": [
+            "Un juge du comté de Seattle a ordonné la suspension de l'application de l'initiative 638 de l'État de Washington, une initiative populaire qui interdit aux filles transgenres de participer au sport scolaire féminin.",
+            "Près de 56 % des électeurs l'ont approuvée en novembre, et elle devait entrer en vigueur jeudi.",
+            "Elle exigerait que chaque fille vérifie son sexe biologique grâce à une attestation d'un professionnel de santé pour pouvoir jouer.",
+            "En accordant l'injonction, la juge Maureen McKee a écrit que les plaignants avaient de fortes chances de gagner leur argument selon lequel la loi est inconstitutionnelle, et elle a qualifié les méthodes de vérification d'invasives et intrusives.",
+            "L'avocat de l'État a soutenu que les médecins peuvent simplement consulter les dossiers médicaux existants, mais la juge a répondu que cela suppose que chaque fille puisse voir un médecin qui détient son dossier depuis la naissance.",
+            "L'injonction reste en vigueur en attendant l'issue du procès."
+          ],
+          "normal_ko": [
+            "시애틀의 카운티 판사가 워싱턴주 'Initiative 638'의 시행을 일단 멈추라고 명령했습니다. 트랜스젠더 여학생의 여학생 학교 스포츠 참여를 금지하는 주민발의안입니다.",
+            "지난 11월 유권자의 약 56%가 찬성했고, 목요일에 발효될 예정이었습니다.",
+            "이 법은 모든 여학생이 경기에 나가려면 의료 전문가의 확인서로 생물학적 성별을 증명하도록 요구합니다.",
+            "집행 정지 명령을 내리며 모린 맥키 판사는 원고 측이 위헌이라는 주장에서 이길 가능성이 높다고 썼고, 확인 방법이 침해적이고 개인 영역에 대한 간섭이라고 평가했습니다.",
+            "주 정부 변호인은 의사가 기존 진료 기록을 확인하면 된다고 주장했지만, 판사는 모든 여학생이 태어날 때부터의 기록을 가진 의사를 만날 수 있다고 전제한 주장이라고 말했습니다.",
+            "집행 정지는 소송 결과가 나올 때까지 유지됩니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "'집행 정지 명령(injunction)'은 재판이 끝나기 전에 법원이 어떤 법이나 행동을 일단 멈추게 하는 결정이에요. 법이 옳은지 최종 판결을 한 것이 아니라, 판결 전까지 피해가 생기지 않게 막아 두는 조치입니다. 이 주제는 미국에서 의견이 크게 갈리는 사안이에요. 기사는 판사 판단, 원고(성소수자 단체·학부모·교원노조) 주장, 주 정부 변호인 주장을 각각 전하고 있어요. 여기서는 어느 쪽이 옳은지 판단하지 않고 법원 결정 내용만 정리했습니다. 본문은 Guardian 한 곳만 확인했습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "enforcement",
+          "pos": "noun",
+          "ko": "(법의) 집행, 시행",
+          "example": "The judge paused enforcement of the law.",
+          "example_ko": "판사가 법의 집행을 멈췄어요.",
+          "note_ko": "동사 enforce. law enforcement = 법 집행(경찰 등)."
+        },
+        {
+          "lang": "en",
+          "word": "ballot initiative",
+          "pos": "noun",
+          "ko": "주민발의(안)",
+          "example": "The ballot initiative passed in November.",
+          "example_ko": "그 주민발의안은 11월에 통과됐어요.",
+          "note_ko": "ballot = 투표용지. 유권자가 직접 법안을 상정·투표하는 제도."
+        },
+        {
+          "lang": "en",
+          "word": "take effect",
+          "pos": "verb",
+          "ko": "발효되다",
+          "example": "The law was due to take effect on Thursday.",
+          "example_ko": "그 법은 목요일에 발효될 예정이었어요.",
+          "note_ko": "come into effect, go into effect도 같은 뜻."
+        },
+        {
+          "lang": "en",
+          "word": "verify",
+          "pos": "verb",
+          "ko": "확인하다, 입증하다",
+          "example": "Girls would have to verify their sex.",
+          "example_ko": "여학생들은 성별을 입증해야 해요.",
+          "note_ko": "명사 verification. 비슷한 말 confirm, prove."
+        },
+        {
+          "lang": "en",
+          "word": "attestation",
+          "pos": "noun",
+          "ko": "증명서, 확인(서)",
+          "example": "It requires a medical professional's attestation.",
+          "example_ko": "의료 전문가의 확인서를 요구해요.",
+          "note_ko": "동사 attest(증명하다). 공식적으로 사실임을 보증하는 문서."
+        },
+        {
+          "lang": "en",
+          "word": "injunction",
+          "pos": "noun",
+          "ko": "(법원의) 금지·집행 정지 명령",
+          "example": "The judge granted an injunction.",
+          "example_ko": "판사가 집행 정지 명령을 내렸어요.",
+          "note_ko": "grant/issue an injunction. 판결 전까지 일단 멈추게 하는 명령."
+        },
+        {
+          "lang": "en",
+          "word": "plaintiff",
+          "pos": "noun",
+          "ko": "원고",
+          "example": "The plaintiffs sued the state.",
+          "example_ko": "원고들이 주를 고소했어요.",
+          "note_ko": "소송을 건 쪽. 반대는 defendant(피고)."
+        },
+        {
+          "lang": "en",
+          "word": "prevail",
+          "pos": "verb",
+          "ko": "이기다, 우세하다",
+          "example": "They would likely prevail in court.",
+          "example_ko": "그들은 재판에서 이길 가능성이 커요.",
+          "note_ko": "prevail on an argument = 주장에서 인정받다. 명사 prevalence는 '널리 퍼짐'."
+        },
+        {
+          "lang": "en",
+          "word": "unconstitutional",
+          "pos": "adjective",
+          "ko": "위헌의",
+          "example": "They say the law is unconstitutional.",
+          "example_ko": "그들은 그 법이 위헌이라고 해요.",
+          "note_ko": "constitution(헌법)+un. 반대는 constitutional."
+        },
+        {
+          "lang": "en",
+          "word": "invasive",
+          "pos": "adjective",
+          "ko": "침해적인, 침습적인",
+          "example": "The judge called the method invasive.",
+          "example_ko": "판사는 그 방법을 침해적이라 불렀어요.",
+          "note_ko": "의학에서는 '몸에 들어가는'(침습성) 뜻이기도 해요."
+        },
+        {
+          "lang": "en",
+          "word": "intrusive",
+          "pos": "adjective",
+          "ko": "간섭하는, 사생활을 침해하는",
+          "example": "It is an intrusive requirement.",
+          "example_ko": "그것은 사생활을 침해하는 요구예요.",
+          "note_ko": "intrude(침입하다). invasive와 거의 같은 뜻."
+        },
+        {
+          "lang": "en",
+          "word": "consult",
+          "pos": "verb",
+          "ko": "(자료·사람을) 참고하다, 상담하다",
+          "example": "Doctors can consult medical records.",
+          "example_ko": "의사들은 진료 기록을 참고할 수 있어요.",
+          "note_ko": "consult a doctor/a dictionary. 명사 consultation."
+        },
+        {
+          "lang": "en",
+          "word": "pending",
+          "pos": "preposition",
+          "ko": "~가 나올 때까지, ~를 기다리며",
+          "example": "The ban is on hold pending the lawsuit.",
+          "example_ko": "소송 결과가 나올 때까지 금지는 보류예요.",
+          "note_ko": "형용사로 '미정의'도 돼요. a pending case = 계류 중인 사건."
+        },
+        {
+          "lang": "fr",
+          "word": "l'application",
+          "pos": "nom féminin",
+          "ko": "(법의) 적용, 시행",
+          "example": "La suspension de l'application de la loi.",
+          "example_ko": "법 시행의 중지예요.",
+          "note_ko": "appliquer une loi = 법을 적용하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une initiative populaire",
+          "pos": "nom féminin",
+          "ko": "주민발의",
+          "example": "Une initiative populaire a été adoptée.",
+          "example_ko": "주민발의가 채택됐어요.",
+          "note_ko": "initiative = 주도. 스위스·미국 일부 주의 제도."
+        },
+        {
+          "lang": "fr",
+          "word": "entrer en vigueur",
+          "pos": "locution",
+          "ko": "발효되다",
+          "example": "La loi devait entrer en vigueur jeudi.",
+          "example_ko": "법은 목요일에 발효될 예정이었어요.",
+          "note_ko": "en vigueur = 시행 중인. 동사 entrer 복합과거는 être."
+        },
+        {
+          "lang": "fr",
+          "word": "vérifier",
+          "pos": "verbe",
+          "ko": "확인하다",
+          "example": "Vérifier son sexe biologique.",
+          "example_ko": "생물학적 성별을 확인해요.",
+          "note_ko": "la vérification = 확인. vérifier que + 직설법."
+        },
+        {
+          "lang": "fr",
+          "word": "une attestation",
+          "pos": "nom féminin",
+          "ko": "증명서",
+          "example": "Une attestation d'un professionnel de santé.",
+          "example_ko": "의료 전문가의 증명서예요.",
+          "note_ko": "attester = 증명하다. 일상에서도 attestation de domicile 등을 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "une injonction",
+          "pos": "nom féminin",
+          "ko": "(법원의) 명령",
+          "example": "La juge a accordé l'injonction.",
+          "example_ko": "판사가 명령을 내렸어요.",
+          "note_ko": "enjoindre = 명하다. 일상에서는 '강한 요구'라는 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "un plaignant",
+          "pos": "nom masculin",
+          "ko": "원고, 고소인",
+          "example": "Les plaignants ont saisi la justice.",
+          "example_ko": "원고들이 법원에 제소했어요.",
+          "note_ko": "여성형 une plaignante. se plaindre = 불평하다."
+        },
+        {
+          "lang": "fr",
+          "word": "l'emporter",
+          "pos": "verbe",
+          "ko": "이기다",
+          "example": "Ils pourraient l'emporter en justice.",
+          "example_ko": "그들은 재판에서 이길 수 있어요.",
+          "note_ko": "l'emporter sur = ~를 이기다. 대명사 l'는 변하지 않아요."
+        },
+        {
+          "lang": "fr",
+          "word": "inconstitutionnel",
+          "pos": "adjectif",
+          "ko": "위헌의",
+          "example": "Une loi inconstitutionnelle.",
+          "example_ko": "위헌인 법이에요.",
+          "note_ko": "여성형 inconstitutionnelle. la Constitution = 헌법."
+        },
+        {
+          "lang": "fr",
+          "word": "invasif",
+          "pos": "adjectif",
+          "ko": "침해적인",
+          "example": "Des méthodes invasives.",
+          "example_ko": "침해적인 방법이에요.",
+          "note_ko": "여성형 invasive. 의학에서는 침습적인 시술을 가리켜요."
+        },
+        {
+          "lang": "fr",
+          "word": "intrusif",
+          "pos": "adjectif",
+          "ko": "간섭하는",
+          "example": "Une exigence intrusive.",
+          "example_ko": "사생활을 침해하는 요구예요.",
+          "note_ko": "여성형 intrusive. une intrusion = 침입."
+        },
+        {
+          "lang": "fr",
+          "word": "consulter",
+          "pos": "verbe",
+          "ko": "참고하다, 진찰받다",
+          "example": "Consulter les dossiers médicaux.",
+          "example_ko": "진료 기록을 참고해요.",
+          "note_ko": "consulter un médecin = 진찰받다."
+        },
+        {
+          "lang": "fr",
+          "word": "en attendant",
+          "pos": "locution",
+          "ko": "~를 기다리며, ~가 나올 때까지",
+          "example": "En attendant l'issue du procès.",
+          "example_ko": "재판 결과를 기다리며요.",
+          "note_ko": "en attendant que + 접속법도 가능. 비슷한 말 dans l'attente de."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "An 'injunction' is…",
+          "choices": [
+            "a court order that stops something for now",
+            "a school sports prize",
+            "a medical test"
+          ],
+          "answer": 0,
+          "explain_ko": "injunction = 법원이 일단 멈추게 하는 명령."
+        },
+        {
+          "lang": "fr",
+          "q": "Une « injonction » du tribunal sert à…",
+          "choices": [
+            "arrêter quelque chose pour le moment",
+            "récompenser un sportif",
+            "faire un examen médical"
+          ],
+          "answer": 0,
+          "explain_ko": "injonction = 법원 명령."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-04",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-03/6d63146a43e73edf.mp3",
+            "2026-12-03/237c13b0d26ee8fb.mp3",
+            "2026-12-03/f32c48ea98292ab6.mp3"
+          ],
+          "normal": [
+            "2026-12-03/66c3e150cf1dbc47.mp3",
+            "2026-12-03/b7d705b58186bce4.mp3",
+            "2026-12-03/d29872b3f687f480.mp3",
+            "2026-12-03/7141d27b8b5acc14.mp3",
+            "2026-12-03/9c23ef92d56d016c.mp3",
+            "2026-12-03/8b573300196903a0.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-03/5edd1cb8e34f2026.mp3",
+            "2026-12-03/81cf416e5017939f.mp3",
+            "2026-12-03/bee6ff6979308a3d.mp3"
+          ],
+          "normal": [
+            "2026-12-03/74d4cefc531f541f.mp3",
+            "2026-12-03/da5a8e2f79618ec0.mp3",
+            "2026-12-03/ed61b9a6923797ae.mp3",
+            "2026-12-03/cc9727eb9a67e3ad.mp3",
+            "2026-12-03/aa09786eb825a551.mp3",
+            "2026-12-03/03248d4a372a7bc9.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-03/d1c987aacc47f1b0.mp3",
+          "2026-12-03/94e61631332e0733.mp3",
+          "2026-12-03/01cf38ce65e00f03.mp3",
+          "2026-12-03/f14d577e1ffd7bea.mp3",
+          "2026-12-03/f5ffb4a1a76c9f3a.mp3",
+          "2026-12-03/6fa623b033b146c6.mp3",
+          "2026-12-03/0176f82c497e5bbc.mp3",
+          "2026-12-03/2486f87246844766.mp3",
+          "2026-12-03/2fefe9384038c07b.mp3",
+          "2026-12-03/455f037794b09924.mp3",
+          "2026-12-03/0237384b5fdb0c7d.mp3",
+          "2026-12-03/5f694d8407f22f1a.mp3",
+          "2026-12-03/3bc120403099d6ed.mp3",
+          "2026-12-03/58170f37d805c5f8.mp3",
+          "2026-12-03/c2e3ccaf90c060fd.mp3",
+          "2026-12-03/61aa18b9c8880df9.mp3",
+          "2026-12-03/e657e87c79334e11.mp3",
+          "2026-12-03/d7e62bdee97d5fba.mp3",
+          "2026-12-03/e7cbc861cace0d26.mp3",
+          "2026-12-03/78719245a4804e3f.mp3",
+          "2026-12-03/a3023dc5c54ce8d4.mp3",
+          "2026-12-03/22a1d9d0c01492dc.mp3",
+          "2026-12-03/e62127638ba266a7.mp3",
+          "2026-12-03/fee77683a0e7a4c8.mp3",
+          "2026-12-03/1d2c63059cc4dd50.mp3",
+          "2026-12-03/146416137acc9b9c.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.2,
+              0.266,
+              0.331,
+              0.396,
+              0.462,
+              0.527,
+              0.592,
+              0.657,
+              0.853
+            ],
+            [
+              0.198,
+              0.29,
+              0.383,
+              0.476,
+              0.661,
+              0.754,
+              0.847
+            ],
+            [
+              0.119,
+              0.207,
+              0.295,
+              0.383,
+              0.471,
+              0.648,
+              0.736,
+              0.912
+            ]
+          ],
+          "normal": [
+            [
+              0.036,
+              0.052,
+              0.084,
+              0.1,
+              0.116,
+              0.132,
+              0.148,
+              0.18,
+              0.196,
+              0.212,
+              0.228,
+              0.244,
+              0.308,
+              0.325,
+              0.373,
+              0.437,
+              0.479,
+              0.503,
+              0.551,
+              0.648,
+              0.673,
+              0.697,
+              0.77,
+              0.794,
+              0.818,
+              0.867,
+              0.891,
+              0.915,
+              0.94,
+              0.964
+            ],
+            [
+              0.065,
+              0.13,
+              0.196,
+              0.261,
+              0.294,
+              0.359,
+              0.424,
+              0.457,
+              0.489,
+              0.653,
+              0.681,
+              0.71,
+              0.739,
+              0.767,
+              0.796,
+              0.824,
+              0.882,
+              0.91
+            ],
+            [
+              0.053,
+              0.079,
+              0.104,
+              0.155,
+              0.232,
+              0.258,
+              0.283,
+              0.36,
+              0.385,
+              0.488,
+              0.513,
+              0.539,
+              0.564,
+              0.641,
+              0.743,
+              0.846,
+              0.871,
+              0.922,
+              0.948
+            ],
+            [
+              0.081,
+              0.096,
+              0.127,
+              0.142,
+              0.212,
+              0.226,
+              0.254,
+              0.268,
+              0.282,
+              0.296,
+              0.31,
+              0.338,
+              0.352,
+              0.394,
+              0.422,
+              0.436,
+              0.45,
+              0.492,
+              0.506,
+              0.519,
+              0.533,
+              0.547,
+              0.643,
+              0.662,
+              0.681,
+              0.7,
+              0.719,
+              0.813,
+              0.851,
+              0.908,
+              0.927
+            ],
+            [
+              0.044,
+              0.065,
+              0.086,
+              0.127,
+              0.169,
+              0.189,
+              0.231,
+              0.252,
+              0.293,
+              0.335,
+              0.397,
+              0.459,
+              0.547,
+              0.565,
+              0.583,
+              0.601,
+              0.618,
+              0.636,
+              0.672,
+              0.725,
+              0.743,
+              0.76,
+              0.778,
+              0.796,
+              0.849,
+              0.867,
+              0.885,
+              0.903,
+              0.938,
+              0.956
+            ],
+            [
+              0.126,
+              0.175,
+              0.323,
+              0.372,
+              0.421,
+              0.47,
+              0.568,
+              0.617,
+              0.715,
+              0.764,
+              0.814
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.184,
+              0.232,
+              0.28,
+              0.328,
+              0.472,
+              0.52,
+              0.616,
+              0.664,
+              0.712,
+              0.808,
+              0.856
+            ],
+            [
+              0.172,
+              0.235,
+              0.297,
+              0.485,
+              0.548,
+              0.611,
+              0.736
+            ],
+            [
+              0.289,
+              0.353,
+              0.482,
+              0.739,
+              0.804,
+              0.868
+            ]
+          ],
+          "normal": [
+            [
+              0.039,
+              0.054,
+              0.069,
+              0.084,
+              0.114,
+              0.129,
+              0.144,
+              0.159,
+              0.204,
+              0.219,
+              0.264,
+              0.279,
+              0.338,
+              0.353,
+              0.413,
+              0.443,
+              0.458,
+              0.488,
+              0.503,
+              0.565,
+              0.58,
+              0.638,
+              0.682,
+              0.696,
+              0.74,
+              0.754,
+              0.769,
+              0.798,
+              0.813,
+              0.871,
+              0.885,
+              0.9,
+              0.929
+            ],
+            [
+              0.074,
+              0.108,
+              0.141,
+              0.208,
+              0.242,
+              0.275,
+              0.376,
+              0.409,
+              0.51,
+              0.543,
+              0.64,
+              0.666,
+              0.693,
+              0.746,
+              0.799,
+              0.826,
+              0.879
+            ],
+            [
+              0.072,
+              0.094,
+              0.184,
+              0.206,
+              0.251,
+              0.274,
+              0.341,
+              0.363,
+              0.386,
+              0.476,
+              0.498,
+              0.52,
+              0.543,
+              0.633,
+              0.655,
+              0.745,
+              0.767,
+              0.812,
+              0.834,
+              0.879
+            ],
+            [
+              0.021,
+              0.036,
+              0.079,
+              0.151,
+              0.166,
+              0.181,
+              0.211,
+              0.226,
+              0.24,
+              0.27,
+              0.285,
+              0.3,
+              0.329,
+              0.359,
+              0.374,
+              0.388,
+              0.403,
+              0.418,
+              0.448,
+              0.462,
+              0.492,
+              0.522,
+              0.551,
+              0.566,
+              0.581,
+              0.596,
+              0.711,
+              0.724,
+              0.736,
+              0.748,
+              0.785,
+              0.797,
+              0.822,
+              0.834,
+              0.896,
+              0.933,
+              0.945
+            ],
+            [
+              0.045,
+              0.087,
+              0.101,
+              0.129,
+              0.143,
+              0.186,
+              0.2,
+              0.214,
+              0.257,
+              0.271,
+              0.299,
+              0.341,
+              0.355,
+              0.384,
+              0.426,
+              0.507,
+              0.522,
+              0.537,
+              0.552,
+              0.567,
+              0.612,
+              0.627,
+              0.657,
+              0.687,
+              0.702,
+              0.731,
+              0.746,
+              0.761,
+              0.776,
+              0.791,
+              0.836,
+              0.851,
+              0.881,
+              0.896,
+              0.925,
+              0.955,
+              0.97
+            ],
+            [
+              0.112,
+              0.278,
+              0.334,
+              0.389,
+              0.5,
+              0.556,
+              0.722,
+              0.833,
+              0.889
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-03-02",
+      "category": "crime",
+      "region": {
+        "country": "US",
+        "city": "Houston",
+        "lat": 29.55,
+        "lng": -95.09
+      },
+      "headline": {
+        "en": "Former Nasa Contractor Pleads Guilty to Selling a Stolen Moon-Rover Wheel Online",
+        "ko": "전 나사 계약업체 직원, 달 탐사 로버 바퀴 훔쳐 온라인에 팔려다 유죄 인정",
+        "fr": "Un ancien sous-traitant de la Nasa plaide coupable d'avoir tenté de vendre en ligne une roue volée d'un rover lunaire"
+      },
+      "hook": {
+        "en": "Who would try to sell a piece of a moon rover online?",
+        "ko": "누가 달 탐사 로버 부품을 온라인에 팔려고 할까요?",
+        "fr": "Qui essaierait de vendre en ligne un morceau de rover lunaire ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A man stole a wheel from a Nasa moon vehicle.",
+            "He tried to sell it on Facebook.",
+            "He has said he is guilty."
+          ],
+          "easy_ko": [
+            "한 남자가 나사 달 탐사 차량의 바퀴를 훔쳤어요.",
+            "그는 그것을 페이스북에서 팔려고 했어요.",
+            "그는 유죄를 인정했어요."
+          ],
+          "normal": [
+            "A former Nasa contractor has pleaded guilty to stealing a wheel meant for a lunar exploration rover and trying to sell it online.",
+            "Prosecutors said he listed the wheel on Facebook Marketplace in June 2025 for 2,000 dollars, and a Nasa employee alerted officials at the Johnson Space Center.",
+            "Although he took down the advertisement, investigators traced it back to him, and the wheel is estimated to be worth more than 40,000 dollars.",
+            "He later returned the treads, but prosecutors said other parts remain missing.",
+            "He faces up to ten years in federal prison and a fine of as much as 250,000 dollars, with sentencing due in late February.",
+            "The rover, called Viper, cost 450 million dollars to build and was meant to look for deposits of frozen water at the Moon's south pole."
+          ],
+          "normal_ko": [
+            "전직 나사(NASA) 계약업체 직원이 달 탐사 로버용 바퀴를 훔쳐 온라인에서 팔려 했다는 혐의에 대해 유죄를 인정했습니다.",
+            "검찰은 그가 2025년 6월 페이스북 마켓플레이스에 이 바퀴를 2천 달러에 올렸고, 한 나사 직원이 이를 보고 존슨 우주센터에 알렸다고 밝혔습니다.",
+            "그는 광고를 내렸지만 수사관들이 그가 올린 것임을 추적해 냈고, 이 바퀴의 가치는 4만 달러가 넘는 것으로 추정됩니다.",
+            "그는 이후 타이어 부분을 돌려줬지만, 검찰은 다른 부품이 아직 행방불명이라고 했습니다.",
+            "그는 최대 10년의 연방 징역형과 25만 달러까지의 벌금을 받을 수 있고, 선고는 2월 말로 예정돼 있습니다.",
+            "'바이퍼(Viper)'라는 이 로버는 제작비가 4억 5천만 달러였고, 달 남극에서 얼음 형태의 물 매장지를 찾을 예정이었습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un homme a volé une roue d'un véhicule lunaire de la Nasa.",
+            "Il a essayé de la vendre sur Facebook.",
+            "Il a reconnu sa culpabilité."
+          ],
+          "normal": [
+            "Un ancien sous-traitant de la Nasa a plaidé coupable d'avoir volé une roue destinée à un rover d'exploration lunaire et d'avoir tenté de la vendre en ligne.",
+            "Selon le parquet, il a mis la roue en vente sur Facebook Marketplace en juin 2025 pour 2 000 dollars, et un employé de la Nasa a alerté des responsables du Johnson Space Center.",
+            "Bien qu'il ait retiré l'annonce, les enquêteurs ont remonté jusqu'à lui, et la roue est estimée à plus de 40 000 dollars.",
+            "Il a ensuite rendu la bande de roulement, mais le parquet affirme que d'autres pièces restent introuvables.",
+            "Il risque jusqu'à dix ans de prison fédérale et une amende pouvant atteindre 250 000 dollars, avec une peine prévue fin février.",
+            "Le rover, appelé Viper, a coûté 450 millions de dollars et devait chercher des gisements d'eau gelée au pôle sud de la Lune."
+          ],
+          "normal_ko": [
+            "전직 나사(NASA) 계약업체 직원이 달 탐사 로버용 바퀴를 훔쳐 온라인에서 팔려 했다는 혐의에 대해 유죄를 인정했습니다.",
+            "검찰은 그가 2025년 6월 페이스북 마켓플레이스에 이 바퀴를 2천 달러에 올렸고, 한 나사 직원이 이를 보고 존슨 우주센터에 알렸다고 밝혔습니다.",
+            "그는 광고를 내렸지만 수사관들이 그가 올린 것임을 추적해 냈고, 이 바퀴의 가치는 4만 달러가 넘는 것으로 추정됩니다.",
+            "그는 이후 타이어 부분을 돌려줬지만, 검찰은 다른 부품이 아직 행방불명이라고 했습니다.",
+            "그는 최대 10년의 연방 징역형과 25만 달러까지의 벌금을 받을 수 있고, 선고는 2월 말로 예정돼 있습니다.",
+            "'바이퍼(Viper)'라는 이 로버는 제작비가 4억 5천만 달러였고, 달 남극에서 얼음 형태의 물 매장지를 찾을 예정이었습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "바이퍼(Viper)는 달 남극의 얼음을 조사하려고 만든 나사의 로버예요. 달의 물은 식수와 연료(수소)로 쓸 수 있어서 인류가 달에 오래 머무는 데 중요하다고 여겨집니다. 이 사건에서 '계약업체 직원'은 나사에 직접 고용된 공무원이 아니라, 나사와 계약한 회사에서 일하는 사람이라는 뜻이에요. 바퀴 가격(4만 달러 이상)은 '추정'이고, 선고는 2월 말로 아직 나오지 않았습니다. 본문은 Guardian 한 곳만 확인했습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "contractor",
+          "pos": "noun",
+          "ko": "계약업체(직원), 외주 인력",
+          "example": "He worked as a Nasa contractor.",
+          "example_ko": "그는 나사 계약업체 직원으로 일했어요.",
+          "note_ko": "정식 직원이 아니라 계약으로 일하는 사람이나 회사. 동사 contract."
+        },
+        {
+          "lang": "en",
+          "word": "plead guilty",
+          "pos": "verb",
+          "ko": "유죄를 인정하다",
+          "example": "He pleaded guilty to theft.",
+          "example_ko": "그는 절도에 대해 유죄를 인정했어요.",
+          "note_ko": "plead - pleaded(미국 pled). 반대는 plead not guilty."
+        },
+        {
+          "lang": "en",
+          "word": "lunar",
+          "pos": "adjective",
+          "ko": "달의",
+          "example": "It is a lunar exploration rover.",
+          "example_ko": "달 탐사 로버예요.",
+          "note_ko": "the Moon의 형용사. lunar eclipse = 월식. 태양은 solar."
+        },
+        {
+          "lang": "en",
+          "word": "rover",
+          "pos": "noun",
+          "ko": "(행성) 탐사 차량",
+          "example": "The rover cost 450 million dollars.",
+          "example_ko": "그 탐사 차량은 4억 5천만 달러가 들었어요.",
+          "note_ko": "원래 '돌아다니는 사람'. Mars rover = 화성 탐사 로버."
+        },
+        {
+          "lang": "en",
+          "word": "prosecutor",
+          "pos": "noun",
+          "ko": "검사, 검찰관",
+          "example": "Prosecutors said he sold it online.",
+          "example_ko": "검찰은 그가 온라인에서 팔았다고 했어요.",
+          "note_ko": "동사 prosecute(기소하다). 변호사는 defense attorney."
+        },
+        {
+          "lang": "en",
+          "word": "list",
+          "pos": "verb",
+          "ko": "(판매 물건을) 올리다, 목록에 올리다",
+          "example": "He listed the wheel on Facebook.",
+          "example_ko": "그는 바퀴를 페이스북에 올렸어요.",
+          "note_ko": "명사로 listing = 판매 게시물. 온라인 장터에서 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "alert",
+          "pos": "verb",
+          "ko": "알리다, 경보하다",
+          "example": "An employee alerted officials.",
+          "example_ko": "한 직원이 관계자들에게 알렸어요.",
+          "note_ko": "형용사로 '경계하는'. alert A to B = A에게 B를 알리다."
+        },
+        {
+          "lang": "en",
+          "word": "trace",
+          "pos": "verb",
+          "ko": "추적하다",
+          "example": "Investigators traced the ad to him.",
+          "example_ko": "수사관들이 그 광고를 그에게로 추적했어요.",
+          "note_ko": "trace back to = ~까지 거슬러 추적하다."
+        },
+        {
+          "lang": "en",
+          "word": "estimated",
+          "pos": "adjective",
+          "ko": "추정되는",
+          "example": "It is estimated to be worth a lot.",
+          "example_ko": "큰 가치가 있는 것으로 추정돼요.",
+          "note_ko": "동사 estimate. an estimated 40,000 dollars = 대략 4만 달러."
+        },
+        {
+          "lang": "en",
+          "word": "tread",
+          "pos": "noun",
+          "ko": "(타이어의) 트레드, 접지면",
+          "example": "He returned the treads.",
+          "example_ko": "그는 트레드를 돌려줬어요.",
+          "note_ko": "발자국·발걸음이라는 뜻도 있어요. 동사 tread = 밟다."
+        },
+        {
+          "lang": "en",
+          "word": "federal",
+          "pos": "adjective",
+          "ko": "연방의",
+          "example": "He could go to federal prison.",
+          "example_ko": "그는 연방 교도소에 갈 수 있어요.",
+          "note_ko": "state(주)보다 위의 연방 정부. federal court = 연방 법원."
+        },
+        {
+          "lang": "en",
+          "word": "sentencing",
+          "pos": "noun",
+          "ko": "형량 선고",
+          "example": "Sentencing is due in February.",
+          "example_ko": "선고는 2월에 예정돼 있어요.",
+          "note_ko": "동사 sentence(형을 선고하다). 명사로는 '형', '문장'."
+        },
+        {
+          "lang": "en",
+          "word": "deposit",
+          "pos": "noun",
+          "ko": "매장지, 퇴적물",
+          "example": "They look for deposits of ice.",
+          "example_ko": "그들은 얼음 매장지를 찾아요.",
+          "note_ko": "은행 예금·보증금 뜻도 있어요. mineral deposits = 광물 매장."
+        },
+        {
+          "lang": "fr",
+          "word": "un sous-traitant",
+          "pos": "nom masculin",
+          "ko": "하청업체, 계약업체 직원",
+          "example": "Un ancien sous-traitant de la Nasa.",
+          "example_ko": "전직 나사 계약업체 직원이에요.",
+          "note_ko": "traiter = 처리하다. sous = 아래. 외주를 맡은 회사."
+        },
+        {
+          "lang": "fr",
+          "word": "plaider coupable",
+          "pos": "locution",
+          "ko": "유죄를 인정하다",
+          "example": "Il a plaidé coupable.",
+          "example_ko": "그는 유죄를 인정했어요.",
+          "note_ko": "plaider = 변론하다. 반대는 plaider non coupable."
+        },
+        {
+          "lang": "fr",
+          "word": "lunaire",
+          "pos": "adjectif",
+          "ko": "달의",
+          "example": "Un rover d'exploration lunaire.",
+          "example_ko": "달 탐사 로버예요.",
+          "note_ko": "la Lune = 달. 남녀 형태가 같아요."
+        },
+        {
+          "lang": "fr",
+          "word": "un rover",
+          "pos": "nom masculin",
+          "ko": "탐사 차량",
+          "example": "Le rover s'appelle Viper.",
+          "example_ko": "그 로버는 바이퍼라고 해요.",
+          "note_ko": "영어에서 온 말. 프랑스어로 un astromobile도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "le parquet",
+          "pos": "nom masculin",
+          "ko": "검찰",
+          "example": "Selon le parquet, il l'a vendue.",
+          "example_ko": "검찰에 따르면 그가 팔았어요.",
+          "note_ko": "원래 마룻바닥. 법정에서 검사가 서는 곳이라 검찰이 됐어요."
+        },
+        {
+          "lang": "fr",
+          "word": "mettre en vente",
+          "pos": "locution",
+          "ko": "판매에 내놓다",
+          "example": "Il a mis la roue en vente.",
+          "example_ko": "그는 바퀴를 판매에 내놨어요.",
+          "note_ko": "une vente = 판매. une annonce = 광고·게시물."
+        },
+        {
+          "lang": "fr",
+          "word": "alerter",
+          "pos": "verbe",
+          "ko": "알리다",
+          "example": "Un employé a alerté les responsables.",
+          "example_ko": "한 직원이 관계자들에게 알렸어요.",
+          "note_ko": "une alerte = 경보. donner l'alerte = 경보를 울리다."
+        },
+        {
+          "lang": "fr",
+          "word": "remonter jusqu'à",
+          "pos": "locution",
+          "ko": "~까지 거슬러 올라가다",
+          "example": "Les enquêteurs ont remonté jusqu'à lui.",
+          "example_ko": "수사관들이 그에게까지 추적했어요.",
+          "note_ko": "monter = 오르다. remonter la piste = 단서를 거슬러 추적하다."
+        },
+        {
+          "lang": "fr",
+          "word": "estimé",
+          "pos": "adjectif",
+          "ko": "추정되는",
+          "example": "Une roue estimée à 40 000 dollars.",
+          "example_ko": "4만 달러로 추정되는 바퀴예요.",
+          "note_ko": "여성형 estimée. estimer = 평가하다·추정하다."
+        },
+        {
+          "lang": "fr",
+          "word": "la bande de roulement",
+          "pos": "nom féminin",
+          "ko": "타이어 트레드",
+          "example": "Il a rendu la bande de roulement.",
+          "example_ko": "그는 트레드를 돌려줬어요.",
+          "note_ko": "rouler = 굴러가다. 타이어 접지면을 가리키는 기술 용어."
+        },
+        {
+          "lang": "fr",
+          "word": "fédéral",
+          "pos": "adjectif",
+          "ko": "연방의",
+          "example": "Une prison fédérale.",
+          "example_ko": "연방 교도소예요.",
+          "note_ko": "여성형 fédérale. 남성 복수 fédéraux."
+        },
+        {
+          "lang": "fr",
+          "word": "une peine",
+          "pos": "nom féminin",
+          "ko": "형벌, 형",
+          "example": "La peine sera prononcée en février.",
+          "example_ko": "형은 2월에 선고돼요.",
+          "note_ko": "une peine de prison = 징역형. 슬픔이라는 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "un gisement",
+          "pos": "nom masculin",
+          "ko": "매장지, 광상",
+          "example": "Des gisements d'eau gelée.",
+          "example_ko": "얼음 형태의 물 매장지예요.",
+          "note_ko": "un gisement de pétrole = 유전. gésir에서 온 말."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'plead guilty' means to…",
+          "choices": [
+            "admit you did the crime",
+            "deny the crime",
+            "pay a fine at a shop"
+          ],
+          "answer": 0,
+          "explain_ko": "plead guilty = 법정에서 유죄를 인정하다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Plaider coupable », c'est…",
+          "choices": [
+            "reconnaître avoir commis le crime",
+            "nier le crime",
+            "payer au magasin"
+          ],
+          "answer": 0,
+          "explain_ko": "plaider coupable = 유죄를 인정하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-04",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-03/a00563185e5b59d0.mp3",
+            "2026-12-03/2e772e162b32b947.mp3",
+            "2026-12-03/f99f0e6872237c27.mp3"
+          ],
+          "normal": [
+            "2026-12-03/7fa5fb178495669b.mp3",
+            "2026-12-03/5f667b3405fa0392.mp3",
+            "2026-12-03/d66a97093377ad01.mp3",
+            "2026-12-03/d3eaafb1b736a84f.mp3",
+            "2026-12-03/d8bd7bd9fe0575a9.mp3",
+            "2026-12-03/bc9037a09925162a.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-03/670d099dc41d2128.mp3",
+            "2026-12-03/f9d8d2125109e3f9.mp3",
+            "2026-12-03/9d81b3f79b1f03b1.mp3"
+          ],
+          "normal": [
+            "2026-12-03/93ed1bd0dc1a772a.mp3",
+            "2026-12-03/2ed0424d23e31c78.mp3",
+            "2026-12-03/4f45fcc3cb168b83.mp3",
+            "2026-12-03/377d7fc40c5fd4a8.mp3",
+            "2026-12-03/809d0b0c8060310d.mp3",
+            "2026-12-03/1c15385bc1da8295.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-03/a379791b652d1278.mp3",
+          "2026-12-03/2a96cf63c0136024.mp3",
+          "2026-12-03/18cc21eb525b9b55.mp3",
+          "2026-12-03/ee89748845948501.mp3",
+          "2026-12-03/4c08123c4220f689.mp3",
+          "2026-12-03/b0bb1811911bf112.mp3",
+          "2026-12-03/4feea715cebccdbf.mp3",
+          "2026-12-03/794365109abdbbf1.mp3",
+          "2026-12-03/d6433e6aa4d8bf8b.mp3",
+          "2026-12-03/4fe543d40ff981ad.mp3",
+          "2026-12-03/44d96bcb97f149cc.mp3",
+          "2026-12-03/c4653e3baf7b2cda.mp3",
+          "2026-12-03/f9c7f6aa3b81ea35.mp3",
+          "2026-12-03/826e3800870b68ee.mp3",
+          "2026-12-03/a397999536b94d4b.mp3",
+          "2026-12-03/4b219c2a075056da.mp3",
+          "2026-12-03/19aedb13083d7d89.mp3",
+          "2026-12-03/4787337d88b97ad1.mp3",
+          "2026-12-03/65579b1bcb9accb0.mp3",
+          "2026-12-03/4a21979166d8ff90.mp3",
+          "2026-12-03/4d34e9514ce5694f.mp3",
+          "2026-12-03/69029d727a953a23.mp3",
+          "2026-12-03/7e4db7bd0e8ca940.mp3",
+          "2026-12-03/21b80cec2d7708e3.mp3",
+          "2026-12-03/04e7a564f4c60a12.mp3",
+          "2026-12-03/4cd42dd9699fcacd.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.187,
+              0.255,
+              0.323,
+              0.39,
+              0.458,
+              0.526,
+              0.594,
+              0.661,
+              0.797,
+              0.865
+            ],
+            [
+              0,
+              0.111,
+              0.222,
+              0.333,
+              0.444,
+              0.556,
+              0.667
+            ],
+            [
+              0,
+              0.143,
+              0.286,
+              0.429,
+              0.571,
+              0.714
+            ]
+          ],
+          "normal": [
+            [
+              0.067,
+              0.092,
+              0.143,
+              0.194,
+              0.271,
+              0.296,
+              0.322,
+              0.373,
+              0.398,
+              0.449,
+              0.475,
+              0.5,
+              0.526,
+              0.551,
+              0.577,
+              0.628,
+              0.73,
+              0.781,
+              0.806,
+              0.832,
+              0.857,
+              0.883,
+              0.908
+            ],
+            [
+              0,
+              0.09,
+              0.113,
+              0.135,
+              0.158,
+              0.18,
+              0.203,
+              0.225,
+              0.293,
+              0.361,
+              0.383,
+              0.406,
+              0.473,
+              0.496,
+              0.564,
+              0.64,
+              0.659,
+              0.678,
+              0.716,
+              0.755,
+              0.793,
+              0.85,
+              0.869,
+              0.888,
+              0.926,
+              0.946
+            ],
+            [
+              0.058,
+              0.096,
+              0.116,
+              0.135,
+              0.154,
+              0.173,
+              0.307,
+              0.412,
+              0.433,
+              0.454,
+              0.475,
+              0.496,
+              0.563,
+              0.586,
+              0.608,
+              0.631,
+              0.653,
+              0.721,
+              0.743,
+              0.766,
+              0.788,
+              0.811,
+              0.833,
+              0.923
+            ],
+            [
+              0,
+              0.048,
+              0.144,
+              0.239,
+              0.287,
+              0.428,
+              0.472,
+              0.648,
+              0.692,
+              0.78,
+              0.824,
+              0.912
+            ],
+            [
+              0,
+              0.028,
+              0.056,
+              0.084,
+              0.112,
+              0.14,
+              0.168,
+              0.196,
+              0.28,
+              0.336,
+              0.364,
+              0.392,
+              0.42,
+              0.448,
+              0.476,
+              0.504,
+              0.532,
+              0.644,
+              0.743,
+              0.769,
+              0.846,
+              0.872,
+              0.897,
+              0.923
+            ],
+            [
+              0.043,
+              0.067,
+              0.13,
+              0.158,
+              0.26,
+              0.285,
+              0.336,
+              0.387,
+              0.438,
+              0.463,
+              0.488,
+              0.514,
+              0.539,
+              0.565,
+              0.59,
+              0.615,
+              0.641,
+              0.717,
+              0.742,
+              0.793,
+              0.844,
+              0.869,
+              0.895,
+              0.92,
+              0.946
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.213,
+              0.257,
+              0.301,
+              0.345,
+              0.433,
+              0.477,
+              0.522,
+              0.566,
+              0.698,
+              0.786,
+              0.83,
+              0.874
+            ],
+            [
+              0.184,
+              0.247,
+              0.31,
+              0.436,
+              0.499,
+              0.563,
+              0.626,
+              0.689
+            ],
+            [
+              0.29,
+              0.347,
+              0.404,
+              0.574,
+              0.631
+            ]
+          ],
+          "normal": [
+            [
+              0.061,
+              0.081,
+              0.121,
+              0.18,
+              0.2,
+              0.22,
+              0.26,
+              0.279,
+              0.319,
+              0.359,
+              0.399,
+              0.438,
+              0.458,
+              0.478,
+              0.538,
+              0.557,
+              0.577,
+              0.617,
+              0.696,
+              0.736,
+              0.756,
+              0.796,
+              0.835,
+              0.855,
+              0.875,
+              0.895,
+              0.915
+            ],
+            [
+              0.041,
+              0.073,
+              0.089,
+              0.147,
+              0.162,
+              0.178,
+              0.193,
+              0.209,
+              0.224,
+              0.24,
+              0.255,
+              0.271,
+              0.317,
+              0.364,
+              0.38,
+              0.395,
+              0.442,
+              0.457,
+              0.473,
+              0.504,
+              0.582,
+              0.6,
+              0.618,
+              0.653,
+              0.671,
+              0.689,
+              0.724,
+              0.742,
+              0.795,
+              0.813,
+              0.866,
+              0.883,
+              0.919,
+              0.937
+            ],
+            [
+              0.083,
+              0.105,
+              0.128,
+              0.15,
+              0.218,
+              0.322,
+              0.343,
+              0.405,
+              0.425,
+              0.487,
+              0.529,
+              0.616,
+              0.634,
+              0.653,
+              0.671,
+              0.69,
+              0.746,
+              0.764,
+              0.783,
+              0.801,
+              0.838,
+              0.876
+            ],
+            [
+              0.08,
+              0.109,
+              0.137,
+              0.194,
+              0.251,
+              0.279,
+              0.308,
+              0.336,
+              0.466,
+              0.502,
+              0.538,
+              0.611,
+              0.683,
+              0.72,
+              0.756,
+              0.792,
+              0.829
+            ],
+            [
+              0.045,
+              0.069,
+              0.117,
+              0.166,
+              0.19,
+              0.214,
+              0.238,
+              0.286,
+              0.358,
+              0.382,
+              0.406,
+              0.454,
+              0.502,
+              0.55,
+              0.598,
+              0.647,
+              0.737,
+              0.783,
+              0.805,
+              0.828,
+              0.874,
+              0.896
+            ],
+            [
+              0.078,
+              0.101,
+              0.184,
+              0.247,
+              0.313,
+              0.335,
+              0.378,
+              0.421,
+              0.465,
+              0.486,
+              0.529,
+              0.551,
+              0.594,
+              0.638,
+              0.659,
+              0.724,
+              0.746,
+              0.789,
+              0.811,
+              0.832,
+              0.854,
+              0.876,
+              0.897
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-03-03",
+      "category": "politics",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.86,
+        "lng": 2.35
+      },
+      "headline": {
+        "en": "French Lawmakers Back Bill to Examine the 1825 Indemnity Imposed on Haiti",
+        "ko": "프랑스 국회, 아이티에 물렸던 1825년 배상금 검토 법안 통과",
+        "fr": "Les députés français adoptent un texte pour examiner la dette de 1825 imposée à Haïti"
+      },
+      "hook": {
+        "en": "Should a country pay back money it took two centuries ago?",
+        "ko": "한 나라가 200년 전에 받아 간 돈을 돌려줘야 할까요?",
+        "fr": "Un pays doit-il rendre l'argent pris il y a deux siècles ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "France's parliament voted on a bill about Haiti.",
+            "It looks at money France made Haiti pay in 1825.",
+            "The Senate must still vote."
+          ],
+          "easy_ko": [
+            "프랑스 국회가 아이티에 관한 법안을 표결했어요.",
+            "1825년에 프랑스가 아이티에 내게 한 돈을 살펴보는 내용이에요.",
+            "상원이 아직 표결해야 해요."
+          ],
+          "normal": [
+            "France's National Assembly has approved a bill to create a joint committee with Haiti to assess the heavy indemnity that France imposed on the country in 1825 in exchange for recognition of its independence.",
+            "The committee would also examine possible ways of restitution.",
+            "The bill passed its first reading with 134 votes in favour, none against and 49 abstentions.",
+            "It was introduced by Green lawmaker Steevy Gustave, but it does not oblige the French government to pay anything immediately.",
+            "The Senate must still approve it before it becomes law.",
+            "The vote revives a long-standing Haitian demand for reparations, raised most prominently by former President Jean-Bertrand Aristide ahead of the 200th independence anniversary in 2004."
+          ],
+          "normal_ko": [
+            "프랑스 국회(하원)가 1825년 프랑스가 아이티에 독립 승인의 대가로 물린 무거운 배상금을 따져 볼 공동위원회를 만드는 법안을 통과시켰습니다.",
+            "위원회는 그 돈을 돌려주는 방법도 함께 검토합니다.",
+            "법안은 1차 심의에서 찬성 134표, 반대 0표, 기권 49표로 통과했습니다.",
+            "녹색당 의원 스티비 귀스타브가 발의했지만, 프랑스 정부가 당장 돈을 내야 하는 것은 아닙니다.",
+            "법이 되려면 상원도 승인해야 합니다.",
+            "이번 표결은 2004년 독립 200주년을 앞두고 장베르트랑 아리스티드 전 대통령이 가장 강하게 제기했던 아이티의 오랜 배상 요구를 다시 불러냈습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le Parlement français a voté un texte sur Haïti.",
+            "Il porte sur l'argent que la France a fait payer à Haïti en 1825.",
+            "Le Sénat doit encore voter."
+          ],
+          "normal": [
+            "L'Assemblée nationale française a approuvé un texte créant un comité mixte avec Haïti pour évaluer la lourde indemnité que la France avait imposée au pays en 1825 en échange de la reconnaissance de son indépendance.",
+            "Le comité examinerait aussi les moyens possibles de restitution.",
+            "Le texte a été adopté en première lecture par 134 voix pour, aucune contre et 49 abstentions.",
+            "Il a été déposé par le député écologiste Steevy Gustave, mais il n'oblige pas le gouvernement français à payer quoi que ce soit immédiatement.",
+            "Le Sénat doit encore l'approuver avant qu'il ne devienne loi.",
+            "Le vote relance une demande haïtienne ancienne de réparations, portée surtout par l'ancien président Jean-Bertrand Aristide avant le bicentenaire de l'indépendance en 2004."
+          ],
+          "normal_ko": [
+            "프랑스 국회(하원)가 1825년 프랑스가 아이티에 독립 승인의 대가로 물린 무거운 배상금을 따져 볼 공동위원회를 만드는 법안을 통과시켰습니다.",
+            "위원회는 그 돈을 돌려주는 방법도 함께 검토합니다.",
+            "법안은 1차 심의에서 찬성 134표, 반대 0표, 기권 49표로 통과했습니다.",
+            "녹색당 의원 스티비 귀스타브가 발의했지만, 프랑스 정부가 당장 돈을 내야 하는 것은 아닙니다.",
+            "법이 되려면 상원도 승인해야 합니다.",
+            "이번 표결은 2004년 독립 200주년을 앞두고 장베르트랑 아리스티드 전 대통령이 가장 강하게 제기했던 아이티의 오랜 배상 요구를 다시 불러냈습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "아이티는 1804년 노예 반란으로 독립했지만, 프랑스는 1825년 독립을 인정해 주는 대가로 아이티에 큰 배상금을 물렸어요(이 부분은 기사 내용이고, 그 밖의 역사 배경은 일반 상식입니다). 아이티는 이 돈을 갚느라 오랫동안 큰 부담을 졌고, 오늘날 가난의 원인 중 하나로 꼽힙니다. 이번 법안은 '프랑스가 돈을 지급하라'고 정한 것이 아니라, 얼마였는지 따져 보고 돌려줄 방법을 검토할 공동위원회를 만들자는 것이에요. 상원 통과가 남아 있고, 구체적인 금액과 방식은 정해지지 않았습니다. 본문은 Haitian Times 한 곳만 읽었습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "joint committee",
+          "pos": "noun",
+          "ko": "공동위원회",
+          "example": "They want a joint committee with Haiti.",
+          "example_ko": "그들은 아이티와의 공동위원회를 원해요.",
+          "note_ko": "joint = 공동의. committee = 위원회. 발음 [kəˈmɪti]."
+        },
+        {
+          "lang": "en",
+          "word": "assess",
+          "pos": "verb",
+          "ko": "평가하다, 따져 보다",
+          "example": "The committee will assess the cost.",
+          "example_ko": "위원회가 그 비용을 따져 볼 거예요.",
+          "note_ko": "명사 assessment. 비슷한 말 evaluate."
+        },
+        {
+          "lang": "en",
+          "word": "indemnity",
+          "pos": "noun",
+          "ko": "배상금, 보상",
+          "example": "France demanded a heavy indemnity.",
+          "example_ko": "프랑스는 무거운 배상금을 요구했어요.",
+          "note_ko": "전쟁·피해에 대한 보상금. 보험의 '면책'이라는 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "impose",
+          "pos": "verb",
+          "ko": "부과하다, 강요하다",
+          "example": "France imposed the debt on Haiti.",
+          "example_ko": "프랑스는 아이티에 그 빚을 부과했어요.",
+          "note_ko": "impose A on B. 명사 imposition."
+        },
+        {
+          "lang": "en",
+          "word": "recognition",
+          "pos": "noun",
+          "ko": "(국가) 승인, 인정",
+          "example": "It was paid in exchange for recognition.",
+          "example_ko": "그것은 승인의 대가로 지불됐어요.",
+          "note_ko": "동사 recognise(미국 recognize). diplomatic recognition = 외교적 승인."
+        },
+        {
+          "lang": "en",
+          "word": "restitution",
+          "pos": "noun",
+          "ko": "반환, 원상 회복",
+          "example": "They examine ways of restitution.",
+          "example_ko": "그들은 반환 방법을 검토해요.",
+          "note_ko": "빼앗은 것을 돌려주는 것. 법률 용어이기도 해요."
+        },
+        {
+          "lang": "en",
+          "word": "first reading",
+          "pos": "noun",
+          "ko": "1차 심의(독회)",
+          "example": "The bill passed its first reading.",
+          "example_ko": "법안이 1차 심의를 통과했어요.",
+          "note_ko": "의회에서 법안을 단계별로 심의할 때 쓰는 말. second reading이 이어져요."
+        },
+        {
+          "lang": "en",
+          "word": "abstention",
+          "pos": "noun",
+          "ko": "기권",
+          "example": "There were 49 abstentions.",
+          "example_ko": "기권이 49표였어요.",
+          "note_ko": "동사 abstain from. 반대표가 아니라 투표를 안 하는 것."
+        },
+        {
+          "lang": "en",
+          "word": "lawmaker",
+          "pos": "noun",
+          "ko": "국회의원, 입법자",
+          "example": "A Green lawmaker introduced the bill.",
+          "example_ko": "녹색당 의원이 법안을 발의했어요.",
+          "note_ko": "legislator와 같은 뜻. 신문에서 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "oblige",
+          "pos": "verb",
+          "ko": "의무를 지우다, 강제하다",
+          "example": "It does not oblige the government to pay.",
+          "example_ko": "그것은 정부에 지급 의무를 지우지 않아요.",
+          "note_ko": "be obliged to = ~해야 한다. 정중한 감사 표현 much obliged도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "revive",
+          "pos": "verb",
+          "ko": "되살리다",
+          "example": "The vote revives an old demand.",
+          "example_ko": "이번 표결은 오랜 요구를 되살려요.",
+          "note_ko": "re(다시)+vive(살다). 비슷한 말 renew."
+        },
+        {
+          "lang": "en",
+          "word": "long-standing",
+          "pos": "adjective",
+          "ko": "오래된, 오랜",
+          "example": "It is a long-standing demand.",
+          "example_ko": "그것은 오래된 요구예요.",
+          "note_ko": "long-term과 달리 이미 오래 이어진 일에 써요."
+        },
+        {
+          "lang": "en",
+          "word": "reparations",
+          "pos": "noun",
+          "ko": "배상, 보상",
+          "example": "They call for reparations.",
+          "example_ko": "그들은 배상을 요구해요.",
+          "note_ko": "복수형으로 써요. 전쟁·노예제 등 큰 피해의 배상."
+        },
+        {
+          "lang": "fr",
+          "word": "un comité mixte",
+          "pos": "nom masculin",
+          "ko": "공동위원회",
+          "example": "Un comité mixte franco-haïtien.",
+          "example_ko": "프랑스-아이티 공동위원회예요.",
+          "note_ko": "mixte = 혼합의·양측으로 이뤄진."
+        },
+        {
+          "lang": "fr",
+          "word": "évaluer",
+          "pos": "verbe",
+          "ko": "평가하다",
+          "example": "Évaluer le coût de la dette.",
+          "example_ko": "빚의 비용을 따져 봐요.",
+          "note_ko": "une évaluation = 평가. 비슷한 말 estimer."
+        },
+        {
+          "lang": "fr",
+          "word": "une indemnité",
+          "pos": "nom féminin",
+          "ko": "배상금, 보상금",
+          "example": "Une lourde indemnité.",
+          "example_ko": "무거운 배상금이에요.",
+          "note_ko": "indemniser = 보상하다. 직장에서 받는 수당도 une indemnité."
+        },
+        {
+          "lang": "fr",
+          "word": "imposer",
+          "pos": "verbe",
+          "ko": "부과하다",
+          "example": "La France a imposé cette dette.",
+          "example_ko": "프랑스가 그 빚을 부과했어요.",
+          "note_ko": "imposer qqch à qqn. un impôt = 세금."
+        },
+        {
+          "lang": "fr",
+          "word": "la reconnaissance",
+          "pos": "nom féminin",
+          "ko": "(국가) 승인, 감사",
+          "example": "En échange de la reconnaissance de l'indépendance.",
+          "example_ko": "독립을 인정받는 대가로요.",
+          "note_ko": "reconnaître = 알아보다·인정하다. 감사라는 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "la restitution",
+          "pos": "nom féminin",
+          "ko": "반환",
+          "example": "La restitution des fonds.",
+          "example_ko": "자금의 반환이에요.",
+          "note_ko": "restituer = 돌려주다. 박물관 유물 반환에도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "la première lecture",
+          "pos": "nom féminin",
+          "ko": "1차 심의",
+          "example": "Adopté en première lecture.",
+          "example_ko": "1차 심의에서 채택됐어요.",
+          "note_ko": "프랑스 의회는 두 원 사이를 오가며 여러 번 읽어요."
+        },
+        {
+          "lang": "fr",
+          "word": "une abstention",
+          "pos": "nom féminin",
+          "ko": "기권",
+          "example": "49 abstentions.",
+          "example_ko": "기권 49표예요.",
+          "note_ko": "s'abstenir = 삼가다·기권하다."
+        },
+        {
+          "lang": "fr",
+          "word": "un député",
+          "pos": "nom masculin",
+          "ko": "(하원) 국회의원",
+          "example": "Le député écologiste a déposé le texte.",
+          "example_ko": "녹색당 의원이 법안을 냈어요.",
+          "note_ko": "여성형 une députée. 상원의원은 un sénateur."
+        },
+        {
+          "lang": "fr",
+          "word": "obliger",
+          "pos": "verbe",
+          "ko": "의무를 지우다",
+          "example": "Il n'oblige pas le gouvernement à payer.",
+          "example_ko": "정부에 지급 의무를 지우지 않아요.",
+          "note_ko": "obliger qqn à + 동사원형. obligatoire = 의무적인."
+        },
+        {
+          "lang": "fr",
+          "word": "relancer",
+          "pos": "verbe",
+          "ko": "다시 불붙이다",
+          "example": "Le vote relance une demande.",
+          "example_ko": "표결이 요구를 다시 불붙여요.",
+          "note_ko": "lancer = 던지다·시작하다. relancer le débat = 논쟁을 재점화하다."
+        },
+        {
+          "lang": "fr",
+          "word": "ancien",
+          "pos": "adjectif",
+          "ko": "오래된, 전(前)의",
+          "example": "Une demande ancienne.",
+          "example_ko": "오래된 요구예요.",
+          "note_ko": "명사 앞에서는 '전직의'(un ancien président), 뒤에서는 '오래된'."
+        },
+        {
+          "lang": "fr",
+          "word": "des réparations",
+          "pos": "nom féminin pluriel",
+          "ko": "배상, 보상",
+          "example": "Des demandes de réparations.",
+          "example_ko": "배상 요구예요.",
+          "note_ko": "réparer = 고치다. 복수형이면 큰 피해의 보상 의미."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "'Reparations' are…",
+          "choices": [
+            "payments to make up for past harm",
+            "rules for a sports game",
+            "a kind of boat"
+          ],
+          "answer": 0,
+          "explain_ko": "reparations = 과거 피해에 대한 배상."
+        },
+        {
+          "lang": "fr",
+          "q": "Des « réparations » au sens politique sont…",
+          "choices": [
+            "des compensations pour un tort passé",
+            "des règles de jeu",
+            "des bateaux"
+          ],
+          "answer": 0,
+          "explain_ko": "réparations = 배상."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Haitian Times",
+          "url": "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/",
+          "accessed": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia Current events",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-04",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-03/5f1b7c92ccd659ee.mp3",
+            "2026-12-03/2f0405f050ace777.mp3",
+            "2026-12-03/3fe16c19d40644b0.mp3"
+          ],
+          "normal": [
+            "2026-12-03/35a38d817515883a.mp3",
+            "2026-12-03/6cce3c48b8fa9479.mp3",
+            "2026-12-03/35fd5d064f93aa69.mp3",
+            "2026-12-03/9209741568f1e1ce.mp3",
+            "2026-12-03/5c3eee1dc1d30756.mp3",
+            "2026-12-03/d62d906ad1c3e31b.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-03/f3b775c4ff4f1fbc.mp3",
+            "2026-12-03/5718d443d12180c2.mp3",
+            "2026-12-03/5ffcae421abc6186.mp3"
+          ],
+          "normal": [
+            "2026-12-03/e2f80606f01387ca.mp3",
+            "2026-12-03/6b54e369ece782df.mp3",
+            "2026-12-03/966c07ab7528f671.mp3",
+            "2026-12-03/f4625c7b24bddcf7.mp3",
+            "2026-12-03/220e06bcb5bb8f63.mp3",
+            "2026-12-03/e0fa74a2abbb437d.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-03/2f2dbc32a45b73e8.mp3",
+          "2026-12-03/26ce9966a86eff31.mp3",
+          "2026-12-03/76778e56bf31dacc.mp3",
+          "2026-12-03/9909e035649cd55d.mp3",
+          "2026-12-03/692423b48d8f617f.mp3",
+          "2026-12-03/41dac705fceb6287.mp3",
+          "2026-12-03/f16e8778f9798482.mp3",
+          "2026-12-03/cefaf5b18a7fac07.mp3",
+          "2026-12-03/ca40f6a758cbc425.mp3",
+          "2026-12-03/24b384b40bff9716.mp3",
+          "2026-12-03/36a4e73d4129bf48.mp3",
+          "2026-12-03/d46dde672ec750f9.mp3",
+          "2026-12-03/5b87e609da50229e.mp3",
+          "2026-12-03/c45a9b849aa494b9.mp3",
+          "2026-12-03/154b9122e291790b.mp3",
+          "2026-12-03/76f04a124105fd80.mp3",
+          "2026-12-03/2c68e2c45bd365b6.mp3",
+          "2026-12-03/5a373c5744c743e9.mp3",
+          "2026-12-03/e4548a6af5d794ff.mp3",
+          "2026-12-03/c0bd27e9ec955dcc.mp3",
+          "2026-12-03/9fdd98eca99fa4b6.mp3",
+          "2026-12-03/55b4131b860ab925.mp3",
+          "2026-12-03/e0b850316d30fea5.mp3",
+          "2026-12-03/df3ff185344db3a7.mp3",
+          "2026-12-03/29e4fa1006755ddd.mp3",
+          "2026-12-03/471fc23cf4f5cb9a.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.133,
+              0.195,
+              0.379,
+              0.441,
+              0.502,
+              0.564,
+              0.625,
+              0.748
+            ],
+            [
+              0.112,
+              0.172,
+              0.232,
+              0.292,
+              0.413,
+              0.473,
+              0.533,
+              0.653,
+              0.714,
+              0.774
+            ],
+            [
+              0,
+              0.152,
+              0.455,
+              0.607,
+              0.759
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.017,
+              0.069,
+              0.121,
+              0.138,
+              0.172,
+              0.19,
+              0.207,
+              0.224,
+              0.241,
+              0.259,
+              0.276,
+              0.328,
+              0.345,
+              0.379,
+              0.397,
+              0.431,
+              0.448,
+              0.483,
+              0.552,
+              0.569,
+              0.586,
+              0.621,
+              0.638,
+              0.655,
+              0.69,
+              0.707,
+              0.759,
+              0.776,
+              0.81,
+              0.828,
+              0.897,
+              0.914,
+              0.931
+            ],
+            [
+              0.086,
+              0.134,
+              0.276,
+              0.323,
+              0.418,
+              0.56,
+              0.654,
+              0.702,
+              0.749
+            ],
+            [
+              0.03,
+              0.07,
+              0.11,
+              0.149,
+              0.189,
+              0.229,
+              0.309,
+              0.348,
+              0.428,
+              0.468,
+              0.507,
+              0.629,
+              0.666,
+              0.741,
+              0.778,
+              0.853
+            ],
+            [
+              0.064,
+              0.093,
+              0.121,
+              0.207,
+              0.235,
+              0.264,
+              0.349,
+              0.406,
+              0.528,
+              0.549,
+              0.571,
+              0.593,
+              0.614,
+              0.658,
+              0.68,
+              0.701,
+              0.766,
+              0.788,
+              0.81,
+              0.875
+            ],
+            [
+              0,
+              0.071,
+              0.214,
+              0.286,
+              0.357,
+              0.5,
+              0.571,
+              0.714,
+              0.786,
+              0.929
+            ],
+            [
+              0.034,
+              0.05,
+              0.067,
+              0.1,
+              0.116,
+              0.166,
+              0.199,
+              0.232,
+              0.248,
+              0.343,
+              0.361,
+              0.379,
+              0.45,
+              0.468,
+              0.504,
+              0.558,
+              0.612,
+              0.666,
+              0.702,
+              0.72,
+              0.738,
+              0.756,
+              0.828,
+              0.917,
+              0.935
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.211,
+              0.267,
+              0.377,
+              0.488,
+              0.543,
+              0.654,
+              0.71,
+              0.765,
+              0.82
+            ],
+            [
+              0.093,
+              0.143,
+              0.193,
+              0.242,
+              0.292,
+              0.342,
+              0.391,
+              0.441,
+              0.491,
+              0.54,
+              0.59,
+              0.639,
+              0.739,
+              0.788
+            ],
+            [
+              0.197,
+              0.298,
+              0.498,
+              0.599,
+              0.799
+            ]
+          ],
+          "normal": [
+            [
+              0.017,
+              0.063,
+              0.108,
+              0.139,
+              0.154,
+              0.199,
+              0.215,
+              0.23,
+              0.245,
+              0.26,
+              0.306,
+              0.321,
+              0.351,
+              0.382,
+              0.397,
+              0.443,
+              0.458,
+              0.473,
+              0.534,
+              0.549,
+              0.564,
+              0.579,
+              0.61,
+              0.655,
+              0.671,
+              0.686,
+              0.701,
+              0.747,
+              0.762,
+              0.792,
+              0.807,
+              0.823,
+              0.883,
+              0.898,
+              0.914
+            ],
+            [
+              0.103,
+              0.145,
+              0.272,
+              0.482,
+              0.567,
+              0.609,
+              0.651,
+              0.735,
+              0.777
+            ],
+            [
+              0.056,
+              0.086,
+              0.116,
+              0.146,
+              0.206,
+              0.295,
+              0.325,
+              0.385,
+              0.445,
+              0.475,
+              0.535,
+              0.565,
+              0.651,
+              0.72,
+              0.755,
+              0.79,
+              0.859
+            ],
+            [
+              0.059,
+              0.08,
+              0.101,
+              0.143,
+              0.206,
+              0.227,
+              0.248,
+              0.311,
+              0.395,
+              0.437,
+              0.533,
+              0.553,
+              0.574,
+              0.615,
+              0.636,
+              0.656,
+              0.718,
+              0.759,
+              0.78,
+              0.801,
+              0.821,
+              0.842,
+              0.862,
+              0.883
+            ],
+            [
+              0.15,
+              0.198,
+              0.295,
+              0.343,
+              0.44,
+              0.585,
+              0.681,
+              0.73,
+              0.778,
+              0.874
+            ],
+            [
+              0.052,
+              0.071,
+              0.091,
+              0.131,
+              0.151,
+              0.19,
+              0.23,
+              0.269,
+              0.289,
+              0.408,
+              0.444,
+              0.48,
+              0.498,
+              0.535,
+              0.571,
+              0.626,
+              0.68,
+              0.716,
+              0.734,
+              0.807,
+              0.825,
+              0.898,
+              0.916
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-03-04",
+      "category": "politics",
+      "region": {
+        "country": "IN",
+        "city": "New Delhi",
+        "lat": 28.61,
+        "lng": 77.21
+      },
+      "headline": {
+        "en": "India's Parliament Passes Bills to Expand the Lower House and Redraw Electoral Map",
+        "ko": "인도 의회, 하원 확대·선거구 재획정 법안 통과",
+        "fr": "Le Parlement indien adopte des textes pour élargir la chambre basse et redessiner la carte électorale"
+      },
+      "hook": {
+        "en": "What happens when a parliament almost doubles in size?",
+        "ko": "의회 규모가 거의 두 배가 되면 무슨 일이 생길까요?",
+        "fr": "Que se passe-t-il quand un parlement double presque de taille ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "India's parliament passed new bills.",
+            "They would add many seats to the lower house.",
+            "Some opposition parties are worried."
+          ],
+          "easy_ko": [
+            "인도 의회가 새 법안을 통과시켰어요.",
+            "하원에 의석을 많이 늘리는 내용이에요.",
+            "일부 야당은 걱정하고 있어요."
+          ],
+          "normal": [
+            "The upper house of India's parliament has passed a package of bills that would expand the national legislature and redraw the country's electoral map.",
+            "The bills won the required two-thirds majority, with 177 votes in favour and 65 against.",
+            "They would expand the lower house by half, from 543 to as many as 850 seats, and fast-track a plan to reserve a third of seats for women.",
+            "The government says the changes, including delimitation, the redrawing of constituency boundaries, are needed to reflect India's growing population.",
+            "Some opposition parties allege that the governing party pushed the reform through in haste to redraw boundaries in its favour, a charge it denies.",
+            "A few opposition lawmakers broke ranks to back the bills, which must now be ratified by at least 14 state legislatures before the president gives assent."
+          ],
+          "normal_ko": [
+            "인도 상원이 전국 의회 규모를 늘리고 선거 지도를 다시 그리는 법안 묶음을 통과시켰습니다.",
+            "법안은 필요한 3분의 2 찬성을 얻었고, 찬성 177표, 반대 65표였습니다.",
+            "하원 의석을 절반 늘려 543석에서 최대 850석으로 만들고, 의석의 3분의 1을 여성에게 배정하는 계획을 앞당깁니다.",
+            "정부는 늘어나는 인구를 반영하려면 이런 변화, 곧 선거구 경계를 다시 긋는 '선거구 재획정'이 필요하다고 말합니다.",
+            "일부 야당은 집권당이 자기에게 유리하게 경계를 다시 그리려고 서둘러 밀어붙였다고 주장하지만, 집권당은 부인합니다.",
+            "야당 의원 일부가 당론을 어기고 법안을 지지했고, 이제 법안은 최소 14개 주 의회의 비준을 거친 뒤 대통령 승인을 받아야 합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le Parlement indien a adopté de nouveaux textes.",
+            "Ils ajouteraient beaucoup de sièges à la chambre basse.",
+            "Certains partis d'opposition s'inquiètent."
+          ],
+          "normal": [
+            "La chambre haute du Parlement indien a adopté un ensemble de textes qui élargiraient la législature nationale et redessineraient la carte électorale du pays.",
+            "Les textes ont obtenu la majorité des deux tiers requise, avec 177 voix pour et 65 contre.",
+            "Ils augmenteraient de moitié la chambre basse, de 543 à jusqu'à 850 sièges, et accéléreraient un plan visant à réserver un tiers des sièges aux femmes.",
+            "Le gouvernement affirme que ces changements, dont le redécoupage, c'est-à-dire le tracé des limites des circonscriptions, sont nécessaires pour refléter la croissance de la population indienne.",
+            "Certains partis d'opposition accusent le parti au pouvoir d'avoir fait passer la réforme à la hâte pour redessiner les limites à son avantage, ce qu'il dément.",
+            "Quelques parlementaires de l'opposition ont rompu les rangs pour soutenir les textes, qui doivent maintenant être ratifiés par au moins 14 assemblées d'État avant que le président donne son assentiment."
+          ],
+          "normal_ko": [
+            "인도 상원이 전국 의회 규모를 늘리고 선거 지도를 다시 그리는 법안 묶음을 통과시켰습니다.",
+            "법안은 필요한 3분의 2 찬성을 얻었고, 찬성 177표, 반대 65표였습니다.",
+            "하원 의석을 절반 늘려 543석에서 최대 850석으로 만들고, 의석의 3분의 1을 여성에게 배정하는 계획을 앞당깁니다.",
+            "정부는 늘어나는 인구를 반영하려면 이런 변화, 곧 선거구 경계를 다시 긋는 '선거구 재획정'이 필요하다고 말합니다.",
+            "일부 야당은 집권당이 자기에게 유리하게 경계를 다시 그리려고 서둘러 밀어붙였다고 주장하지만, 집권당은 부인합니다.",
+            "야당 의원 일부가 당론을 어기고 법안을 지지했고, 이제 법안은 최소 14개 주 의회의 비준을 거친 뒤 대통령 승인을 받아야 합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "'선거구 재획정(delimitation)'은 인구 변화에 맞춰 선거구의 경계와 의석 수를 다시 정하는 일이에요. 특정 정당에 유리하게 선거구를 그리는 것을 'gerrymandering(게리맨더링)'이라고 하는데, 야당 쪽은 그럴 수 있다고 우려하고 정부(BJP)는 부인합니다. 기사에서 '이 개혁이 공정한가'는 아직 판단이 갈리는 부분이라 양쪽 주장을 구분해서 적었어요. 하원 의석 수는 BBC는 543석, 위키백과는 550석으로 달라서 BBC 기준으로 적었습니다. 본문은 BBC 한 곳을 읽었고 NPR은 제목·요약만 확인했습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "legislature",
+          "pos": "noun",
+          "ko": "입법부, 의회",
+          "example": "The legislature will expand.",
+          "example_ko": "의회가 확대될 거예요.",
+          "note_ko": "legislate(법을 만들다), legislator(입법자). 주 의회·국회를 통칭."
+        },
+        {
+          "lang": "en",
+          "word": "electoral map",
+          "pos": "noun",
+          "ko": "선거구 지도",
+          "example": "They will redraw the electoral map.",
+          "example_ko": "그들은 선거구 지도를 다시 그릴 거예요.",
+          "note_ko": "electoral = 선거의. map = 지도. 선거구 경계를 말해요."
+        },
+        {
+          "lang": "en",
+          "word": "majority",
+          "pos": "noun",
+          "ko": "과반(수), 다수",
+          "example": "It needs a two-thirds majority.",
+          "example_ko": "3분의 2 다수가 필요해요.",
+          "note_ko": "simple majority = 과반, two-thirds majority = 3분의 2. 반대 minority."
+        },
+        {
+          "lang": "en",
+          "word": "fast-track",
+          "pos": "verb",
+          "ko": "신속 처리하다",
+          "example": "They fast-track the plan.",
+          "example_ko": "그들은 계획을 서둘러 처리해요.",
+          "note_ko": "명사로 '지름길'. fast-track approval = 신속 승인."
+        },
+        {
+          "lang": "en",
+          "word": "reserve",
+          "pos": "verb",
+          "ko": "(자리를) 따로 배정하다",
+          "example": "A third of seats are reserved for women.",
+          "example_ko": "의석의 3분의 1이 여성에게 배정돼요.",
+          "note_ko": "reserve a table = 예약하다. reservation = 예약·배정."
+        },
+        {
+          "lang": "en",
+          "word": "delimitation",
+          "pos": "noun",
+          "ko": "(선거구) 경계 획정",
+          "example": "Delimitation redraws constituency lines.",
+          "example_ko": "선거구 획정은 경계선을 다시 그려요.",
+          "note_ko": "limit(경계)에서 온 말. 인도에서 자주 쓰는 용어."
+        },
+        {
+          "lang": "en",
+          "word": "constituency",
+          "pos": "noun",
+          "ko": "선거구",
+          "example": "Each constituency elects one member.",
+          "example_ko": "각 선거구는 한 명을 뽑아요.",
+          "note_ko": "constituent = 유권자. 영국·인도에서 흔히 쓰는 말."
+        },
+        {
+          "lang": "en",
+          "word": "boundary",
+          "pos": "noun",
+          "ko": "경계(선)",
+          "example": "Boundaries will be redrawn.",
+          "example_ko": "경계가 다시 그려질 거예요.",
+          "note_ko": "복수 boundaries. border는 국경, boundary는 구역 경계."
+        },
+        {
+          "lang": "en",
+          "word": "allege",
+          "pos": "verb",
+          "ko": "(증거 없이) 주장하다",
+          "example": "Opposition parties allege unfair motives.",
+          "example_ko": "야당은 불공정한 동기가 있다고 주장해요.",
+          "note_ko": "alleged = ~라고 주장되는. 사실 확인 전의 주장에 써요."
+        },
+        {
+          "lang": "en",
+          "word": "in haste",
+          "pos": "phrase",
+          "ko": "서둘러, 성급히",
+          "example": "They passed it in haste.",
+          "example_ko": "그들은 서둘러 통과시켰어요.",
+          "note_ko": "haste = 서두름. Haste makes waste. 격언도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "break ranks",
+          "pos": "phrase",
+          "ko": "당론·대열을 이탈하다",
+          "example": "Some lawmakers broke ranks with their party.",
+          "example_ko": "일부 의원은 당과 다른 선택을 했어요.",
+          "note_ko": "원래 군대에서 대열을 흩뜨리다. rank = 대열·계급."
+        },
+        {
+          "lang": "en",
+          "word": "ratify",
+          "pos": "verb",
+          "ko": "비준하다, 승인하다",
+          "example": "State legislatures must ratify the bills.",
+          "example_ko": "주 의회들이 법안을 비준해야 해요.",
+          "note_ko": "명사 ratification. 조약·헌법 개정에 써요."
+        },
+        {
+          "lang": "en",
+          "word": "assent",
+          "pos": "noun",
+          "ko": "(공식) 동의, 승인",
+          "example": "The bills need presidential assent.",
+          "example_ko": "법안은 대통령의 승인이 필요해요.",
+          "note_ko": "royal/presidential assent = 국왕·대통령의 재가. 동사로 '동의하다'."
+        },
+        {
+          "lang": "fr",
+          "word": "une législature",
+          "pos": "nom féminin",
+          "ko": "입법부, 임기",
+          "example": "Élargir la législature nationale.",
+          "example_ko": "국가 입법부를 확대해요.",
+          "note_ko": "législatif = 입법의. 의회의 임기라는 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "la carte électorale",
+          "pos": "nom féminin",
+          "ko": "선거구 지도",
+          "example": "Redessiner la carte électorale.",
+          "example_ko": "선거구 지도를 다시 그려요.",
+          "note_ko": "la carte = 지도·카드. électoral = 선거의."
+        },
+        {
+          "lang": "fr",
+          "word": "la majorité",
+          "pos": "nom féminin",
+          "ko": "과반, 다수",
+          "example": "La majorité des deux tiers.",
+          "example_ko": "3분의 2 다수예요.",
+          "note_ko": "la majorité absolue = 절대 과반. 반대 la minorité."
+        },
+        {
+          "lang": "fr",
+          "word": "accélérer",
+          "pos": "verbe",
+          "ko": "서두르다",
+          "example": "Accélérer un plan.",
+          "example_ko": "계획을 서둘러요.",
+          "note_ko": "l'accélération = 가속. 비슷한 말 hâter."
+        },
+        {
+          "lang": "fr",
+          "word": "réserver",
+          "pos": "verbe",
+          "ko": "(자리를) 따로 두다",
+          "example": "Réserver un tiers des sièges aux femmes.",
+          "example_ko": "의석의 3분의 1을 여성에게 배정해요.",
+          "note_ko": "réserver une table = 자리를 예약하다."
+        },
+        {
+          "lang": "fr",
+          "word": "le redécoupage",
+          "pos": "nom masculin",
+          "ko": "(선거구) 재획정",
+          "example": "Le redécoupage électoral.",
+          "example_ko": "선거구 재획정이에요.",
+          "note_ko": "découper = 자르다. 프랑스에서도 redécoupage des circonscriptions."
+        },
+        {
+          "lang": "fr",
+          "word": "une circonscription",
+          "pos": "nom féminin",
+          "ko": "선거구",
+          "example": "Les limites des circonscriptions.",
+          "example_ko": "선거구들의 경계예요.",
+          "note_ko": "프랑스 국회의원은 circonscription별로 뽑아요."
+        },
+        {
+          "lang": "fr",
+          "word": "une limite",
+          "pos": "nom féminin",
+          "ko": "경계, 한계",
+          "example": "Redessiner les limites.",
+          "example_ko": "경계를 다시 그려요.",
+          "note_ko": "limiter = 제한하다. 속도 제한은 la limitation de vitesse."
+        },
+        {
+          "lang": "fr",
+          "word": "accuser",
+          "pos": "verbe",
+          "ko": "(~라고) 비난하다",
+          "example": "L'opposition accuse le parti au pouvoir.",
+          "example_ko": "야당이 집권당을 비난해요.",
+          "note_ko": "accuser qqn de + 동사원형. 비슷한 말 reprocher."
+        },
+        {
+          "lang": "fr",
+          "word": "à la hâte",
+          "pos": "locution",
+          "ko": "서둘러",
+          "example": "Une réforme passée à la hâte.",
+          "example_ko": "서둘러 통과된 개혁이에요.",
+          "note_ko": "la hâte = 서두름. se hâter = 서두르다."
+        },
+        {
+          "lang": "fr",
+          "word": "rompre les rangs",
+          "pos": "locution",
+          "ko": "대열을 이탈하다",
+          "example": "Des parlementaires ont rompu les rangs.",
+          "example_ko": "일부 의원이 당 대열을 이탈했어요.",
+          "note_ko": "rompre = 끊다. un rang = 대열·줄."
+        },
+        {
+          "lang": "fr",
+          "word": "ratifier",
+          "pos": "verbe",
+          "ko": "비준하다",
+          "example": "Les textes doivent être ratifiés.",
+          "example_ko": "그 법안은 비준돼야 해요.",
+          "note_ko": "la ratification = 비준. 조약·헌법 개정에 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "l'assentiment",
+          "pos": "nom masculin",
+          "ko": "동의, 재가",
+          "example": "Avant l'assentiment du président.",
+          "example_ko": "대통령의 재가 전에요.",
+          "note_ko": "donner son assentiment = 동의하다. 비슷한 말 le consentement."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'ratify' a bill is to…",
+          "choices": [
+            "officially approve it",
+            "write it",
+            "forget it"
+          ],
+          "answer": 0,
+          "explain_ko": "ratify = 공식적으로 비준·승인하다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Ratifier » un texte, c'est…",
+          "choices": [
+            "l'approuver officiellement",
+            "l'écrire",
+            "l'oublier"
+          ],
+          "answer": 0,
+          "explain_ko": "ratifier = 비준하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
+          "accessed": "2026-12-04"
+        },
+        {
+          "name": "NPR (headline and summary only)",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+          "accessed": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia Current events (cites AP, Reuters)",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-04",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-03/4847fd2b0a2e8ff9.mp3",
+            "2026-12-03/d31ec327c1e0d5bc.mp3",
+            "2026-12-03/3b17633438b9dbd2.mp3"
+          ],
+          "normal": [
+            "2026-12-03/a3d214a55d83aa87.mp3",
+            "2026-12-03/74029335cb1076c7.mp3",
+            "2026-12-03/ced7136280d4ebe4.mp3",
+            "2026-12-03/3a5876bc79cc9ca2.mp3",
+            "2026-12-03/3c7fa6e67a10940d.mp3",
+            "2026-12-03/cd5bd72d00ad2965.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-03/ff80ab2a377eed72.mp3",
+            "2026-12-03/b223a5f9c2ee0afa.mp3",
+            "2026-12-03/4f4cbd7b68b820e9.mp3"
+          ],
+          "normal": [
+            "2026-12-03/f93eb7efea304adc.mp3",
+            "2026-12-03/bbdb308ba08dfc9c.mp3",
+            "2026-12-03/daeb8e8f2f01d2b2.mp3",
+            "2026-12-03/dca3f442685585ce.mp3",
+            "2026-12-03/bd13509e1b32dc76.mp3",
+            "2026-12-03/ae416cb36c66ad6f.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-03/f9197a019bfb8a25.mp3",
+          "2026-12-03/4aa2e3ae3375d287.mp3",
+          "2026-12-03/86f85d418acb01c9.mp3",
+          "2026-12-03/0809ecee999588d6.mp3",
+          "2026-12-03/7dcc95ac1921542d.mp3",
+          "2026-12-03/c7aa841e822b42b0.mp3",
+          "2026-12-03/76c664342f7a044d.mp3",
+          "2026-12-03/28422f23cae4d083.mp3",
+          "2026-12-03/208ba9fc26e6c632.mp3",
+          "2026-12-03/6a0d6631f685e268.mp3",
+          "2026-12-03/bb7f903a992fbc25.mp3",
+          "2026-12-03/4110c2c530a1c426.mp3",
+          "2026-12-03/b9d34f92c22c73d1.mp3",
+          "2026-12-03/8a36f71cad32ad2a.mp3",
+          "2026-12-03/52ac71cd1cb9eda4.mp3",
+          "2026-12-03/b37c094ac7fae63b.mp3",
+          "2026-12-03/6cc57daadcd942e0.mp3",
+          "2026-12-03/4def173b253a91e8.mp3",
+          "2026-12-03/ed4e0f3c0c3c0b81.mp3",
+          "2026-12-03/082170e6d7d989cf.mp3",
+          "2026-12-03/7e1d22ae9f10660a.mp3",
+          "2026-12-03/adf2575ae6dacbf1.mp3",
+          "2026-12-03/5323146bfe12090b.mp3",
+          "2026-12-03/5f6f6f87761d6580.mp3",
+          "2026-12-03/b41fbfae9970cbf2.mp3",
+          "2026-12-03/1b30f54cf6b2248e.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.198,
+              0.385,
+              0.666,
+              0.76,
+              0.853
+            ],
+            [
+              0.163,
+              0.233,
+              0.302,
+              0.372,
+              0.51,
+              0.58,
+              0.649,
+              0.719,
+              0.857
+            ],
+            [
+              0.304,
+              0.366,
+              0.617,
+              0.742,
+              0.805
+            ]
+          ],
+          "normal": [
+            [
+              0.072,
+              0.095,
+              0.14,
+              0.163,
+              0.185,
+              0.23,
+              0.298,
+              0.32,
+              0.343,
+              0.366,
+              0.411,
+              0.433,
+              0.456,
+              0.478,
+              0.501,
+              0.546,
+              0.569,
+              0.636,
+              0.726,
+              0.749,
+              0.794,
+              0.817,
+              0.862,
+              0.952
+            ],
+            [
+              0.052,
+              0.081,
+              0.109,
+              0.137,
+              0.166,
+              0.223,
+              0.279,
+              0.445,
+              0.488,
+              0.572,
+              0.614,
+              0.657,
+              0.741,
+              0.784,
+              0.868
+            ],
+            [
+              0.036,
+              0.057,
+              0.078,
+              0.12,
+              0.142,
+              0.184,
+              0.205,
+              0.226,
+              0.281,
+              0.312,
+              0.374,
+              0.405,
+              0.436,
+              0.498,
+              0.529,
+              0.591,
+              0.68,
+              0.7,
+              0.739,
+              0.759,
+              0.779,
+              0.799,
+              0.839,
+              0.859,
+              0.879,
+              0.899,
+              0.919,
+              0.939
+            ],
+            [
+              0.075,
+              0.1,
+              0.176,
+              0.201,
+              0.226,
+              0.271,
+              0.329,
+              0.425,
+              0.444,
+              0.502,
+              0.521,
+              0.598,
+              0.699,
+              0.72,
+              0.74,
+              0.761,
+              0.802,
+              0.843,
+              0.885
+            ],
+            [
+              0.04,
+              0.063,
+              0.155,
+              0.201,
+              0.247,
+              0.269,
+              0.292,
+              0.361,
+              0.407,
+              0.43,
+              0.453,
+              0.499,
+              0.522,
+              0.545,
+              0.568,
+              0.591,
+              0.637,
+              0.706,
+              0.729,
+              0.752,
+              0.817,
+              0.845,
+              0.873,
+              0.901
+            ],
+            [
+              0.033,
+              0.052,
+              0.071,
+              0.148,
+              0.205,
+              0.224,
+              0.244,
+              0.263,
+              0.282,
+              0.301,
+              0.334,
+              0.358,
+              0.383,
+              0.407,
+              0.432,
+              0.505,
+              0.53,
+              0.554,
+              0.578,
+              0.627,
+              0.652,
+              0.75,
+              0.798,
+              0.823,
+              0.896,
+              0.921
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.129,
+              0.189,
+              0.311,
+              0.433,
+              0.494,
+              0.676,
+              0.737,
+              0.859
+            ],
+            [
+              0.115,
+              0.17,
+              0.392,
+              0.502,
+              0.558,
+              0.613,
+              0.669,
+              0.724,
+              0.779
+            ],
+            [
+              0.241,
+              0.371,
+              0.501,
+              0.761
+            ]
+          ],
+          "normal": [
+            [
+              0.072,
+              0.093,
+              0.114,
+              0.135,
+              0.156,
+              0.197,
+              0.239,
+              0.26,
+              0.322,
+              0.343,
+              0.384,
+              0.405,
+              0.426,
+              0.447,
+              0.53,
+              0.551,
+              0.634,
+              0.696,
+              0.717,
+              0.821,
+              0.842,
+              0.862,
+              0.945,
+              0.966
+            ],
+            [
+              0.078,
+              0.103,
+              0.128,
+              0.152,
+              0.226,
+              0.251,
+              0.35,
+              0.374,
+              0.399,
+              0.424,
+              0.498,
+              0.58,
+              0.662,
+              0.704,
+              0.745,
+              0.786,
+              0.869
+            ],
+            [
+              0.051,
+              0.07,
+              0.149,
+              0.169,
+              0.208,
+              0.228,
+              0.248,
+              0.298,
+              0.31,
+              0.335,
+              0.348,
+              0.373,
+              0.397,
+              0.443,
+              0.469,
+              0.599,
+              0.625,
+              0.651,
+              0.703,
+              0.729,
+              0.807,
+              0.833,
+              0.859,
+              0.885,
+              0.911,
+              0.937
+            ],
+            [
+              0.07,
+              0.086,
+              0.135,
+              0.167,
+              0.183,
+              0.199,
+              0.271,
+              0.288,
+              0.305,
+              0.4,
+              0.45,
+              0.467,
+              0.501,
+              0.518,
+              0.552,
+              0.569,
+              0.68,
+              0.696,
+              0.743,
+              0.758,
+              0.805,
+              0.821,
+              0.852,
+              0.867,
+              0.883,
+              0.945
+            ],
+            [
+              0.065,
+              0.105,
+              0.146,
+              0.227,
+              0.267,
+              0.288,
+              0.328,
+              0.348,
+              0.389,
+              0.429,
+              0.45,
+              0.49,
+              0.511,
+              0.551,
+              0.571,
+              0.592,
+              0.612,
+              0.632,
+              0.713,
+              0.734,
+              0.774,
+              0.794,
+              0.815,
+              0.876,
+              0.896,
+              0.916
+            ],
+            [
+              0.049,
+              0.081,
+              0.144,
+              0.159,
+              0.222,
+              0.238,
+              0.27,
+              0.285,
+              0.301,
+              0.317,
+              0.364,
+              0.38,
+              0.431,
+              0.449,
+              0.467,
+              0.52,
+              0.537,
+              0.59,
+              0.608,
+              0.626,
+              0.643,
+              0.679,
+              0.732,
+              0.767,
+              0.802,
+              0.82,
+              0.838,
+              0.873,
+              0.891,
+              0.908
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}
