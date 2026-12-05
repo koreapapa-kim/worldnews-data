@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-04",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-04-01",
+          "ko": "트럼프, 애리조나 반도체 공장 기공식에서 기술 기업 CEO들을 '선구자'로 치켜세워",
+          "en": "Trump Hails Tech CEOs as 'Visionaries' at Arizona Chip Factory Groundbreaking",
+          "fr": "Trump salue les patrons de la tech comme des « visionnaires » lors de la pose de la première pierre d'une usine de puces en Arizona",
+          "category": "economy",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-04-02",
+          "ko": "월가, 일요일부터 거의 24시간 주식 거래 시작",
+          "en": "Wall Street to Launch Nearly Round-the-Clock Share Trading This Sunday",
+          "fr": "Wall Street lance dès dimanche la négociation d'actions presque 24 heures sur 24",
+          "category": "economy",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-04-03",
+          "ko": "프랑스, 19세기 '인간 동물원'에 전시됐던 원주민 6명의 유해 돌려줘",
+          "en": "France Returns Remains of Six Indigenous People Displayed in a 19th-Century 'Human Zoo'",
+          "fr": "La France restitue les restes de six Autochtones exhibés dans un « zoo humain » au XIXe siècle",
+          "category": "society",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-04-04",
+          "ko": "미국 11월 일자리 예상 밖 6,000개 감소…실업률은 4%로 하락",
+          "en": "US Unexpectedly Loses 6,000 Jobs in November as Unemployment Rate Falls",
+          "fr": "Les États-Unis perdent de façon inattendue 6 000 emplois en novembre alors que le chômage recule",
+          "category": "economy",
+          "country": "US"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "count": 4,
       "headlines": [
@@ -1434,6 +1472,6 @@
       ]
     }
   ],
-  "latest": "2026-12-03",
-  "updated_at": "2026-12-04T00:49:45.196Z"
+  "latest": "2026-12-04",
+  "updated_at": "2026-12-05T00:50:52.261Z"
 }
