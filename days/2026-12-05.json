@@ -1,0 +1,1691 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "stories": [
+    {
+      "id": "2026-12-05-01",
+      "category": "technology",
+      "region": {
+        "country": "US",
+        "city": "San Francisco",
+        "lat": 37.77,
+        "lng": -122.42
+      },
+      "headline": {
+        "en": "Anthropic and OpenAI Speed Up AI Safeguards After Finding Weaknesses in Encryption",
+        "ko": "Anthropic·OpenAI, 암호 약점을 발견한 뒤 AI 안전장치 도입을 서둘러",
+        "fr": "Anthropic et OpenAI accélèrent les garde-fous de l'IA après la découverte de failles dans le chiffrement"
+      },
+      "hook": {
+        "en": "Did AI just uncover a weakness in the encryption that protects your data?",
+        "ko": "AI가 여러분의 데이터를 지키는 암호의 약점을 찾아냈을까요?",
+        "fr": "L'IA vient-elle de découvrir une faille dans le chiffrement qui protège vos données ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Two AI companies found weak spots in online security.",
+            "A US agency warned that this could be a big threat.",
+            "The firms now say they will protect their systems faster."
+          ],
+          "easy_ko": [
+            "AI 회사 두 곳이 온라인 보안의 약한 곳을 찾아냈어요.",
+            "미국의 한 기관이 이것이 큰 위협이 될 수 있다고 경고했어요.",
+            "두 회사는 이제 자사 시스템을 더 빨리 보호하겠다고 말해요."
+          ],
+          "normal": [
+            "Anthropic and OpenAI said on Saturday that they are speeding up safeguards meant to stop their AI models from being used to attack the encryption that protects the internet.",
+            "The move follows a warning from the US National Security Agency, which said this week that discoveries by AI companies could pose a significant threat to systems that protect sensitive data.",
+            "The two firms said they separately found weaknesses while testing unreleased models, and that the flaws lie in the underlying mathematics, but they did not reveal how encryption could be undermined.",
+            "They stressed that the weaknesses have always existed, and that newer methods called post-quantum cryptography do not share them.",
+            "Both companies are bringing their own migration forward to the first half of 2027, restricting access to their research and tightening security around their most capable models.",
+            "The NSA stressed there is no immediate and widespread threat, and Downing Street said Britain faces no imminent risk."
+          ],
+          "normal_ko": [
+            "Anthropic과 OpenAI는 토요일, 자사 AI 모델이 인터넷을 지키는 암호를 공격하는 데 쓰이지 않도록 하는 안전장치를 서둘러 도입하겠다고 밝혔습니다.",
+            "이는 이번 주 미국 국가안보국(NSA)이 'AI 회사들의 발견이 민감한 데이터를 보호하는 시스템에 상당한 위협이 될 수 있다'고 경고한 데 따른 조치입니다.",
+            "두 회사는 아직 공개되지 않은 모델을 테스트하다가 각자 약점을 발견했고, 그 약점이 근본적인 수학 원리에 있다고 말했지만, 암호가 어떻게 무력화될 수 있는지는 밝히지 않았습니다.",
+            "그들은 이 약점이 원래부터 있었고, 양자 내성 암호(post-quantum cryptography)라는 새 방식에는 이 약점이 없다고 강조했습니다.",
+            "두 회사는 자사 시스템의 이전 시점을 2027년 상반기로 앞당기고, 연구 내용에 대한 접근을 제한하며, 가장 성능 좋은 모델의 보안을 강화하고 있습니다.",
+            "NSA는 즉각적이고 광범위한 위협은 없다고 강조했고, 영국 총리실(다우닝가)도 영국에 임박한 위험은 없다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Deux entreprises d'IA ont trouvé des points faibles dans la sécurité en ligne.",
+            "Une agence américaine dit que cela peut être une grande menace.",
+            "Les entreprises disent qu'elles protégeront plus vite leurs systèmes."
+          ],
+          "normal": [
+            "Anthropic et OpenAI ont annoncé samedi qu'elles accélèrent la mise en place de garde-fous destinés à empêcher l'utilisation de leurs modèles d'IA pour attaquer le chiffrement qui protège Internet.",
+            "Cette décision fait suite à un avertissement de l'Agence de sécurité nationale américaine, qui a dit cette semaine que des découvertes d'entreprises d'IA pouvaient constituer une menace importante pour les systèmes qui protègent des données sensibles.",
+            "Les deux entreprises disent avoir trouvé séparément des failles en testant des modèles non publiés, des failles qui tiennent aux mathématiques sous-jacentes, mais elles n'ont pas révélé comment le chiffrement pourrait être affaibli.",
+            "Elles soulignent que ces failles ont toujours existé et que de nouvelles méthodes, appelées cryptographie post-quantique, ne les partagent pas.",
+            "Les deux sociétés avancent leur propre migration au premier semestre 2027, restreignent l'accès à leurs recherches et renforcent la sécurité autour de leurs modèles les plus performants.",
+            "La NSA insiste sur l'absence de menace immédiate et généralisée, et Downing Street affirme que le Royaume-Uni ne fait face à aucun risque imminent."
+          ],
+          "normal_ko": [
+            "Anthropic과 OpenAI는 토요일, 자사 AI 모델이 인터넷을 지키는 암호를 공격하는 데 쓰이지 않도록 하는 안전장치를 서둘러 도입하겠다고 밝혔습니다.",
+            "이는 이번 주 미국 국가안보국(NSA)이 'AI 회사들의 발견이 민감한 데이터를 보호하는 시스템에 상당한 위협이 될 수 있다'고 경고한 데 따른 조치입니다.",
+            "두 회사는 아직 공개되지 않은 모델을 테스트하다가 각자 약점을 발견했고, 그 약점이 근본적인 수학 원리에 있다고 말했지만, 암호가 어떻게 무력화될 수 있는지는 밝히지 않았습니다.",
+            "그들은 이 약점이 원래부터 있었고, 양자 내성 암호(post-quantum cryptography)라는 새 방식에는 이 약점이 없다고 강조했습니다.",
+            "두 회사는 자사 시스템의 이전 시점을 2027년 상반기로 앞당기고, 연구 내용에 대한 접근을 제한하며, 가장 성능 좋은 모델의 보안을 강화하고 있습니다.",
+            "NSA는 즉각적이고 광범위한 위협은 없다고 강조했고, 영국 총리실(다우닝가)도 영국에 임박한 위험은 없다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "암호화(encryption)는 은행 송금이나 메신저 대화처럼 민감한 정보를 아무나 못 읽게 섞어 두는 기술이에요. 먼 미래에 양자 컴퓨터가 지금의 암호를 풀 수 있다는 우려는 오래전부터 있었고, 그래서 NSA는 수년 전부터 '양자 컴퓨터에도 버티는 새 암호'(post-quantum cryptography)로 옮기라고 권고해 왔어요. 이번에는 AI 회사들이 비공개 모델을 시험하다 약점을 찾았다고 밝혔지만 구체적인 방법은 공개하지 않았고, 두 회사와 NSA 모두 당장 일반인에게 위협은 없다고 말했어요. 이 기사의 당사자(Anthropic) 중 한 곳이 이 초안을 쓴 AI를 만든 회사라서, 평가 없이 보도된 사실만 적었습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "safeguard",
+          "pos": "noun",
+          "ko": "안전장치, 보호 수단",
+          "example": "The bank added a new safeguard against fraud.",
+          "example_ko": "은행은 사기를 막는 새 안전장치를 더했어요.",
+          "note_ko": "동사로도 써요: safeguard your data(데이터를 지키다). 비슷한 말 protection."
+        },
+        {
+          "lang": "en",
+          "word": "encryption",
+          "pos": "noun",
+          "ko": "암호화",
+          "example": "Encryption keeps your messages private.",
+          "example_ko": "암호화는 메시지를 비공개로 지켜 줘요.",
+          "note_ko": "동사 encrypt(암호화하다), 반대말 decrypt(복호화하다)."
+        },
+        {
+          "lang": "en",
+          "word": "pose a threat",
+          "pos": "phrase",
+          "ko": "위협이 되다",
+          "example": "Smoke from the fire poses a threat to nearby towns.",
+          "example_ko": "화재 연기는 인근 마을에 위협이 돼요.",
+          "note_ko": "pose a risk / pose a question도 같은 pose(제기하다·초래하다). 위협의 주체가 주어."
+        },
+        {
+          "lang": "en",
+          "word": "significant",
+          "pos": "adjective",
+          "ko": "상당한, 중요한",
+          "example": "There was a significant rise in prices.",
+          "example_ko": "물가가 상당히 올랐어요.",
+          "note_ko": "'의미 있는'이란 뜻도 있어요. a significant difference. 반대말 minor."
+        },
+        {
+          "lang": "en",
+          "word": "sensitive",
+          "pos": "adjective",
+          "ko": "민감한, 기밀의",
+          "example": "Never share sensitive information online.",
+          "example_ko": "민감한 정보는 온라인에서 절대 공유하지 마세요.",
+          "note_ko": "'감정이 예민한'이란 뜻도 있어요. sensitive data = 민감 정보."
+        },
+        {
+          "lang": "en",
+          "word": "unreleased",
+          "pos": "adjective",
+          "ko": "아직 공개되지 않은",
+          "example": "The singer played an unreleased song.",
+          "example_ko": "가수는 아직 발표되지 않은 곡을 불렀어요.",
+          "note_ko": "un- + released. an unreleased film / report 처럼 영화·보고서에도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "underlying",
+          "pos": "adjective",
+          "ko": "근본적인, 밑에 깔린",
+          "example": "We need to fix the underlying problem.",
+          "example_ko": "우리는 근본 문제를 고쳐야 해요.",
+          "note_ko": "underlying cause = 근본 원인. 겉으로 안 보이는 바탕을 말해요."
+        },
+        {
+          "lang": "en",
+          "word": "reveal",
+          "pos": "verb",
+          "ko": "밝히다, 드러내다",
+          "example": "The company refused to reveal its plans.",
+          "example_ko": "회사는 계획을 밝히기를 거부했어요.",
+          "note_ko": "reveal - revealed - revealed. 비슷한 말 disclose, 반대말 conceal."
+        },
+        {
+          "lang": "en",
+          "word": "undermine",
+          "pos": "verb",
+          "ko": "약화시키다, 무너뜨리다",
+          "example": "Rumours can undermine trust in a leader.",
+          "example_ko": "소문은 지도자에 대한 신뢰를 약화시킬 수 있어요.",
+          "note_ko": "서서히 기반을 갉아먹는 느낌. undermine confidence / authority."
+        },
+        {
+          "lang": "en",
+          "word": "migration",
+          "pos": "noun",
+          "ko": "이전, 이동",
+          "example": "The migration to the new system took months.",
+          "example_ko": "새 시스템으로의 이전은 몇 달이 걸렸어요.",
+          "note_ko": "사람·동물의 '이주'도 migration. IT에서는 '시스템 이전'. 동사 migrate."
+        },
+        {
+          "lang": "en",
+          "word": "restrict",
+          "pos": "verb",
+          "ko": "제한하다",
+          "example": "The school restricts phone use in class.",
+          "example_ko": "학교는 수업 중 휴대폰 사용을 제한해요.",
+          "note_ko": "restrict access to ~ = ~에 대한 접근을 제한하다. 명사 restriction."
+        },
+        {
+          "lang": "en",
+          "word": "tighten",
+          "pos": "verb",
+          "ko": "강화하다, 조이다",
+          "example": "Airports tightened security after the warning.",
+          "example_ko": "공항들은 경고 후 보안을 강화했어요.",
+          "note_ko": "tighten security / rules. 반대말 loosen(느슨하게 하다)."
+        },
+        {
+          "lang": "en",
+          "word": "imminent",
+          "pos": "adjective",
+          "ko": "임박한",
+          "example": "Officials said no attack was imminent.",
+          "example_ko": "당국은 임박한 공격은 없다고 말했어요.",
+          "note_ko": "imminent danger = 임박한 위험. immanent(내재하는)와 철자 혼동 주의."
+        },
+        {
+          "lang": "fr",
+          "word": "un garde-fou",
+          "pos": "nom masculin",
+          "ko": "안전장치, 방지책",
+          "example": "Cette loi sert de garde-fou contre les abus.",
+          "example_ko": "이 법은 남용을 막는 안전장치 역할을 해요.",
+          "note_ko": "원래 '난간'이란 뜻. 복수는 des garde-fous."
+        },
+        {
+          "lang": "fr",
+          "word": "le chiffrement",
+          "pos": "nom masculin",
+          "ko": "암호화",
+          "example": "Le chiffrement protège vos messages.",
+          "example_ko": "암호화가 메시지를 보호해요.",
+          "note_ko": "동사 chiffrer(암호화하다). 'cryptage'도 쓰지만 공식 용어는 chiffrement."
+        },
+        {
+          "lang": "fr",
+          "word": "faire suite à",
+          "pos": "locution",
+          "ko": "~에 뒤이어 나오다, ~에 따른 것이다",
+          "example": "Cette annonce fait suite à une enquête.",
+          "example_ko": "이 발표는 조사에 뒤이은 거예요.",
+          "note_ko": "뉴스에서 자주 쓰는 연결 표현. suite = 뒤따름."
+        },
+        {
+          "lang": "fr",
+          "word": "une menace",
+          "pos": "nom féminin",
+          "ko": "위협",
+          "example": "Le feu est une menace pour la forêt.",
+          "example_ko": "불은 숲에 위협이에요.",
+          "note_ko": "동사 menacer(위협하다). une menace pour ~ = ~에 대한 위협."
+        },
+        {
+          "lang": "fr",
+          "word": "sensible",
+          "pos": "adjectif",
+          "ko": "민감한",
+          "example": "Ce dossier contient des données sensibles.",
+          "example_ko": "이 문서에는 민감한 데이터가 들어 있어요.",
+          "note_ko": "영어 sensible(분별 있는)과 뜻이 달라요. 프랑스어 sensible = 민감한·예민한."
+        },
+        {
+          "lang": "fr",
+          "word": "une faille",
+          "pos": "nom féminin",
+          "ko": "결함, 허점",
+          "example": "Les experts ont trouvé une faille de sécurité.",
+          "example_ko": "전문가들이 보안 허점을 찾았어요.",
+          "note_ko": "une faille de sécurité = 보안 취약점. 지질학의 '단층'도 faille."
+        },
+        {
+          "lang": "fr",
+          "word": "sous-jacent",
+          "pos": "adjectif",
+          "ko": "근본적인, 밑에 깔린",
+          "example": "Le problème sous-jacent reste entier.",
+          "example_ko": "근본 문제는 그대로예요.",
+          "note_ko": "sous(아래) + jacent(놓인). 여성형 sous-jacente."
+        },
+        {
+          "lang": "fr",
+          "word": "révéler",
+          "pos": "verbe",
+          "ko": "밝히다, 드러내다",
+          "example": "Le ministre n'a pas voulu révéler son nom.",
+          "example_ko": "장관은 이름을 밝히려 하지 않았어요.",
+          "note_ko": "révéler - révélé. 비슷한 말 dévoiler. 명사 une révélation."
+        },
+        {
+          "lang": "fr",
+          "word": "affaiblir",
+          "pos": "verbe",
+          "ko": "약화시키다",
+          "example": "La crise a affaibli l'économie.",
+          "example_ko": "위기가 경제를 약화시켰어요.",
+          "note_ko": "faible(약한)에서 온 동사. 반대말 renforcer."
+        },
+        {
+          "lang": "fr",
+          "word": "avancer",
+          "pos": "verbe",
+          "ko": "앞당기다, 나아가다",
+          "example": "Ils ont avancé la date de la réunion.",
+          "example_ko": "그들은 회의 날짜를 앞당겼어요.",
+          "note_ko": "avancer une date = 날짜를 앞당기다. 반대말 reculer / repousser."
+        },
+        {
+          "lang": "fr",
+          "word": "restreindre",
+          "pos": "verbe",
+          "ko": "제한하다",
+          "example": "La ville veut restreindre la circulation.",
+          "example_ko": "시는 교통을 제한하려 해요.",
+          "note_ko": "불규칙 동사: restreindre - restreint. 명사 une restriction."
+        },
+        {
+          "lang": "fr",
+          "word": "renforcer",
+          "pos": "verbe",
+          "ko": "강화하다",
+          "example": "La police renforce la sécurité.",
+          "example_ko": "경찰이 보안을 강화해요.",
+          "note_ko": "renforcer la sécurité = 보안을 강화하다. 반대말 affaiblir."
+        },
+        {
+          "lang": "fr",
+          "word": "imminent",
+          "pos": "adjectif",
+          "ko": "임박한",
+          "example": "Aucun danger imminent n'a été signalé.",
+          "example_ko": "임박한 위험은 보고되지 않았어요.",
+          "note_ko": "영어 imminent와 철자·뜻이 같아요. 여성형 imminente."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "'Encryption' means…",
+          "choices": [
+            "turning data into a secret code",
+            "deleting old files",
+            "speeding up the internet"
+          ],
+          "answer": 0,
+          "explain_ko": "encryption = 데이터를 비밀 코드로 바꿔 보호하는 암호화."
+        },
+        {
+          "lang": "fr",
+          "q": "« Le chiffrement » sert à…",
+          "choices": [
+            "rendre les données illisibles pour les autres",
+            "effacer d'anciens fichiers",
+            "accélérer Internet"
+          ],
+          "answer": 0,
+          "explain_ko": "le chiffrement = 암호화."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+          "accessed": "2026-12-06"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-06",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-05/35c6909e903f0d86.mp3",
+            "2026-12-05/09af52ad49353c6b.mp3",
+            "2026-12-05/9e2bb8b991ee4e03.mp3"
+          ],
+          "normal": [
+            "2026-12-05/1569d3273d8232cb.mp3",
+            "2026-12-05/4b6841bc44e278a4.mp3",
+            "2026-12-05/bdc6cef0501bb83e.mp3",
+            "2026-12-05/89aaf1b90fa82ce6.mp3",
+            "2026-12-05/82e9702fdebf1f82.mp3",
+            "2026-12-05/aeef27584b625d94.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-05/2a91525399ab1d1e.mp3",
+            "2026-12-05/bc9f6980a851f982.mp3",
+            "2026-12-05/b7401a66d30d3f12.mp3"
+          ],
+          "normal": [
+            "2026-12-05/03e891433fb06c4d.mp3",
+            "2026-12-05/ef14555e866c06aa.mp3",
+            "2026-12-05/9fe33e341ec95b10.mp3",
+            "2026-12-05/deb52cf61008f57c.mp3",
+            "2026-12-05/67cbe9e4004ad527.mp3",
+            "2026-12-05/14fae9c6a5b649d1.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-05/da79ee7c435ff913.mp3",
+          "2026-12-05/a4a4cb1a659fde21.mp3",
+          "2026-12-05/1cf08069987f433d.mp3",
+          "2026-12-05/61264090c00bb515.mp3",
+          "2026-12-05/94d23a73d5975090.mp3",
+          "2026-12-05/3c594312d6ee0958.mp3",
+          "2026-12-05/2a76e2cb75b7790b.mp3",
+          "2026-12-05/f27163824f42a131.mp3",
+          "2026-12-05/b5298b0acdb729d3.mp3",
+          "2026-12-05/11b5721ed76b2955.mp3",
+          "2026-12-05/45ea0e9593671363.mp3",
+          "2026-12-05/91e42db723dc051e.mp3",
+          "2026-12-05/caf072b2ed92ff63.mp3",
+          "2026-12-05/6498e8dac15aa7ac.mp3",
+          "2026-12-05/dc88f67f45bd17d1.mp3",
+          "2026-12-05/0ae2ae5294c57454.mp3",
+          "2026-12-05/19a59f74a7c45148.mp3",
+          "2026-12-05/e80ce4ed567735f3.mp3",
+          "2026-12-05/c3e4d952ffa94054.mp3",
+          "2026-12-05/d873143d62834f10.mp3",
+          "2026-12-05/7f56378a01e520e2.mp3",
+          "2026-12-05/064d869996e4cdc2.mp3",
+          "2026-12-05/30d1af893291791d.mp3",
+          "2026-12-05/bb3bcdfb9ead55f3.mp3",
+          "2026-12-05/3f438a25222a1b9f.mp3",
+          "2026-12-05/6725f041fb5d529f.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.04,
+              0.099,
+              0.159,
+              0.338,
+              0.398,
+              0.458,
+              0.517,
+              0.577,
+              0.697
+            ],
+            [
+              0.088,
+              0.151,
+              0.214,
+              0.404,
+              0.467,
+              0.531,
+              0.594,
+              0.657,
+              0.721,
+              0.784,
+              0.847
+            ],
+            [
+              0,
+              0.077,
+              0.154,
+              0.231,
+              0.308,
+              0.385,
+              0.462,
+              0.615,
+              0.692,
+              0.846
+            ]
+          ],
+          "normal": [
+            [
+              0.044,
+              0.106,
+              0.127,
+              0.189,
+              0.21,
+              0.231,
+              0.293,
+              0.314,
+              0.335,
+              0.355,
+              0.397,
+              0.418,
+              0.48,
+              0.501,
+              0.521,
+              0.542,
+              0.563,
+              0.584,
+              0.625,
+              0.646,
+              0.667,
+              0.688,
+              0.708,
+              0.75,
+              0.771,
+              0.833,
+              0.854,
+              0.895,
+              0.916
+            ],
+            [
+              0.047,
+              0.062,
+              0.076,
+              0.105,
+              0.12,
+              0.149,
+              0.164,
+              0.179,
+              0.193,
+              0.237,
+              0.296,
+              0.37,
+              0.389,
+              0.407,
+              0.426,
+              0.444,
+              0.463,
+              0.537,
+              0.555,
+              0.574,
+              0.629,
+              0.648,
+              0.666,
+              0.685,
+              0.759,
+              0.777,
+              0.796,
+              0.833,
+              0.851,
+              0.888,
+              0.944
+            ],
+            [
+              0.014,
+              0.032,
+              0.05,
+              0.068,
+              0.087,
+              0.105,
+              0.196,
+              0.214,
+              0.251,
+              0.269,
+              0.305,
+              0.36,
+              0.443,
+              0.462,
+              0.481,
+              0.501,
+              0.52,
+              0.539,
+              0.558,
+              0.577,
+              0.635,
+              0.712,
+              0.731,
+              0.75,
+              0.77,
+              0.789,
+              0.827,
+              0.846,
+              0.904,
+              0.923,
+              0.942
+            ],
+            [
+              0.067,
+              0.098,
+              0.129,
+              0.161,
+              0.192,
+              0.254,
+              0.285,
+              0.347,
+              0.461,
+              0.49,
+              0.518,
+              0.574,
+              0.63,
+              0.658,
+              0.742,
+              0.854,
+              0.882,
+              0.91,
+              0.938
+            ],
+            [
+              0.023,
+              0.038,
+              0.083,
+              0.098,
+              0.128,
+              0.143,
+              0.158,
+              0.203,
+              0.233,
+              0.248,
+              0.263,
+              0.278,
+              0.293,
+              0.308,
+              0.364,
+              0.439,
+              0.489,
+              0.514,
+              0.539,
+              0.588,
+              0.613,
+              0.688,
+              0.788,
+              0.838,
+              0.863,
+              0.888,
+              0.938
+            ],
+            [
+              0.065,
+              0.091,
+              0.117,
+              0.143,
+              0.169,
+              0.195,
+              0.221,
+              0.299,
+              0.325,
+              0.403,
+              0.446,
+              0.487,
+              0.569,
+              0.61,
+              0.651,
+              0.733,
+              0.774,
+              0.816,
+              0.939
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.07,
+              0.119,
+              0.266,
+              0.315,
+              0.364,
+              0.461,
+              0.51,
+              0.559,
+              0.608,
+              0.657,
+              0.706,
+              0.902,
+              0.951
+            ],
+            [
+              0.174,
+              0.215,
+              0.297,
+              0.46,
+              0.501,
+              0.542,
+              0.624,
+              0.665,
+              0.706,
+              0.747,
+              0.788
+            ],
+            [
+              0.138,
+              0.191,
+              0.353,
+              0.407,
+              0.461,
+              0.676,
+              0.73,
+              0.784,
+              0.838
+            ]
+          ],
+          "normal": [
+            [
+              0.048,
+              0.098,
+              0.115,
+              0.165,
+              0.181,
+              0.231,
+              0.281,
+              0.298,
+              0.348,
+              0.364,
+              0.381,
+              0.397,
+              0.414,
+              0.431,
+              0.481,
+              0.53,
+              0.547,
+              0.597,
+              0.68,
+              0.697,
+              0.713,
+              0.746,
+              0.763,
+              0.78,
+              0.83,
+              0.846,
+              0.879,
+              0.896,
+              0.929
+            ],
+            [
+              0.042,
+              0.055,
+              0.093,
+              0.105,
+              0.118,
+              0.131,
+              0.143,
+              0.194,
+              0.206,
+              0.232,
+              0.244,
+              0.295,
+              0.333,
+              0.403,
+              0.418,
+              0.433,
+              0.448,
+              0.464,
+              0.494,
+              0.509,
+              0.524,
+              0.57,
+              0.615,
+              0.63,
+              0.661,
+              0.706,
+              0.722,
+              0.752,
+              0.797,
+              0.813,
+              0.828,
+              0.858,
+              0.873,
+              0.904,
+              0.919,
+              0.949
+            ],
+            [
+              0.038,
+              0.055,
+              0.072,
+              0.122,
+              0.139,
+              0.173,
+              0.207,
+              0.257,
+              0.274,
+              0.291,
+              0.308,
+              0.341,
+              0.358,
+              0.392,
+              0.408,
+              0.482,
+              0.498,
+              0.513,
+              0.528,
+              0.544,
+              0.559,
+              0.637,
+              0.732,
+              0.747,
+              0.762,
+              0.777,
+              0.792,
+              0.837,
+              0.852,
+              0.867,
+              0.897,
+              0.927,
+              0.942
+            ],
+            [
+              0.059,
+              0.075,
+              0.106,
+              0.121,
+              0.137,
+              0.152,
+              0.168,
+              0.198,
+              0.245,
+              0.26,
+              0.276,
+              0.291,
+              0.322,
+              0.396,
+              0.509,
+              0.66,
+              0.85,
+              0.874,
+              0.897,
+              0.944
+            ],
+            [
+              0.024,
+              0.045,
+              0.066,
+              0.127,
+              0.168,
+              0.189,
+              0.21,
+              0.271,
+              0.292,
+              0.333,
+              0.374,
+              0.482,
+              0.519,
+              0.556,
+              0.575,
+              0.593,
+              0.63,
+              0.648,
+              0.685,
+              0.704,
+              0.778,
+              0.815,
+              0.833,
+              0.852,
+              0.889,
+              0.907,
+              0.926
+            ],
+            [
+              0.052,
+              0.072,
+              0.093,
+              0.134,
+              0.155,
+              0.196,
+              0.217,
+              0.258,
+              0.32,
+              0.341,
+              0.481,
+              0.5,
+              0.538,
+              0.557,
+              0.596,
+              0.615,
+              0.634,
+              0.691,
+              0.71,
+              0.729,
+              0.749,
+              0.768,
+              0.806,
+              0.844
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-05-02",
+      "category": "health",
+      "region": {
+        "country": "NR",
+        "city": "Yaren",
+        "lat": -0.55,
+        "lng": 166.92
+      },
+      "headline": {
+        "en": "Nauru Imposes Mandatory HIV Testing for Travellers From Fiji",
+        "ko": "나우루, 피지에서 오는 여행객에게 HIV 검사 의무화",
+        "fr": "Nauru impose un dépistage du VIH aux voyageurs venant des Fidji"
+      },
+      "hook": {
+        "en": "Would you take an HIV test just to land on an island?",
+        "ko": "섬에 내리기 위해 HIV 검사를 받으시겠어요?",
+        "fr": "Accepteriez-vous un test du VIH pour poser le pied sur une île ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A small island country has a new travel rule.",
+            "Visitors from Fiji must show an HIV test.",
+            "Fiji says it has a health emergency."
+          ],
+          "easy_ko": [
+            "작은 섬나라에 새 여행 규칙이 생겼어요.",
+            "피지에서 온 방문객은 HIV 검사 결과를 보여 줘야 해요.",
+            "피지는 보건 비상사태라고 밝혔어요."
+          ],
+          "normal": [
+            "Nauru, a tiny Pacific island nation, now requires travellers from Fiji to be screened for HIV, according to a government notice reported by AFP.",
+            "The rule took effect on 1 December: arrivals must show a test result from the past three months, or take a test within 48 hours of landing.",
+            "It applies initially to everyone aged 13 and over, and the notice does not say what happens to anyone who tests positive.",
+            "Nauru said a serious public health risk exists because Fiji has declared a national emergency over HIV.",
+            "In Fiji, the rate has climbed sharply, from about one in 167 adults five years ago to an estimated one in 60.",
+            "Some health experts have criticised the rule: one questioned why only Fiji arrivals are screened, and a doctor called it an extreme step that is likely to be ineffective."
+          ],
+          "normal_ko": [
+            "태평양의 작은 섬나라 나우루가 AFP가 전한 정부 공고에 따라, 이제 피지에서 오는 여행객에게 HIV 검사를 요구합니다.",
+            "이 규칙은 12월 1일부터 시행됐고, 입국자는 최근 3개월 안의 검사 결과를 보여 주거나 도착 후 48시간 안에 검사를 받아야 합니다.",
+            "처음에는 13세 이상 모두에게 적용되며, 공고에는 양성이 나온 사람을 어떻게 하는지는 나와 있지 않습니다.",
+            "나우루는 피지가 HIV로 국가 비상사태를 선포했기 때문에 심각한 공중보건 위험이 있다고 밝혔습니다.",
+            "피지에서는 감염 비율이 가파르게 올라, 5년 전 성인 약 167명 중 1명에서 현재는 약 60명 중 1명으로 추정됩니다.",
+            "일부 보건 전문가는 이 규칙을 비판했습니다. 한 명은 왜 피지발 입국자만 검사하느냐고 물었고, 한 의사는 지나친 조치이며 효과가 없을 가능성이 크다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un petit pays insulaire a une nouvelle règle de voyage.",
+            "Les visiteurs venant des Fidji doivent montrer un test du VIH.",
+            "Les Fidji disent qu'elles sont en état d'urgence sanitaire."
+          ],
+          "normal": [
+            "Nauru, minuscule État insulaire du Pacifique, exige désormais un dépistage du VIH pour les voyageurs en provenance des Fidji, selon un avis du gouvernement relayé par l'AFP.",
+            "La règle est entrée en vigueur le 1er décembre : les arrivants doivent présenter un test datant de moins de trois mois, ou se faire tester dans les 48 heures suivant leur arrivée.",
+            "Elle s'applique d'abord à toute personne de 13 ans et plus, et l'avis ne précise pas ce qui arrive à ceux dont le test est positif.",
+            "Nauru invoque un grave risque de santé publique, car les Fidji ont déclaré l'état d'urgence nationale face au VIH.",
+            "Aux Fidji, la proportion a nettement augmenté : d'environ un adulte sur 167 il y a cinq ans à environ un sur 60, selon les estimations.",
+            "Certains experts de la santé critiquent la mesure : l'un se demande pourquoi seuls les arrivants des Fidji sont testés, et un médecin la juge extrême et probablement inefficace."
+          ],
+          "normal_ko": [
+            "태평양의 작은 섬나라 나우루가 AFP가 전한 정부 공고에 따라, 이제 피지에서 오는 여행객에게 HIV 검사를 요구합니다.",
+            "이 규칙은 12월 1일부터 시행됐고, 입국자는 최근 3개월 안의 검사 결과를 보여 주거나 도착 후 48시간 안에 검사를 받아야 합니다.",
+            "처음에는 13세 이상 모두에게 적용되며, 공고에는 양성이 나온 사람을 어떻게 하는지는 나와 있지 않습니다.",
+            "나우루는 피지가 HIV로 국가 비상사태를 선포했기 때문에 심각한 공중보건 위험이 있다고 밝혔습니다.",
+            "피지에서는 감염 비율이 가파르게 올라, 5년 전 성인 약 167명 중 1명에서 현재는 약 60명 중 1명으로 추정됩니다.",
+            "일부 보건 전문가는 이 규칙을 비판했습니다. 한 명은 왜 피지발 입국자만 검사하느냐고 물었고, 한 의사는 지나친 조치이며 효과가 없을 가능성이 크다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "나우루는 태평양에 있는 세계에서 세 번째로 작은 나라예요. 피지는 HIV(에이즈를 일으키는 바이러스) 감염이 빠르게 늘어 비상사태를 선포했고, 나우루는 그 위험을 이유로 피지발 입국자에게 검사 결과를 요구해요. 여행객에게 HIV 검사를 강제하는 것은 인권·효과 면에서 논란이 큰 조치라 전문가들이 비판하고 있어요. 감염 직후에는 검사에 안 잡히는 'window period(잠복 구간)'가 있다는 점도 지적됐어요. 이 내용은 AFP 보도를 전한 France 24·Fijivillage 요약으로 확인했고 원문은 직접 읽지 못했어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "require",
+          "pos": "verb",
+          "ko": "요구하다, 필요로 하다",
+          "example": "The country requires visitors to show a test.",
+          "example_ko": "그 나라는 방문객에게 검사 결과를 요구해요.",
+          "note_ko": "require ~ to do = ~가 …하도록 요구하다. 명사 requirement."
+        },
+        {
+          "lang": "en",
+          "word": "screen",
+          "pos": "verb",
+          "ko": "검사하다, 선별하다",
+          "example": "Doctors screen patients for the virus.",
+          "example_ko": "의사들은 환자를 바이러스 검사해요.",
+          "note_ko": "screen for ~ = ~ 여부를 검사하다. 명사 screening. '화면'이란 뜻과 같은 단어."
+        },
+        {
+          "lang": "en",
+          "word": "according to",
+          "pos": "phrase",
+          "ko": "~에 따르면",
+          "example": "According to the report, prices are rising.",
+          "example_ko": "보고서에 따르면 물가가 오르고 있어요.",
+          "note_ko": "뒤에는 출처가 와요. according to me처럼 자기 의견엔 안 써요."
+        },
+        {
+          "lang": "en",
+          "word": "take effect",
+          "pos": "phrase",
+          "ko": "시행되다, 효력이 생기다",
+          "example": "The new law takes effect next month.",
+          "example_ko": "새 법은 다음 달 시행돼요.",
+          "note_ko": "come into effect, enter into force도 비슷해요."
+        },
+        {
+          "lang": "en",
+          "word": "arrival",
+          "pos": "noun",
+          "ko": "도착, 입국자",
+          "example": "Every arrival must fill in a form.",
+          "example_ko": "모든 입국자는 서류를 작성해야 해요.",
+          "note_ko": "'도착'과 '도착한 사람' 둘 다 가능. 동사 arrive, 반대말 departure."
+        },
+        {
+          "lang": "en",
+          "word": "initially",
+          "pos": "adverb",
+          "ko": "처음에는",
+          "example": "Initially, the rule covers adults only.",
+          "example_ko": "처음에는 규칙이 성인에게만 적용돼요.",
+          "note_ko": "at first와 비슷하지만 더 격식 있어요. 뒤에 'later(나중에는)'가 이어지는 경우가 많아요."
+        },
+        {
+          "lang": "en",
+          "word": "declare",
+          "pos": "verb",
+          "ko": "선언하다, 선포하다",
+          "example": "The government declared a state of emergency.",
+          "example_ko": "정부는 비상사태를 선포했어요.",
+          "note_ko": "declare war / emergency / independence. 명사 declaration."
+        },
+        {
+          "lang": "en",
+          "word": "emergency",
+          "pos": "noun",
+          "ko": "비상사태, 응급",
+          "example": "Doctors treat every emergency quickly.",
+          "example_ko": "의사들은 모든 응급 상황을 빠르게 치료해요.",
+          "note_ko": "state of emergency = 비상사태. emergency room = 응급실."
+        },
+        {
+          "lang": "en",
+          "word": "sharply",
+          "pos": "adverb",
+          "ko": "급격히, 가파르게",
+          "example": "Prices rose sharply last year.",
+          "example_ko": "작년에 물가가 급격히 올랐어요.",
+          "note_ko": "rise / fall / drop sharply. 비슷한 말 steeply, dramatically."
+        },
+        {
+          "lang": "en",
+          "word": "estimated",
+          "pos": "adjective",
+          "ko": "추정되는",
+          "example": "An estimated 500 people attended.",
+          "example_ko": "약 500명이 참석한 것으로 추정돼요.",
+          "note_ko": "an estimated + 숫자. 동사 estimate(추정하다), 명사 estimate(추정치)."
+        },
+        {
+          "lang": "en",
+          "word": "criticise",
+          "pos": "verb",
+          "ko": "비판하다",
+          "example": "Experts criticised the plan as unfair.",
+          "example_ko": "전문가들은 그 계획이 불공정하다고 비판했어요.",
+          "note_ko": "미국 철자 criticize. criticise ~ for ... = ~를 ... 때문에 비판하다."
+        },
+        {
+          "lang": "en",
+          "word": "extreme",
+          "pos": "adjective",
+          "ko": "극단적인, 지나친",
+          "example": "Banning all travel is an extreme step.",
+          "example_ko": "모든 여행을 막는 건 극단적인 조치예요.",
+          "note_ko": "extreme weather(극한 날씨). 부사 extremely = 매우."
+        },
+        {
+          "lang": "en",
+          "word": "ineffective",
+          "pos": "adjective",
+          "ko": "효과 없는",
+          "example": "The rule may be ineffective.",
+          "example_ko": "그 규칙은 효과가 없을 수 있어요.",
+          "note_ko": "in- + effective. 반대말 effective, 비슷한 말 useless."
+        },
+        {
+          "lang": "fr",
+          "word": "exiger",
+          "pos": "verbe",
+          "ko": "요구하다",
+          "example": "Le pays exige un test à l'arrivée.",
+          "example_ko": "그 나라는 도착 시 검사를 요구해요.",
+          "note_ko": "exiger que + 접속법. 명사 une exigence."
+        },
+        {
+          "lang": "fr",
+          "word": "le dépistage",
+          "pos": "nom masculin",
+          "ko": "(질병) 검사, 선별검사",
+          "example": "Le dépistage est gratuit.",
+          "example_ko": "검사는 무료예요.",
+          "note_ko": "dépister(찾아내다). un test de dépistage = 선별 검사."
+        },
+        {
+          "lang": "fr",
+          "word": "selon",
+          "pos": "préposition",
+          "ko": "~에 따르면",
+          "example": "Selon le journal, la règle change.",
+          "example_ko": "신문에 따르면 규칙이 바뀌어요.",
+          "note_ko": "d'après와 같은 뜻. selon moi(내 생각엔)는 가능해요."
+        },
+        {
+          "lang": "fr",
+          "word": "entrer en vigueur",
+          "pos": "locution",
+          "ko": "시행되다",
+          "example": "La loi entre en vigueur demain.",
+          "example_ko": "그 법은 내일 시행돼요.",
+          "note_ko": "vigueur = 효력. être en vigueur = 시행 중이다."
+        },
+        {
+          "lang": "fr",
+          "word": "un arrivant",
+          "pos": "nom masculin",
+          "ko": "도착한 사람, 입국자",
+          "example": "Chaque arrivant doit remplir un formulaire.",
+          "example_ko": "모든 입국자는 서류를 써야 해요.",
+          "note_ko": "여성은 une arrivante. 비슷한 말 un voyageur."
+        },
+        {
+          "lang": "fr",
+          "word": "d'abord",
+          "pos": "adverbe",
+          "ko": "처음에는, 우선",
+          "example": "D'abord, la règle concerne les adultes.",
+          "example_ko": "처음에는 규칙이 성인에게만 해당돼요.",
+          "note_ko": "d'abord ... puis ... = 먼저 ... 그다음 ..."
+        },
+        {
+          "lang": "fr",
+          "word": "déclarer",
+          "pos": "verbe",
+          "ko": "선언하다, 신고하다",
+          "example": "Le gouvernement a déclaré l'état d'urgence.",
+          "example_ko": "정부는 비상사태를 선포했어요.",
+          "note_ko": "공항 세관에서 '신고하다'란 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "l'état d'urgence",
+          "pos": "nom masculin",
+          "ko": "비상사태",
+          "example": "L'état d'urgence dure un mois.",
+          "example_ko": "비상사태는 한 달간 이어져요.",
+          "note_ko": "une urgence = 응급·긴급. les urgences = 응급실."
+        },
+        {
+          "lang": "fr",
+          "word": "nettement",
+          "pos": "adverbe",
+          "ko": "뚜렷하게, 확연히",
+          "example": "Les prix ont nettement augmenté.",
+          "example_ko": "물가가 확연히 올랐어요.",
+          "note_ko": "형용사 net(분명한)에서 온 부사. 비슷한 말 fortement."
+        },
+        {
+          "lang": "fr",
+          "word": "une estimation",
+          "pos": "nom féminin",
+          "ko": "추정(치)",
+          "example": "Selon une estimation, 500 personnes étaient là.",
+          "example_ko": "추정으로는 500명이 있었어요.",
+          "note_ko": "동사 estimer. 영어 estimate와 같은 어원."
+        },
+        {
+          "lang": "fr",
+          "word": "critiquer",
+          "pos": "verbe",
+          "ko": "비판하다",
+          "example": "Ils critiquent la décision du ministre.",
+          "example_ko": "그들은 장관의 결정을 비판해요.",
+          "note_ko": "명사 une critique. '비평'이란 뜻으로도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "extrême",
+          "pos": "adjectif",
+          "ko": "극단적인",
+          "example": "C'est une mesure extrême.",
+          "example_ko": "이건 극단적인 조치예요.",
+          "note_ko": "남녀 동형. 부사 extrêmement = 매우."
+        },
+        {
+          "lang": "fr",
+          "word": "inefficace",
+          "pos": "adjectif",
+          "ko": "효과 없는",
+          "example": "Cette mesure est inefficace.",
+          "example_ko": "이 조치는 효과가 없어요.",
+          "note_ko": "in- + efficace. 반대말 efficace."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'screen' travellers for a virus means to…",
+          "choices": [
+            "test them to check for it",
+            "stop them from leaving",
+            "give them a free ticket"
+          ],
+          "answer": 0,
+          "explain_ko": "screen for ~ = ~ 여부를 검사하다."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « dépistage » sert à…",
+          "choices": [
+            "chercher une maladie chez les gens",
+            "réparer une route",
+            "vendre des billets"
+          ],
+          "answer": 0,
+          "explain_ko": "dépistage = 질병 선별검사."
+        }
+      ],
+      "sources": [
+        {
+          "name": "France 24 (AFP)",
+          "url": "https://www.france24.com/en/live-news/20261205-nauru-imposes-mandatory-hiv-testing-for-travellers-from-fiji",
+          "accessed": "2026-12-06"
+        },
+        {
+          "name": "Fijivillage",
+          "url": "https://www.fijivillage.com/news/hiv-test-now-required-for-fijians-travelling-to-nauru-b1ffda/",
+          "accessed": "2026-12-06"
+        },
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-06",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-05/58665f77b8aab62f.mp3",
+            "2026-12-05/b7670ae91d316f01.mp3",
+            "2026-12-05/7687ea3953c81ddd.mp3"
+          ],
+          "normal": [
+            "2026-12-05/4a857821d12b104e.mp3",
+            "2026-12-05/eb037fbedb1f1d2c.mp3",
+            "2026-12-05/df4c80e01f4e7ceb.mp3",
+            "2026-12-05/d9541d7896d0709c.mp3",
+            "2026-12-05/f4b53198ce2f485f.mp3",
+            "2026-12-05/16160abdfc367019.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-05/b3e17a5733247a77.mp3",
+            "2026-12-05/87aeb96c64c6ced9.mp3",
+            "2026-12-05/de9f9e7722c06871.mp3"
+          ],
+          "normal": [
+            "2026-12-05/26c80fe7e2e3bdb6.mp3",
+            "2026-12-05/b09540f761d6dbfa.mp3",
+            "2026-12-05/ddf5cfb92afc2ea2.mp3",
+            "2026-12-05/eee3c163d9dd5676.mp3",
+            "2026-12-05/3e3aad373b9aa397.mp3",
+            "2026-12-05/ad98b7c6476aaae7.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-05/7403ddc8ce8aa592.mp3",
+          "2026-12-05/b0e0f6902b2e4194.mp3",
+          "2026-12-05/a6abd48da7848543.mp3",
+          "2026-12-05/977d03200ba2e710.mp3",
+          "2026-12-05/5d22aa546882291e.mp3",
+          "2026-12-05/b7573d5f825def80.mp3",
+          "2026-12-05/218114ae725e1ba0.mp3",
+          "2026-12-05/8124d529f9226865.mp3",
+          "2026-12-05/4a75bcf4ce1ee883.mp3",
+          "2026-12-05/2af331a20ff9970b.mp3",
+          "2026-12-05/cf057d6d846697e5.mp3",
+          "2026-12-05/ffe6ad8cd5e0b0cb.mp3",
+          "2026-12-05/5df00e7a2a284c56.mp3",
+          "2026-12-05/4063bce39f134941.mp3",
+          "2026-12-05/2704ba73cfcfc75e.mp3",
+          "2026-12-05/035a565b18f2319c.mp3",
+          "2026-12-05/d787b08769154c8c.mp3",
+          "2026-12-05/e7890a886f64cfc3.mp3",
+          "2026-12-05/1bdb8a0779850af4.mp3",
+          "2026-12-05/7aa811084028dec5.mp3",
+          "2026-12-05/a7e501a0cf89d427.mp3",
+          "2026-12-05/2dbce941a7c7908d.mp3",
+          "2026-12-05/962b63b1e8783ebd.mp3",
+          "2026-12-05/6a1b0d0e07ef621d.mp3",
+          "2026-12-05/dcf4baf83ad5bb53.mp3",
+          "2026-12-05/7fcde58cab3ed4df.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.163,
+              0.233,
+              0.303,
+              0.442,
+              0.582,
+              0.651,
+              0.721,
+              0.791,
+              0.93
+            ],
+            [
+              0,
+              0.26,
+              0.347,
+              0.52,
+              0.607,
+              0.694,
+              0.78,
+              0.867
+            ],
+            [
+              0.059,
+              0.23,
+              0.316,
+              0.401,
+              0.487,
+              0.572,
+              0.658
+            ]
+          ],
+          "normal": [
+            [
+              0.026,
+              0.076,
+              0.1,
+              0.15,
+              0.225,
+              0.274,
+              0.324,
+              0.349,
+              0.398,
+              0.473,
+              0.498,
+              0.547,
+              0.572,
+              0.597,
+              0.622,
+              0.647,
+              0.697,
+              0.757,
+              0.776,
+              0.796,
+              0.856,
+              0.895,
+              0.935,
+              0.954
+            ],
+            [
+              0.013,
+              0.037,
+              0.061,
+              0.085,
+              0.133,
+              0.157,
+              0.181,
+              0.303,
+              0.344,
+              0.358,
+              0.371,
+              0.385,
+              0.399,
+              0.426,
+              0.44,
+              0.454,
+              0.468,
+              0.481,
+              0.508,
+              0.549,
+              0.59,
+              0.631,
+              0.672,
+              0.754,
+              0.836,
+              0.877,
+              0.918
+            ],
+            [
+              0.055,
+              0.079,
+              0.129,
+              0.227,
+              0.252,
+              0.326,
+              0.351,
+              0.4,
+              0.425,
+              0.53,
+              0.555,
+              0.579,
+              0.627,
+              0.651,
+              0.675,
+              0.699,
+              0.723,
+              0.771,
+              0.795,
+              0.843,
+              0.867,
+              0.891
+            ],
+            [
+              0,
+              0.067,
+              0.1,
+              0.133,
+              0.2,
+              0.267,
+              0.3,
+              0.333,
+              0.4,
+              0.467,
+              0.533,
+              0.567,
+              0.633,
+              0.667,
+              0.767,
+              0.9,
+              0.967
+            ],
+            [
+              0.056,
+              0.087,
+              0.218,
+              0.245,
+              0.271,
+              0.298,
+              0.325,
+              0.416,
+              0.442,
+              0.494,
+              0.52,
+              0.546,
+              0.598,
+              0.65,
+              0.676,
+              0.702,
+              0.754,
+              0.78,
+              0.806,
+              0.884,
+              0.91,
+              0.936
+            ],
+            [
+              0,
+              0.019,
+              0.038,
+              0.075,
+              0.094,
+              0.151,
+              0.17,
+              0.264,
+              0.274,
+              0.293,
+              0.303,
+              0.323,
+              0.343,
+              0.372,
+              0.382,
+              0.403,
+              0.432,
+              0.46,
+              0.517,
+              0.545,
+              0.574,
+              0.602,
+              0.659,
+              0.687,
+              0.716,
+              0.744,
+              0.83,
+              0.858,
+              0.886
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.118,
+              0.176,
+              0.292,
+              0.35,
+              0.524,
+              0.582,
+              0.64,
+              0.756,
+              0.814,
+              0.872
+            ],
+            [
+              0.167,
+              0.216,
+              0.361,
+              0.458,
+              0.507,
+              0.603,
+              0.652,
+              0.749,
+              0.797,
+              0.846,
+              0.894
+            ],
+            [
+              0.184,
+              0.233,
+              0.33,
+              0.378,
+              0.427,
+              0.475,
+              0.523,
+              0.62,
+              0.717
+            ]
+          ],
+          "normal": [
+            [
+              0.043,
+              0.11,
+              0.151,
+              0.178,
+              0.219,
+              0.233,
+              0.323,
+              0.359,
+              0.412,
+              0.43,
+              0.483,
+              0.501,
+              0.519,
+              0.537,
+              0.554,
+              0.59,
+              0.608,
+              0.661,
+              0.679,
+              0.748,
+              0.781,
+              0.797,
+              0.83,
+              0.847,
+              0.896,
+              0.929,
+              0.946
+            ],
+            [
+              0.076,
+              0.093,
+              0.109,
+              0.126,
+              0.159,
+              0.176,
+              0.209,
+              0.225,
+              0.242,
+              0.275,
+              0.354,
+              0.372,
+              0.426,
+              0.443,
+              0.497,
+              0.515,
+              0.533,
+              0.569,
+              0.587,
+              0.605,
+              0.623,
+              0.641,
+              0.693,
+              0.71,
+              0.727,
+              0.744,
+              0.777,
+              0.794,
+              0.811,
+              0.844,
+              0.861,
+              0.895,
+              0.911
+            ],
+            [
+              0.059,
+              0.082,
+              0.151,
+              0.196,
+              0.219,
+              0.242,
+              0.288,
+              0.311,
+              0.357,
+              0.379,
+              0.402,
+              0.497,
+              0.519,
+              0.563,
+              0.585,
+              0.629,
+              0.651,
+              0.673,
+              0.695,
+              0.739,
+              0.761,
+              0.783,
+              0.805,
+              0.827,
+              0.849,
+              0.871
+            ],
+            [
+              0.099,
+              0.144,
+              0.213,
+              0.236,
+              0.258,
+              0.304,
+              0.327,
+              0.372,
+              0.499,
+              0.525,
+              0.551,
+              0.604,
+              0.63,
+              0.709,
+              0.761,
+              0.814,
+              0.893,
+              0.919,
+              0.945
+            ],
+            [
+              0.029,
+              0.05,
+              0.121,
+              0.137,
+              0.185,
+              0.201,
+              0.233,
+              0.28,
+              0.356,
+              0.398,
+              0.412,
+              0.44,
+              0.455,
+              0.483,
+              0.497,
+              0.511,
+              0.525,
+              0.539,
+              0.554,
+              0.568,
+              0.61,
+              0.624,
+              0.639,
+              0.707,
+              0.782,
+              0.82
+            ],
+            [
+              0.038,
+              0.07,
+              0.103,
+              0.12,
+              0.136,
+              0.169,
+              0.218,
+              0.235,
+              0.267,
+              0.305,
+              0.323,
+              0.342,
+              0.378,
+              0.414,
+              0.432,
+              0.45,
+              0.504,
+              0.523,
+              0.559,
+              0.577,
+              0.649,
+              0.668,
+              0.687,
+              0.745,
+              0.764,
+              0.783,
+              0.821,
+              0.84,
+              0.898
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}

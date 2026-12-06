@@ -2,6 +2,28 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-05",
+      "count": 2,
+      "headlines": [
+        {
+          "id": "2026-12-05-01",
+          "ko": "Anthropic·OpenAI, 암호 약점을 발견한 뒤 AI 안전장치 도입을 서둘러",
+          "en": "Anthropic and OpenAI Speed Up AI Safeguards After Finding Weaknesses in Encryption",
+          "fr": "Anthropic et OpenAI accélèrent les garde-fous de l'IA après la découverte de failles dans le chiffrement",
+          "category": "technology",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-05-02",
+          "ko": "나우루, 피지에서 오는 여행객에게 HIV 검사 의무화",
+          "en": "Nauru Imposes Mandatory HIV Testing for Travellers From Fiji",
+          "fr": "Nauru impose un dépistage du VIH aux voyageurs venant des Fidji",
+          "category": "health",
+          "country": "NR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "count": 4,
       "headlines": [
@@ -1472,6 +1494,6 @@
       ]
     }
   ],
-  "latest": "2026-12-04",
-  "updated_at": "2026-12-05T00:50:52.261Z"
+  "latest": "2026-12-05",
+  "updated_at": "2026-12-06T01:12:00.836Z"
 }
