@@ -1685,6 +1685,1639 @@
           ]
         }
       }
+    },
+    {
+      "id": "2026-12-05-03",
+      "category": "politics",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.86,
+        "lng": 2.35
+      },
+      "headline": {
+        "en": "UK and France Call Russia's Macron-Burnham 'Transcript' a Fake and a 'New Low'",
+        "ko": "영국·프랑스, 마크롱-번햄 '통화 녹취록'은 가짜이며 러시아의 '새로운 밑바닥'이라고 비난",
+        "fr": "Londres et Paris dénoncent une fausse transcription d'un appel Macron-Burnham et un « nouveau point bas » de Moscou"
+      },
+      "hook": {
+        "en": "What if a phone call between two leaders was entirely made up?",
+        "ko": "두 정상의 통화 내용이 통째로 지어낸 것이라면 어떨까요?",
+        "fr": "Et si l'appel entre deux dirigeants était inventé de toutes pièces ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A text claimed to show a call between two leaders.",
+            "France and Britain say it is fake.",
+            "Russia says it is real, but shows no proof."
+          ],
+          "easy_ko": [
+            "두 정상의 통화를 담았다는 글이 퍼졌어요.",
+            "프랑스와 영국은 그것이 가짜라고 말해요.",
+            "러시아는 진짜라고 하지만 증거는 내놓지 않아요."
+          ],
+          "normal": [
+            "Britain and France have dismissed as fake a transcript that purported to show a private phone call between President Emmanuel Macron and Prime Minister Andy Burnham.",
+            "The text, posted on 1 December by an anonymous user on the blogging platform Medium, claimed the two leaders discussed a blockade of Kaliningrad and Crimea.",
+            "In a joint statement, their offices called the episode a new low for the Kremlin and a distraction from efforts to secure a just and lasting peace in Ukraine.",
+            "The Kremlin insists the transcript is authentic, though it has offered no evidence.",
+            "Moscow summoned the British and French ambassadors, and France's foreign minister said Paris would summon Russia's top diplomat in France.",
+            "He has also said Europe has no intention of blockading Kaliningrad."
+          ],
+          "normal_ko": [
+            "영국과 프랑스는 마크롱 대통령과 번햄 총리의 비공개 통화를 담았다는 녹취록을 가짜라며 일축했습니다.",
+            "이 글은 12월 1일 블로그 플랫폼 Medium의 익명 사용자가 올렸고, 두 정상이 칼리닌그라드와 크림반도 봉쇄를 논의했다고 주장했습니다.",
+            "두 나라 정상실은 공동 성명에서 이 일을 크렘린의 '새로운 밑바닥'이자 우크라이나의 공정하고 지속적인 평화를 위한 노력에서 눈을 돌리게 하려는 수작이라고 말했습니다.",
+            "크렘린은 증거를 내놓지 않은 채 녹취록이 진짜라고 고집합니다.",
+            "모스크바는 영국·프랑스 대사를 불러들였고, 프랑스 외무장관은 파리도 러시아 대리대사를 소환하겠다고 말했습니다.",
+            "그는 유럽이 칼리닌그라드를 봉쇄할 의사가 전혀 없다고도 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un texte dit montrer un appel entre deux dirigeants.",
+            "La France et le Royaume-Uni disent que c'est un faux.",
+            "La Russie dit que c'est vrai, mais sans preuve."
+          ],
+          "normal": [
+            "Le Royaume-Uni et la France ont écarté comme un faux une transcription censée montrer un appel privé entre le président Emmanuel Macron et le Premier ministre Andy Burnham.",
+            "Ce texte, publié le 1er décembre par un utilisateur anonyme de la plateforme Medium, affirmait que les deux dirigeants discutaient d'un blocus de Kaliningrad et de la Crimée.",
+            "Dans une déclaration commune, leurs cabinets ont parlé d'un nouveau point bas pour le Kremlin et d'une diversion face aux efforts pour obtenir une paix juste et durable en Ukraine.",
+            "Le Kremlin soutient que la transcription est authentique, mais n'a fourni aucune preuve.",
+            "Moscou a convoqué les ambassadeurs britannique et français, et le ministre français des Affaires étrangères a dit que Paris convoquerait le chargé d'affaires russe.",
+            "Il a aussi affirmé que l'Europe n'avait aucune intention de bloquer Kaliningrad."
+          ],
+          "normal_ko": [
+            "영국과 프랑스는 마크롱 대통령과 번햄 총리의 비공개 통화를 담았다는 녹취록을 가짜라며 일축했습니다.",
+            "이 글은 12월 1일 블로그 플랫폼 Medium의 익명 사용자가 올렸고, 두 정상이 칼리닌그라드와 크림반도 봉쇄를 논의했다고 주장했습니다.",
+            "두 나라 정상실은 공동 성명에서 이 일을 크렘린의 '새로운 밑바닥'이자 우크라이나의 공정하고 지속적인 평화를 위한 노력에서 눈을 돌리게 하려는 수작이라고 말했습니다.",
+            "크렘린은 증거를 내놓지 않은 채 녹취록이 진짜라고 고집합니다.",
+            "모스크바는 영국·프랑스 대사를 불러들였고, 프랑스 외무장관은 파리도 러시아 대리대사를 소환하겠다고 말했습니다.",
+            "그는 유럽이 칼리닌그라드를 봉쇄할 의사가 전혀 없다고도 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "칼리닌그라드는 폴란드·리투아니아 사이에 끼어 있는 러시아의 영토(떨어진 땅)예요. 그곳을 봉쇄한다는 이야기는 러시아에서 아주 민감해서, 가짜 대화 내용으로 불안을 키우려 했다는 것이 영국·프랑스의 설명이에요. 러시아 쪽이 가짜를 만들었다는 일부 보도는 익명 취재원 말이라 확인되지 않았고, 이 기사에서는 영국·프랑스의 주장과 크렘린의 반박을 구분해서 적었어요. France 24 원문은 직접 읽지 못하고 검색 요약으로 확인했습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "dismiss",
+          "pos": "verb",
+          "ko": "일축하다, 묵살하다",
+          "example": "The minister dismissed the rumour as nonsense.",
+          "example_ko": "장관은 그 소문을 터무니없다고 일축했어요.",
+          "note_ko": "dismiss A as B = A를 B라며 일축하다. '해고하다'란 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "fake",
+          "pos": "adjective",
+          "ko": "가짜의",
+          "example": "Officials said the document was fake.",
+          "example_ko": "당국은 그 문서가 가짜라고 말했어요.",
+          "note_ko": "명사로도 써요: a fake. 비슷한 말 forged, bogus. 반대말 genuine."
+        },
+        {
+          "lang": "en",
+          "word": "purport",
+          "pos": "verb",
+          "ko": "~라고 주장하다(겉으로 ~인 척하다)",
+          "example": "The letter purports to be from the mayor.",
+          "example_ko": "그 편지는 시장이 보낸 것이라고 내세워요.",
+          "note_ko": "purported(~라고 알려진, 주장되는)가 뉴스에 자주 나와요. 사실 여부는 불확실하다는 뉘앙스."
+        },
+        {
+          "lang": "en",
+          "word": "anonymous",
+          "pos": "adjective",
+          "ko": "익명의",
+          "example": "An anonymous user posted the message.",
+          "example_ko": "익명의 사용자가 그 글을 올렸어요.",
+          "note_ko": "on condition of anonymity = 익명을 조건으로. 명사 anonymity."
+        },
+        {
+          "lang": "en",
+          "word": "blockade",
+          "pos": "noun",
+          "ko": "봉쇄",
+          "example": "The navy set up a blockade of the port.",
+          "example_ko": "해군은 그 항구를 봉쇄했어요.",
+          "note_ko": "동사로도 써요. impose / lift a blockade(봉쇄를 가하다 / 풀다)."
+        },
+        {
+          "lang": "en",
+          "word": "joint",
+          "pos": "adjective",
+          "ko": "공동의",
+          "example": "The two countries issued a joint statement.",
+          "example_ko": "두 나라는 공동 성명을 냈어요.",
+          "note_ko": "joint venture(합작 사업), joint effort(공동 노력). 몸의 '관절'도 joint."
+        },
+        {
+          "lang": "en",
+          "word": "lasting",
+          "pos": "adjective",
+          "ko": "오래가는, 지속적인",
+          "example": "They hope for a lasting peace.",
+          "example_ko": "그들은 지속적인 평화를 바라요.",
+          "note_ko": "a lasting solution. 동사 last(지속되다)에서 온 형용사."
+        },
+        {
+          "lang": "en",
+          "word": "distraction",
+          "pos": "noun",
+          "ko": "주의를 딴 데로 돌리는 것",
+          "example": "The noise was a distraction during the exam.",
+          "example_ko": "소음이 시험 중 방해가 됐어요.",
+          "note_ko": "a distraction from ~ = ~에서 눈을 돌리게 하는 것. 동사 distract."
+        },
+        {
+          "lang": "en",
+          "word": "authentic",
+          "pos": "adjective",
+          "ko": "진짜의, 진본의",
+          "example": "Experts said the painting is authentic.",
+          "example_ko": "전문가들은 그 그림이 진품이라고 했어요.",
+          "note_ko": "반대말 fake. 비슷한 말 genuine. 명사 authenticity."
+        },
+        {
+          "lang": "en",
+          "word": "evidence",
+          "pos": "noun",
+          "ko": "증거",
+          "example": "There is no evidence for the claim.",
+          "example_ko": "그 주장을 뒷받침할 증거가 없어요.",
+          "note_ko": "셀 수 없는 명사: evidence(O) evidences(X). a piece of evidence."
+        },
+        {
+          "lang": "en",
+          "word": "summon",
+          "pos": "verb",
+          "ko": "소환하다, 불러들이다",
+          "example": "The ministry summoned the ambassador.",
+          "example_ko": "외교부는 대사를 불러들였어요.",
+          "note_ko": "외교에서 항의의 표시. summon an ambassador. 비슷한 말 call in."
+        },
+        {
+          "lang": "en",
+          "word": "ambassador",
+          "pos": "noun",
+          "ko": "대사",
+          "example": "The ambassador met the foreign minister.",
+          "example_ko": "대사가 외무장관을 만났어요.",
+          "note_ko": "an embassy(대사관). the British ambassador to Russia = 주러시아 영국 대사."
+        },
+        {
+          "lang": "en",
+          "word": "intention",
+          "pos": "noun",
+          "ko": "의도, 의사",
+          "example": "We have no intention of leaving.",
+          "example_ko": "우리는 떠날 의사가 전혀 없어요.",
+          "note_ko": "have no intention of + ~ing = ~할 생각이 전혀 없다. 동사 intend."
+        },
+        {
+          "lang": "fr",
+          "word": "écarter",
+          "pos": "verbe",
+          "ko": "일축하다, 배제하다",
+          "example": "Le gouvernement a écarté cette rumeur.",
+          "example_ko": "정부는 그 소문을 일축했어요.",
+          "note_ko": "écarter une hypothèse = 가능성을 배제하다."
+        },
+        {
+          "lang": "fr",
+          "word": "un faux",
+          "pos": "nom masculin",
+          "ko": "가짜, 위조품",
+          "example": "Ce document est un faux.",
+          "example_ko": "이 문서는 가짜예요.",
+          "note_ko": "형용사 faux/fausse. 반대말 un vrai. une fausse information = 가짜 정보."
+        },
+        {
+          "lang": "fr",
+          "word": "censé",
+          "pos": "adjectif",
+          "ko": "~라고 여겨지는, ~하기로 되어 있는",
+          "example": "Ce texte est censé montrer un appel.",
+          "example_ko": "이 글은 통화를 보여 준다고 되어 있어요.",
+          "note_ko": "censé + 동사원형. 사실이 아닐 수 있다는 뉘앙스. 영어 purported와 비슷."
+        },
+        {
+          "lang": "fr",
+          "word": "anonyme",
+          "pos": "adjectif",
+          "ko": "익명의",
+          "example": "Un utilisateur anonyme a publié le texte.",
+          "example_ko": "익명 사용자가 글을 올렸어요.",
+          "note_ko": "남녀 동형. 명사 l'anonymat(익명성)."
+        },
+        {
+          "lang": "fr",
+          "word": "un blocus",
+          "pos": "nom masculin",
+          "ko": "봉쇄",
+          "example": "Le blocus du port dure depuis un mois.",
+          "example_ko": "항구 봉쇄는 한 달째예요.",
+          "note_ko": "lever un blocus = 봉쇄를 풀다. 동사 bloquer."
+        },
+        {
+          "lang": "fr",
+          "word": "commun",
+          "pos": "adjectif",
+          "ko": "공동의",
+          "example": "Ils ont publié une déclaration commune.",
+          "example_ko": "그들은 공동 성명을 냈어요.",
+          "note_ko": "en commun = 함께. 여성형 commune."
+        },
+        {
+          "lang": "fr",
+          "word": "durable",
+          "pos": "adjectif",
+          "ko": "지속 가능한, 오래가는",
+          "example": "Nous voulons une paix durable.",
+          "example_ko": "우리는 지속적인 평화를 원해요.",
+          "note_ko": "le développement durable = 지속 가능한 발전. 남녀 동형."
+        },
+        {
+          "lang": "fr",
+          "word": "une diversion",
+          "pos": "nom féminin",
+          "ko": "주의 돌리기, 눈속임",
+          "example": "C'est une diversion pour cacher le problème.",
+          "example_ko": "문제를 감추려는 눈속임이에요.",
+          "note_ko": "faire diversion = 시선을 딴 데로 돌리다."
+        },
+        {
+          "lang": "fr",
+          "word": "authentique",
+          "pos": "adjectif",
+          "ko": "진짜의",
+          "example": "Le tableau est authentique.",
+          "example_ko": "그 그림은 진품이에요.",
+          "note_ko": "남녀 동형. 반대말 faux. 명사 l'authenticité."
+        },
+        {
+          "lang": "fr",
+          "word": "une preuve",
+          "pos": "nom féminin",
+          "ko": "증거",
+          "example": "Il n'y a aucune preuve.",
+          "example_ko": "증거는 전혀 없어요.",
+          "note_ko": "fournir une preuve = 증거를 제시하다. 동사 prouver."
+        },
+        {
+          "lang": "fr",
+          "word": "convoquer",
+          "pos": "verbe",
+          "ko": "소환하다, 불러들이다",
+          "example": "Le ministère a convoqué l'ambassadeur.",
+          "example_ko": "외교부가 대사를 불러들였어요.",
+          "note_ko": "시험·회의에 '소집하다'도 convoquer. 명사 une convocation."
+        },
+        {
+          "lang": "fr",
+          "word": "un ambassadeur",
+          "pos": "nom masculin",
+          "ko": "대사",
+          "example": "L'ambassadeur de France a été convoqué.",
+          "example_ko": "프랑스 대사가 소환됐어요.",
+          "note_ko": "여성은 une ambassadrice. une ambassade = 대사관."
+        },
+        {
+          "lang": "fr",
+          "word": "une intention",
+          "pos": "nom féminin",
+          "ko": "의도",
+          "example": "Ils n'ont aucune intention de partir.",
+          "example_ko": "그들은 떠날 의사가 전혀 없어요.",
+          "note_ko": "avoir l'intention de + 동사원형 = ~할 작정이다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a document 'purports' to be official, it…",
+          "choices": [
+            "claims to be official, though that may not be true",
+            "is definitely official",
+            "has been burned"
+          ],
+          "answer": 0,
+          "explain_ko": "purport = 겉으로 ~라고 내세우다(사실은 불확실)."
+        },
+        {
+          "lang": "fr",
+          "q": "« Une transcription censée montrer un appel » est…",
+          "choices": [
+            "un texte qui est présenté comme montrant un appel",
+            "un appel enregistré et certifié",
+            "une lettre officielle"
+          ],
+          "answer": 0,
+          "explain_ko": "censé = ~라고 되어 있는."
+        }
+      ],
+      "sources": [
+        {
+          "name": "France 24 (AFP)",
+          "url": "https://www.france24.com/en/live-news/20261204-russia-digs-in-over-fake-burnham-macron-call-transcript",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/uk-france-call-macron-burnham-transcript-fake-moscow-calls-it-highly-problematic/33913311.html",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abc.net.au/news/2026-12-05/uk-and-france-accuse-russia-over-fake-transcript/107465078",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-07",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-05/518844d229c3e03f.mp3",
+            "2026-12-05/9e9ba76c47b6b0a7.mp3",
+            "2026-12-05/8827c59ba170efec.mp3"
+          ],
+          "normal": [
+            "2026-12-05/3270f0fda7245023.mp3",
+            "2026-12-05/f8427cf26c35e7dd.mp3",
+            "2026-12-05/b453a612da7eb8c4.mp3",
+            "2026-12-05/c09f36c9d995ea39.mp3",
+            "2026-12-05/077dc335ffd0fcdb.mp3",
+            "2026-12-05/0f2ab2a59074598a.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-05/9ecad68a82f63f60.mp3",
+            "2026-12-05/908a92b2cc395f96.mp3",
+            "2026-12-05/aeb05fec80b8f974.mp3"
+          ],
+          "normal": [
+            "2026-12-05/b30d6eddfd28d4bf.mp3",
+            "2026-12-05/9f0542d7a53df8cf.mp3",
+            "2026-12-05/0b4013f88b7ecc23.mp3",
+            "2026-12-05/497eed075eb1d86c.mp3",
+            "2026-12-05/a72efefe7a367c31.mp3",
+            "2026-12-05/7ce7d2a5d215454c.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-05/cafd93338fcebb78.mp3",
+          "2026-12-05/2b0acd452ebe359e.mp3",
+          "2026-12-05/e0ac9b99f6cd0c0b.mp3",
+          "2026-12-05/3913be674f642f68.mp3",
+          "2026-12-05/39885d08db295475.mp3",
+          "2026-12-05/29ceaa9d2c4eba52.mp3",
+          "2026-12-05/a4c47826bf9d496e.mp3",
+          "2026-12-05/b3127c76b7095eae.mp3",
+          "2026-12-05/d9e9dc3ca0fdcdd6.mp3",
+          "2026-12-05/3d3ed0fbd99e126f.mp3",
+          "2026-12-05/a30aa25453a3029c.mp3",
+          "2026-12-05/130464c39ddea65d.mp3",
+          "2026-12-05/3848292adc06ef0e.mp3",
+          "2026-12-05/c4c62fe2763a1480.mp3",
+          "2026-12-05/01a1a82e8bd78318.mp3",
+          "2026-12-05/a3fd5efaea16da81.mp3",
+          "2026-12-05/ad49af79e9fae951.mp3",
+          "2026-12-05/5819c70e10c3dab2.mp3",
+          "2026-12-05/d4b48f689ee31d42.mp3",
+          "2026-12-05/9215ac731af7fd0c.mp3",
+          "2026-12-05/92a309207f7b27e7.mp3",
+          "2026-12-05/eb853f3685bda124.mp3",
+          "2026-12-05/4bedafe5953b338c.mp3",
+          "2026-12-05/d4ba6ed9c1bc3db7.mp3",
+          "2026-12-05/4e35dbc5556e1e45.mp3",
+          "2026-12-05/de91ae4ac76c1fa1.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.12,
+              0.186,
+              0.252,
+              0.319,
+              0.385,
+              0.451,
+              0.518,
+              0.584,
+              0.717,
+              0.783
+            ],
+            [
+              0.209,
+              0.308,
+              0.406,
+              0.604,
+              0.703,
+              0.802,
+              0.901
+            ],
+            [
+              0.096,
+              0.214,
+              0.273,
+              0.332,
+              0.391,
+              0.592,
+              0.675,
+              0.757,
+              0.84
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.049,
+              0.073,
+              0.098,
+              0.122,
+              0.171,
+              0.195,
+              0.22,
+              0.244,
+              0.293,
+              0.317,
+              0.366,
+              0.39,
+              0.415,
+              0.439,
+              0.488,
+              0.512,
+              0.537,
+              0.585,
+              0.659,
+              0.732,
+              0.78,
+              0.805,
+              0.829,
+              0.902,
+              0.951
+            ],
+            [
+              0,
+              0.037,
+              0.088,
+              0.106,
+              0.124,
+              0.142,
+              0.196,
+              0.214,
+              0.232,
+              0.303,
+              0.339,
+              0.357,
+              0.375,
+              0.411,
+              0.446,
+              0.497,
+              0.525,
+              0.553,
+              0.581,
+              0.636,
+              0.692,
+              0.72,
+              0.776,
+              0.804,
+              0.916,
+              0.944
+            ],
+            [
+              0,
+              0.024,
+              0.049,
+              0.073,
+              0.146,
+              0.171,
+              0.22,
+              0.244,
+              0.268,
+              0.341,
+              0.366,
+              0.39,
+              0.415,
+              0.439,
+              0.463,
+              0.512,
+              0.537,
+              0.561,
+              0.634,
+              0.659,
+              0.707,
+              0.732,
+              0.78,
+              0.805,
+              0.829,
+              0.854,
+              0.902,
+              0.927,
+              0.951
+            ],
+            [
+              0,
+              0.039,
+              0.116,
+              0.193,
+              0.232,
+              0.309,
+              0.348,
+              0.485,
+              0.542,
+              0.599,
+              0.657,
+              0.771,
+              0.828
+            ],
+            [
+              0,
+              0.056,
+              0.112,
+              0.14,
+              0.196,
+              0.224,
+              0.252,
+              0.413,
+              0.441,
+              0.469,
+              0.525,
+              0.609,
+              0.637,
+              0.692,
+              0.72,
+              0.776,
+              0.832,
+              0.86,
+              0.944,
+              0.972
+            ],
+            [
+              0.118,
+              0.158,
+              0.198,
+              0.278,
+              0.318,
+              0.398,
+              0.438,
+              0.478,
+              0.597,
+              0.637,
+              0.757
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.212,
+              0.266,
+              0.32,
+              0.374,
+              0.483,
+              0.537,
+              0.645,
+              0.699,
+              0.753
+            ],
+            [
+              0.211,
+              0.273,
+              0.335,
+              0.397,
+              0.459,
+              0.645,
+              0.707,
+              0.769,
+              0.831,
+              0.893
+            ],
+            [
+              0.202,
+              0.247,
+              0.338,
+              0.383,
+              0.428,
+              0.473,
+              0.748,
+              0.809,
+              0.869
+            ]
+          ],
+          "normal": [
+            [
+              0.07,
+              0.09,
+              0.149,
+              0.169,
+              0.189,
+              0.209,
+              0.228,
+              0.288,
+              0.307,
+              0.327,
+              0.347,
+              0.366,
+              0.426,
+              0.465,
+              0.505,
+              0.524,
+              0.564,
+              0.603,
+              0.623,
+              0.643,
+              0.682,
+              0.741,
+              0.781,
+              0.801,
+              0.82,
+              0.86,
+              0.899,
+              0.939
+            ],
+            [
+              0.089,
+              0.11,
+              0.161,
+              0.194,
+              0.21,
+              0.226,
+              0.258,
+              0.274,
+              0.29,
+              0.371,
+              0.419,
+              0.435,
+              0.451,
+              0.5,
+              0.566,
+              0.612,
+              0.627,
+              0.642,
+              0.658,
+              0.703,
+              0.749,
+              0.764,
+              0.795,
+              0.81,
+              0.871,
+              0.886,
+              0.902,
+              0.917
+            ],
+            [
+              0.053,
+              0.072,
+              0.092,
+              0.169,
+              0.238,
+              0.258,
+              0.316,
+              0.335,
+              0.374,
+              0.393,
+              0.432,
+              0.452,
+              0.471,
+              0.491,
+              0.51,
+              0.549,
+              0.568,
+              0.588,
+              0.646,
+              0.665,
+              0.685,
+              0.724,
+              0.743,
+              0.801,
+              0.821,
+              0.84,
+              0.86,
+              0.879,
+              0.918,
+              0.937
+            ],
+            [
+              0.073,
+              0.111,
+              0.186,
+              0.261,
+              0.299,
+              0.336,
+              0.449,
+              0.487,
+              0.686,
+              0.726,
+              0.766,
+              0.845,
+              0.924
+            ],
+            [
+              0.079,
+              0.114,
+              0.132,
+              0.184,
+              0.202,
+              0.272,
+              0.342,
+              0.36,
+              0.446,
+              0.465,
+              0.484,
+              0.522,
+              0.56,
+              0.579,
+              0.617,
+              0.674,
+              0.694,
+              0.713,
+              0.732,
+              0.77,
+              0.846,
+              0.865,
+              0.903,
+              0.941
+            ],
+            [
+              0.146,
+              0.177,
+              0.208,
+              0.27,
+              0.363,
+              0.394,
+              0.456,
+              0.518,
+              0.58,
+              0.673,
+              0.704,
+              0.766
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-05-04",
+      "category": "economy",
+      "region": {
+        "country": "GB",
+        "city": "London",
+        "lat": 51.51,
+        "lng": -0.13
+      },
+      "headline": {
+        "en": "China's Electric Vehicle Price War Is Coming to Britain, Geely Boss Says",
+        "ko": "중국 전기차 가격 전쟁이 영국으로 올 것이라고 지리 영국 대표가 말해",
+        "fr": "La guerre des prix des voitures électriques chinoises va arriver au Royaume-Uni, dit le patron de Geely"
+      },
+      "hook": {
+        "en": "Could cheaper Chinese electric cars soon arrive in Britain?",
+        "ko": "더 싼 중국 전기차가 곧 영국에 들어올까요?",
+        "fr": "Des voitures électriques chinoises moins chères vont-elles arriver au Royaume-Uni ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "New Chinese car brands are coming to Britain.",
+            "A boss says car prices could go down.",
+            "Not everyone agrees a price war will happen."
+          ],
+          "easy_ko": [
+            "새로운 중국 자동차 브랜드가 영국으로 오고 있어요.",
+            "한 대표는 자동차 가격이 내려갈 수 있다고 말해요.",
+            "모두가 가격 전쟁이 일어난다고 생각하는 건 아니에요."
+          ],
+          "normal": [
+            "New Chinese entrants to the British car market could push prices down by bringing their home country's brutal electric vehicle price war to the UK, according to the UK boss of Geely Auto.",
+            "Michael Yang said he believes newer manufacturers will offer lower-priced models, and that some may be more aggressive in trying to win market share.",
+            "Chinese carmakers are exporting more partly because of huge factory overcapacity and intense competition at home, where the price cuts grew so damaging that China's president stepped in.",
+            "Britain is attractive because it is one of the wealthiest car markets and has not imposed steep tariffs, unlike the EU and the US.",
+            "Chinese brands took 22 percent of new car sales in Britain in the third quarter, according to AutoTrader's analysis of industry data.",
+            "However, the boss of Chery International said a price war would not work in the UK, because resale values matter to drivers who lease or finance their cars."
+          ],
+          "normal_ko": [
+            "지리 오토의 영국 대표에 따르면, 영국 자동차 시장에 새로 들어오는 중국 업체들이 본국의 치열한 전기차 가격 전쟁을 영국으로 가져와 가격을 끌어내릴 수 있습니다.",
+            "마이클 양 대표는 신규 제조사들이 더 저렴한 모델을 내놓을 것이고, 일부는 시장 점유율을 얻으려고 더 공격적으로 나설 수 있다고 믿는다고 말했습니다.",
+            "중국 자동차 업체들은 본국의 엄청난 공장 과잉 설비와 치열한 경쟁 때문에 수출을 늘리고 있고, 그곳에서는 가격 인하가 너무 해로워져 시진핑 주석이 개입하기까지 했습니다.",
+            "영국은 세계에서 가장 부유한 자동차 시장 중 하나이고 EU·미국과 달리 높은 관세를 매기지 않아 매력적입니다.",
+            "AutoTrader의 업계 자료 분석에 따르면, 올해 3분기 영국 신차 판매의 22%를 중국 브랜드가 차지했습니다.",
+            "하지만 체리 인터내셔널 대표는 차를 리스하거나 할부로 사는 운전자에게는 중고차 가치가 중요해서 영국에서는 가격 전쟁이 통하지 않을 것이라고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "De nouvelles marques chinoises arrivent au Royaume-Uni.",
+            "Un patron dit que les prix des voitures pourraient baisser.",
+            "Tout le monde ne croit pas à une guerre des prix."
+          ],
+          "normal": [
+            "De nouveaux acteurs chinois sur le marché automobile britannique pourraient faire baisser les prix en important la brutale guerre des prix des voitures électriques de leur pays, selon le patron britannique de Geely Auto.",
+            "Michael Yang pense que les nouveaux constructeurs proposeront des modèles moins chers, et que certains seront plus agressifs pour gagner des parts de marché.",
+            "Les constructeurs chinois exportent davantage en partie à cause d'une énorme surcapacité de production et d'une concurrence intense chez eux, où les baisses de prix sont devenues si néfastes que le président chinois est intervenu.",
+            "Le Royaume-Uni attire parce que c'est l'un des marchés automobiles les plus riches et qu'il n'impose pas de lourds droits de douane, contrairement à l'UE et aux États-Unis.",
+            "Les marques chinoises ont représenté 22 % des ventes de voitures neuves en Grande-Bretagne au troisième trimestre, selon l'analyse d'AutoTrader.",
+            "Le patron de Chery International estime toutefois qu'une guerre des prix ne marcherait pas au Royaume-Uni, car la valeur de revente compte pour les conducteurs qui louent ou financent leur voiture."
+          ],
+          "normal_ko": [
+            "지리 오토의 영국 대표에 따르면, 영국 자동차 시장에 새로 들어오는 중국 업체들이 본국의 치열한 전기차 가격 전쟁을 영국으로 가져와 가격을 끌어내릴 수 있습니다.",
+            "마이클 양 대표는 신규 제조사들이 더 저렴한 모델을 내놓을 것이고, 일부는 시장 점유율을 얻으려고 더 공격적으로 나설 수 있다고 믿는다고 말했습니다.",
+            "중국 자동차 업체들은 본국의 엄청난 공장 과잉 설비와 치열한 경쟁 때문에 수출을 늘리고 있고, 그곳에서는 가격 인하가 너무 해로워져 시진핑 주석이 개입하기까지 했습니다.",
+            "영국은 세계에서 가장 부유한 자동차 시장 중 하나이고 EU·미국과 달리 높은 관세를 매기지 않아 매력적입니다.",
+            "AutoTrader의 업계 자료 분석에 따르면, 올해 3분기 영국 신차 판매의 22%를 중국 브랜드가 차지했습니다.",
+            "하지만 체리 인터내셔널 대표는 차를 리스하거나 할부로 사는 운전자에게는 중고차 가치가 중요해서 영국에서는 가격 전쟁이 통하지 않을 것이라고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "'가격 전쟁'은 회사들이 경쟁하려고 서로 가격을 계속 내리는 일이에요. 중국에서는 전기차 회사가 너무 많고 공장이 남아돌아 가격이 크게 내려갔고, 그래서 해외로 눈을 돌리는 회사가 늘고 있어요. 영국은 관세가 낮아 중국 업체가 들어가기 쉬운 시장이에요. 이 기사의 발언은 회사 대표들의 전망이고 실제로 가격이 내려갈지는 아직 몰라요(체리 대표는 반대로 말했어요). 읽은 곳은 Guardian 한 곳이에요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "entrant",
+          "pos": "noun",
+          "ko": "새로 진입한 업체·참가자",
+          "example": "A new entrant shook up the market.",
+          "example_ko": "신규 진입 업체가 시장을 뒤흔들었어요.",
+          "note_ko": "enter(들어가다)의 명사형. a new entrant = 신규 진입자. 시장·대회 모두에 써요."
+        },
+        {
+          "lang": "en",
+          "word": "brutal",
+          "pos": "adjective",
+          "ko": "가혹한, 치열한",
+          "example": "It was a brutal winter.",
+          "example_ko": "혹독한 겨울이었어요.",
+          "note_ko": "브랜드 경쟁에서도 brutal competition(살벌한 경쟁)처럼 써요."
+        },
+        {
+          "lang": "en",
+          "word": "aggressive",
+          "pos": "adjective",
+          "ko": "공격적인",
+          "example": "The company has an aggressive sales plan.",
+          "example_ko": "그 회사는 공격적인 판매 계획을 갖고 있어요.",
+          "note_ko": "사람에게는 '난폭한', 사업에는 '적극적인'이라는 긍정 뉘앙스도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "market share",
+          "pos": "noun",
+          "ko": "시장 점유율",
+          "example": "The firm wants a bigger market share.",
+          "example_ko": "그 회사는 더 큰 시장 점유율을 원해요.",
+          "note_ko": "win / lose market share(점유율을 얻다 / 잃다)."
+        },
+        {
+          "lang": "en",
+          "word": "overcapacity",
+          "pos": "noun",
+          "ko": "과잉 설비·생산능력",
+          "example": "Overcapacity forced factories to cut prices.",
+          "example_ko": "과잉 설비 때문에 공장들이 가격을 내렸어요.",
+          "note_ko": "over(넘치는) + capacity(생산 능력). 산업 뉴스의 단골 단어."
+        },
+        {
+          "lang": "en",
+          "word": "intense",
+          "pos": "adjective",
+          "ko": "치열한, 강렬한",
+          "example": "The competition is intense.",
+          "example_ko": "경쟁이 치열해요.",
+          "note_ko": "intense heat / pressure / debate. 명사 intensity."
+        },
+        {
+          "lang": "en",
+          "word": "step in",
+          "pos": "phrasal verb",
+          "ko": "개입하다",
+          "example": "The government stepped in to stop the fight.",
+          "example_ko": "정부가 분쟁을 막으려고 개입했어요.",
+          "note_ko": "intervene와 같은 뜻의 구어체. step in to help = 도우러 나서다."
+        },
+        {
+          "lang": "en",
+          "word": "attractive",
+          "pos": "adjective",
+          "ko": "매력적인",
+          "example": "Low taxes make the country attractive to investors.",
+          "example_ko": "낮은 세금이 그 나라를 투자자에게 매력적으로 만들어요.",
+          "note_ko": "외모뿐 아니라 조건이 끌릴 때도 써요. be attractive to ~."
+        },
+        {
+          "lang": "en",
+          "word": "impose",
+          "pos": "verb",
+          "ko": "(세금·규제 등을) 부과하다",
+          "example": "The government imposed new taxes.",
+          "example_ko": "정부는 새 세금을 부과했어요.",
+          "note_ko": "impose A on B = B에 A를 부과하다. 강제하는 느낌."
+        },
+        {
+          "lang": "en",
+          "word": "steep",
+          "pos": "adjective",
+          "ko": "가파른, 터무니없이 높은",
+          "example": "The tax on imports is steep.",
+          "example_ko": "수입품에 붙는 세금이 매우 높아요.",
+          "note_ko": "steep hill(가파른 언덕), steep prices(비싼 가격)."
+        },
+        {
+          "lang": "en",
+          "word": "tariff",
+          "pos": "noun",
+          "ko": "관세",
+          "example": "The tariff makes imported cars more expensive.",
+          "example_ko": "관세 때문에 수입차가 더 비싸져요.",
+          "note_ko": "impose / cut tariffs. 비슷한 말 customs duty."
+        },
+        {
+          "lang": "en",
+          "word": "resale value",
+          "pos": "noun",
+          "ko": "중고 판매 가치",
+          "example": "Electric cars with a high resale value sell fast.",
+          "example_ko": "중고 가치가 높은 전기차는 빨리 팔려요.",
+          "note_ko": "residual value라고도 해요. 차·집·명품에 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "lease",
+          "pos": "verb",
+          "ko": "임대·리스하다",
+          "example": "Many drivers lease their cars.",
+          "example_ko": "많은 운전자가 차를 리스해요.",
+          "note_ko": "lease a car = 리스로 쓰다. 명사로 '임대 계약'. 돈을 빌려 사는 건 finance."
+        },
+        {
+          "lang": "fr",
+          "word": "un acteur",
+          "pos": "nom masculin",
+          "ko": "(시장의) 참여자, 업체",
+          "example": "Les grands acteurs du marché baissent leurs prix.",
+          "example_ko": "시장의 대형 업체들이 가격을 내려요.",
+          "note_ko": "un acteur économique = 경제 주체. 영화 '배우'도 acteur."
+        },
+        {
+          "lang": "fr",
+          "word": "brutal",
+          "pos": "adjectif",
+          "ko": "가혹한, 급격한",
+          "example": "La baisse des prix a été brutale.",
+          "example_ko": "가격 하락이 급격했어요.",
+          "note_ko": "남성 복수 brutaux, 여성형 brutale."
+        },
+        {
+          "lang": "fr",
+          "word": "agressif",
+          "pos": "adjectif",
+          "ko": "공격적인",
+          "example": "Cette marque a une stratégie agressive.",
+          "example_ko": "그 브랜드는 공격적인 전략을 갖고 있어요.",
+          "note_ko": "여성형 agressive. 명사 l'agressivité."
+        },
+        {
+          "lang": "fr",
+          "word": "une part de marché",
+          "pos": "nom féminin",
+          "ko": "시장 점유율",
+          "example": "Ils veulent gagner des parts de marché.",
+          "example_ko": "그들은 시장 점유율을 늘리고 싶어요.",
+          "note_ko": "gagner / perdre des parts de marché."
+        },
+        {
+          "lang": "fr",
+          "word": "une surcapacité",
+          "pos": "nom féminin",
+          "ko": "과잉 설비",
+          "example": "La surcapacité fait baisser les prix.",
+          "example_ko": "과잉 설비가 가격을 끌어내려요.",
+          "note_ko": "sur-(넘치는) + capacité(능력). 반대 느낌의 sous-capacité는 드물어요."
+        },
+        {
+          "lang": "fr",
+          "word": "intense",
+          "pos": "adjectif",
+          "ko": "치열한, 강렬한",
+          "example": "La concurrence est intense.",
+          "example_ko": "경쟁이 치열해요.",
+          "note_ko": "남녀 동형. 영어 intense와 같은 말."
+        },
+        {
+          "lang": "fr",
+          "word": "intervenir",
+          "pos": "verbe",
+          "ko": "개입하다",
+          "example": "L'État est intervenu dans le marché.",
+          "example_ko": "국가가 시장에 개입했어요.",
+          "note_ko": "복합과거는 être(est intervenu). 명사 une intervention."
+        },
+        {
+          "lang": "fr",
+          "word": "attirer",
+          "pos": "verbe",
+          "ko": "끌어들이다",
+          "example": "Ce marché attire les investisseurs.",
+          "example_ko": "이 시장은 투자자들을 끌어들여요.",
+          "note_ko": "형용사 attractif(매력적인). 사람·돈·관심 모두 attirer."
+        },
+        {
+          "lang": "fr",
+          "word": "imposer",
+          "pos": "verbe",
+          "ko": "부과하다, 강요하다",
+          "example": "L'État impose de nouvelles taxes.",
+          "example_ko": "국가가 새 세금을 부과해요.",
+          "note_ko": "imposer qqch à qqn. 명사 un impôt = 세금."
+        },
+        {
+          "lang": "fr",
+          "word": "lourd",
+          "pos": "adjectif",
+          "ko": "무거운, 부담이 큰",
+          "example": "Les droits de douane sont lourds.",
+          "example_ko": "관세 부담이 커요.",
+          "note_ko": "여성형 lourde. un lourd investissement = 큰 투자."
+        },
+        {
+          "lang": "fr",
+          "word": "les droits de douane",
+          "pos": "nom masculin pluriel",
+          "ko": "관세",
+          "example": "Les droits de douane augmentent le prix des voitures.",
+          "example_ko": "관세가 차 가격을 올려요.",
+          "note_ko": "항상 복수로 써요. 비슷한 말 un tarif douanier."
+        },
+        {
+          "lang": "fr",
+          "word": "la valeur de revente",
+          "pos": "nom féminin",
+          "ko": "중고 판매 가치",
+          "example": "La valeur de revente de cette voiture est élevée.",
+          "example_ko": "이 차의 중고 가치는 높아요.",
+          "note_ko": "revendre = 되팔다. une voiture d'occasion = 중고차."
+        },
+        {
+          "lang": "fr",
+          "word": "louer",
+          "pos": "verbe",
+          "ko": "임대하다, 빌리다",
+          "example": "Il loue sa voiture chaque mois.",
+          "example_ko": "그는 매달 차를 리스해요.",
+          "note_ko": "louer는 '빌려 주다'와 '빌리다' 둘 다. 문맥으로 구분. 칭찬하다(louer)와 동음이의."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'tariff' on imported cars is…",
+          "choices": [
+            "a tax on cars brought in from abroad",
+            "a free repair service",
+            "a type of engine"
+          ],
+          "answer": 0,
+          "explain_ko": "tariff = 수입품에 붙는 세금(관세)."
+        },
+        {
+          "lang": "fr",
+          "q": "Les « droits de douane » sont…",
+          "choices": [
+            "des taxes sur les produits importés",
+            "un service de réparation",
+            "un type de moteur"
+          ],
+          "answer": 0,
+          "explain_ko": "droits de douane = 관세."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-07",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-05/4c280be65fdd7363.mp3",
+            "2026-12-05/1b0b4e7c7a21d801.mp3",
+            "2026-12-05/df9883d6985eda18.mp3"
+          ],
+          "normal": [
+            "2026-12-05/edc581ea8ab564e5.mp3",
+            "2026-12-05/2c5cb72af9374f7e.mp3",
+            "2026-12-05/4d267e9e163e5ed4.mp3",
+            "2026-12-05/bcbf8b0f45e5cfed.mp3",
+            "2026-12-05/064ea79336c32a88.mp3",
+            "2026-12-05/770bbff912fe5f27.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-05/f1fa4c496cb3b7f2.mp3",
+            "2026-12-05/f2f3edc62811bf7e.mp3",
+            "2026-12-05/e997e96addfd782d.mp3"
+          ],
+          "normal": [
+            "2026-12-05/1b41a642348534a7.mp3",
+            "2026-12-05/0f2070ef64e6b753.mp3",
+            "2026-12-05/cc53db1e76ea3788.mp3",
+            "2026-12-05/e7c0c12aa526d0b7.mp3",
+            "2026-12-05/10becbf2f5b31d79.mp3",
+            "2026-12-05/1d611f911b03ea62.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-05/f9b7039e299621c1.mp3",
+          "2026-12-05/29463f7d869ec5a3.mp3",
+          "2026-12-05/19b8c6dbf0050e02.mp3",
+          "2026-12-05/331e87dfeb1afd56.mp3",
+          "2026-12-05/f915426a4f3ca910.mp3",
+          "2026-12-05/57bcab77516822dd.mp3",
+          "2026-12-05/332457a6802d3511.mp3",
+          "2026-12-05/2edb4bf78990f7bb.mp3",
+          "2026-12-05/fec6cb77e4d2d769.mp3",
+          "2026-12-05/4c2d87f702842892.mp3",
+          "2026-12-05/2d8bdb7bf53ddb10.mp3",
+          "2026-12-05/66df6fcb27543b0e.mp3",
+          "2026-12-05/695d57d61bc63a00.mp3",
+          "2026-12-05/767860a930d10116.mp3",
+          "2026-12-05/cbdb5a979bdc148f.mp3",
+          "2026-12-05/3e174985bfbb7b09.mp3",
+          "2026-12-05/c822dfbe64101c38.mp3",
+          "2026-12-05/c4b35e32bf696d02.mp3",
+          "2026-12-05/43624b996a90d455.mp3",
+          "2026-12-05/afdac70b6cab06e5.mp3",
+          "2026-12-05/5d718a237f52203a.mp3",
+          "2026-12-05/98b170276507b215.mp3",
+          "2026-12-05/9d279dedbd6bfa6f.mp3",
+          "2026-12-05/f0c11f671bcef394.mp3",
+          "2026-12-05/e199eff76cceff0c.mp3",
+          "2026-12-05/f2049f45a408d497.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.159,
+              0.236,
+              0.388,
+              0.465,
+              0.541,
+              0.618,
+              0.771,
+              0.847
+            ],
+            [
+              0.203,
+              0.302,
+              0.402,
+              0.502,
+              0.601,
+              0.701,
+              0.801,
+              0.9
+            ],
+            [
+              0.216,
+              0.276,
+              0.458,
+              0.579,
+              0.64,
+              0.7,
+              0.761,
+              0.821
+            ]
+          ],
+          "normal": [
+            [
+              0.03,
+              0.05,
+              0.09,
+              0.13,
+              0.15,
+              0.17,
+              0.21,
+              0.23,
+              0.27,
+              0.29,
+              0.31,
+              0.33,
+              0.35,
+              0.37,
+              0.41,
+              0.43,
+              0.45,
+              0.49,
+              0.53,
+              0.59,
+              0.631,
+              0.651,
+              0.671,
+              0.691,
+              0.711,
+              0.774,
+              0.825,
+              0.842,
+              0.859,
+              0.876,
+              0.893,
+              0.91,
+              0.944
+            ],
+            [
+              0.034,
+              0.079,
+              0.101,
+              0.124,
+              0.146,
+              0.191,
+              0.236,
+              0.349,
+              0.371,
+              0.416,
+              0.483,
+              0.602,
+              0.626,
+              0.649,
+              0.673,
+              0.696,
+              0.72,
+              0.743,
+              0.814,
+              0.838,
+              0.861,
+              0.885,
+              0.908,
+              0.956
+            ],
+            [
+              0.062,
+              0.095,
+              0.143,
+              0.159,
+              0.207,
+              0.223,
+              0.255,
+              0.287,
+              0.303,
+              0.319,
+              0.367,
+              0.464,
+              0.48,
+              0.512,
+              0.576,
+              0.592,
+              0.667,
+              0.686,
+              0.704,
+              0.722,
+              0.741,
+              0.759,
+              0.778,
+              0.833,
+              0.852,
+              0.889,
+              0.944,
+              0.963
+            ],
+            [
+              0.077,
+              0.125,
+              0.149,
+              0.22,
+              0.268,
+              0.291,
+              0.315,
+              0.339,
+              0.363,
+              0.387,
+              0.434,
+              0.458,
+              0.505,
+              0.529,
+              0.553,
+              0.577,
+              0.624,
+              0.648,
+              0.753,
+              0.809,
+              0.838,
+              0.866,
+              0.894,
+              0.923
+            ],
+            [
+              0.033,
+              0.088,
+              0.115,
+              0.142,
+              0.197,
+              0.252,
+              0.279,
+              0.306,
+              0.334,
+              0.361,
+              0.388,
+              0.443,
+              0.47,
+              0.498,
+              0.525,
+              0.627,
+              0.681,
+              0.7,
+              0.773,
+              0.846,
+              0.864,
+              0.919
+            ],
+            [
+              0.047,
+              0.116,
+              0.136,
+              0.157,
+              0.177,
+              0.218,
+              0.321,
+              0.341,
+              0.362,
+              0.382,
+              0.403,
+              0.423,
+              0.444,
+              0.464,
+              0.485,
+              0.505,
+              0.55,
+              0.596,
+              0.642,
+              0.687,
+              0.733,
+              0.756,
+              0.802,
+              0.825,
+              0.848,
+              0.871,
+              0.917,
+              0.94
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.15,
+              0.209,
+              0.327,
+              0.446,
+              0.564,
+              0.682,
+              0.741
+            ],
+            [
+              0.186,
+              0.239,
+              0.346,
+              0.399,
+              0.452,
+              0.505,
+              0.559,
+              0.612,
+              0.718,
+              0.825
+            ],
+            [
+              0.314,
+              0.377,
+              0.439,
+              0.501,
+              0.564,
+              0.626,
+              0.688,
+              0.751,
+              0.813,
+              0.875,
+              0.938
+            ]
+          ],
+          "normal": [
+            [
+              0.036,
+              0.052,
+              0.083,
+              0.115,
+              0.147,
+              0.163,
+              0.178,
+              0.21,
+              0.273,
+              0.337,
+              0.368,
+              0.384,
+              0.416,
+              0.432,
+              0.448,
+              0.463,
+              0.511,
+              0.527,
+              0.558,
+              0.574,
+              0.59,
+              0.606,
+              0.622,
+              0.653,
+              0.717,
+              0.733,
+              0.748,
+              0.79,
+              0.817,
+              0.83,
+              0.857,
+              0.911,
+              0.924,
+              0.951
+            ],
+            [
+              0.053,
+              0.1,
+              0.123,
+              0.147,
+              0.171,
+              0.194,
+              0.241,
+              0.312,
+              0.407,
+              0.43,
+              0.477,
+              0.501,
+              0.572,
+              0.594,
+              0.615,
+              0.659,
+              0.703,
+              0.725,
+              0.79,
+              0.812,
+              0.856,
+              0.878,
+              0.9,
+              0.921
+            ],
+            [
+              0.049,
+              0.065,
+              0.113,
+              0.145,
+              0.177,
+              0.225,
+              0.241,
+              0.273,
+              0.289,
+              0.305,
+              0.321,
+              0.353,
+              0.433,
+              0.449,
+              0.497,
+              0.513,
+              0.529,
+              0.577,
+              0.609,
+              0.625,
+              0.671,
+              0.685,
+              0.698,
+              0.712,
+              0.725,
+              0.738,
+              0.752,
+              0.792,
+              0.805,
+              0.832,
+              0.846,
+              0.859,
+              0.886,
+              0.913,
+              0.926
+            ],
+            [
+              0.058,
+              0.079,
+              0.141,
+              0.183,
+              0.204,
+              0.225,
+              0.246,
+              0.267,
+              0.287,
+              0.329,
+              0.413,
+              0.433,
+              0.454,
+              0.475,
+              0.496,
+              0.517,
+              0.559,
+              0.579,
+              0.6,
+              0.621,
+              0.642,
+              0.663,
+              0.721,
+              0.781,
+              0.801,
+              0.821,
+              0.841,
+              0.861
+            ],
+            [
+              0.064,
+              0.086,
+              0.13,
+              0.174,
+              0.196,
+              0.284,
+              0.328,
+              0.35,
+              0.372,
+              0.394,
+              0.416,
+              0.46,
+              0.482,
+              0.504,
+              0.592,
+              0.614,
+              0.659,
+              0.742,
+              0.781,
+              0.84
+            ],
+            [
+              0.061,
+              0.078,
+              0.112,
+              0.129,
+              0.163,
+              0.249,
+              0.283,
+              0.334,
+              0.351,
+              0.368,
+              0.385,
+              0.402,
+              0.419,
+              0.471,
+              0.488,
+              0.505,
+              0.595,
+              0.613,
+              0.631,
+              0.668,
+              0.686,
+              0.723,
+              0.741,
+              0.759,
+              0.778,
+              0.833,
+              0.851,
+              0.869,
+              0.888,
+              0.924,
+              0.943
+            ]
+          ]
+        }
+      }
     }
   ],
   "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"

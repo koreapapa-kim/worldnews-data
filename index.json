@@ -25,7 +25,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 2,
+      "count": 4,
       "headlines": [
         {
           "id": "2026-12-05-01",
@@ -42,6 +42,22 @@
           "fr": "Nauru impose un dépistage du VIH aux voyageurs venant des Fidji",
           "category": "health",
           "country": "NR"
+        },
+        {
+          "id": "2026-12-05-03",
+          "ko": "영국·프랑스, 마크롱-번햄 '통화 녹취록'은 가짜이며 러시아의 '새로운 밑바닥'이라고 비난",
+          "en": "UK and France Call Russia's Macron-Burnham 'Transcript' a Fake and a 'New Low'",
+          "fr": "Londres et Paris dénoncent une fausse transcription d'un appel Macron-Burnham et un « nouveau point bas » de Moscou",
+          "category": "politics",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-05-04",
+          "ko": "중국 전기차 가격 전쟁이 영국으로 올 것이라고 지리 영국 대표가 말해",
+          "en": "China's Electric Vehicle Price War Is Coming to Britain, Geely Boss Says",
+          "fr": "La guerre des prix des voitures électriques chinoises va arriver au Royaume-Uni, dit le patron de Geely",
+          "category": "economy",
+          "country": "GB"
         }
       ]
     },
@@ -1517,5 +1533,5 @@
     }
   ],
   "latest": "2026-12-06",
-  "updated_at": "2026-12-07T01:03:12.990Z"
+  "updated_at": "2026-12-07T01:54:39.326Z"
 }
