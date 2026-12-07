@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-06",
-      "count": 2,
+      "count": 4,
       "headlines": [
         {
           "id": "2026-12-06-01",
@@ -20,6 +20,22 @@
           "fr": "El Niño, le plus puissant jamais observé, attendu à son pic en décembre-janvier (ONU)",
           "category": "environment",
           "country": "CH"
+        },
+        {
+          "id": "2026-12-06-03",
+          "ko": "이스라엘 에이젠코트, 네타냐후를 대신할 수 있는 정부를 구성했다고 밝혀",
+          "en": "Israel's Eisenkot Says He Has Formed a Government That Could Replace Netanyahu",
+          "fr": "En Israël, Gadi Eisenkot annonce avoir formé un gouvernement pour remplacer Nétanyahou",
+          "category": "politics",
+          "country": "IL"
+        },
+        {
+          "id": "2026-12-06-04",
+          "ko": "프랑스 르펜, 로마에서 멜로니의 우파 정치 축제 아트레유에 참석",
+          "en": "France's Le Pen Joins Italy's Meloni at Atreju, the Right-Wing Festival in Rome",
+          "fr": "Marine Le Pen rejoint Giorgia Meloni à Rome pour le festival de la droite Atreju",
+          "category": "politics",
+          "country": "IT"
         }
       ]
     },
@@ -1533,5 +1549,5 @@
     }
   ],
   "latest": "2026-12-06",
-  "updated_at": "2026-12-07T01:54:39.326Z"
+  "updated_at": "2026-12-07T01:55:17.426Z"
 }
