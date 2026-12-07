@@ -2,6 +2,28 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-06",
+      "count": 2,
+      "headlines": [
+        {
+          "id": "2026-12-06-01",
+          "ko": "미군 F-16, 같은 미군 항공기의 '잘못된 표적 지정'으로 추락했다고 미군 밝혀",
+          "en": "US F-16 Went Down After 'Incorrect Targeting' by Another American Aircraft, Military Says",
+          "fr": "Un F-16 américain s'est écrasé après un « ciblage incorrect » par un autre appareil américain, selon l'armée",
+          "category": "world",
+          "country": "OM"
+        },
+        {
+          "id": "2026-12-06-02",
+          "ko": "UN, 관측 사상 가장 강한 엘니뇨가 12~1월에 절정에 이를 것이라 경고",
+          "en": "UN: Strongest El Niño on Record Expected to Peak in December and January",
+          "fr": "El Niño, le plus puissant jamais observé, attendu à son pic en décembre-janvier (ONU)",
+          "category": "environment",
+          "country": "CH"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "count": 2,
       "headlines": [
@@ -1494,6 +1516,6 @@
       ]
     }
   ],
-  "latest": "2026-12-05",
-  "updated_at": "2026-12-06T01:12:00.836Z"
+  "latest": "2026-12-06",
+  "updated_at": "2026-12-07T01:03:12.990Z"
 }

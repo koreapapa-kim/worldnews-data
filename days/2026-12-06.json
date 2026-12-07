@@ -1,0 +1,1584 @@
+{
+  "schema": 1,
+  "date": "2026-12-06",
+  "stories": [
+    {
+      "id": "2026-12-06-01",
+      "category": "world",
+      "region": {
+        "country": "OM",
+        "city": "Strait of Hormuz",
+        "lat": 26.57,
+        "lng": 56.25
+      },
+      "headline": {
+        "en": "US F-16 Went Down After 'Incorrect Targeting' by Another American Aircraft, Military Says",
+        "ko": "미군 F-16, 같은 미군 항공기의 '잘못된 표적 지정'으로 추락했다고 미군 밝혀",
+        "fr": "Un F-16 américain s'est écrasé après un « ciblage incorrect » par un autre appareil américain, selon l'armée"
+      },
+      "hook": {
+        "en": "Can a fighter jet be shot down by its own side?",
+        "ko": "전투기가 같은 편에게 격추될 수 있을까요?",
+        "fr": "Un avion de chasse peut-il être abattu par son propre camp ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A US fighter jet crashed near the Strait of Hormuz.",
+            "Another American aircraft hit it by mistake.",
+            "The pilot was rescued and is in good condition."
+          ],
+          "easy_ko": [
+            "미국 전투기가 호르무즈 해협 근처에서 추락했어요.",
+            "다른 미국 항공기가 실수로 맞혔어요.",
+            "조종사는 구조되었고 상태가 좋아요."
+          ],
+          "normal": [
+            "The US military said on Sunday that an F-16 fighter jet went down near the Strait of Hormuz on Friday because of incorrect targeting by another American aircraft.",
+            "The pilot made an emergency ejection and was rescued in good condition, and a full investigation is still under way.",
+            "US Central Command said the crash followed several drone and missile threats launched by Iran's Revolutionary Guard toward ships and American forces in the area.",
+            "A US official confirmed that the jet was fired on by American forces, while Iranian officials had earlier claimed it was hit by another US aircraft.",
+            "A Pentagon spokesman said the department plans to retire the term friendly fire, writing that there is nothing friendly about it.",
+            "The incident shows the risks of the large American presence in the region, more than nine months into the Iran war."
+          ],
+          "normal_ko": [
+            "미군은 일요일, 금요일에 호르무즈 해협 근처에서 F-16 전투기가 추락한 것은 다른 미국 항공기의 '잘못된 표적 지정' 때문이었다고 밝혔습니다.",
+            "조종사는 비상 탈출해 양호한 상태로 구조되었고, 전체 조사가 아직 진행 중입니다.",
+            "미 중부사령부는 이 추락이 이란 혁명수비대가 이 일대의 선박과 미군을 향해 쏜 여러 드론·미사일 위협 뒤에 일어났다고 밝혔습니다.",
+            "익명의 미국 관리는 이 전투기가 미군에게 발사당했다고 확인했고, 이란 관리들은 앞서 다른 미국 항공기에 맞았다고 주장했습니다.",
+            "미 국방부 대변인은 국방부가 '아군 오인 사격(friendly fire)'이라는 말을 쓰지 않을 계획이라며, 거기에 '우호적인' 것은 전혀 없다고 적었습니다.",
+            "이번 사건은 이란 전쟁이 9개월 넘게 이어지는 가운데 이 지역에 있는 미군의 큰 규모가 지닌 위험을 보여 줍니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un avion de chasse américain s'est écrasé près du détroit d'Ormuz.",
+            "Un autre appareil américain l'a touché par erreur.",
+            "Le pilote a été secouru et il va bien."
+          ],
+          "normal": [
+            "L'armée américaine a annoncé dimanche qu'un avion de chasse F-16 s'est écrasé vendredi près du détroit d'Ormuz à cause d'un « ciblage incorrect » par un autre appareil américain.",
+            "Le pilote s'est éjecté en urgence et a été secouru en bon état, et une enquête complète est toujours en cours.",
+            "Le commandement central américain dit que l'incident a suivi plusieurs menaces de drones et de missiles lancées par les Gardiens de la révolution iraniens contre des navires et des forces américaines dans la zone.",
+            "Un responsable américain a confirmé que l'avion avait été visé par des forces américaines, alors que des responsables iraniens avaient affirmé plus tôt qu'il avait été touché par un autre appareil américain.",
+            "Un porte-parole du Pentagone a dit que le ministère prévoit de retirer l'expression « tir ami », écrivant qu'il n'y a rien d'amical là-dedans.",
+            "L'incident montre les risques de la forte présence américaine dans la région, plus de neuf mois après le début de la guerre en Iran."
+          ],
+          "normal_ko": [
+            "미군은 일요일, 금요일에 호르무즈 해협 근처에서 F-16 전투기가 추락한 것은 다른 미국 항공기의 '잘못된 표적 지정' 때문이었다고 밝혔습니다.",
+            "조종사는 비상 탈출해 양호한 상태로 구조되었고, 전체 조사가 아직 진행 중입니다.",
+            "미 중부사령부는 이 추락이 이란 혁명수비대가 이 일대의 선박과 미군을 향해 쏜 여러 드론·미사일 위협 뒤에 일어났다고 밝혔습니다.",
+            "익명의 미국 관리는 이 전투기가 미군에게 발사당했다고 확인했고, 이란 관리들은 앞서 다른 미국 항공기에 맞았다고 주장했습니다.",
+            "미 국방부 대변인은 국방부가 '아군 오인 사격(friendly fire)'이라는 말을 쓰지 않을 계획이라며, 거기에 '우호적인' 것은 전혀 없다고 적었습니다.",
+            "이번 사건은 이란 전쟁이 9개월 넘게 이어지는 가운데 이 지역에 있는 미군의 큰 규모가 지닌 위험을 보여 줍니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "friendly fire(아군 오인 사격)는 군대가 실수로 같은 편을 쏘는 것을 말해요. 미 국방부는 이번에 이 표현 대신 'incorrect targeting(잘못된 표적 지정)'을 표준 용어로 쓰겠다고 했어요. 이란 쪽은 처음부터 미군기에 맞았다고 주장했고, 미군은 하루 뒤 같은 취지로 인정한 셈이에요. 호르무즈 해협은 세계 석유·가스 수송의 핵심 길목이라 이곳의 충돌은 에너지 가격에도 영향을 줘요. Guardian은 이 전쟁이 9개월 넘게 이어지고 있고 미국이 이란 항구를 해상 봉쇄 중이라고 전했는데, 이 배경은 Guardian 한 곳의 설명이에요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "go down",
+          "pos": "phrasal verb",
+          "ko": "추락하다, 격추되다",
+          "example": "The jet went down near the coast.",
+          "example_ko": "전투기가 해안 근처에서 추락했어요.",
+          "note_ko": "비행기·배가 go down = 추락·침몰. 컴퓨터가 'go down'이면 '다운되다'."
+        },
+        {
+          "lang": "en",
+          "word": "targeting",
+          "pos": "noun",
+          "ko": "표적 지정, 조준",
+          "example": "Mistaken targeting caused the accident.",
+          "example_ko": "잘못된 조준이 사고를 일으켰어요.",
+          "note_ko": "동사 target(겨냥하다). targeting = 겨냥하는 행위. 광고의 '타깃팅'과 같은 단어."
+        },
+        {
+          "lang": "en",
+          "word": "aircraft",
+          "pos": "noun",
+          "ko": "항공기",
+          "example": "The aircraft landed safely.",
+          "example_ko": "그 항공기는 안전하게 착륙했어요.",
+          "note_ko": "단수·복수가 같아요(one aircraft, two aircraft). airplane보다 격식·군사적."
+        },
+        {
+          "lang": "en",
+          "word": "ejection",
+          "pos": "noun",
+          "ko": "비상 탈출",
+          "example": "The pilot made an emergency ejection.",
+          "example_ko": "조종사는 비상 탈출을 했어요.",
+          "note_ko": "동사 eject. an ejection seat = 사출 좌석. 일반 뜻은 '내보냄'."
+        },
+        {
+          "lang": "en",
+          "word": "rescue",
+          "pos": "verb",
+          "ko": "구조하다",
+          "example": "Boats rescued the sailors.",
+          "example_ko": "배들이 선원들을 구조했어요.",
+          "note_ko": "명사로도 써요: a rescue operation. save보다 위험에서 구해 내는 느낌."
+        },
+        {
+          "lang": "en",
+          "word": "investigation",
+          "pos": "noun",
+          "ko": "조사, 수사",
+          "example": "An investigation is still under way.",
+          "example_ko": "조사가 아직 진행 중이에요.",
+          "note_ko": "be under investigation = 조사를 받고 있다. 동사 investigate."
+        },
+        {
+          "lang": "en",
+          "word": "launch",
+          "pos": "verb",
+          "ko": "발사하다, 시작하다",
+          "example": "The group launched missiles at ships.",
+          "example_ko": "그 집단은 배들을 향해 미사일을 발사했어요.",
+          "note_ko": "launch a rocket / a product / an attack 모두 가능."
+        },
+        {
+          "lang": "en",
+          "word": "confirm",
+          "pos": "verb",
+          "ko": "확인해 주다",
+          "example": "Officials confirmed the report.",
+          "example_ko": "당국은 보도 내용을 확인했어요.",
+          "note_ko": "confirm = 사실이라고 밝히다. 반대말 deny(부인하다)."
+        },
+        {
+          "lang": "en",
+          "word": "claim",
+          "pos": "verb",
+          "ko": "주장하다",
+          "example": "He claimed he was not there.",
+          "example_ko": "그는 그곳에 없었다고 주장했어요.",
+          "note_ko": "증거가 없을 수 있는 주장이라는 뉘앙스. 비슷한 말 assert."
+        },
+        {
+          "lang": "en",
+          "word": "retire",
+          "pos": "verb",
+          "ko": "(용어 등을) 없애다, 은퇴하다",
+          "example": "The team will retire his number.",
+          "example_ko": "팀은 그의 번호를 영구결번으로 할 거예요.",
+          "note_ko": "사람은 '은퇴하다', 번호·표현·장비는 '더 안 쓰기로 하다'."
+        },
+        {
+          "lang": "en",
+          "word": "term",
+          "pos": "noun",
+          "ko": "용어, 표현",
+          "example": "'Friendly fire' is a military term.",
+          "example_ko": "'friendly fire'는 군사 용어예요.",
+          "note_ko": "'기간'(a long-term plan)이란 뜻도 있어요. 문맥으로 구분."
+        },
+        {
+          "lang": "en",
+          "word": "incident",
+          "pos": "noun",
+          "ko": "사건, 사고",
+          "example": "The incident is under review.",
+          "example_ko": "그 사건은 검토 중이에요.",
+          "note_ko": "accident(사고)보다 일반적·중립적. 외교·군사에서 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "presence",
+          "pos": "noun",
+          "ko": "주둔, 존재",
+          "example": "The army has a strong presence there.",
+          "example_ko": "군대가 그곳에 강하게 주둔해 있어요.",
+          "note_ko": "military presence = 군 주둔. 반대말 absence."
+        },
+        {
+          "lang": "fr",
+          "word": "s'écraser",
+          "pos": "verbe pronominal",
+          "ko": "추락하다, 충돌하다",
+          "example": "L'avion s'est écrasé près de la côte.",
+          "example_ko": "비행기가 해안 근처에 추락했어요.",
+          "note_ko": "복합과거는 s'est écrasé(être 동사). 비슷한 말 tomber."
+        },
+        {
+          "lang": "fr",
+          "word": "le ciblage",
+          "pos": "nom masculin",
+          "ko": "표적 지정, 겨냥",
+          "example": "Une erreur de ciblage a causé l'accident.",
+          "example_ko": "표적 지정 실수가 사고를 일으켰어요.",
+          "note_ko": "동사 cibler, 명사 une cible(표적)."
+        },
+        {
+          "lang": "fr",
+          "word": "un appareil",
+          "pos": "nom masculin",
+          "ko": "기기, 항공기",
+          "example": "Un appareil militaire a décollé.",
+          "example_ko": "군용 항공기가 이륙했어요.",
+          "note_ko": "'장치·기기'란 뜻이 기본. 문맥에서 un appareil = 비행기."
+        },
+        {
+          "lang": "fr",
+          "word": "s'éjecter",
+          "pos": "verbe pronominal",
+          "ko": "비상 탈출하다",
+          "example": "Le pilote s'est éjecté à temps.",
+          "example_ko": "조종사는 제때 비상 탈출했어요.",
+          "note_ko": "un siège éjectable = 사출 좌석."
+        },
+        {
+          "lang": "fr",
+          "word": "secourir",
+          "pos": "verbe",
+          "ko": "구조하다",
+          "example": "Les secouristes ont secouru le pilote.",
+          "example_ko": "구조대가 조종사를 구조했어요.",
+          "note_ko": "명사 un secours = 구조, 도움. au secours ! = 도와 주세요!"
+        },
+        {
+          "lang": "fr",
+          "word": "une enquête",
+          "pos": "nom féminin",
+          "ko": "조사, 수사",
+          "example": "Une enquête est en cours.",
+          "example_ko": "조사가 진행 중이에요.",
+          "note_ko": "être en cours = 진행 중이다. ouvrir une enquête = 수사를 시작하다."
+        },
+        {
+          "lang": "fr",
+          "word": "lancer",
+          "pos": "verbe",
+          "ko": "발사하다, 던지다",
+          "example": "Ils ont lancé des missiles.",
+          "example_ko": "그들은 미사일을 발사했어요.",
+          "note_ko": "lancer une attaque / un produit. 명사 un lancement."
+        },
+        {
+          "lang": "fr",
+          "word": "confirmer",
+          "pos": "verbe",
+          "ko": "확인해 주다",
+          "example": "Le ministre a confirmé la nouvelle.",
+          "example_ko": "장관은 소식을 확인해 줬어요.",
+          "note_ko": "반대말 démentir(부인하다)."
+        },
+        {
+          "lang": "fr",
+          "word": "affirmer",
+          "pos": "verbe",
+          "ko": "주장하다, 단언하다",
+          "example": "Il affirme qu'il n'était pas là.",
+          "example_ko": "그는 거기 없었다고 주장해요.",
+          "note_ko": "claim보다 단호한 느낌. 비슷한 말 prétendre(…라고 우기다)."
+        },
+        {
+          "lang": "fr",
+          "word": "retirer",
+          "pos": "verbe",
+          "ko": "치우다, 없애다",
+          "example": "La ville va retirer cette règle.",
+          "example_ko": "시는 그 규정을 없앨 거예요.",
+          "note_ko": "retirer de l'argent = 돈을 인출하다. 사람의 은퇴는 prendre sa retraite."
+        },
+        {
+          "lang": "fr",
+          "word": "une expression",
+          "pos": "nom féminin",
+          "ko": "표현, 말",
+          "example": "C'est une expression militaire.",
+          "example_ko": "이건 군사 용어예요.",
+          "note_ko": "une expression courante = 흔히 쓰는 표현."
+        },
+        {
+          "lang": "fr",
+          "word": "un incident",
+          "pos": "nom masculin",
+          "ko": "사건, 사고",
+          "example": "L'incident a fait la une.",
+          "example_ko": "그 사건이 1면에 났어요.",
+          "note_ko": "un incident diplomatique = 외교적 마찰. 영어 incident와 같은 말."
+        },
+        {
+          "lang": "fr",
+          "word": "une présence",
+          "pos": "nom féminin",
+          "ko": "주둔, 존재",
+          "example": "La présence militaire inquiète.",
+          "example_ko": "군 주둔이 우려를 낳아요.",
+          "note_ko": "en présence de ~ = ~가 있는 자리에서."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "'Friendly fire' means…",
+          "choices": [
+            "shooting by mistake at your own side",
+            "a fire that keeps people warm",
+            "shooting at an enemy ship"
+          ],
+          "answer": 0,
+          "explain_ko": "friendly fire = 실수로 같은 편을 쏘는 것(아군 오인 사격)."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « tir ami » est…",
+          "choices": [
+            "un tir par erreur contre son propre camp",
+            "un feu de camp",
+            "un tir contre un navire ennemi"
+          ],
+          "answer": 0,
+          "explain_ko": "tir ami = 아군 오인 사격."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "CBC News (AP)",
+          "url": "https://www.cbc.ca/news/world/us-f16-targeted-emergency-ejection-9.7450370",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-07",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-06/2d587b831a706ef4.mp3",
+            "2026-12-06/1a27aba4b12a6d4d.mp3",
+            "2026-12-06/eeac7bccaff85d6f.mp3"
+          ],
+          "normal": [
+            "2026-12-06/a791e8d621e3d9f6.mp3",
+            "2026-12-06/e2c164d518b74302.mp3",
+            "2026-12-06/a256a3904bfd272d.mp3",
+            "2026-12-06/868293137bd61c16.mp3",
+            "2026-12-06/6123b5a639d6bc48.mp3",
+            "2026-12-06/3f29ccb12f8d436d.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-06/7a2a5ccdf8aaa079.mp3",
+            "2026-12-06/72a85b11c7602fe7.mp3",
+            "2026-12-06/5f569ba00982a011.mp3"
+          ],
+          "normal": [
+            "2026-12-06/5a323d153bc47363.mp3",
+            "2026-12-06/d551555925ed924d.mp3",
+            "2026-12-06/625aa8ee7b8e6e63.mp3",
+            "2026-12-06/44dd782cef496fc0.mp3",
+            "2026-12-06/bd9cb625f6cbaa8e.mp3",
+            "2026-12-06/f757c87f86bf465b.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-06/5c4ff454ae8758ef.mp3",
+          "2026-12-06/828dc2d808716149.mp3",
+          "2026-12-06/f5a0628735fd32b5.mp3",
+          "2026-12-06/83fdb09eb276f9a1.mp3",
+          "2026-12-06/7b1c06bfe810cb04.mp3",
+          "2026-12-06/f548ed4538213b8a.mp3",
+          "2026-12-06/d0b8cf0e51827893.mp3",
+          "2026-12-06/6a19bbb2908486a3.mp3",
+          "2026-12-06/2e9cadc3bf5451f8.mp3",
+          "2026-12-06/2e332556005a0bdc.mp3",
+          "2026-12-06/ea60f270c268e5c5.mp3",
+          "2026-12-06/4ec3a7469648d055.mp3",
+          "2026-12-06/5c23c6817c2b8fe4.mp3",
+          "2026-12-06/892710896bc49df4.mp3",
+          "2026-12-06/dc87538e952fce1f.mp3",
+          "2026-12-06/1d6c8b4fc97e4e9a.mp3",
+          "2026-12-06/6c920fa6baef7163.mp3",
+          "2026-12-06/95af158b96c7f1b6.mp3",
+          "2026-12-06/dcc79777811561b5.mp3",
+          "2026-12-06/526d30032d0fe361.mp3",
+          "2026-12-06/02833fe6932560c8.mp3",
+          "2026-12-06/b66b82eadd431d4a.mp3",
+          "2026-12-06/2c93c2c25045aa53.mp3",
+          "2026-12-06/5855be63f7544ca0.mp3",
+          "2026-12-06/45723b69c8b887b5.mp3",
+          "2026-12-06/3dcac053cc70ab89.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.12,
+              0.193,
+              0.266,
+              0.413,
+              0.487,
+              0.56,
+              0.633,
+              0.707,
+              0.78,
+              0.853
+            ],
+            [
+              0,
+              0.214,
+              0.5,
+              0.643,
+              0.714,
+              0.786,
+              0.857
+            ],
+            [
+              0,
+              0.077,
+              0.231,
+              0.308,
+              0.462,
+              0.538,
+              0.615,
+              0.692,
+              0.769
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.021,
+              0.042,
+              0.127,
+              0.149,
+              0.17,
+              0.212,
+              0.234,
+              0.255,
+              0.276,
+              0.318,
+              0.34,
+              0.361,
+              0.382,
+              0.403,
+              0.425,
+              0.446,
+              0.467,
+              0.509,
+              0.531,
+              0.573,
+              0.616,
+              0.637,
+              0.701,
+              0.764,
+              0.785,
+              0.849,
+              0.934
+            ],
+            [
+              0.061,
+              0.087,
+              0.139,
+              0.164,
+              0.19,
+              0.294,
+              0.371,
+              0.397,
+              0.423,
+              0.474,
+              0.5,
+              0.526,
+              0.67,
+              0.693,
+              0.716,
+              0.739,
+              0.855,
+              0.878,
+              0.901,
+              0.947
+            ],
+            [
+              0.053,
+              0.074,
+              0.118,
+              0.162,
+              0.184,
+              0.206,
+              0.228,
+              0.272,
+              0.337,
+              0.359,
+              0.381,
+              0.425,
+              0.447,
+              0.469,
+              0.491,
+              0.535,
+              0.666,
+              0.688,
+              0.732,
+              0.754,
+              0.776,
+              0.864,
+              0.885,
+              0.907,
+              0.929
+            ],
+            [
+              0.055,
+              0.077,
+              0.1,
+              0.167,
+              0.211,
+              0.234,
+              0.256,
+              0.278,
+              0.301,
+              0.323,
+              0.345,
+              0.368,
+              0.457,
+              0.535,
+              0.556,
+              0.62,
+              0.683,
+              0.704,
+              0.747,
+              0.768,
+              0.789,
+              0.81,
+              0.831,
+              0.852,
+              0.916,
+              0.937
+            ],
+            [
+              0.057,
+              0.079,
+              0.145,
+              0.211,
+              0.233,
+              0.255,
+              0.321,
+              0.343,
+              0.365,
+              0.409,
+              0.431,
+              0.453,
+              0.497,
+              0.534,
+              0.607,
+              0.644,
+              0.681,
+              0.718,
+              0.792,
+              0.866,
+              0.94
+            ],
+            [
+              0.038,
+              0.065,
+              0.147,
+              0.174,
+              0.201,
+              0.229,
+              0.256,
+              0.283,
+              0.31,
+              0.419,
+              0.474,
+              0.501,
+              0.528,
+              0.628,
+              0.662,
+              0.695,
+              0.728,
+              0.762,
+              0.829,
+              0.862,
+              0.929
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.125,
+              0.167,
+              0.251,
+              0.294,
+              0.336,
+              0.505,
+              0.547,
+              0.674,
+              0.716,
+              0.758,
+              0.843
+            ],
+            [
+              0.147,
+              0.194,
+              0.24,
+              0.38,
+              0.567,
+              0.614,
+              0.707,
+              0.753
+            ],
+            [
+              0.13,
+              0.192,
+              0.317,
+              0.379,
+              0.503,
+              0.69,
+              0.753,
+              0.815,
+              0.877
+            ]
+          ],
+          "normal": [
+            [
+              0.043,
+              0.079,
+              0.151,
+              0.169,
+              0.223,
+              0.26,
+              0.278,
+              0.314,
+              0.332,
+              0.35,
+              0.368,
+              0.386,
+              0.44,
+              0.494,
+              0.512,
+              0.53,
+              0.566,
+              0.602,
+              0.62,
+              0.638,
+              0.656,
+              0.674,
+              0.71,
+              0.764,
+              0.782,
+              0.8,
+              0.818,
+              0.836,
+              0.89
+            ],
+            [
+              0.06,
+              0.085,
+              0.137,
+              0.162,
+              0.239,
+              0.265,
+              0.316,
+              0.341,
+              0.367,
+              0.418,
+              0.495,
+              0.521,
+              0.546,
+              0.644,
+              0.671,
+              0.697,
+              0.751,
+              0.805,
+              0.831,
+              0.885,
+              0.912
+            ],
+            [
+              0.085,
+              0.101,
+              0.149,
+              0.181,
+              0.245,
+              0.261,
+              0.277,
+              0.308,
+              0.324,
+              0.356,
+              0.388,
+              0.42,
+              0.436,
+              0.452,
+              0.468,
+              0.484,
+              0.516,
+              0.548,
+              0.564,
+              0.58,
+              0.612,
+              0.628,
+              0.644,
+              0.708,
+              0.756,
+              0.772,
+              0.787,
+              0.819,
+              0.835,
+              0.851,
+              0.867,
+              0.931,
+              0.947,
+              0.963
+            ],
+            [
+              0.052,
+              0.066,
+              0.107,
+              0.161,
+              0.175,
+              0.216,
+              0.23,
+              0.257,
+              0.285,
+              0.312,
+              0.339,
+              0.353,
+              0.367,
+              0.381,
+              0.477,
+              0.503,
+              0.516,
+              0.529,
+              0.567,
+              0.606,
+              0.632,
+              0.67,
+              0.683,
+              0.696,
+              0.709,
+              0.735,
+              0.76,
+              0.786,
+              0.799,
+              0.812,
+              0.825,
+              0.864
+            ],
+            [
+              0.05,
+              0.066,
+              0.132,
+              0.149,
+              0.199,
+              0.215,
+              0.232,
+              0.248,
+              0.265,
+              0.314,
+              0.347,
+              0.364,
+              0.413,
+              0.463,
+              0.479,
+              0.496,
+              0.529,
+              0.581,
+              0.659,
+              0.685,
+              0.711,
+              0.737,
+              0.763,
+              0.842
+            ],
+            [
+              0.064,
+              0.116,
+              0.142,
+              0.168,
+              0.219,
+              0.245,
+              0.271,
+              0.297,
+              0.349,
+              0.453,
+              0.479,
+              0.504,
+              0.603,
+              0.625,
+              0.646,
+              0.668,
+              0.689,
+              0.733,
+              0.754,
+              0.797,
+              0.819,
+              0.84,
+              0.862,
+              0.883
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-06-02",
+      "category": "environment",
+      "region": {
+        "country": "CH",
+        "city": "Geneva",
+        "lat": 46.2,
+        "lng": 6.14
+      },
+      "headline": {
+        "en": "UN: Strongest El Niño on Record Expected to Peak in December and January",
+        "ko": "UN, 관측 사상 가장 강한 엘니뇨가 12~1월에 절정에 이를 것이라 경고",
+        "fr": "El Niño, le plus puissant jamais observé, attendu à son pic en décembre-janvier (ONU)"
+      },
+      "hook": {
+        "en": "Just how strong is this year's El Niño?",
+        "ko": "올해 엘니뇨는 도대체 얼마나 강할까요?",
+        "fr": "Quelle est la force de l'El Niño de cette année ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The UN says this El Niño is the strongest ever recorded.",
+            "It will be at its strongest in December and January.",
+            "It may last until May."
+          ],
+          "easy_ko": [
+            "UN은 이번 엘니뇨가 기록상 가장 강하다고 말해요.",
+            "12월과 1월에 가장 강해질 거예요.",
+            "5월까지 이어질 수도 있어요."
+          ],
+          "normal": [
+            "The United Nations has warned that the current El Niño, the strongest ever recorded, is expected to peak in December and January.",
+            "It said there is an 80 percent chance that the event will persist until May.",
+            "Weather experts at the BBC say this record-strength El Niño is already helping to drive extreme weather around the world, from floods to wildfires.",
+            "The UN weather agency also said El Niño conditions are almost certain to continue through March.",
+            "It added that the event is so strong that it goes beyond the top category in its existing classification, which is called very strong.",
+            "News reports say the effects could be felt well into next year."
+          ],
+          "normal_ko": [
+            "UN은 지금의 엘니뇨가 관측 사상 가장 강하며 12월과 1월에 절정에 이를 것이라고 경고했습니다.",
+            "UN은 이 현상이 5월까지 이어질 확률이 80%라고 밝혔습니다.",
+            "BBC의 기상 전문가들은 이 기록적인 강도의 엘니뇨가 홍수에서 산불까지 전 세계의 극단적인 날씨를 일으키는 데 이미 일조하고 있다고 말합니다.",
+            "UN 기상 기구는 엘니뇨 상태가 3월까지는 거의 확실히 이어질 것이라고도 밝혔습니다.",
+            "또 이번 현상이 너무 강해서 기존 분류의 최고 등급인 '매우 강함'을 넘어선다고 덧붙였습니다.",
+            "언론은 그 영향이 내년 상당 기간까지 이어질 수 있다고 전합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "L'ONU dit que cet El Niño est le plus puissant jamais enregistré.",
+            "Il sera à son maximum en décembre et en janvier.",
+            "Il pourrait durer jusqu'en mai."
+          ],
+          "normal": [
+            "L'ONU a averti que l'El Niño en cours, le plus puissant jamais observé, devrait atteindre son pic en décembre et janvier.",
+            "Elle estime à 80 % la probabilité qu'il persiste jusqu'en mai.",
+            "Selon des spécialistes de la météo de la BBC, ce phénomène d'une force record contribue déjà à provoquer des conditions météo extrêmes dans le monde, des inondations aux incendies de forêt.",
+            "L'agence météorologique de l'ONU ajoute que les conditions El Niño vont presque certainement durer jusqu'en mars.",
+            "Elle précise que l'événement est si fort qu'il dépasse la catégorie la plus élevée de sa classification, appelée « très fort ».",
+            "Selon des médias, ses effets pourraient se faire sentir une bonne partie de l'année prochaine."
+          ],
+          "normal_ko": [
+            "UN은 지금의 엘니뇨가 관측 사상 가장 강하며 12월과 1월에 절정에 이를 것이라고 경고했습니다.",
+            "UN은 이 현상이 5월까지 이어질 확률이 80%라고 밝혔습니다.",
+            "BBC의 기상 전문가들은 이 기록적인 강도의 엘니뇨가 홍수에서 산불까지 전 세계의 극단적인 날씨를 일으키는 데 이미 일조하고 있다고 말합니다.",
+            "UN 기상 기구는 엘니뇨 상태가 3월까지는 거의 확실히 이어질 것이라고도 밝혔습니다.",
+            "또 이번 현상이 너무 강해서 기존 분류의 최고 등급인 '매우 강함'을 넘어선다고 덧붙였습니다.",
+            "언론은 그 영향이 내년 상당 기간까지 이어질 수 있다고 전합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "엘니뇨는 태평양 적도 부근 바닷물이 평소보다 오래 따뜻해지는 자연 기후 현상이에요. 세계 곳곳에서 홍수·가뭄·산불 같은 극단적인 날씨가 늘어날 수 있다고 알려져 있지만, 특정 폭풍이나 홍수의 원인이라고 단정하기는 어려워요. 이 배경 설명은 일반 상식이라 검토 때 확인이 필요합니다. 보도된 확률(5월까지 80%, 3월까지 거의 100%)은 UN 세계기상기구(WMO) 발표를 전한 내용이며, 한 보도에 따르면 미국 NOAA는 '기록을 깨는 절정'이 될 가능성을 더 낮게(약 60%) 보고 있어요. 이 초안은 France 24 원문을 직접 읽지 못하고 요약으로 확인했습니다.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "warn",
+          "pos": "verb",
+          "ko": "경고하다",
+          "example": "Scientists warned that floods may increase.",
+          "example_ko": "과학자들은 홍수가 늘 수 있다고 경고했어요.",
+          "note_ko": "warn ~ that ... / warn of ~. 명사 warning."
+        },
+        {
+          "lang": "en",
+          "word": "current",
+          "pos": "adjective",
+          "ko": "현재의, 지금의",
+          "example": "The current system is too slow.",
+          "example_ko": "지금의 시스템은 너무 느려요.",
+          "note_ko": "명사로는 '흐름, 전류'(an ocean current). 부사 currently = 현재."
+        },
+        {
+          "lang": "en",
+          "word": "record",
+          "pos": "noun",
+          "ko": "기록",
+          "example": "It is the hottest year on record.",
+          "example_ko": "기록상 가장 더운 해예요.",
+          "note_ko": "on record = 기록상. record-breaking = 기록을 깨는. 동사일 땐 [rɪˈkɔːrd]."
+        },
+        {
+          "lang": "en",
+          "word": "peak",
+          "pos": "verb",
+          "ko": "정점에 이르다",
+          "example": "Prices peak in the summer.",
+          "example_ko": "물가는 여름에 정점에 이르러요.",
+          "note_ko": "명사 a peak = 산꼭대기·정점. 비슷한 말 reach a high."
+        },
+        {
+          "lang": "en",
+          "word": "persist",
+          "pos": "verb",
+          "ko": "지속되다",
+          "example": "The cold weather will persist all week.",
+          "example_ko": "추운 날씨가 일주일 내내 이어질 거예요.",
+          "note_ko": "계속 남아 있다는 뜻. 비슷한 말 last, continue. 형용사 persistent."
+        },
+        {
+          "lang": "en",
+          "word": "drive",
+          "pos": "verb",
+          "ko": "(변화를) 이끌다, 일으키다",
+          "example": "Demand is driving prices up.",
+          "example_ko": "수요가 가격을 끌어올리고 있어요.",
+          "note_ko": "운전하다 말고 '원동력이 되다'. the main driver = 주된 요인."
+        },
+        {
+          "lang": "en",
+          "word": "extreme",
+          "pos": "adjective",
+          "ko": "극단적인",
+          "example": "Extreme heat closed the schools.",
+          "example_ko": "극심한 더위로 학교가 문을 닫았어요.",
+          "note_ko": "extreme weather = 극단적 날씨. 부사 extremely."
+        },
+        {
+          "lang": "en",
+          "word": "flood",
+          "pos": "noun",
+          "ko": "홍수",
+          "example": "The flood destroyed many homes.",
+          "example_ko": "홍수가 많은 집을 부쉈어요.",
+          "note_ko": "동사로도 쓰여요: The river flooded. 반대말 drought(가뭄)."
+        },
+        {
+          "lang": "en",
+          "word": "wildfire",
+          "pos": "noun",
+          "ko": "산불",
+          "example": "A wildfire spread across the hills.",
+          "example_ko": "산불이 언덕 전체로 번졌어요.",
+          "note_ko": "forest fire도 쓰지만 wildfire가 뉴스에서 더 흔해요."
+        },
+        {
+          "lang": "en",
+          "word": "certain",
+          "pos": "adjective",
+          "ko": "확실한",
+          "example": "It is almost certain to rain.",
+          "example_ko": "비가 올 게 거의 확실해요.",
+          "note_ko": "almost certain = 거의 확실한. be certain to + 동사. 반대말 uncertain."
+        },
+        {
+          "lang": "en",
+          "word": "continue",
+          "pos": "verb",
+          "ko": "계속되다",
+          "example": "The storm will continue overnight.",
+          "example_ko": "폭풍은 밤새 계속될 거예요.",
+          "note_ko": "continue to + 동사 / continue + ~ing 둘 다 가능."
+        },
+        {
+          "lang": "en",
+          "word": "classification",
+          "pos": "noun",
+          "ko": "분류, 등급",
+          "example": "The storm got a higher classification.",
+          "example_ko": "그 폭풍은 더 높은 등급을 받았어요.",
+          "note_ko": "동사 classify. 허리케인 등급처럼 단계로 나눈 체계를 말할 때도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "effect",
+          "pos": "noun",
+          "ko": "영향, 효과",
+          "example": "The effects of the drought are serious.",
+          "example_ko": "가뭄의 영향이 심각해요.",
+          "note_ko": "effect(명사)와 affect(동사 '영향을 주다') 혼동 주의. have an effect on ~."
+        },
+        {
+          "lang": "fr",
+          "word": "puissant",
+          "pos": "adjectif",
+          "ko": "강력한",
+          "example": "C'est un phénomène très puissant.",
+          "example_ko": "아주 강력한 현상이에요.",
+          "note_ko": "여성형 puissante. 명사 la puissance(힘)."
+        },
+        {
+          "lang": "fr",
+          "word": "avertir",
+          "pos": "verbe",
+          "ko": "경고하다",
+          "example": "L'ONU a averti les pays.",
+          "example_ko": "UN가 나라들에 경고했어요.",
+          "note_ko": "avertir qqn de qqch. 명사 un avertissement."
+        },
+        {
+          "lang": "fr",
+          "word": "en cours",
+          "pos": "locution",
+          "ko": "진행 중인, 현재의",
+          "example": "Le phénomène en cours inquiète.",
+          "example_ko": "지금 진행 중인 현상이 우려를 낳아요.",
+          "note_ko": "l'année en cours = 올해. 변하지 않는 표현."
+        },
+        {
+          "lang": "fr",
+          "word": "un pic",
+          "pos": "nom masculin",
+          "ko": "정점, 최고점",
+          "example": "Le pic est attendu en janvier.",
+          "example_ko": "정점은 1월로 예상돼요.",
+          "note_ko": "atteindre son pic = 정점에 이르다. 산봉우리도 un pic."
+        },
+        {
+          "lang": "fr",
+          "word": "persister",
+          "pos": "verbe",
+          "ko": "지속되다",
+          "example": "Le froid va persister.",
+          "example_ko": "추위가 계속될 거예요.",
+          "note_ko": "비슷한 말 durer, se poursuivre. 형용사 persistant."
+        },
+        {
+          "lang": "fr",
+          "word": "contribuer à",
+          "pos": "locution",
+          "ko": "~에 기여하다, 일조하다",
+          "example": "Le climat contribue à ces crues.",
+          "example_ko": "기후가 이 범람에 일조해요.",
+          "note_ko": "contribuer à + 명사/동사원형. 좋은 일·나쁜 일 모두에 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "extrême",
+          "pos": "adjectif",
+          "ko": "극단적인",
+          "example": "La chaleur extrême inquiète.",
+          "example_ko": "극심한 더위가 우려돼요.",
+          "note_ko": "남녀 동형. des phénomènes extrêmes = 극단적 현상."
+        },
+        {
+          "lang": "fr",
+          "word": "une inondation",
+          "pos": "nom féminin",
+          "ko": "홍수",
+          "example": "Une inondation a touché la ville.",
+          "example_ko": "홍수가 도시를 덮쳤어요.",
+          "note_ko": "비슷한 말 une crue(강 범람). 반대말 une sécheresse(가뭄)."
+        },
+        {
+          "lang": "fr",
+          "word": "un incendie de forêt",
+          "pos": "nom masculin",
+          "ko": "산불",
+          "example": "Un incendie de forêt s'étend.",
+          "example_ko": "산불이 번지고 있어요.",
+          "note_ko": "un incendie = 화재. 짧게 un feu de forêt."
+        },
+        {
+          "lang": "fr",
+          "word": "durer",
+          "pos": "verbe",
+          "ko": "지속되다, 걸리다",
+          "example": "L'épisode va durer jusqu'en mai.",
+          "example_ko": "이 현상은 5월까지 이어질 거예요.",
+          "note_ko": "durer + 기간. 명사 la durée(기간)."
+        },
+        {
+          "lang": "fr",
+          "word": "une classification",
+          "pos": "nom féminin",
+          "ko": "분류, 등급",
+          "example": "Cette classification a cinq niveaux.",
+          "example_ko": "이 분류는 5단계예요.",
+          "note_ko": "동사 classer. 영어 classification과 같은 말."
+        },
+        {
+          "lang": "fr",
+          "word": "une catégorie",
+          "pos": "nom féminin",
+          "ko": "범주, 등급",
+          "example": "La tempête est de catégorie 5.",
+          "example_ko": "그 폭풍은 5등급이에요.",
+          "note_ko": "la catégorie la plus élevée = 최고 등급."
+        },
+        {
+          "lang": "fr",
+          "word": "un effet",
+          "pos": "nom masculin",
+          "ko": "영향, 효과",
+          "example": "Les effets durent des mois.",
+          "example_ko": "영향은 몇 달 지속돼요.",
+          "note_ko": "avoir un effet sur ~ = ~에 영향을 주다. un effet de serre = 온실효과."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a storm 'peaks' in January, it…",
+          "choices": [
+            "reaches its strongest point in January",
+            "disappears in January",
+            "starts to move south"
+          ],
+          "answer": 0,
+          "explain_ko": "peak = 정점에 이르다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Atteindre son pic » signifie…",
+          "choices": [
+            "arriver au point le plus haut",
+            "disparaître",
+            "changer de direction"
+          ],
+          "answer": 0,
+          "explain_ko": "pic = 정점."
+        }
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-el-ni%C3%B1o-le-plus-puissant-jamais-observ%C3%A9-attendu-%C3%A0-son-pic-en-d%C3%A9cembre-janvier-onu",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "BBC Weather",
+          "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-07",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-06/2d179898206f55da.mp3",
+            "2026-12-06/5a12adc607ff7bcd.mp3",
+            "2026-12-06/05d9de3303c41035.mp3"
+          ],
+          "normal": [
+            "2026-12-06/7847580d8b5ba860.mp3",
+            "2026-12-06/743d650449dad0fe.mp3",
+            "2026-12-06/75615f7349a7c7c7.mp3",
+            "2026-12-06/c7f15840a6ef05c2.mp3",
+            "2026-12-06/a6c30ded403aa6a5.mp3",
+            "2026-12-06/666ff261559e556b.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-06/0f34defc9d04fe7b.mp3",
+            "2026-12-06/5700542aeb660dda.mp3",
+            "2026-12-06/cbfccd8467759947.mp3"
+          ],
+          "normal": [
+            "2026-12-06/45c7a7957b3b3990.mp3",
+            "2026-12-06/e625efc4b72ac1e6.mp3",
+            "2026-12-06/6aee0d557d0624dc.mp3",
+            "2026-12-06/ddfaf771415a2e14.mp3",
+            "2026-12-06/5509c5ce3b58729a.mp3",
+            "2026-12-06/bcd28a8367083eca.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-06/4fe94b664b54cad9.mp3",
+          "2026-12-06/6688fa41bf4b5540.mp3",
+          "2026-12-06/1aa9e60340398edb.mp3",
+          "2026-12-06/724fe64b7e7136e5.mp3",
+          "2026-12-06/770af4b31a2d1215.mp3",
+          "2026-12-06/74336ea3492f0124.mp3",
+          "2026-12-06/540e9a5ffd98d775.mp3",
+          "2026-12-06/57fd257afb49fce8.mp3",
+          "2026-12-06/8f063480d720c469.mp3",
+          "2026-12-06/7a1f9ce74cdb91ba.mp3",
+          "2026-12-06/55d6517b943b0edc.mp3",
+          "2026-12-06/99a5051799ae0a5f.mp3",
+          "2026-12-06/a3174fb992943c0e.mp3",
+          "2026-12-06/afeca4939e42bd4d.mp3",
+          "2026-12-06/d05847f2838a1d36.mp3",
+          "2026-12-06/237bec695b610702.mp3",
+          "2026-12-06/81c6c8f10e9422e8.mp3",
+          "2026-12-06/09ac65b9f125f821.mp3",
+          "2026-12-06/80d914e64a31bd5a.mp3",
+          "2026-12-06/09cced2efa0d56a9.mp3",
+          "2026-12-06/35c8e291fb861d98.mp3",
+          "2026-12-06/666ab203dbd06cfd.mp3",
+          "2026-12-06/87bf529d3aea975e.mp3",
+          "2026-12-06/a443864b165b1757.mp3",
+          "2026-12-06/0d25c1ba47310975.mp3",
+          "2026-12-06/48bff79fecb5f35d.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.063,
+              0.127,
+              0.19,
+              0.253,
+              0.317,
+              0.443,
+              0.507,
+              0.57,
+              0.697,
+              0.823
+            ],
+            [
+              0.129,
+              0.183,
+              0.237,
+              0.291,
+              0.346,
+              0.4,
+              0.508,
+              0.562,
+              0.724,
+              0.778
+            ],
+            [
+              0,
+              0.167,
+              0.333,
+              0.5,
+              0.833
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.027,
+              0.081,
+              0.135,
+              0.162,
+              0.19,
+              0.217,
+              0.244,
+              0.298,
+              0.325,
+              0.437,
+              0.465,
+              0.52,
+              0.576,
+              0.685,
+              0.709,
+              0.758,
+              0.782,
+              0.806,
+              0.83,
+              0.903,
+              0.927
+            ],
+            [
+              0,
+              0.048,
+              0.097,
+              0.145,
+              0.193,
+              0.241,
+              0.338,
+              0.435,
+              0.483,
+              0.531,
+              0.579,
+              0.676,
+              0.724,
+              0.821,
+              0.917
+            ],
+            [
+              0,
+              0.049,
+              0.098,
+              0.122,
+              0.147,
+              0.171,
+              0.196,
+              0.22,
+              0.294,
+              0.318,
+              0.367,
+              0.392,
+              0.465,
+              0.514,
+              0.538,
+              0.563,
+              0.612,
+              0.661,
+              0.71,
+              0.734,
+              0.787,
+              0.827,
+              0.867,
+              0.907
+            ],
+            [
+              0,
+              0.037,
+              0.074,
+              0.148,
+              0.259,
+              0.333,
+              0.37,
+              0.407,
+              0.481,
+              0.593,
+              0.63,
+              0.704,
+              0.778,
+              0.815,
+              0.926,
+              0.963
+            ],
+            [
+              0.052,
+              0.076,
+              0.1,
+              0.124,
+              0.147,
+              0.195,
+              0.219,
+              0.243,
+              0.267,
+              0.291,
+              0.314,
+              0.338,
+              0.362,
+              0.386,
+              0.41,
+              0.505,
+              0.529,
+              0.553,
+              0.624,
+              0.806,
+              0.834,
+              0.861,
+              0.888,
+              0.943
+            ],
+            [
+              0,
+              0.067,
+              0.2,
+              0.267,
+              0.333,
+              0.467,
+              0.533,
+              0.6,
+              0.667,
+              0.733,
+              0.867,
+              0.933
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.163,
+              0.243,
+              0.283,
+              0.323,
+              0.363,
+              0.403,
+              0.483,
+              0.523,
+              0.563,
+              0.603,
+              0.683,
+              0.763
+            ],
+            [
+              0.109,
+              0.163,
+              0.272,
+              0.326,
+              0.381,
+              0.544,
+              0.598,
+              0.707,
+              0.762,
+              0.816
+            ],
+            [
+              0.218,
+              0.302,
+              0.469,
+              0.637,
+              0.804
+            ]
+          ],
+          "normal": [
+            [
+              0.071,
+              0.119,
+              0.143,
+              0.214,
+              0.238,
+              0.262,
+              0.31,
+              0.333,
+              0.425,
+              0.448,
+              0.472,
+              0.519,
+              0.567,
+              0.693,
+              0.74,
+              0.787,
+              0.81,
+              0.834,
+              0.857,
+              0.904,
+              0.928
+            ],
+            [
+              0.105,
+              0.146,
+              0.228,
+              0.269,
+              0.352,
+              0.393,
+              0.434,
+              0.64,
+              0.681,
+              0.764,
+              0.846
+            ],
+            [
+              0.029,
+              0.065,
+              0.083,
+              0.137,
+              0.155,
+              0.173,
+              0.209,
+              0.227,
+              0.245,
+              0.308,
+              0.324,
+              0.374,
+              0.391,
+              0.408,
+              0.441,
+              0.491,
+              0.525,
+              0.541,
+              0.592,
+              0.608,
+              0.658,
+              0.692,
+              0.725,
+              0.742,
+              0.759,
+              0.815,
+              0.829,
+              0.884,
+              0.898,
+              0.939,
+              0.953
+            ],
+            [
+              0.062,
+              0.115,
+              0.275,
+              0.302,
+              0.355,
+              0.408,
+              0.435,
+              0.462,
+              0.542,
+              0.568,
+              0.622,
+              0.648,
+              0.702,
+              0.781,
+              0.835,
+              0.888
+            ],
+            [
+              0.06,
+              0.081,
+              0.124,
+              0.146,
+              0.21,
+              0.231,
+              0.252,
+              0.274,
+              0.295,
+              0.338,
+              0.359,
+              0.445,
+              0.466,
+              0.488,
+              0.552,
+              0.573,
+              0.594,
+              0.719,
+              0.792,
+              0.816,
+              0.841,
+              0.865
+            ],
+            [
+              0.105,
+              0.174,
+              0.208,
+              0.322,
+              0.356,
+              0.424,
+              0.492,
+              0.526,
+              0.56,
+              0.628,
+              0.662,
+              0.696,
+              0.764,
+              0.798,
+              0.866
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}
