@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-07",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-07-01",
+          "ko": "백악관, TikTok 합의금을 트럼프의 워싱턴 개선문 건설에 쓸 계획",
+          "en": "White House Plans to Use TikTok Settlement Money for Trump's Washington Arch",
+          "fr": "La Maison-Blanche veut utiliser l'argent d'un accord avec TikTok pour l'arc de Trump à Washington",
+          "category": "politics",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-07-02",
+          "ko": "노트르담 대성당, 논란의 새 스테인드글라스 공개",
+          "en": "Notre-Dame Unveils Controversial New Stained-Glass Windows",
+          "fr": "Notre-Dame dévoile ses nouveaux vitraux controversés",
+          "category": "culture",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-07-03",
+          "ko": "영국, 16세 미만 SNS 금지를 5월 26일부터 시행한다고 확정",
+          "en": "UK Confirms Social Media Ban for Under-16s Will Start on 26 May",
+          "fr": "Le Royaume-Uni confirme l'interdiction des réseaux sociaux aux moins de 16 ans dès le 26 mai",
+          "category": "society",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-07-04",
+          "ko": "NASA의 새 로만 우주망원경, 우주의 첫 이미지 공개",
+          "en": "NASA's New Roman Space Telescope Releases Its First Images of the Universe",
+          "fr": "Le nouveau télescope spatial Roman de la NASA dévoile ses premières images de l'Univers",
+          "category": "science",
+          "country": "US"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "count": 4,
       "headlines": [
@@ -1548,6 +1586,6 @@
       ]
     }
   ],
-  "latest": "2026-12-06",
-  "updated_at": "2026-12-07T01:55:17.426Z"
+  "latest": "2026-12-07",
+  "updated_at": "2026-12-08T00:37:34.923Z"
 }

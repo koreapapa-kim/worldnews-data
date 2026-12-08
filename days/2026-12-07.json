@@ -1,0 +1,3303 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "stories": [
+    {
+      "id": "2026-12-07-01",
+      "category": "politics",
+      "region": {
+        "country": "US",
+        "city": "Washington, DC",
+        "lat": 38.9,
+        "lng": -77.04
+      },
+      "headline": {
+        "en": "White House Plans to Use TikTok Settlement Money for Trump's Washington Arch",
+        "ko": "백악관, TikTok 합의금을 트럼프의 워싱턴 개선문 건설에 쓸 계획",
+        "fr": "La Maison-Blanche veut utiliser l'argent d'un accord avec TikTok pour l'arc de Trump à Washington"
+      },
+      "hook": {
+        "en": "Should a legal settlement pay for a giant arch?",
+        "ko": "법적 합의금으로 거대한 아치를 지어도 될까요?",
+        "fr": "Un règlement judiciaire doit-il payer un arc géant ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The government will use money from TikTok to build an arch.",
+            "TikTok paid it after a court case about children.",
+            "Critics say this is wrong, but the White House says it is legal."
+          ],
+          "easy_ko": [
+            "정부는 TikTok에서 받은 돈으로 아치를 지으려 해요.",
+            "TikTok은 어린이 관련 소송 뒤에 그 돈을 냈어요.",
+            "비판하는 사람들은 잘못이라고 하지만, 백악관은 합법이라고 해요."
+          ],
+          "normal": [
+            "The Trump administration plans to use money from a legal settlement with TikTok to build a 250ft triumphal arch in Washington, DC.",
+            "Vice-President JD Vance confirmed the plan on Monday, saying the deal created a mechanism to keep American taxpayers' dollars out of the project.",
+            "TikTok agreed in August to pay 400 million dollars to settle a lawsuit over children's privacy, and paid 300 million up front.",
+            "Such payments normally go to the Treasury or to people who were harmed, and legal ethics experts call this use unusual and largely without precedent.",
+            "Critics say the plan sidesteps Congress, and a second federal judge last week issued an injunction that blocks construction for now.",
+            "The White House says the use of the funds is legal, and an official said it was thoroughly vetted by the Justice Department."
+          ],
+          "normal_ko": [
+            "트럼프 행정부는 TikTok과의 법적 합의금을 써서 워싱턴 DC에 높이 약 76m(250피트)의 개선문을 지을 계획입니다.",
+            "JD 밴스 부통령은 월요일 이 계획을 확인하며, 이번 합의가 미국 납세자의 돈이 사업에 들어가지 않게 하는 장치를 만들어 줬다고 말했습니다.",
+            "TikTok은 8월에 어린이 개인정보 소송을 끝내려고 4억 달러를 내기로 했고, 3억 달러를 먼저 냈습니다.",
+            "이런 돈은 보통 재무부로 가거나 피해를 본 사람들에게 가는데, 법률 윤리 전문가들은 이런 쓰임이 이례적이고 거의 선례가 없다고 말합니다.",
+            "비판하는 쪽은 이 계획이 의회를 우회한다고 하고, 지난주 두 번째 연방 판사가 공사를 당분간 막는 명령을 내렸습니다.",
+            "백악관은 자금 사용이 합법이라고 하고, 한 관계자는 법무부가 꼼꼼히 검토했다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le gouvernement veut utiliser l'argent de TikTok pour construire un arc.",
+            "TikTok a payé après un procès au sujet des enfants.",
+            "Les critiques disent que c'est mal, mais la Maison-Blanche dit que c'est légal."
+          ],
+          "normal": [
+            "L'administration Trump prévoit d'utiliser l'argent d'un règlement judiciaire avec TikTok pour construire un arc de triomphe de 76 mètres à Washington.",
+            "Le vice-président JD Vance a confirmé le projet lundi, expliquant que l'accord créait un mécanisme pour éviter d'utiliser l'argent des contribuables américains.",
+            "TikTok avait accepté en août de verser 400 millions de dollars pour mettre fin à un procès sur la vie privée des enfants, et en a payé 300 millions d'avance.",
+            "Ces sommes vont normalement au Trésor ou aux personnes lésées, et des experts en éthique juridique jugent cet usage inhabituel et quasiment sans précédent.",
+            "Les critiques estiment que le plan contourne le Congrès, et un second juge fédéral a émis la semaine dernière une injonction qui bloque pour l'instant le chantier.",
+            "La Maison-Blanche affirme que l'usage de ces fonds est légal, et un responsable dit qu'il a été examiné de près par le ministère de la Justice."
+          ],
+          "normal_ko": [
+            "트럼프 행정부는 TikTok과의 법적 합의금을 써서 워싱턴 DC에 높이 약 76m(250피트)의 개선문을 지을 계획입니다.",
+            "JD 밴스 부통령은 월요일 이 계획을 확인하며, 이번 합의가 미국 납세자의 돈이 사업에 들어가지 않게 하는 장치를 만들어 줬다고 말했습니다.",
+            "TikTok은 8월에 어린이 개인정보 소송을 끝내려고 4억 달러를 내기로 했고, 3억 달러를 먼저 냈습니다.",
+            "이런 돈은 보통 재무부로 가거나 피해를 본 사람들에게 가는데, 법률 윤리 전문가들은 이런 쓰임이 이례적이고 거의 선례가 없다고 말합니다.",
+            "비판하는 쪽은 이 계획이 의회를 우회한다고 하고, 지난주 두 번째 연방 판사가 공사를 당분간 막는 명령을 내렸습니다.",
+            "백악관은 자금 사용이 합법이라고 하고, 한 관계자는 법무부가 꼼꼼히 검토했다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "미국에서는 정부가 쓰는 돈을 의회가 정하는 것이 원칙이에요. 그런데 이번에는 소송 합의금이라는 다른 돈줄을 쓴다는 점이 논란이에요. 백악관은 합법이고 법무부가 검토했다고 하고, 비판하는 쪽은 의회를 피해 가는 방식이라고 해요. 법원이 공사를 막은 것은 개선문 건설 자체를 둘러싼 다툼이고, 합의금 사용에 대한 판결은 아직 아니에요. 금액은 보도마다 표현이 조금 달라 BBC·CBC 설명(4억 달러 합의 중 3억 달러 먼저 납부)을 따랐어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "settlement",
+          "pos": "noun",
+          "ko": "합의(금)",
+          "example": "The company agreed to a settlement of the case.",
+          "example_ko": "그 회사는 소송에 대한 합의에 동의했어요.",
+          "note_ko": "settle a lawsuit = 소송을 합의로 끝내다. 동사 settle. 법적 맥락에서 '합의금'."
+        },
+        {
+          "lang": "en",
+          "word": "triumphal",
+          "pos": "adjective",
+          "ko": "승리를 기념하는, 개선의",
+          "example": "Paris is famous for its triumphal arch.",
+          "example_ko": "파리는 개선문으로 유명해요.",
+          "note_ko": "a triumphal arch = 개선문. 비슷한 단어 triumphant(의기양양한)와 구별."
+        },
+        {
+          "lang": "en",
+          "word": "mechanism",
+          "pos": "noun",
+          "ko": "방식, 장치, 체계",
+          "example": "The law created a mechanism for complaints.",
+          "example_ko": "그 법은 불만을 접수하는 체계를 만들었어요.",
+          "note_ko": "기계 장치뿐 아니라 '제도·방법'이란 뜻으로 뉴스에 자주 나와요."
+        },
+        {
+          "lang": "en",
+          "word": "taxpayer",
+          "pos": "noun",
+          "ko": "납세자",
+          "example": "Taxpayers will pay for the new bridge.",
+          "example_ko": "납세자들이 새 다리 비용을 대요.",
+          "note_ko": "taxpayers' money = 세금으로 낸 돈. tax + payer."
+        },
+        {
+          "lang": "en",
+          "word": "lawsuit",
+          "pos": "noun",
+          "ko": "소송",
+          "example": "She filed a lawsuit against the company.",
+          "example_ko": "그녀는 그 회사를 상대로 소송을 냈어요.",
+          "note_ko": "file / settle a lawsuit(소송을 내다 / 합의로 끝내다). 비슷한 말 legal action."
+        },
+        {
+          "lang": "en",
+          "word": "privacy",
+          "pos": "noun",
+          "ko": "사생활, 개인정보 보호",
+          "example": "The law protects children's privacy online.",
+          "example_ko": "그 법은 온라인에서 어린이의 개인정보를 보호해요.",
+          "note_ko": "데이터 보호 맥락에서 '개인정보'로 자주 번역. 발음 [프라이버시]."
+        },
+        {
+          "lang": "en",
+          "word": "up front",
+          "pos": "adverb",
+          "ko": "미리, 선불로",
+          "example": "He paid half the price up front.",
+          "example_ko": "그는 값의 절반을 미리 냈어요.",
+          "note_ko": "pay up front = 선불로 내다. 형용사 upfront(처음부터 솔직한)도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "ethics",
+          "pos": "noun",
+          "ko": "윤리",
+          "example": "Experts in medical ethics disagreed.",
+          "example_ko": "의료 윤리 전문가들은 의견이 갈렸어요.",
+          "note_ko": "복수형처럼 보이지만 보통 단수 취급. 형용사 ethical."
+        },
+        {
+          "lang": "en",
+          "word": "precedent",
+          "pos": "noun",
+          "ko": "선례",
+          "example": "The ruling sets a precedent for other cases.",
+          "example_ko": "그 판결은 다른 사건의 선례가 돼요.",
+          "note_ko": "without precedent = 전례 없는. set a precedent = 선례를 만들다."
+        },
+        {
+          "lang": "en",
+          "word": "sidestep",
+          "pos": "verb",
+          "ko": "(문제·절차를) 피해 가다",
+          "example": "The plan sidesteps the usual approval process.",
+          "example_ko": "그 계획은 보통의 승인 절차를 피해 가요.",
+          "note_ko": "원래 '옆으로 비키다'. 규칙·질문을 슬쩍 피한다는 비판 뉘앙스."
+        },
+        {
+          "lang": "en",
+          "word": "federal",
+          "pos": "adjective",
+          "ko": "연방의",
+          "example": "A federal judge blocked the rule.",
+          "example_ko": "연방 판사가 그 규칙을 막았어요.",
+          "note_ko": "미국처럼 주 위에 연방 정부가 있는 나라. federal court(연방 법원)."
+        },
+        {
+          "lang": "en",
+          "word": "injunction",
+          "pos": "noun",
+          "ko": "(법원의) 금지 명령",
+          "example": "The court issued an injunction against the project.",
+          "example_ko": "법원은 그 사업에 대해 금지 명령을 내렸어요.",
+          "note_ko": "a preliminary injunction = 잠정 금지 명령(본 판결 전)."
+        },
+        {
+          "lang": "en",
+          "word": "vet",
+          "pos": "verb",
+          "ko": "꼼꼼히 검토하다",
+          "example": "Officials vetted the plan carefully.",
+          "example_ko": "관계자들이 그 계획을 꼼꼼히 검토했어요.",
+          "note_ko": "원래 '수의사(vet)'와 다른 동사. 후보자·계획의 적합성을 따져 본다는 뜻."
+        },
+        {
+          "lang": "fr",
+          "word": "un règlement",
+          "pos": "nom masculin",
+          "ko": "합의, 해결",
+          "example": "Les deux parties ont trouvé un règlement.",
+          "example_ko": "양쪽은 합의에 이르렀어요.",
+          "note_ko": "un règlement à l'amiable = 원만한 합의. 규칙·규정이란 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "triomphal",
+          "pos": "adjectif",
+          "ko": "승리를 기념하는",
+          "example": "L'arc de triomphe est un monument célèbre.",
+          "example_ko": "개선문은 유명한 기념물이에요.",
+          "note_ko": "un arc de triomphe = 개선문. 남성 복수 triomphaux."
+        },
+        {
+          "lang": "fr",
+          "word": "un mécanisme",
+          "pos": "nom masculin",
+          "ko": "장치, 체계",
+          "example": "La loi crée un mécanisme de contrôle.",
+          "example_ko": "그 법은 통제 장치를 만들어요.",
+          "note_ko": "'제도·방식'의 뜻으로도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "un contribuable",
+          "pos": "nom masculin",
+          "ko": "납세자",
+          "example": "Les contribuables paieront la facture.",
+          "example_ko": "납세자들이 비용을 낼 거예요.",
+          "note_ko": "남녀 동형(un/une contribuable). 동사 contribuer."
+        },
+        {
+          "lang": "fr",
+          "word": "un procès",
+          "pos": "nom masculin",
+          "ko": "소송, 재판",
+          "example": "L'entreprise a perdu son procès.",
+          "example_ko": "그 회사는 재판에서 졌어요.",
+          "note_ko": "intenter un procès = 소송을 걸다. 영어 process와 뜻이 달라요."
+        },
+        {
+          "lang": "fr",
+          "word": "la vie privée",
+          "pos": "nom féminin",
+          "ko": "사생활",
+          "example": "La loi protège la vie privée des enfants.",
+          "example_ko": "그 법은 어린이의 사생활을 보호해요.",
+          "note_ko": "개인정보 보호는 la protection des données."
+        },
+        {
+          "lang": "fr",
+          "word": "d'avance",
+          "pos": "adverbe",
+          "ko": "미리",
+          "example": "Il a payé la moitié d'avance.",
+          "example_ko": "그는 절반을 미리 냈어요.",
+          "note_ko": "à l'avance, d'avance 모두 '미리'. payer d'avance = 선불."
+        },
+        {
+          "lang": "fr",
+          "word": "l'éthique",
+          "pos": "nom féminin",
+          "ko": "윤리",
+          "example": "Des experts en éthique ont critiqué la décision.",
+          "example_ko": "윤리 전문가들이 그 결정을 비판했어요.",
+          "note_ko": "형용사 éthique. 비슷한 말 la morale."
+        },
+        {
+          "lang": "fr",
+          "word": "un précédent",
+          "pos": "nom masculin",
+          "ko": "선례",
+          "example": "Cette décision crée un précédent.",
+          "example_ko": "이 결정은 선례를 만들어요.",
+          "note_ko": "sans précédent = 전례 없는."
+        },
+        {
+          "lang": "fr",
+          "word": "contourner",
+          "pos": "verbe",
+          "ko": "우회하다, 피해 가다",
+          "example": "Ils veulent contourner le Parlement.",
+          "example_ko": "그들은 의회를 우회하려 해요.",
+          "note_ko": "contourner la loi = 법망을 피하다. 길을 '돌아가다'도 contourner."
+        },
+        {
+          "lang": "fr",
+          "word": "fédéral",
+          "pos": "adjectif",
+          "ko": "연방의",
+          "example": "Un juge fédéral a bloqué le projet.",
+          "example_ko": "연방 판사가 그 사업을 막았어요.",
+          "note_ko": "여성형 fédérale. 남성 복수 fédéraux."
+        },
+        {
+          "lang": "fr",
+          "word": "une injonction",
+          "pos": "nom féminin",
+          "ko": "금지·이행 명령",
+          "example": "Le tribunal a émis une injonction.",
+          "example_ko": "법원이 명령을 내렸어요.",
+          "note_ko": "일상에선 '강한 요구'란 뜻도. 동사 enjoindre."
+        },
+        {
+          "lang": "fr",
+          "word": "passer au crible",
+          "pos": "locution verbale",
+          "ko": "꼼꼼히 검토하다",
+          "example": "Les juristes ont passé le texte au crible.",
+          "example_ko": "법률가들이 그 글을 꼼꼼히 검토했어요.",
+          "note_ko": "un crible = 체. 체로 거르듯 하나하나 따져 본다는 표현."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a plan 'sidesteps' a rule, it…",
+          "choices": [
+            "avoids it instead of following it",
+            "follows it exactly",
+            "breaks it by accident"
+          ],
+          "answer": 0,
+          "explain_ko": "sidestep = 피해 가다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Contourner le Parlement » signifie…",
+          "choices": [
+            "éviter le passage par le Parlement",
+            "demander son accord",
+            "le dissoudre"
+          ],
+          "answer": 0,
+          "explain_ko": "contourner = 우회하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "CBC News (AP)",
+          "url": "https://www.cbc.ca/news/world/trump-construction-tiktok-funds-vance-9.7451484",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-07",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-07/1ae5ebd49c63315f.mp3",
+            "2026-12-07/5bfed37414226d53.mp3",
+            "2026-12-07/f5acd4603e9c1f0c.mp3"
+          ],
+          "normal": [
+            "2026-12-07/bd28fcc573f487aa.mp3",
+            "2026-12-07/b08259bd623d7449.mp3",
+            "2026-12-07/17410093a7ddfc97.mp3",
+            "2026-12-07/8abd1a43b3377c82.mp3",
+            "2026-12-07/b4cedc83972f09e1.mp3",
+            "2026-12-07/4ffbc27043d78b5d.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-07/873a6c75980347f8.mp3",
+            "2026-12-07/7b6826394dde8955.mp3",
+            "2026-12-07/dda8fdb51793e17e.mp3"
+          ],
+          "normal": [
+            "2026-12-07/f144b99862682c50.mp3",
+            "2026-12-07/906d5dd5babc6e2e.mp3",
+            "2026-12-07/08945c6f0219bbd8.mp3",
+            "2026-12-07/e1e47b3595067d0a.mp3",
+            "2026-12-07/f922a851bbdd5269.mp3",
+            "2026-12-07/48529e7ff850a785.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-07/a0d950fc0e72c603.mp3",
+          "2026-12-07/e689cc89fd8c1288.mp3",
+          "2026-12-07/a5a2f44af8e26a51.mp3",
+          "2026-12-07/602976f4ddc102ac.mp3",
+          "2026-12-07/0882dfbfa519c777.mp3",
+          "2026-12-07/f69d1c1f6c50949e.mp3",
+          "2026-12-07/5a3b6b81ebd83db7.mp3",
+          "2026-12-07/c4c2b2ce9c0f801f.mp3",
+          "2026-12-07/3c596ec40d3a98f5.mp3",
+          "2026-12-07/c022c9a28a88b092.mp3",
+          "2026-12-07/20d516ada0718015.mp3",
+          "2026-12-07/5935b242555115f8.mp3",
+          "2026-12-07/487d0c1150d69eb0.mp3",
+          "2026-12-07/885fbf0414b92c24.mp3",
+          "2026-12-07/53d10c538a9ddec2.mp3",
+          "2026-12-07/15e3d94893315c9e.mp3",
+          "2026-12-07/410569613c72654b.mp3",
+          "2026-12-07/45a20550012e0ec3.mp3",
+          "2026-12-07/51fa5e68723564c5.mp3",
+          "2026-12-07/dc78f1dabafddb5e.mp3",
+          "2026-12-07/142e8fc4e83c29a8.mp3",
+          "2026-12-07/440151df1b9b2e9a.mp3",
+          "2026-12-07/ad591fd2fef4bed5.mp3",
+          "2026-12-07/6fb10da1ca928996.mp3",
+          "2026-12-07/a9cdb62cac3de039.mp3",
+          "2026-12-07/8327872133c2dd6c.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.067,
+              0.267,
+              0.333,
+              0.4,
+              0.533,
+              0.6,
+              0.733,
+              0.8,
+              0.867,
+              0.933
+            ],
+            [
+              0.147,
+              0.269,
+              0.33,
+              0.391,
+              0.512,
+              0.573,
+              0.634,
+              0.695,
+              0.817
+            ],
+            [
+              0,
+              0.136,
+              0.204,
+              0.272,
+              0.34,
+              0.494,
+              0.551,
+              0.607,
+              0.663,
+              0.719,
+              0.775,
+              0.831,
+              0.888
+            ]
+          ],
+          "normal": [
+            [
+              0.016,
+              0.044,
+              0.072,
+              0.212,
+              0.24,
+              0.267,
+              0.295,
+              0.351,
+              0.379,
+              0.407,
+              0.463,
+              0.547,
+              0.575,
+              0.63,
+              0.658,
+              0.686,
+              0.714,
+              0.742,
+              0.798,
+              0.826,
+              0.854,
+              0.937
+            ],
+            [
+              0.044,
+              0.163,
+              0.187,
+              0.21,
+              0.258,
+              0.282,
+              0.305,
+              0.329,
+              0.427,
+              0.452,
+              0.477,
+              0.502,
+              0.527,
+              0.552,
+              0.627,
+              0.651,
+              0.676,
+              0.776,
+              0.826,
+              0.876,
+              0.9,
+              0.925,
+              0.95
+            ],
+            [
+              0.041,
+              0.084,
+              0.127,
+              0.149,
+              0.192,
+              0.214,
+              0.236,
+              0.279,
+              0.322,
+              0.366,
+              0.387,
+              0.409,
+              0.431,
+              0.474,
+              0.518,
+              0.561,
+              0.641,
+              0.684,
+              0.727,
+              0.812,
+              0.898,
+              0.94
+            ],
+            [
+              0,
+              0.025,
+              0.074,
+              0.148,
+              0.172,
+              0.197,
+              0.221,
+              0.295,
+              0.32,
+              0.344,
+              0.369,
+              0.394,
+              0.418,
+              0.489,
+              0.512,
+              0.559,
+              0.605,
+              0.652,
+              0.675,
+              0.698,
+              0.721,
+              0.791,
+              0.814,
+              0.884,
+              0.93
+            ],
+            [
+              0.061,
+              0.117,
+              0.145,
+              0.173,
+              0.202,
+              0.286,
+              0.369,
+              0.395,
+              0.421,
+              0.473,
+              0.552,
+              0.578,
+              0.604,
+              0.63,
+              0.682,
+              0.708,
+              0.787,
+              0.813,
+              0.839,
+              0.917,
+              0.943
+            ],
+            [
+              0.061,
+              0.077,
+              0.094,
+              0.11,
+              0.126,
+              0.143,
+              0.159,
+              0.175,
+              0.192,
+              0.208,
+              0.224,
+              0.272,
+              0.308,
+              0.345,
+              0.455,
+              0.491,
+              0.528,
+              0.564,
+              0.674,
+              0.711,
+              0.747,
+              0.784,
+              0.857
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.117,
+              0.162,
+              0.296,
+              0.341,
+              0.52,
+              0.565,
+              0.61,
+              0.699,
+              0.744,
+              0.833,
+              0.878
+            ],
+            [
+              0.112,
+              0.222,
+              0.277,
+              0.332,
+              0.442,
+              0.497,
+              0.607,
+              0.662,
+              0.772,
+              0.826
+            ],
+            [
+              0.156,
+              0.195,
+              0.311,
+              0.35,
+              0.389,
+              0.428,
+              0.542,
+              0.581,
+              0.62,
+              0.736,
+              0.775,
+              0.814,
+              0.853
+            ]
+          ],
+          "normal": [
+            [
+              0.045,
+              0.166,
+              0.19,
+              0.238,
+              0.334,
+              0.358,
+              0.383,
+              0.431,
+              0.503,
+              0.551,
+              0.599,
+              0.624,
+              0.672,
+              0.696,
+              0.72,
+              0.744,
+              0.768,
+              0.792,
+              0.84,
+              0.864,
+              0.889
+            ],
+            [
+              0.052,
+              0.073,
+              0.156,
+              0.177,
+              0.198,
+              0.219,
+              0.282,
+              0.302,
+              0.344,
+              0.418,
+              0.471,
+              0.489,
+              0.524,
+              0.542,
+              0.56,
+              0.613,
+              0.631,
+              0.685,
+              0.756,
+              0.774,
+              0.792,
+              0.845
+            ],
+            [
+              0.038,
+              0.077,
+              0.116,
+              0.174,
+              0.194,
+              0.213,
+              0.232,
+              0.271,
+              0.31,
+              0.349,
+              0.369,
+              0.408,
+              0.427,
+              0.447,
+              0.466,
+              0.485,
+              0.505,
+              0.544,
+              0.563,
+              0.583,
+              0.602,
+              0.641,
+              0.661,
+              0.715,
+              0.74,
+              0.766,
+              0.791,
+              0.816,
+              0.866,
+              0.917
+            ],
+            [
+              0.055,
+              0.075,
+              0.095,
+              0.114,
+              0.174,
+              0.193,
+              0.233,
+              0.252,
+              0.272,
+              0.311,
+              0.397,
+              0.419,
+              0.441,
+              0.485,
+              0.507,
+              0.573,
+              0.661,
+              0.683,
+              0.705,
+              0.749,
+              0.837,
+              0.859,
+              0.903,
+              0.925
+            ],
+            [
+              0.052,
+              0.074,
+              0.14,
+              0.183,
+              0.205,
+              0.227,
+              0.249,
+              0.293,
+              0.315,
+              0.387,
+              0.407,
+              0.427,
+              0.466,
+              0.486,
+              0.545,
+              0.564,
+              0.604,
+              0.623,
+              0.663,
+              0.702,
+              0.722,
+              0.781,
+              0.8,
+              0.84,
+              0.859,
+              0.899,
+              0.919
+            ],
+            [
+              0.073,
+              0.089,
+              0.138,
+              0.17,
+              0.186,
+              0.219,
+              0.235,
+              0.251,
+              0.267,
+              0.283,
+              0.333,
+              0.358,
+              0.384,
+              0.46,
+              0.486,
+              0.511,
+              0.537,
+              0.588,
+              0.69,
+              0.715,
+              0.74,
+              0.766,
+              0.791,
+              0.868,
+              0.893,
+              0.919
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-07-02",
+      "category": "culture",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.853,
+        "lng": 2.35
+      },
+      "headline": {
+        "en": "Notre-Dame Unveils Controversial New Stained-Glass Windows",
+        "ko": "노트르담 대성당, 논란의 새 스테인드글라스 공개",
+        "fr": "Notre-Dame dévoile ses nouveaux vitraux controversés"
+      },
+      "hook": {
+        "en": "Would you dare to modernize a medieval landmark?",
+        "ko": "중세의 명소를 현대적으로 바꿀 용기가 있으세요?",
+        "fr": "Oseriez-vous moderniser un monument médiéval ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Notre-Dame in Paris has six new colourful windows.",
+            "An artist designed them, and the president visited.",
+            "Some people like them, but others are angry."
+          ],
+          "easy_ko": [
+            "파리 노트르담에 알록달록한 새 창이 여섯 개 생겼어요.",
+            "한 화가가 디자인했고 대통령이 찾아왔어요.",
+            "좋아하는 사람도 있지만 화난 사람들도 있어요."
+          ],
+          "normal": [
+            "Six new stained-glass windows were unveiled at Notre-Dame Cathedral in Paris on Monday, with President Emmanuel Macron attending.",
+            "They were designed by the contemporary painter Claire Tabouret and show scenes of Pentecost in bright shades of turquoise, yellow, pink and red.",
+            "The windows are in six chapels along the south aisle and are the first major addition since the cathedral reopened in December 2024, five years after the 2019 fire.",
+            "However, they replace plain windows from the 1860s that were not damaged in the fire.",
+            "Heritage groups have brought a series of court cases against the change, but their legal action was unsuccessful.",
+            "Macron, who has tied the restoration to his legacy, called the patterns beautiful and impressive."
+          ],
+          "normal_ko": [
+            "월요일 파리 노트르담 대성당에서 마크롱 대통령이 참석한 가운데 새 스테인드글라스 여섯 점이 공개됐습니다.",
+            "현대 화가 클레르 타부레가 디자인했고, 청록색·노란색·분홍색·빨간색의 선명한 색조로 오순절 장면을 보여 줍니다.",
+            "창은 남쪽 측랑의 예배당 여섯 곳에 있고, 2019년 화재 5년 뒤인 2024년 12월 재개관한 뒤 처음 이뤄진 큰 추가입니다.",
+            "하지만 이 창들은 화재로 손상되지 않았던 1860년대의 소박한 창을 대신한 것입니다.",
+            "문화유산 단체들은 이 변경에 맞서 여러 차례 소송을 냈지만 성공하지 못했습니다.",
+            "복원 사업을 자신의 유산과 연결해 온 마크롱 대통령은 무늬가 아름답고 인상적이라고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Notre-Dame de Paris a six nouveaux vitraux colorés.",
+            "Une artiste les a dessinés, et le président est venu.",
+            "Certains les aiment, mais d'autres sont en colère."
+          ],
+          "normal": [
+            "Six nouveaux vitraux ont été dévoilés lundi à la cathédrale Notre-Dame de Paris, en présence du président Emmanuel Macron.",
+            "Ils ont été conçus par la peintre contemporaine Claire Tabouret et montrent des scènes de la Pentecôte dans des teintes vives de turquoise, de jaune, de rose et de rouge.",
+            "Les vitraux se trouvent dans six chapelles du bas-côté sud et constituent le premier ajout majeur depuis la réouverture de la cathédrale en décembre 2024, cinq ans après l'incendie de 2019.",
+            "Mais ils remplacent des vitraux sobres des années 1860 qui n'avaient pas été endommagés par l'incendie.",
+            "Des associations de défense du patrimoine ont multiplié les recours en justice contre ce changement, sans succès.",
+            "Emmanuel Macron, qui a lié la restauration à son héritage politique, a jugé les motifs beaux et impressionnants."
+          ],
+          "normal_ko": [
+            "월요일 파리 노트르담 대성당에서 마크롱 대통령이 참석한 가운데 새 스테인드글라스 여섯 점이 공개됐습니다.",
+            "현대 화가 클레르 타부레가 디자인했고, 청록색·노란색·분홍색·빨간색의 선명한 색조로 오순절 장면을 보여 줍니다.",
+            "창은 남쪽 측랑의 예배당 여섯 곳에 있고, 2019년 화재 5년 뒤인 2024년 12월 재개관한 뒤 처음 이뤄진 큰 추가입니다.",
+            "하지만 이 창들은 화재로 손상되지 않았던 1860년대의 소박한 창을 대신한 것입니다.",
+            "문화유산 단체들은 이 변경에 맞서 여러 차례 소송을 냈지만 성공하지 못했습니다.",
+            "복원 사업을 자신의 유산과 연결해 온 마크롱 대통령은 무늬가 아름답고 인상적이라고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "노트르담은 2019년 큰 불이 났고 2024년 12월에 다시 문을 열었어요. 이번 창 여섯 점은 불에 타지 않은 옛 창을 떼어 내고 새로 단 것이라 반대가 있었어요. 문화유산 단체들은 소송을 냈지만 이기지 못했고, 마크롱 대통령은 이 복원을 자신의 업적으로 삼아 왔어요. 옛 창을 바꾸는 것이 옳은지는 의견이 갈리는 문제예요. France 24 원문은 이 환경에서 열리지 않아 Guardian과 BBC를 기준으로 썼어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "stained glass",
+          "pos": "noun",
+          "ko": "스테인드글라스",
+          "example": "The church has beautiful stained glass.",
+          "example_ko": "그 교회에는 아름다운 스테인드글라스가 있어요.",
+          "note_ko": "a stained-glass window = 스테인드글라스 창. 하이픈으로 형용사처럼 써요."
+        },
+        {
+          "lang": "en",
+          "word": "unveil",
+          "pos": "verb",
+          "ko": "(처음) 공개하다",
+          "example": "The museum unveiled a new statue.",
+          "example_ko": "박물관은 새 조각상을 공개했어요.",
+          "note_ko": "veil(베일)을 벗기다에서 온 말. 신제품·계획 발표에도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "contemporary",
+          "pos": "adjective",
+          "ko": "현대의, 동시대의",
+          "example": "She is a contemporary artist.",
+          "example_ko": "그녀는 동시대 미술가예요.",
+          "note_ko": "'같은 시대의'란 뜻도 있어요. 반대로 '옛날'은 historic/ancient."
+        },
+        {
+          "lang": "en",
+          "word": "Pentecost",
+          "pos": "noun",
+          "ko": "오순절",
+          "example": "Pentecost is celebrated fifty days after Easter.",
+          "example_ko": "오순절은 부활절 50일 뒤에 기념해요.",
+          "note_ko": "기독교 절기. 프랑스어 la Pentecôte와 같은 어원."
+        },
+        {
+          "lang": "en",
+          "word": "shade",
+          "pos": "noun",
+          "ko": "색조, 농도",
+          "example": "The wall was painted in a pale shade of blue.",
+          "example_ko": "벽은 옅은 파란색으로 칠해졌어요.",
+          "note_ko": "a shade of blue = 푸른빛의 한 색조. '그늘'이란 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "turquoise",
+          "pos": "noun",
+          "ko": "청록색",
+          "example": "The sea was a bright turquoise.",
+          "example_ko": "바다는 선명한 청록색이었어요.",
+          "note_ko": "원래 보석 이름(터키석). 색 이름으로도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "aisle",
+          "pos": "noun",
+          "ko": "(성당의) 측랑, 통로",
+          "example": "She walked down the aisle of the church.",
+          "example_ko": "그녀는 성당의 통로를 걸었어요.",
+          "note_ko": "발음 [아일] — s를 읽지 않아요. 비행기·마트의 통로도 aisle."
+        },
+        {
+          "lang": "en",
+          "word": "addition",
+          "pos": "noun",
+          "ko": "추가(된 것)",
+          "example": "The new wing is an addition to the museum.",
+          "example_ko": "새 별관은 박물관에 더해진 부분이에요.",
+          "note_ko": "in addition = 게다가. 동사 add."
+        },
+        {
+          "lang": "en",
+          "word": "plain",
+          "pos": "adjective",
+          "ko": "소박한, 장식 없는",
+          "example": "The room was plain and simple.",
+          "example_ko": "그 방은 소박하고 단순했어요.",
+          "note_ko": "plain English = 쉬운 영어. 명사로 '평원'도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "heritage",
+          "pos": "noun",
+          "ko": "(문화)유산",
+          "example": "The town is proud of its cultural heritage.",
+          "example_ko": "그 마을은 문화유산을 자랑스러워해요.",
+          "note_ko": "World Heritage site = 세계유산. heritage groups = 문화유산 보존 단체."
+        },
+        {
+          "lang": "en",
+          "word": "unsuccessful",
+          "pos": "adjective",
+          "ko": "성공하지 못한",
+          "example": "Their attempt was unsuccessful.",
+          "example_ko": "그들의 시도는 성공하지 못했어요.",
+          "note_ko": "반대말 successful. 부사 unsuccessfully."
+        },
+        {
+          "lang": "en",
+          "word": "restoration",
+          "pos": "noun",
+          "ko": "복원, 복구",
+          "example": "The restoration took five years.",
+          "example_ko": "복원은 5년이 걸렸어요.",
+          "note_ko": "동사 restore. 건물·그림·질서를 '원래대로 되돌림'."
+        },
+        {
+          "lang": "en",
+          "word": "legacy",
+          "pos": "noun",
+          "ko": "유산, 업적",
+          "example": "He wants to leave a lasting legacy.",
+          "example_ko": "그는 오래 남을 업적을 남기고 싶어 해요.",
+          "note_ko": "정치인이 '역사에 남길 평가'를 말할 때 자주 써요. 문화유산은 heritage."
+        },
+        {
+          "lang": "fr",
+          "word": "un vitrail",
+          "pos": "nom masculin",
+          "ko": "스테인드글라스",
+          "example": "Le vitrail est très coloré.",
+          "example_ko": "그 스테인드글라스는 아주 화려해요.",
+          "note_ko": "복수 les vitraux."
+        },
+        {
+          "lang": "fr",
+          "word": "dévoiler",
+          "pos": "verbe",
+          "ko": "공개하다, 베일을 벗기다",
+          "example": "Le musée a dévoilé une nouvelle statue.",
+          "example_ko": "박물관이 새 조각상을 공개했어요.",
+          "note_ko": "voile(베일)에서 온 말. 비밀을 '털어놓다'도 dévoiler."
+        },
+        {
+          "lang": "fr",
+          "word": "contemporain",
+          "pos": "adjectif",
+          "ko": "현대의, 동시대의",
+          "example": "C'est une artiste contemporaine.",
+          "example_ko": "그녀는 동시대 예술가예요.",
+          "note_ko": "여성형 contemporaine. l'art contemporain = 현대 미술."
+        },
+        {
+          "lang": "fr",
+          "word": "la Pentecôte",
+          "pos": "nom féminin",
+          "ko": "오순절",
+          "example": "La Pentecôte est une fête chrétienne.",
+          "example_ko": "오순절은 기독교 절기예요.",
+          "note_ko": "lundi de Pentecôte는 프랑스의 공휴일(월요일)."
+        },
+        {
+          "lang": "fr",
+          "word": "une teinte",
+          "pos": "nom féminin",
+          "ko": "색조",
+          "example": "Le mur a une teinte bleue très claire.",
+          "example_ko": "벽은 아주 옅은 푸른 색조예요.",
+          "note_ko": "une nuance de bleu도 비슷한 표현."
+        },
+        {
+          "lang": "fr",
+          "word": "turquoise",
+          "pos": "adjectif / nom",
+          "ko": "청록색(의)",
+          "example": "La mer était d'un bleu turquoise.",
+          "example_ko": "바다는 청록빛 파랑이었어요.",
+          "note_ko": "색 형용사로 쓰면 성·수가 변하지 않아요."
+        },
+        {
+          "lang": "fr",
+          "word": "un bas-côté",
+          "pos": "nom masculin",
+          "ko": "(성당의) 측랑",
+          "example": "Elle a marché dans le bas-côté de l'église.",
+          "example_ko": "그녀는 성당 측랑을 걸었어요.",
+          "note_ko": "도로 가장자리(갓길)도 un bas-côté."
+        },
+        {
+          "lang": "fr",
+          "word": "un ajout",
+          "pos": "nom masculin",
+          "ko": "추가(된 것)",
+          "example": "Ce vitrail est le premier ajout majeur.",
+          "example_ko": "이 스테인드글라스는 첫 큰 추가예요.",
+          "note_ko": "동사 ajouter(더하다). 영어 addition."
+        },
+        {
+          "lang": "fr",
+          "word": "sobre",
+          "pos": "adjectif",
+          "ko": "소박한, 절제된",
+          "example": "Le décor est sobre et élégant.",
+          "example_ko": "장식은 소박하고 우아해요.",
+          "note_ko": "사람이 '술을 안 마신'이란 뜻도 있어요. 남녀 동형."
+        },
+        {
+          "lang": "fr",
+          "word": "le patrimoine",
+          "pos": "nom masculin",
+          "ko": "(문화)유산",
+          "example": "Ils défendent le patrimoine de la ville.",
+          "example_ko": "그들은 도시의 문화유산을 지켜요.",
+          "note_ko": "les Journées du patrimoine = 유산의 날(9월 행사). 개인의 재산도 patrimoine."
+        },
+        {
+          "lang": "fr",
+          "word": "infructueux",
+          "pos": "adjectif",
+          "ko": "성과 없는",
+          "example": "Leur recours a été infructueux.",
+          "example_ko": "그들의 소송은 성과가 없었어요.",
+          "note_ko": "여성형 infructueuse. 반대말 fructueux."
+        },
+        {
+          "lang": "fr",
+          "word": "la restauration",
+          "pos": "nom féminin",
+          "ko": "복원",
+          "example": "La restauration a duré cinq ans.",
+          "example_ko": "복원은 5년이 걸렸어요.",
+          "note_ko": "외식업(레스토랑 산업)도 la restauration. 동사 restaurer."
+        },
+        {
+          "lang": "fr",
+          "word": "un héritage",
+          "pos": "nom masculin",
+          "ko": "유산, 상속",
+          "example": "Il veut laisser un héritage durable.",
+          "example_ko": "그는 오래 남을 유산을 남기고 싶어 해요.",
+          "note_ko": "재산 상속과 '정치적·문화적 유산' 모두. 동사 hériter."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'unveil' a statue means to…",
+          "choices": [
+            "show it to the public for the first time",
+            "destroy it",
+            "paint it black"
+          ],
+          "answer": 0,
+          "explain_ko": "unveil = 처음 공개하다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Dévoiler un vitrail », c'est…",
+          "choices": [
+            "le montrer au public pour la première fois",
+            "le casser",
+            "le vendre"
+          ],
+          "answer": 0,
+          "explain_ko": "dévoiler = 공개하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "France 24 (video headline only)",
+          "url": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-07",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-07/2fdd3598bd17d243.mp3",
+            "2026-12-07/4669bb4a9dd5cae8.mp3",
+            "2026-12-07/d27b7a196e42f0f3.mp3"
+          ],
+          "normal": [
+            "2026-12-07/4d5e5dd5b57bac71.mp3",
+            "2026-12-07/0ac81554309491b5.mp3",
+            "2026-12-07/c894e4688c514f14.mp3",
+            "2026-12-07/3aee0e4c4c2a45bd.mp3",
+            "2026-12-07/ff998df5426f5e83.mp3",
+            "2026-12-07/898cd1abe82d7205.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-07/d2afea2c57760c9b.mp3",
+            "2026-12-07/814128ce15559839.mp3",
+            "2026-12-07/2c89fc7567126012.mp3"
+          ],
+          "normal": [
+            "2026-12-07/5b9d2cf1ddbec802.mp3",
+            "2026-12-07/1417d2abb96ed321.mp3",
+            "2026-12-07/c53fc1bbc85501c2.mp3",
+            "2026-12-07/b1a2759754f3d2fb.mp3",
+            "2026-12-07/3fc85244da482bd9.mp3",
+            "2026-12-07/486f1308286f39c9.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-07/9a88d3bb28089e7c.mp3",
+          "2026-12-07/ed6f8f0abbc540e9.mp3",
+          "2026-12-07/3c9fa5074c75ed54.mp3",
+          "2026-12-07/887c00cd928adf3b.mp3",
+          "2026-12-07/1ae65fc93d855441.mp3",
+          "2026-12-07/ce7e4847fd9916c0.mp3",
+          "2026-12-07/f79095a1b27523b6.mp3",
+          "2026-12-07/2a24fca68e479317.mp3",
+          "2026-12-07/e1d7aeaa923aa568.mp3",
+          "2026-12-07/6ffb473ec4d67348.mp3",
+          "2026-12-07/14648a9b4a6dac1a.mp3",
+          "2026-12-07/883d8dfd3946384e.mp3",
+          "2026-12-07/fbfc2cda67ba40dd.mp3",
+          "2026-12-07/1a9b489c34289838.mp3",
+          "2026-12-07/0bfea2113f22dc38.mp3",
+          "2026-12-07/c4820c8955dce922.mp3",
+          "2026-12-07/a74740f8897ee221.mp3",
+          "2026-12-07/1ec648e6bc7d29a4.mp3",
+          "2026-12-07/e976c84b438281b2.mp3",
+          "2026-12-07/cde3df0af9931b80.mp3",
+          "2026-12-07/e98977628eb5740f.mp3",
+          "2026-12-07/4431c62f5cd3445d.mp3",
+          "2026-12-07/e955c3c64be303c5.mp3",
+          "2026-12-07/e3baf2a0246361bb.mp3",
+          "2026-12-07/fe1afc85e8129fc1.mp3",
+          "2026-12-07/656187f3d1a47b74.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.214,
+              0.286,
+              0.429,
+              0.5,
+              0.571,
+              0.643,
+              0.857
+            ],
+            [
+              0.129,
+              0.185,
+              0.298,
+              0.411,
+              0.671,
+              0.718,
+              0.765,
+              0.906
+            ],
+            [
+              0,
+              0.073,
+              0.146,
+              0.219,
+              0.342,
+              0.452,
+              0.671,
+              0.781
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.028,
+              0.056,
+              0.141,
+              0.197,
+              0.225,
+              0.281,
+              0.309,
+              0.394,
+              0.478,
+              0.506,
+              0.563,
+              0.591,
+              0.685,
+              0.711,
+              0.79,
+              0.869,
+              0.921
+            ],
+            [
+              0,
+              0.027,
+              0.055,
+              0.109,
+              0.137,
+              0.164,
+              0.301,
+              0.356,
+              0.383,
+              0.465,
+              0.492,
+              0.52,
+              0.547,
+              0.574,
+              0.656,
+              0.684,
+              0.711,
+              0.738,
+              0.766,
+              0.821,
+              0.915,
+              0.944,
+              0.972
+            ],
+            [
+              0.06,
+              0.08,
+              0.119,
+              0.138,
+              0.158,
+              0.177,
+              0.216,
+              0.255,
+              0.275,
+              0.294,
+              0.314,
+              0.333,
+              0.353,
+              0.372,
+              0.392,
+              0.431,
+              0.489,
+              0.509,
+              0.528,
+              0.587,
+              0.626,
+              0.645,
+              0.704,
+              0.804,
+              0.824,
+              0.844,
+              0.883,
+              0.903,
+              0.962
+            ],
+            [
+              0,
+              0.206,
+              0.253,
+              0.346,
+              0.393,
+              0.486,
+              0.533,
+              0.58,
+              0.626,
+              0.673,
+              0.72,
+              0.767,
+              0.86,
+              0.907,
+              0.953
+            ],
+            [
+              0.068,
+              0.159,
+              0.189,
+              0.22,
+              0.25,
+              0.28,
+              0.341,
+              0.371,
+              0.401,
+              0.432,
+              0.492,
+              0.522,
+              0.632,
+              0.662,
+              0.691,
+              0.75,
+              0.809,
+              0.839
+            ],
+            [
+              0,
+              0.075,
+              0.112,
+              0.149,
+              0.187,
+              0.224,
+              0.373,
+              0.411,
+              0.448,
+              0.56,
+              0.598,
+              0.635,
+              0.71,
+              0.822,
+              0.859
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.223,
+              0.368,
+              0.416,
+              0.513,
+              0.561,
+              0.61,
+              0.706,
+              0.803
+            ],
+            [
+              0.186,
+              0.228,
+              0.313,
+              0.355,
+              0.397,
+              0.657,
+              0.695,
+              0.733,
+              0.808,
+              0.845
+            ],
+            [
+              0.194,
+              0.311,
+              0.37,
+              0.582,
+              0.633,
+              0.684,
+              0.735,
+              0.786
+            ]
+          ],
+          "normal": [
+            [
+              0.076,
+              0.099,
+              0.144,
+              0.189,
+              0.212,
+              0.257,
+              0.325,
+              0.37,
+              0.392,
+              0.415,
+              0.483,
+              0.55,
+              0.573,
+              0.681,
+              0.705,
+              0.754,
+              0.778,
+              0.826,
+              0.899
+            ],
+            [
+              0.044,
+              0.066,
+              0.087,
+              0.129,
+              0.171,
+              0.193,
+              0.214,
+              0.235,
+              0.319,
+              0.341,
+              0.404,
+              0.425,
+              0.446,
+              0.468,
+              0.489,
+              0.51,
+              0.531,
+              0.595,
+              0.616,
+              0.637,
+              0.658,
+              0.679,
+              0.7,
+              0.76,
+              0.789,
+              0.84,
+              0.867,
+              0.894,
+              0.921,
+              0.947
+            ],
+            [
+              0.042,
+              0.059,
+              0.094,
+              0.112,
+              0.129,
+              0.146,
+              0.164,
+              0.199,
+              0.216,
+              0.268,
+              0.286,
+              0.303,
+              0.355,
+              0.373,
+              0.407,
+              0.442,
+              0.477,
+              0.512,
+              0.529,
+              0.581,
+              0.599,
+              0.616,
+              0.668,
+              0.686,
+              0.721,
+              0.8,
+              0.816,
+              0.832,
+              0.864,
+              0.912,
+              0.928
+            ],
+            [
+              0.073,
+              0.104,
+              0.135,
+              0.197,
+              0.228,
+              0.289,
+              0.32,
+              0.351,
+              0.413,
+              0.506,
+              0.536,
+              0.598,
+              0.629,
+              0.691,
+              0.814,
+              0.845
+            ],
+            [
+              0.061,
+              0.087,
+              0.191,
+              0.217,
+              0.269,
+              0.295,
+              0.373,
+              0.399,
+              0.477,
+              0.503,
+              0.555,
+              0.581,
+              0.633,
+              0.658,
+              0.684,
+              0.79,
+              0.822
+            ],
+            [
+              0.067,
+              0.15,
+              0.228,
+              0.251,
+              0.274,
+              0.297,
+              0.32,
+              0.411,
+              0.434,
+              0.457,
+              0.525,
+              0.679,
+              0.702,
+              0.75,
+              0.774,
+              0.821,
+              0.845,
+              0.869
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-07-03",
+      "category": "society",
+      "region": {
+        "country": "GB",
+        "city": "London",
+        "lat": 51.51,
+        "lng": -0.13
+      },
+      "headline": {
+        "en": "UK Confirms Social Media Ban for Under-16s Will Start on 26 May",
+        "ko": "영국, 16세 미만 SNS 금지를 5월 26일부터 시행한다고 확정",
+        "fr": "Le Royaume-Uni confirme l'interdiction des réseaux sociaux aux moins de 16 ans dès le 26 mai"
+      },
+      "hook": {
+        "en": "What if teenagers could not have social media accounts at all?",
+        "ko": "10대가 SNS 계정을 아예 못 갖게 된다면 어떨까요?",
+        "fr": "Et si les adolescents ne pouvaient plus avoir de compte sur les réseaux sociaux ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Children under 16 in the UK cannot use social media from May.",
+            "The rule covers apps like YouTube, Instagram and TikTok.",
+            "The prime minister says it protects children."
+          ],
+          "easy_ko": [
+            "영국에서 16세 미만 어린이는 5월부터 SNS를 쓸 수 없어요.",
+            "유튜브, 인스타그램, 틱톡 같은 앱이 대상이에요.",
+            "총리는 아이들을 지키는 일이라고 말해요."
+          ],
+          "normal": [
+            "Children under 16 in the UK will be barred from having social media accounts from 26 May next year, the government has confirmed.",
+            "Ministers expect the ban to cover platforms such as YouTube, Instagram, TikTok, Snapchat and X, and say it will go further than Australia's.",
+            "The rules will apply to services with an infinite feed or persuasive features such as recommendation algorithms, and the government estimates that 150 to 200 services could be caught.",
+            "Gaming platforms, music and podcast streamers, news publishers and shopping sites are exempt.",
+            "Prime Minister Andy Burnham said the government is giving childhood back to children and putting children before the profits of tech giants.",
+            "Tech companies must work out themselves by the end of April whether they fall within scope, and a further tranche of rules, including overnight curfews as a default for 16- and 17-year-olds, will follow next year."
+          ],
+          "normal_ko": [
+            "영국 정부는 내년 5월 26일부터 16세 미만 어린이가 SNS 계정을 가질 수 없게 된다고 확정했습니다.",
+            "장관들은 유튜브, 인스타그램, 틱톡, 스냅챗, X 같은 플랫폼이 대상일 것으로 보며, 호주보다 더 넓게 적용된다고 말합니다.",
+            "끝없이 이어지는 피드나 추천 알고리즘 같은 '붙잡는 기능'이 있는 서비스가 대상이고, 정부는 150~200개 서비스가 해당될 수 있다고 추정합니다.",
+            "게임 플랫폼, 음악·팟캐스트 스트리밍, 뉴스 매체, 쇼핑 사이트는 제외됩니다.",
+            "앤디 번햄 총리는 정부가 '아이들에게 어린 시절을 돌려주고', 기술 대기업의 이익보다 아이들을 앞에 둔다고 말했습니다.",
+            "기술 기업들은 4월 말까지 자신이 대상인지 스스로 판단해야 하고, 16~17세에 대한 야간 이용 제한(기본값) 등 추가 규칙은 내년에 나옵니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Au Royaume-Uni, les moins de 16 ans n'auront plus de réseaux sociaux dès mai.",
+            "La règle vise des applications comme YouTube, Instagram et TikTok.",
+            "Le Premier ministre dit que cela protège les enfants."
+          ],
+          "normal": [
+            "Les enfants de moins de 16 ans au Royaume-Uni se verront interdire d'avoir un compte sur les réseaux sociaux à partir du 26 mai de l'an prochain, a confirmé le gouvernement.",
+            "Les ministres s'attendent à ce que l'interdiction vise des plateformes comme YouTube, Instagram, TikTok, Snapchat et X, et disent qu'elle ira plus loin que celle de l'Australie.",
+            "Les règles s'appliqueront aux services dotés d'un fil infini ou de fonctions incitatives comme les algorithmes de recommandation, et le gouvernement estime que 150 à 200 services pourraient être concernés.",
+            "Les plateformes de jeux, les services de musique et de podcasts, les éditeurs de presse et les sites de vente en ligne sont exemptés.",
+            "Le Premier ministre Andy Burnham a dit que le gouvernement « rend l'enfance aux enfants » et place les enfants avant les profits des géants de la tech.",
+            "Les entreprises doivent déterminer elles-mêmes d'ici fin avril si elles entrent dans le champ de la loi, et un nouveau volet de règles, dont des couvre-feux nocturnes par défaut pour les 16-17 ans, suivra l'an prochain."
+          ],
+          "normal_ko": [
+            "영국 정부는 내년 5월 26일부터 16세 미만 어린이가 SNS 계정을 가질 수 없게 된다고 확정했습니다.",
+            "장관들은 유튜브, 인스타그램, 틱톡, 스냅챗, X 같은 플랫폼이 대상일 것으로 보며, 호주보다 더 넓게 적용된다고 말합니다.",
+            "끝없이 이어지는 피드나 추천 알고리즘 같은 '붙잡는 기능'이 있는 서비스가 대상이고, 정부는 150~200개 서비스가 해당될 수 있다고 추정합니다.",
+            "게임 플랫폼, 음악·팟캐스트 스트리밍, 뉴스 매체, 쇼핑 사이트는 제외됩니다.",
+            "앤디 번햄 총리는 정부가 '아이들에게 어린 시절을 돌려주고', 기술 대기업의 이익보다 아이들을 앞에 둔다고 말했습니다.",
+            "기술 기업들은 4월 말까지 자신이 대상인지 스스로 판단해야 하고, 16~17세에 대한 야간 이용 제한(기본값) 등 추가 규칙은 내년에 나옵니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "호주는 2025년 12월에 16세 미만 SNS 금지를 먼저 시작했고, 영국은 대상을 더 넓게 잡았어요. 어떤 서비스가 해당하는지는 정부가 아직 정확히 정하지 않았고, 회사들이 4월 말까지 스스로 판단해야 해요. 대상 서비스 수는 Guardian이 최대 150개, BBC가 약 200개로 달라서 둘 다 적었어요. 효과가 있을지, 아이들이 우회하지 않을지는 의견이 갈려요. France 24 원문은 읽지 못했고 제목만 확인했어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "bar",
+          "pos": "verb",
+          "ko": "금지하다, 막다",
+          "example": "Children are barred from entering the site.",
+          "example_ko": "어린이는 그 사이트에 들어갈 수 없어요.",
+          "note_ko": "be barred from ~ing = ~하는 것이 금지되다. 명사로는 '술집, 막대'."
+        },
+        {
+          "lang": "en",
+          "word": "platform",
+          "pos": "noun",
+          "ko": "플랫폼(온라인 서비스)",
+          "example": "Many teenagers use video platforms every day.",
+          "example_ko": "많은 10대가 매일 동영상 플랫폼을 써요.",
+          "note_ko": "기차역의 승강장도 platform. social media platform = SNS 서비스."
+        },
+        {
+          "lang": "en",
+          "word": "infinite",
+          "pos": "adjective",
+          "ko": "끝없는",
+          "example": "The feed seems infinite.",
+          "example_ko": "그 피드는 끝이 없어 보여요.",
+          "note_ko": "infinite scroll = 끝없이 내려가는 화면. 반대말 finite."
+        },
+        {
+          "lang": "en",
+          "word": "persuasive",
+          "pos": "adjective",
+          "ko": "설득력 있는, 마음을 끄는",
+          "example": "The app uses persuasive design to keep users.",
+          "example_ko": "그 앱은 이용자를 붙잡는 설득형 디자인을 써요.",
+          "note_ko": "동사 persuade(설득하다). persuasive features = 계속 쓰게 만드는 기능."
+        },
+        {
+          "lang": "en",
+          "word": "algorithm",
+          "pos": "noun",
+          "ko": "알고리즘",
+          "example": "The algorithm shows you videos you may like.",
+          "example_ko": "알고리즘이 좋아할 만한 영상을 보여 줘요.",
+          "note_ko": "발음 [앨거리듬]. recommendation algorithm = 추천 알고리즘."
+        },
+        {
+          "lang": "en",
+          "word": "estimate",
+          "pos": "verb",
+          "ko": "추정하다",
+          "example": "Officials estimate that 200 services are affected.",
+          "example_ko": "당국은 200개 서비스가 영향을 받는다고 추정해요.",
+          "note_ko": "명사 estimate는 [에스티멋], 동사는 [에스티메이트]."
+        },
+        {
+          "lang": "en",
+          "word": "exempt",
+          "pos": "adjective",
+          "ko": "면제된, 제외된",
+          "example": "News sites are exempt from the rule.",
+          "example_ko": "뉴스 사이트는 그 규칙에서 제외돼요.",
+          "note_ko": "exempt from ~ = ~에서 면제된. 동사로도: exempt A from B."
+        },
+        {
+          "lang": "en",
+          "word": "publisher",
+          "pos": "noun",
+          "ko": "발행인, 출판·언론사",
+          "example": "The publisher releases a daily newspaper.",
+          "example_ko": "그 발행사는 일간지를 내요.",
+          "note_ko": "news publisher = 뉴스 매체. 동사 publish."
+        },
+        {
+          "lang": "en",
+          "word": "profit",
+          "pos": "noun",
+          "ko": "이익, 수익",
+          "example": "The company made a huge profit.",
+          "example_ko": "그 회사는 큰 이익을 냈어요.",
+          "note_ko": "put people before profit = 이익보다 사람을 우선. 형용사 profitable."
+        },
+        {
+          "lang": "en",
+          "word": "scope",
+          "pos": "noun",
+          "ko": "범위",
+          "example": "The new law's scope is very broad.",
+          "example_ko": "새 법의 적용 범위는 아주 넓어요.",
+          "note_ko": "in scope / out of scope = 대상 안 / 밖. within the scope of ~ = ~의 범위 안."
+        },
+        {
+          "lang": "en",
+          "word": "tranche",
+          "pos": "noun",
+          "ko": "(여러 번 중) 한 차례분",
+          "example": "A second tranche of rules will follow.",
+          "example_ko": "두 번째 규칙 묶음이 이어져요.",
+          "note_ko": "프랑스어에서 온 말로 '조각'. 돈·규칙·물량을 나눠서 낼 때."
+        },
+        {
+          "lang": "en",
+          "word": "curfew",
+          "pos": "noun",
+          "ko": "통행 금지, 야간 제한",
+          "example": "Teenagers face a curfew after 10 p.m.",
+          "example_ko": "10대는 밤 10시 이후 제한을 받아요.",
+          "note_ko": "impose a curfew = 야간 통행 금지를 시행하다. 앱 이용 시간 제한에도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "default",
+          "pos": "noun",
+          "ko": "기본값",
+          "example": "The default setting is private.",
+          "example_ko": "기본 설정은 비공개예요.",
+          "note_ko": "as a default = 기본으로. 돈을 못 갚는 '채무 불이행'이란 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "interdire",
+          "pos": "verbe",
+          "ko": "금지하다",
+          "example": "La loi interdit l'accès aux moins de 16 ans.",
+          "example_ko": "그 법은 16세 미만의 접근을 금지해요.",
+          "note_ko": "se voir interdire de + 동사 = ~하는 것이 금지되다. 명사 une interdiction."
+        },
+        {
+          "lang": "fr",
+          "word": "une plateforme",
+          "pos": "nom féminin",
+          "ko": "플랫폼",
+          "example": "Les adolescents utilisent beaucoup cette plateforme.",
+          "example_ko": "10대들이 그 플랫폼을 많이 써요.",
+          "note_ko": "une plateforme de streaming = 스트리밍 서비스."
+        },
+        {
+          "lang": "fr",
+          "word": "infini",
+          "pos": "adjectif",
+          "ko": "끝없는",
+          "example": "Le fil d'actualité semble infini.",
+          "example_ko": "피드는 끝이 없어 보여요.",
+          "note_ko": "à l'infini = 끝없이. 반대말 fini."
+        },
+        {
+          "lang": "fr",
+          "word": "incitatif",
+          "pos": "adjectif",
+          "ko": "부추기는, 유도하는",
+          "example": "Ces fonctions incitatives retiennent les utilisateurs.",
+          "example_ko": "이런 기능은 이용자를 붙잡아 둬요.",
+          "note_ko": "여성형 incitative. 동사 inciter(부추기다)."
+        },
+        {
+          "lang": "fr",
+          "word": "un algorithme",
+          "pos": "nom masculin",
+          "ko": "알고리즘",
+          "example": "L'algorithme propose des vidéos.",
+          "example_ko": "알고리즘이 영상을 추천해요.",
+          "note_ko": "영어 algorithm과 같은 단어. 철자 -ithme에 주의."
+        },
+        {
+          "lang": "fr",
+          "word": "estimer",
+          "pos": "verbe",
+          "ko": "추정하다",
+          "example": "Le gouvernement estime qu'il y a 200 services concernés.",
+          "example_ko": "정부는 200개 서비스가 대상이라고 추정해요.",
+          "note_ko": "'존중하다'란 뜻도 있어요(j'estime ce professeur)."
+        },
+        {
+          "lang": "fr",
+          "word": "exempté",
+          "pos": "adjectif",
+          "ko": "면제된",
+          "example": "Les sites d'information sont exemptés.",
+          "example_ko": "뉴스 사이트는 제외돼요.",
+          "note_ko": "exempté de ~ = ~에서 면제된. 동사 exempter."
+        },
+        {
+          "lang": "fr",
+          "word": "un éditeur",
+          "pos": "nom masculin",
+          "ko": "발행인, 출판사",
+          "example": "L'éditeur publie un journal quotidien.",
+          "example_ko": "그 발행사는 일간지를 내요.",
+          "note_ko": "소프트웨어 개발사도 un éditeur. 여성형 éditrice."
+        },
+        {
+          "lang": "fr",
+          "word": "un profit",
+          "pos": "nom masculin",
+          "ko": "이익",
+          "example": "L'entreprise a réalisé un gros profit.",
+          "example_ko": "그 회사는 큰 이익을 냈어요.",
+          "note_ko": "비슷한 말 un bénéfice. tirer profit de ~ = ~에서 이득을 얻다."
+        },
+        {
+          "lang": "fr",
+          "word": "la portée",
+          "pos": "nom féminin",
+          "ko": "범위, 영향력",
+          "example": "La portée de la loi est très large.",
+          "example_ko": "그 법의 적용 범위는 아주 넓어요.",
+          "note_ko": "à la portée de tous = 누구나 쓸 수 있는. 비슷한 말 le champ."
+        },
+        {
+          "lang": "fr",
+          "word": "un volet",
+          "pos": "nom masculin",
+          "ko": "(여러 부분 중) 한 부분",
+          "example": "Un second volet de mesures suivra.",
+          "example_ko": "두 번째 조치 묶음이 이어져요.",
+          "note_ko": "창문 덧문(volet)이 원래 뜻. 계획·법안의 '한 부분'."
+        },
+        {
+          "lang": "fr",
+          "word": "un couvre-feu",
+          "pos": "nom masculin",
+          "ko": "야간 통행 제한",
+          "example": "Un couvre-feu est imposé la nuit.",
+          "example_ko": "밤에 통행 제한이 시행돼요.",
+          "note_ko": "복수 des couvre-feux. couvrir + feu(불을 덮다)에서 온 말."
+        },
+        {
+          "lang": "fr",
+          "word": "par défaut",
+          "pos": "locution",
+          "ko": "기본으로",
+          "example": "Le profil est privé par défaut.",
+          "example_ko": "프로필은 기본적으로 비공개예요.",
+          "note_ko": "un paramètre par défaut = 기본 설정. 영어 default와 같은 쓰임."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If a service is 'exempt' from a rule, it…",
+          "choices": [
+            "does not have to follow the rule",
+            "must follow it twice",
+            "has been closed"
+          ],
+          "answer": 0,
+          "explain_ko": "exempt = 면제된."
+        },
+        {
+          "lang": "fr",
+          "q": "« Un couvre-feu nocturne » est…",
+          "choices": [
+            "une interdiction de sortir ou d'utiliser la nuit",
+            "une fête de nuit",
+            "un nouveau jeu"
+          ],
+          "answer": 0,
+          "explain_ko": "couvre-feu = 야간 제한."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "France 24 (headline only)",
+          "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-07",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-07/dc8ce4a2747b9734.mp3",
+            "2026-12-07/482adb310174772b.mp3",
+            "2026-12-07/3a68161c0ab2e745.mp3"
+          ],
+          "normal": [
+            "2026-12-07/4d50ef8d5cbd0f4d.mp3",
+            "2026-12-07/181eec803b345844.mp3",
+            "2026-12-07/e727113b0ca27468.mp3",
+            "2026-12-07/6422da445ef777b3.mp3",
+            "2026-12-07/a3496086c413651c.mp3",
+            "2026-12-07/6122ee19f941eeab.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-07/3327b9a6fbed24ca.mp3",
+            "2026-12-07/0dc4b852fdca4f79.mp3",
+            "2026-12-07/86cb7ccbd58b5817.mp3"
+          ],
+          "normal": [
+            "2026-12-07/cca8baf800afd1a7.mp3",
+            "2026-12-07/1b4fa9d67758b604.mp3",
+            "2026-12-07/5911d3a585a2be2f.mp3",
+            "2026-12-07/530a74061dbdfa78.mp3",
+            "2026-12-07/b37ec5a36895cec0.mp3",
+            "2026-12-07/7fe6be99710dfe2e.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-07/5eb06511019272f9.mp3",
+          "2026-12-07/94ab0a1417279e08.mp3",
+          "2026-12-07/b2304811e637a7d7.mp3",
+          "2026-12-07/ab7c16b45c691a72.mp3",
+          "2026-12-07/38732c2f1b617876.mp3",
+          "2026-12-07/7f76617b01e6718d.mp3",
+          "2026-12-07/e4e967c16039bebc.mp3",
+          "2026-12-07/eeac225f0edb3dbe.mp3",
+          "2026-12-07/4ea38ecc7c762f16.mp3",
+          "2026-12-07/416c1a9622e4f4d1.mp3",
+          "2026-12-07/be8bbec08c4ac291.mp3",
+          "2026-12-07/7085d253aeadf7e1.mp3",
+          "2026-12-07/db51af40a1453264.mp3",
+          "2026-12-07/b2e2d2191576e2e2.mp3",
+          "2026-12-07/60cbe9fd1f9f84ce.mp3",
+          "2026-12-07/6aeda9c833f75244.mp3",
+          "2026-12-07/cc3d5e343cafb750.mp3",
+          "2026-12-07/c18a7c3f8b3506c1.mp3",
+          "2026-12-07/2270166f22255497.mp3",
+          "2026-12-07/8c9ee05167a5ab92.mp3",
+          "2026-12-07/2a0e869ca77cf339.mp3",
+          "2026-12-07/850da921fb8e3ecf.mp3",
+          "2026-12-07/c2e596260825c36b.mp3",
+          "2026-12-07/b1d285e3a951cd68.mp3",
+          "2026-12-07/2e9828b401c48a7d.mp3",
+          "2026-12-07/541148c7da29223e.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.096,
+              0.19,
+              0.285,
+              0.38,
+              0.427,
+              0.475,
+              0.522,
+              0.617,
+              0.664,
+              0.759,
+              0.854,
+              0.901
+            ],
+            [
+              0,
+              0.071,
+              0.143,
+              0.286,
+              0.357,
+              0.429,
+              0.571,
+              0.786,
+              0.857
+            ],
+            [
+              0,
+              0.091,
+              0.182,
+              0.455,
+              0.545,
+              0.636,
+              0.818
+            ]
+          ],
+          "normal": [
+            [
+              0.03,
+              0.084,
+              0.139,
+              0.193,
+              0.22,
+              0.248,
+              0.275,
+              0.302,
+              0.329,
+              0.356,
+              0.384,
+              0.438,
+              0.493,
+              0.547,
+              0.602,
+              0.629,
+              0.683,
+              0.71,
+              0.738,
+              0.812,
+              0.832,
+              0.892,
+              0.912
+            ],
+            [
+              0,
+              0.07,
+              0.116,
+              0.14,
+              0.163,
+              0.186,
+              0.233,
+              0.279,
+              0.302,
+              0.326,
+              0.402,
+              0.496,
+              0.559,
+              0.622,
+              0.653,
+              0.73,
+              0.755,
+              0.779,
+              0.804,
+              0.828,
+              0.853,
+              0.902,
+              0.926
+            ],
+            [
+              0.031,
+              0.05,
+              0.069,
+              0.087,
+              0.124,
+              0.143,
+              0.18,
+              0.199,
+              0.217,
+              0.273,
+              0.292,
+              0.31,
+              0.366,
+              0.403,
+              0.422,
+              0.44,
+              0.533,
+              0.616,
+              0.635,
+              0.654,
+              0.711,
+              0.767,
+              0.786,
+              0.824,
+              0.843,
+              0.881,
+              0.918,
+              0.937,
+              0.956
+            ],
+            [
+              0.031,
+              0.118,
+              0.204,
+              0.29,
+              0.333,
+              0.419,
+              0.505,
+              0.549,
+              0.678,
+              0.721,
+              0.807,
+              0.85,
+              0.893
+            ],
+            [
+              0,
+              0.029,
+              0.114,
+              0.171,
+              0.229,
+              0.257,
+              0.286,
+              0.371,
+              0.4,
+              0.457,
+              0.514,
+              0.543,
+              0.571,
+              0.629,
+              0.657,
+              0.714,
+              0.771,
+              0.829,
+              0.857,
+              0.914,
+              0.943,
+              0.971
+            ],
+            [
+              0.026,
+              0.043,
+              0.093,
+              0.11,
+              0.127,
+              0.144,
+              0.177,
+              0.194,
+              0.21,
+              0.227,
+              0.244,
+              0.277,
+              0.311,
+              0.328,
+              0.344,
+              0.378,
+              0.433,
+              0.45,
+              0.467,
+              0.5,
+              0.517,
+              0.534,
+              0.574,
+              0.602,
+              0.631,
+              0.65,
+              0.66,
+              0.67,
+              0.689,
+              0.698,
+              0.717,
+              0.727,
+              0.756,
+              0.802,
+              0.895,
+              0.941
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.1,
+              0.146,
+              0.35,
+              0.385,
+              0.42,
+              0.455,
+              0.525,
+              0.56,
+              0.631,
+              0.666,
+              0.701,
+              0.771,
+              0.841,
+              0.877
+            ],
+            [
+              0.145,
+              0.185,
+              0.225,
+              0.265,
+              0.305,
+              0.465,
+              0.505,
+              0.691,
+              0.807,
+              0.846
+            ],
+            [
+              0.126,
+              0.184,
+              0.3,
+              0.415,
+              0.473,
+              0.531,
+              0.647,
+              0.763,
+              0.821
+            ]
+          ],
+          "normal": [
+            [
+              0.073,
+              0.09,
+              0.125,
+              0.142,
+              0.159,
+              0.177,
+              0.211,
+              0.229,
+              0.246,
+              0.298,
+              0.316,
+              0.35,
+              0.402,
+              0.437,
+              0.454,
+              0.472,
+              0.489,
+              0.506,
+              0.541,
+              0.576,
+              0.593,
+              0.628,
+              0.645,
+              0.68,
+              0.697,
+              0.714,
+              0.732,
+              0.804,
+              0.821,
+              0.873,
+              0.89
+            ],
+            [
+              0.064,
+              0.084,
+              0.123,
+              0.162,
+              0.181,
+              0.2,
+              0.22,
+              0.298,
+              0.317,
+              0.337,
+              0.395,
+              0.415,
+              0.454,
+              0.53,
+              0.605,
+              0.655,
+              0.68,
+              0.747,
+              0.763,
+              0.779,
+              0.796,
+              0.828,
+              0.844,
+              0.861,
+              0.877,
+              0.893,
+              0.909
+            ],
+            [
+              0.038,
+              0.053,
+              0.068,
+              0.129,
+              0.144,
+              0.174,
+              0.205,
+              0.22,
+              0.235,
+              0.281,
+              0.296,
+              0.311,
+              0.341,
+              0.402,
+              0.417,
+              0.432,
+              0.478,
+              0.493,
+              0.603,
+              0.62,
+              0.638,
+              0.69,
+              0.725,
+              0.743,
+              0.777,
+              0.795,
+              0.83,
+              0.865,
+              0.9,
+              0.917
+            ],
+            [
+              0.1,
+              0.121,
+              0.186,
+              0.208,
+              0.261,
+              0.276,
+              0.307,
+              0.323,
+              0.369,
+              0.385,
+              0.4,
+              0.447,
+              0.476,
+              0.565,
+              0.595,
+              0.624,
+              0.654,
+              0.683,
+              0.713,
+              0.742,
+              0.772,
+              0.802,
+              0.831,
+              0.861
+            ],
+            [
+              0.053,
+              0.069,
+              0.101,
+              0.133,
+              0.165,
+              0.197,
+              0.212,
+              0.228,
+              0.244,
+              0.26,
+              0.308,
+              0.324,
+              0.34,
+              0.372,
+              0.388,
+              0.42,
+              0.456,
+              0.489,
+              0.523,
+              0.556,
+              0.623,
+              0.69,
+              0.723,
+              0.79,
+              0.824,
+              0.857,
+              0.89,
+              0.924
+            ],
+            [
+              0.046,
+              0.062,
+              0.109,
+              0.125,
+              0.188,
+              0.236,
+              0.267,
+              0.283,
+              0.314,
+              0.33,
+              0.346,
+              0.362,
+              0.378,
+              0.393,
+              0.409,
+              0.425,
+              0.441,
+              0.502,
+              0.515,
+              0.529,
+              0.556,
+              0.583,
+              0.597,
+              0.622,
+              0.639,
+              0.656,
+              0.706,
+              0.739,
+              0.756,
+              0.79,
+              0.807,
+              0.823,
+              0.874,
+              0.89,
+              0.924,
+              0.941
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-07-04",
+      "category": "science",
+      "region": {
+        "country": "US",
+        "city": "Greenbelt, Maryland",
+        "lat": 39,
+        "lng": -76.85
+      },
+      "headline": {
+        "en": "NASA's New Roman Space Telescope Releases Its First Images of the Universe",
+        "ko": "NASA의 새 로만 우주망원경, 우주의 첫 이미지 공개",
+        "fr": "Le nouveau télescope spatial Roman de la NASA dévoile ses premières images de l'Univers"
+      },
+      "hook": {
+        "en": "What does a telescope see that no screen can fully show?",
+        "ko": "어떤 망원경은 화면으로 다 보여 줄 수 없는 것을 본다고요?",
+        "fr": "Que voit un télescope qu'aucun écran ne peut montrer en entier ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "NASA has a new space telescope called Roman.",
+            "It has sent its first pictures of stars and galaxies.",
+            "It will search for new planets and study the dark parts of space."
+          ],
+          "easy_ko": [
+            "NASA에 로만이라는 새 우주망원경이 있어요.",
+            "로만이 별과 은하의 첫 사진을 보내왔어요.",
+            "새 행성을 찾고 우주의 어두운 부분을 연구할 거예요."
+          ],
+          "normal": [
+            "NASA has released the first images from its new Nancy Grace Roman Space Telescope, just over three months after launch.",
+            "The telescope is named after NASA's first chief astronomer, who is known as the mother of the Hubble Space Telescope.",
+            "Its Wide Field Instrument has a 300-megapixel infrared camera, and in five years it will image more than 50 times as much sky as Hubble has in 30 years.",
+            "The first pictures include a panorama of the Carina Nebula showing about 2.5 million stars, and an image of the Large Magellanic Cloud, our nearest neighbouring galaxy.",
+            "NASA's administrator, Jared Isaacman, said the images are so detailed that no screen on Earth can display them at full resolution.",
+            "The mission will search for exoplanets, which are planets beyond our solar system, and study dark matter and dark energy, which together make up roughly 95 percent of the universe."
+          ],
+          "normal_ko": [
+            "NASA는 새 낸시 그레이스 로만 우주망원경이 발사된 지 석 달 남짓 만에 첫 이미지를 공개했습니다.",
+            "이 망원경은 NASA 최초의 수석 천문학자의 이름을 땄고, 그 사람은 허블 우주망원경의 어머니로 불립니다.",
+            "광시야 장비에 3억 화소 적외선 카메라가 있어, 5년 동안 허블이 30년간 찍은 하늘의 50배가 넘는 영역을 촬영할 예정입니다.",
+            "첫 사진에는 별 약 250만 개가 담긴 용골자리 성운의 파노라마와, 가장 가까운 이웃 은하인 대마젤란은하 이미지가 들어 있습니다.",
+            "NASA의 재러드 아이작먼 국장은 이미지가 너무 세밀해서 지구상의 어떤 화면도 최대 해상도로 보여 줄 수 없다고 말했습니다.",
+            "이 임무는 태양계 밖 행성인 외계 행성을 찾고, 우주의 약 95%를 차지하는 암흑 물질과 암흑 에너지를 연구합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "La NASA a un nouveau télescope spatial, appelé Roman.",
+            "Il a envoyé ses premières images d'étoiles et de galaxies.",
+            "Il cherchera de nouvelles planètes et étudiera les parties sombres de l'espace."
+          ],
+          "normal": [
+            "La NASA a publié les premières images de son nouveau télescope spatial Nancy Grace Roman, un peu plus de trois mois après son lancement.",
+            "Le télescope porte le nom de la première astronome en chef de la NASA, surnommée la mère du télescope spatial Hubble.",
+            "Son instrument à grand champ possède une caméra infrarouge de 300 mégapixels, et en cinq ans il photographiera plus de 50 fois plus de ciel que Hubble en 30 ans.",
+            "Les premières images comprennent un panorama de la nébuleuse de la Carène montrant environ 2,5 millions d'étoiles, et une image du Grand Nuage de Magellan, notre galaxie voisine la plus proche.",
+            "Jared Isaacman, administrateur de la NASA, a dit que les images sont si détaillées qu'aucun écran sur Terre ne peut les afficher en pleine résolution.",
+            "La mission cherchera des exoplanètes, des planètes situées au-delà de notre système solaire, et étudiera la matière noire et l'énergie noire, qui représentent ensemble environ 95 % de l'Univers."
+          ],
+          "normal_ko": [
+            "NASA는 새 낸시 그레이스 로만 우주망원경이 발사된 지 석 달 남짓 만에 첫 이미지를 공개했습니다.",
+            "이 망원경은 NASA 최초의 수석 천문학자의 이름을 땄고, 그 사람은 허블 우주망원경의 어머니로 불립니다.",
+            "광시야 장비에 3억 화소 적외선 카메라가 있어, 5년 동안 허블이 30년간 찍은 하늘의 50배가 넘는 영역을 촬영할 예정입니다.",
+            "첫 사진에는 별 약 250만 개가 담긴 용골자리 성운의 파노라마와, 가장 가까운 이웃 은하인 대마젤란은하 이미지가 들어 있습니다.",
+            "NASA의 재러드 아이작먼 국장은 이미지가 너무 세밀해서 지구상의 어떤 화면도 최대 해상도로 보여 줄 수 없다고 말했습니다.",
+            "이 임무는 태양계 밖 행성인 외계 행성을 찾고, 우주의 약 95%를 차지하는 암흑 물질과 암흑 에너지를 연구합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "허블 우주망원경은 30년 넘게 우주를 찍어 온 유명한 망원경이에요. 로만은 한 번에 훨씬 넓은 하늘을 찍을 수 있는 것이 특징이에요. 암흑 물질과 암흑 에너지는 눈에 보이지 않지만 주변에 미치는 영향으로 존재를 알 수 있는 것들이에요. 이 기사의 숫자(별 약 250만 개, 거리 등)는 BBC와 CBC가 전한 것만 적었어요. France 24 원문은 읽지 못했고 제목만 확인했어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "astronomer",
+          "pos": "noun",
+          "ko": "천문학자",
+          "example": "The astronomer studied distant stars.",
+          "example_ko": "그 천문학자는 먼 별들을 연구했어요.",
+          "note_ko": "astronomy(천문학). 점성술(astrology)과 다름. 발음 [어스트라너머]."
+        },
+        {
+          "lang": "en",
+          "word": "instrument",
+          "pos": "noun",
+          "ko": "관측 장비, 기구",
+          "example": "The telescope carries a powerful instrument.",
+          "example_ko": "그 망원경에는 강력한 장비가 실려 있어요.",
+          "note_ko": "악기도 instrument. 과학 장비·계기를 가리킬 때 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "infrared",
+          "pos": "adjective",
+          "ko": "적외선의",
+          "example": "An infrared camera can see heat.",
+          "example_ko": "적외선 카메라는 열을 볼 수 있어요.",
+          "note_ko": "infra(아래) + red. 눈에 안 보이는 빨강 밖의 빛. 반대로 ultraviolet(자외선)."
+        },
+        {
+          "lang": "en",
+          "word": "image",
+          "pos": "verb",
+          "ko": "촬영하다, 영상으로 얻다",
+          "example": "The telescope will image a huge area of sky.",
+          "example_ko": "그 망원경은 넓은 하늘 영역을 촬영할 거예요.",
+          "note_ko": "명사 '이미지'로 더 흔하지만 과학에선 동사로도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "panorama",
+          "pos": "noun",
+          "ko": "파노라마, 전경",
+          "example": "The photo shows a wide panorama of the valley.",
+          "example_ko": "사진에는 계곡의 넓은 전경이 담겼어요.",
+          "note_ko": "형용사 panoramic. 그리스어 pan(모두) + horama(보이는 것)."
+        },
+        {
+          "lang": "en",
+          "word": "nebula",
+          "pos": "noun",
+          "ko": "성운",
+          "example": "A nebula is a cloud of gas and dust in space.",
+          "example_ko": "성운은 우주의 가스와 먼지 구름이에요.",
+          "note_ko": "복수 nebulae 또는 nebulas. 별이 태어나는 곳이기도 해요."
+        },
+        {
+          "lang": "en",
+          "word": "neighbouring",
+          "pos": "adjective",
+          "ko": "이웃한, 인접한",
+          "example": "They visited a neighbouring country.",
+          "example_ko": "그들은 이웃 나라를 방문했어요.",
+          "note_ko": "미국식 철자 neighboring. 명사 neighbour."
+        },
+        {
+          "lang": "en",
+          "word": "galaxy",
+          "pos": "noun",
+          "ko": "은하",
+          "example": "Our galaxy is called the Milky Way.",
+          "example_ko": "우리 은하는 은하수라고 불려요.",
+          "note_ko": "the Galaxy는 우리 은하. 형용사 galactic."
+        },
+        {
+          "lang": "en",
+          "word": "resolution",
+          "pos": "noun",
+          "ko": "해상도",
+          "example": "The photo has a very high resolution.",
+          "example_ko": "그 사진은 해상도가 아주 높아요.",
+          "note_ko": "'결의, 해결'이란 뜻도 있어요. at full resolution = 최대 해상도로."
+        },
+        {
+          "lang": "en",
+          "word": "exoplanet",
+          "pos": "noun",
+          "ko": "외계 행성",
+          "example": "Scientists have found thousands of exoplanets.",
+          "example_ko": "과학자들은 수천 개의 외계 행성을 발견했어요.",
+          "note_ko": "exo(밖) + planet. 태양계 밖 별을 도는 행성."
+        },
+        {
+          "lang": "en",
+          "word": "dark matter",
+          "pos": "noun",
+          "ko": "암흑 물질",
+          "example": "Dark matter cannot be seen directly.",
+          "example_ko": "암흑 물질은 직접 볼 수 없어요.",
+          "note_ko": "빛을 내지 않지만 중력으로 존재가 드러나요."
+        },
+        {
+          "lang": "en",
+          "word": "dark energy",
+          "pos": "noun",
+          "ko": "암흑 에너지",
+          "example": "Dark energy may explain why the universe is expanding.",
+          "example_ko": "암흑 에너지는 우주가 팽창하는 이유를 설명할지도 몰라요.",
+          "note_ko": "dark matter와 다른 것. 우주를 더 빨리 팽창시키는 힘으로 추정."
+        },
+        {
+          "lang": "en",
+          "word": "make up",
+          "pos": "phrasal verb",
+          "ko": "(비율을) 차지하다, 구성하다",
+          "example": "Women make up half of the team.",
+          "example_ko": "여성이 팀의 절반을 차지해요.",
+          "note_ko": "make up은 '화장하다·화해하다·꾸며내다'란 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "un astronome",
+          "pos": "nom masculin",
+          "ko": "천문학자",
+          "example": "L'astronome observe les étoiles.",
+          "example_ko": "천문학자가 별을 관측해요.",
+          "note_ko": "여성은 une astronome(남녀 동형). 점성술사는 un astrologue."
+        },
+        {
+          "lang": "fr",
+          "word": "un instrument",
+          "pos": "nom masculin",
+          "ko": "관측 장비, 악기",
+          "example": "Le télescope porte un instrument puissant.",
+          "example_ko": "망원경에는 강력한 장비가 실려 있어요.",
+          "note_ko": "un instrument de musique = 악기. 과학 장비에도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "infrarouge",
+          "pos": "adjectif",
+          "ko": "적외선의",
+          "example": "Une caméra infrarouge voit la chaleur.",
+          "example_ko": "적외선 카메라는 열을 봐요.",
+          "note_ko": "남녀 동형. 반대 ultraviolet."
+        },
+        {
+          "lang": "fr",
+          "word": "photographier",
+          "pos": "verbe",
+          "ko": "촬영하다",
+          "example": "Le télescope va photographier le ciel.",
+          "example_ko": "망원경은 하늘을 촬영할 거예요.",
+          "note_ko": "명사 une photographie. 줄여서 une photo."
+        },
+        {
+          "lang": "fr",
+          "word": "un panorama",
+          "pos": "nom masculin",
+          "ko": "파노라마, 전경",
+          "example": "On voit un large panorama de la vallée.",
+          "example_ko": "계곡의 넓은 전경이 보여요.",
+          "note_ko": "형용사 panoramique."
+        },
+        {
+          "lang": "fr",
+          "word": "une nébuleuse",
+          "pos": "nom féminin",
+          "ko": "성운",
+          "example": "Une nébuleuse est un nuage de gaz et de poussière.",
+          "example_ko": "성운은 가스와 먼지 구름이에요.",
+          "note_ko": "la nébuleuse de la Carène = 용골자리 성운."
+        },
+        {
+          "lang": "fr",
+          "word": "voisin",
+          "pos": "adjectif",
+          "ko": "이웃한",
+          "example": "Nous avons visité un pays voisin.",
+          "example_ko": "우리는 이웃 나라를 방문했어요.",
+          "note_ko": "여성형 voisine. 명사 un voisin(이웃 사람)."
+        },
+        {
+          "lang": "fr",
+          "word": "une galaxie",
+          "pos": "nom féminin",
+          "ko": "은하",
+          "example": "Notre galaxie s'appelle la Voie lactée.",
+          "example_ko": "우리 은하는 은하수라고 해요.",
+          "note_ko": "la Voie lactée = 은하수(우유 길)."
+        },
+        {
+          "lang": "fr",
+          "word": "la résolution",
+          "pos": "nom féminin",
+          "ko": "해상도",
+          "example": "La photo a une très haute résolution.",
+          "example_ko": "그 사진은 해상도가 아주 높아요.",
+          "note_ko": "'결심, 해결'이란 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "une exoplanète",
+          "pos": "nom féminin",
+          "ko": "외계 행성",
+          "example": "On a découvert des milliers d'exoplanètes.",
+          "example_ko": "수천 개의 외계 행성이 발견됐어요.",
+          "note_ko": "exo-(밖) + planète."
+        },
+        {
+          "lang": "fr",
+          "word": "la matière noire",
+          "pos": "nom féminin",
+          "ko": "암흑 물질",
+          "example": "La matière noire est invisible.",
+          "example_ko": "암흑 물질은 보이지 않아요.",
+          "note_ko": "noir(검은)을 써서 '어두운'을 나타내요."
+        },
+        {
+          "lang": "fr",
+          "word": "l'énergie noire",
+          "pos": "nom féminin",
+          "ko": "암흑 에너지",
+          "example": "L'énergie noire accélère l'expansion de l'Univers.",
+          "example_ko": "암흑 에너지는 우주 팽창을 가속해요.",
+          "note_ko": "matière noire와 구별. 영어 dark energy."
+        },
+        {
+          "lang": "fr",
+          "word": "représenter",
+          "pos": "verbe",
+          "ko": "(비율을) 차지하다, 나타내다",
+          "example": "Ces éléments représentent 95 % de l'Univers.",
+          "example_ko": "이 요소들이 우주의 95%를 차지해요.",
+          "note_ko": "'대표하다·상연하다'란 뜻도 있어요. 명사 une représentation."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "An 'exoplanet' is a planet…",
+          "choices": [
+            "outside our solar system",
+            "inside the Sun",
+            "made of ice only"
+          ],
+          "answer": 0,
+          "explain_ko": "exoplanet = 태양계 밖 행성."
+        },
+        {
+          "lang": "fr",
+          "q": "Une « exoplanète » est une planète…",
+          "choices": [
+            "située hors du système solaire",
+            "située dans le Soleil",
+            "faite de glace"
+          ],
+          "answer": 0,
+          "explain_ko": "exoplanète = 외계 행성."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/science/nancy-grace-roman-first-images-9.7450875",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+          "accessed": "2026-12-07"
+        },
+        {
+          "name": "France 24 (headline only)",
+          "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-07",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-07/817b696cc3d219dd.mp3",
+            "2026-12-07/c9af21bdaeb90b23.mp3",
+            "2026-12-07/632d7322d428d6dc.mp3"
+          ],
+          "normal": [
+            "2026-12-07/1eaeba48b14b0546.mp3",
+            "2026-12-07/704dd4ea9d6239cb.mp3",
+            "2026-12-07/62ad6cef10b73fd3.mp3",
+            "2026-12-07/9f0b3e702db69843.mp3",
+            "2026-12-07/a81b8e7b32f77f7c.mp3",
+            "2026-12-07/233503d709fbe832.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-07/1ebf9ec230842f6c.mp3",
+            "2026-12-07/b22fb512e2deb462.mp3",
+            "2026-12-07/6a8086e4b7eae032.mp3"
+          ],
+          "normal": [
+            "2026-12-07/573d0ce47e22d53c.mp3",
+            "2026-12-07/1b71a65dad99b7bd.mp3",
+            "2026-12-07/1fcfffe2ceff4ce9.mp3",
+            "2026-12-07/b18d551a47566bb3.mp3",
+            "2026-12-07/8b9eb0c83c2852df.mp3",
+            "2026-12-07/1ea5798f33eb8519.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-07/bd93c52e508f8ecb.mp3",
+          "2026-12-07/ae7e6b2475ea33d0.mp3",
+          "2026-12-07/595cf7ab112add8f.mp3",
+          "2026-12-07/9da0b7ca3f064f5e.mp3",
+          "2026-12-07/1de0507478977f6b.mp3",
+          "2026-12-07/c3a30d9dbea037ea.mp3",
+          "2026-12-07/cb3c837b9e632ab2.mp3",
+          "2026-12-07/af09e6c2ae14f51a.mp3",
+          "2026-12-07/f6082f8d38c789ce.mp3",
+          "2026-12-07/d4c70cfca1871328.mp3",
+          "2026-12-07/40528d6a386e3f49.mp3",
+          "2026-12-07/e89b1199b95c9092.mp3",
+          "2026-12-07/6e8b5704c97195c2.mp3",
+          "2026-12-07/e6c76e00c9417914.mp3",
+          "2026-12-07/64cedfda356067a3.mp3",
+          "2026-12-07/2198397fecfd15bd.mp3",
+          "2026-12-07/528868e65a2facd0.mp3",
+          "2026-12-07/9621fd558c5d1380.mp3",
+          "2026-12-07/d8264d30b1d377ee.mp3",
+          "2026-12-07/4f582793df28efa1.mp3",
+          "2026-12-07/1b08be5c9459ddff.mp3",
+          "2026-12-07/6dc8741b824c3dac.mp3",
+          "2026-12-07/2a667554914bcaf3.mp3",
+          "2026-12-07/1fe9fa54b1c7cef2.mp3",
+          "2026-12-07/fa70f02c2fdd5aff.mp3",
+          "2026-12-07/8bd904d6a8c303d5.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.213,
+              0.332,
+              0.391,
+              0.451,
+              0.51,
+              0.57,
+              0.748,
+              0.808
+            ],
+            [
+              0.14,
+              0.2,
+              0.26,
+              0.321,
+              0.381,
+              0.441,
+              0.562,
+              0.622,
+              0.682,
+              0.743
+            ],
+            [
+              0.107,
+              0.164,
+              0.221,
+              0.278,
+              0.335,
+              0.392,
+              0.505,
+              0.562,
+              0.676,
+              0.733,
+              0.79,
+              0.847,
+              0.904
+            ]
+          ],
+          "normal": [
+            [
+              0.035,
+              0.094,
+              0.123,
+              0.182,
+              0.212,
+              0.241,
+              0.3,
+              0.329,
+              0.359,
+              0.388,
+              0.447,
+              0.477,
+              0.536,
+              0.565,
+              0.696,
+              0.727,
+              0.79,
+              0.821,
+              0.852,
+              0.915
+            ],
+            [
+              0.051,
+              0.081,
+              0.17,
+              0.2,
+              0.229,
+              0.289,
+              0.348,
+              0.378,
+              0.408,
+              0.557,
+              0.585,
+              0.613,
+              0.641,
+              0.669,
+              0.697,
+              0.753,
+              0.781,
+              0.809,
+              0.837,
+              0.865
+            ],
+            [
+              0.032,
+              0.056,
+              0.08,
+              0.104,
+              0.177,
+              0.201,
+              0.225,
+              0.321,
+              0.369,
+              0.476,
+              0.497,
+              0.518,
+              0.539,
+              0.561,
+              0.582,
+              0.603,
+              0.645,
+              0.666,
+              0.687,
+              0.729,
+              0.75,
+              0.771,
+              0.792,
+              0.813,
+              0.834,
+              0.855,
+              0.876,
+              0.897,
+              0.94
+            ],
+            [
+              0,
+              0.016,
+              0.032,
+              0.064,
+              0.096,
+              0.112,
+              0.176,
+              0.192,
+              0.207,
+              0.255,
+              0.303,
+              0.335,
+              0.367,
+              0.399,
+              0.431,
+              0.459,
+              0.484,
+              0.509,
+              0.559,
+              0.584,
+              0.609,
+              0.634,
+              0.733,
+              0.758,
+              0.783,
+              0.833,
+              0.907
+            ],
+            [
+              0.067,
+              0.122,
+              0.259,
+              0.286,
+              0.369,
+              0.396,
+              0.424,
+              0.479,
+              0.506,
+              0.533,
+              0.588,
+              0.616,
+              0.643,
+              0.671,
+              0.698,
+              0.726,
+              0.753,
+              0.808,
+              0.835,
+              0.863,
+              0.89
+            ],
+            [
+              0.035,
+              0.053,
+              0.09,
+              0.109,
+              0.127,
+              0.146,
+              0.249,
+              0.266,
+              0.284,
+              0.32,
+              0.338,
+              0.356,
+              0.392,
+              0.466,
+              0.482,
+              0.516,
+              0.532,
+              0.565,
+              0.582,
+              0.599,
+              0.667,
+              0.684,
+              0.738,
+              0.755,
+              0.773,
+              0.809,
+              0.844,
+              0.88,
+              0.898,
+              0.915
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.123,
+              0.166,
+              0.253,
+              0.297,
+              0.34,
+              0.427,
+              0.558,
+              0.705,
+              0.838
+            ],
+            [
+              0.135,
+              0.184,
+              0.234,
+              0.333,
+              0.383,
+              0.482,
+              0.582,
+              0.681,
+              0.731,
+              0.781
+            ],
+            [
+              0.099,
+              0.139,
+              0.26,
+              0.3,
+              0.381,
+              0.461,
+              0.501,
+              0.662,
+              0.703,
+              0.783,
+              0.823,
+              0.864
+            ]
+          ],
+          "normal": [
+            [
+              0.071,
+              0.087,
+              0.119,
+              0.134,
+              0.166,
+              0.182,
+              0.214,
+              0.246,
+              0.262,
+              0.278,
+              0.31,
+              0.358,
+              0.39,
+              0.422,
+              0.437,
+              0.507,
+              0.544,
+              0.581,
+              0.617,
+              0.654,
+              0.691,
+              0.727,
+              0.801,
+              0.838
+            ],
+            [
+              0.076,
+              0.099,
+              0.17,
+              0.194,
+              0.217,
+              0.241,
+              0.264,
+              0.288,
+              0.335,
+              0.406,
+              0.429,
+              0.453,
+              0.476,
+              0.5,
+              0.602,
+              0.685,
+              0.713,
+              0.741,
+              0.769,
+              0.852,
+              0.908
+            ],
+            [
+              0.049,
+              0.067,
+              0.103,
+              0.121,
+              0.14,
+              0.158,
+              0.194,
+              0.212,
+              0.266,
+              0.321,
+              0.339,
+              0.375,
+              0.5,
+              0.517,
+              0.533,
+              0.549,
+              0.566,
+              0.582,
+              0.663,
+              0.68,
+              0.696,
+              0.729,
+              0.745,
+              0.761,
+              0.778,
+              0.794,
+              0.81,
+              0.827,
+              0.843,
+              0.876
+            ],
+            [
+              0.065,
+              0.078,
+              0.104,
+              0.129,
+              0.155,
+              0.168,
+              0.219,
+              0.232,
+              0.245,
+              0.283,
+              0.296,
+              0.309,
+              0.334,
+              0.36,
+              0.398,
+              0.424,
+              0.449,
+              0.501,
+              0.523,
+              0.546,
+              0.59,
+              0.613,
+              0.635,
+              0.657,
+              0.68,
+              0.746,
+              0.769,
+              0.836,
+              0.88,
+              0.903,
+              0.925
+            ],
+            [
+              0.062,
+              0.114,
+              0.222,
+              0.305,
+              0.321,
+              0.338,
+              0.399,
+              0.417,
+              0.435,
+              0.453,
+              0.47,
+              0.506,
+              0.524,
+              0.542,
+              0.595,
+              0.631,
+              0.666,
+              0.684,
+              0.702,
+              0.72,
+              0.738,
+              0.755,
+              0.809,
+              0.827,
+              0.844
+            ],
+            [
+              0.033,
+              0.049,
+              0.081,
+              0.13,
+              0.146,
+              0.247,
+              0.262,
+              0.294,
+              0.325,
+              0.372,
+              0.387,
+              0.403,
+              0.434,
+              0.5,
+              0.515,
+              0.573,
+              0.587,
+              0.616,
+              0.631,
+              0.645,
+              0.689,
+              0.732,
+              0.747,
+              0.791,
+              0.821,
+              0.866,
+              0.895,
+              0.91,
+              0.925
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}
