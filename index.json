@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-08",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-08-01",
+          "ko": "뉴욕 지하철 요리사 폭행 사망, 용의자 혐의 살인으로 상향",
+          "en": "Charges Upgraded to Murder in Fatal New York Subway Beating of Chef Liang Jie Cai",
+          "fr": "New York : les chefs d'accusation requalifiés en meurtre après la mort du cuisinier Liang Jie Cai dans le métro",
+          "category": "crime",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-08-02",
+          "ko": "호주우정공사 고객 500만 명 정보 유출, 울워스는 온라인 매장 중단",
+          "en": "Australia Post Says Five Million Customers Hit by Data Breach as Woolworths Shuts Online Shop",
+          "fr": "Australia Post : cinq millions de clients touchés par une fuite de données ; Woolworths ferme sa boutique en ligne",
+          "category": "technology",
+          "country": "AU"
+        },
+        {
+          "id": "2026-12-08-03",
+          "ko": "독일 극우 AfD, 2차대전 이후 처음으로 주 정부 수반 자리 차지",
+          "en": "Far Right Takes Power in a German State for the First Time Since World War Two",
+          "fr": "Allemagne : l'extrême droite prend la tête d'un Land pour la première fois depuis la Seconde Guerre mondiale",
+          "category": "politics",
+          "country": "DE"
+        },
+        {
+          "id": "2026-12-08-04",
+          "ko": "마크롱, EPR2 원자로 8기 추가 건설 발표… 부지 4곳 공개",
+          "en": "Macron Announces Eight More EPR2 Nuclear Reactors and Names Four Sites",
+          "fr": "Nucléaire : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires et dévoile les sites retenus",
+          "category": "economy",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "count": 4,
       "headlines": [
@@ -1586,6 +1624,6 @@
       ]
     }
   ],
-  "latest": "2026-12-07",
-  "updated_at": "2026-12-08T00:37:34.923Z"
+  "latest": "2026-12-08",
+  "updated_at": "2026-12-08T13:36:42.015Z"
 }
