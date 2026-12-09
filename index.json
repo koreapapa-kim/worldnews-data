@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-09",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-09-01",
+          "ko": "연준 금리 인상 예상… 트럼프는 인하 압박",
+          "en": "Fed Expected to Raise Interest Rates as Trump Pushes for a Cut",
+          "fr": "La Fed devrait relever ses taux malgré la pression de Trump pour une baisse",
+          "category": "economy",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-09-02",
+          "ko": "Anthropic, 암호 해독 방법 개발에 Claude 사용 금지",
+          "en": "Anthropic Bars Claude AI From Being Used to Break Encryption",
+          "fr": "Anthropic interdit l'usage de Claude pour casser le chiffrement",
+          "category": "technology",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-09-03",
+          "ko": "프랑스 정부, 예산 일부 강행 처리… 불신임 동의안 이어져",
+          "en": "French Government Forces Through Part of the Budget, Triggering No-Confidence Motions",
+          "fr": "Budget : le gouvernement déclenche le 49.3, deux motions de censure déposées",
+          "category": "politics",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-09-04",
+          "ko": "에티오피아서 약 260만 년 전 코끼리 해체 흔적 발견… 가장 오래된 사례",
+          "en": "Oldest Known Elephant Butchery Found in Ethiopia, About 2.6 Million Years Old",
+          "fr": "Éthiopie : la plus ancienne trace connue de dépeçage d'éléphant, vieille de 2,6 millions d'années",
+          "category": "science",
+          "country": "ET"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "count": 4,
       "headlines": [
@@ -1624,6 +1662,6 @@
       ]
     }
   ],
-  "latest": "2026-12-08",
-  "updated_at": "2026-12-08T13:36:42.015Z"
+  "latest": "2026-12-09",
+  "updated_at": "2026-12-09T16:50:10.192Z"
 }

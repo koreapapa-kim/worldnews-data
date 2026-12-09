@@ -1,0 +1,3360 @@
+{
+  "schema": 1,
+  "date": "2026-12-09",
+  "stories": [
+    {
+      "id": "2026-12-09-01",
+      "category": "economy",
+      "region": {
+        "country": "US",
+        "city": "Washington, DC",
+        "lat": 38.89,
+        "lng": -77.04
+      },
+      "headline": {
+        "en": "Fed Expected to Raise Interest Rates as Trump Pushes for a Cut",
+        "ko": "연준 금리 인상 예상… 트럼프는 인하 압박",
+        "fr": "La Fed devrait relever ses taux malgré la pression de Trump pour une baisse"
+      },
+      "hook": {
+        "en": "Can a president order the central bank to cut interest rates?",
+        "ko": "대통령이 중앙은행에 금리를 내리라고 명령할 수 있을까요?",
+        "fr": "Un président peut-il ordonner à la banque centrale de baisser les taux ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The US central bank may raise interest rates this week.",
+            "President Trump wants lower rates instead.",
+            "Many people say a central bank should decide on its own."
+          ],
+          "easy_ko": [
+            "미국 중앙은행이 이번 주에 금리를 올릴 수 있어요.",
+            "트럼프 대통령은 대신 금리를 내리길 원해요.",
+            "많은 사람이 중앙은행이 스스로 결정해야 한다고 말해요."
+          ],
+          "normal": [
+            "The US Federal Reserve is widely expected to raise interest rates by a quarter of a percentage point on Wednesday, as inflation remains well above its 2 percent target.",
+            "President Donald Trump has called the current rates ridiculous and very unfair, saying high borrowing costs make it harder for the government to repay its debt.",
+            "He has also claimed there is no inflation, although the headline rate is almost double the Fed's target.",
+            "According to reports by CNBC and the Wall Street Journal, Trump's executive assistant, Natalie Harp, emailed members of the Fed's board over the weekend urging them to cut rates.",
+            "It is the latest in a series of clashes between the White House and the independent central bank, and Trump has also repeatedly tried to fire the Fed governor Lisa Cook over allegations that she denies.",
+            "The Fed's decision was still pending when these reports were published."
+          ],
+          "normal_ko": [
+            "미국 연방준비제도는 인플레이션이 목표치 2%를 한참 웃돌고 있어 수요일에 금리를 0.25%포인트 올릴 것으로 널리 예상됩니다.",
+            "도널드 트럼프 대통령은 현재 금리가 터무니없고 매우 불공정하다고 말했고, 높은 차입 비용이 정부의 빚 상환을 더 어렵게 한다고 했습니다.",
+            "그는 인플레이션이 없다고도 주장했지만, 공식 상승률은 연준 목표치의 거의 두 배입니다.",
+            "CNBC와 월스트리트저널 보도에 따르면 트럼프의 비서 나탈리 하프가 주말에 연준 이사들에게 금리를 내리라고 촉구하는 이메일을 보냈습니다.",
+            "백악관과 독립적인 중앙은행 사이의 또 하나의 충돌이고, 트럼프는 리사 쿡 연준 이사도 의혹을 이유로 여러 차례 해임하려 했지만 쿡 이사는 이를 부인합니다.",
+            "이 보도가 나올 때까지 연준의 결정은 아직 발표되지 않았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "La banque centrale américaine pourrait relever ses taux cette semaine.",
+            "Le président Trump veut plutôt des taux plus bas.",
+            "Beaucoup disent qu'une banque centrale doit décider seule."
+          ],
+          "normal": [
+            "La Réserve fédérale américaine devrait largement relever ses taux d'un quart de point mercredi, car l'inflation reste bien au-dessus de son objectif de 2 %.",
+            "Le président Donald Trump a jugé les taux actuels ridicules et très injustes, expliquant que le coût élevé de l'emprunt rend plus difficile le remboursement de la dette de l'État.",
+            "Il a aussi affirmé qu'il n'y avait pas d'inflation, alors que le taux annoncé est presque le double de l'objectif de la Fed.",
+            "Selon des informations de CNBC et du Wall Street Journal, l'assistante exécutive de Trump, Natalie Harp, a envoyé un courriel aux membres du conseil de la Fed pendant le week-end pour les presser de baisser les taux.",
+            "C'est le dernier d'une série d'affrontements entre la Maison-Blanche et la banque centrale indépendante, et Trump a aussi tenté à plusieurs reprises de limoger la gouverneure Lisa Cook, visée par des accusations qu'elle conteste.",
+            "La décision de la Fed était encore en suspens à la publication de ces informations."
+          ],
+          "normal_ko": [
+            "미국 연방준비제도는 인플레이션이 목표치 2%를 한참 웃돌고 있어 수요일에 금리를 0.25%포인트 올릴 것으로 널리 예상됩니다.",
+            "도널드 트럼프 대통령은 현재 금리가 터무니없고 매우 불공정하다고 말했고, 높은 차입 비용이 정부의 빚 상환을 더 어렵게 한다고 했습니다.",
+            "그는 인플레이션이 없다고도 주장했지만, 공식 상승률은 연준 목표치의 거의 두 배입니다.",
+            "CNBC와 월스트리트저널 보도에 따르면 트럼프의 비서 나탈리 하프가 주말에 연준 이사들에게 금리를 내리라고 촉구하는 이메일을 보냈습니다.",
+            "백악관과 독립적인 중앙은행 사이의 또 하나의 충돌이고, 트럼프는 리사 쿡 연준 이사도 의혹을 이유로 여러 차례 해임하려 했지만 쿡 이사는 이를 부인합니다.",
+            "이 보도가 나올 때까지 연준의 결정은 아직 발표되지 않았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "금리는 돈을 빌릴 때 드는 비용이고, 저축할 때 받는 이자의 기준이기도 해요. 연준은 물가가 너무 오르면 금리를 올려 소비와 대출을 줄이려 해요. 대통령이 낮추라고 해도 연준은 독립적으로 결정하는 것이 원칙이라서 이런 압박이 논란이 돼요. 보좌관의 이메일은 CNBC·월스트리트저널 보도를 두 매체가 전한 것이고, 인플레이션 숫자는 매체마다 달라 구체 수치는 적지 않았어요. 기사 작성 때는 연준의 결정이 나오기 전이었어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "percentage point",
+          "pos": "noun",
+          "ko": "퍼센트포인트(%p)",
+          "example": "Rates rose by a quarter of a percentage point.",
+          "example_ko": "금리가 0.25%포인트 올랐어요.",
+          "note_ko": "3%에서 4%가 되면 1퍼센트포인트 상승(33% 상승과 다름)."
+        },
+        {
+          "lang": "en",
+          "word": "inflation",
+          "pos": "noun",
+          "ko": "물가 상승(인플레이션)",
+          "example": "Inflation is higher than the target.",
+          "example_ko": "물가 상승률이 목표보다 높아요.",
+          "note_ko": "headline inflation = 전체 물가 상승률. 반대는 deflation."
+        },
+        {
+          "lang": "en",
+          "word": "target",
+          "pos": "noun",
+          "ko": "목표(치)",
+          "example": "The bank has a 2 percent inflation target.",
+          "example_ko": "그 은행은 물가 목표가 2%예요.",
+          "note_ko": "동사로는 '겨냥하다'. meet / miss a target = 목표를 달성하다 / 놓치다."
+        },
+        {
+          "lang": "en",
+          "word": "ridiculous",
+          "pos": "adjective",
+          "ko": "터무니없는",
+          "example": "He called the price ridiculous.",
+          "example_ko": "그는 그 가격이 터무니없다고 했어요.",
+          "note_ko": "비슷한 말 absurd. 강한 비난 표현."
+        },
+        {
+          "lang": "en",
+          "word": "borrowing costs",
+          "pos": "noun",
+          "ko": "차입 비용(대출 이자 부담)",
+          "example": "Higher borrowing costs hurt small firms.",
+          "example_ko": "차입 비용이 오르면 소기업이 힘들어져요.",
+          "note_ko": "borrow = 빌리다. 반대로 lend = 빌려주다."
+        },
+        {
+          "lang": "en",
+          "word": "repay",
+          "pos": "verb",
+          "ko": "(빚을) 갚다",
+          "example": "They must repay the loan in five years.",
+          "example_ko": "그들은 5년 안에 대출을 갚아야 해요.",
+          "note_ko": "pay back과 같은 뜻. 명사 repayment."
+        },
+        {
+          "lang": "en",
+          "word": "urge",
+          "pos": "verb",
+          "ko": "강하게 촉구하다",
+          "example": "Experts urged the bank to wait.",
+          "example_ko": "전문가들은 은행에 기다리라고 촉구했어요.",
+          "note_ko": "urge A to + 동사. 명사로도 '충동'."
+        },
+        {
+          "lang": "en",
+          "word": "clash",
+          "pos": "noun",
+          "ko": "충돌, 대립",
+          "example": "It was the latest clash between the two sides.",
+          "example_ko": "양측 사이의 또 하나의 충돌이었어요.",
+          "note_ko": "동사로도: the two leaders clashed. 의견·일정이 '겹치다'도 clash."
+        },
+        {
+          "lang": "en",
+          "word": "independent",
+          "pos": "adjective",
+          "ko": "독립적인",
+          "example": "The central bank is independent of the government.",
+          "example_ko": "중앙은행은 정부로부터 독립적이에요.",
+          "note_ko": "independent of ~ = ~로부터 독립된. 명사 independence."
+        },
+        {
+          "lang": "en",
+          "word": "central bank",
+          "pos": "noun",
+          "ko": "중앙은행",
+          "example": "The central bank sets key interest rates.",
+          "example_ko": "중앙은행이 기준 금리를 정해요.",
+          "note_ko": "미국은 the Federal Reserve(the Fed), 영국은 the Bank of England."
+        },
+        {
+          "lang": "en",
+          "word": "fire",
+          "pos": "verb",
+          "ko": "해임하다",
+          "example": "The president tried to fire the governor.",
+          "example_ko": "대통령은 그 총재를 해임하려 했어요.",
+          "note_ko": "'불'과 같은 단어. 격식 있는 말은 dismiss."
+        },
+        {
+          "lang": "en",
+          "word": "allegation",
+          "pos": "noun",
+          "ko": "(증거 없는) 주장·의혹",
+          "example": "She denies the allegations.",
+          "example_ko": "그녀는 그 의혹을 부인해요.",
+          "note_ko": "make / deny an allegation. 사실로 확정된 것이 아니라는 뉘앙스."
+        },
+        {
+          "lang": "en",
+          "word": "pending",
+          "pos": "adjective",
+          "ko": "결정을 기다리는, 계류 중인",
+          "example": "The decision is still pending.",
+          "example_ko": "결정은 아직 나오지 않았어요.",
+          "note_ko": "pending approval(승인 대기 중). 전치사로 '~까지'란 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "un point de pourcentage",
+          "pos": "nom masculin",
+          "ko": "퍼센트포인트",
+          "example": "Les taux ont augmenté d'un quart de point.",
+          "example_ko": "금리가 0.25포인트 올랐어요.",
+          "note_ko": "줄여서 un point. 3 %에서 4 %는 +1 point."
+        },
+        {
+          "lang": "fr",
+          "word": "l'inflation",
+          "pos": "nom féminin",
+          "ko": "물가 상승",
+          "example": "L'inflation reste élevée.",
+          "example_ko": "물가 상승률이 높아요.",
+          "note_ko": "반대 la déflation. 동사 gonfler도 비유로."
+        },
+        {
+          "lang": "fr",
+          "word": "un objectif",
+          "pos": "nom masculin",
+          "ko": "목표",
+          "example": "L'objectif d'inflation est de 2 %.",
+          "example_ko": "물가 목표는 2%예요.",
+          "note_ko": "atteindre un objectif = 목표를 달성하다. 군사 '표적'도 un objectif."
+        },
+        {
+          "lang": "fr",
+          "word": "ridicule",
+          "pos": "adjectif",
+          "ko": "터무니없는",
+          "example": "Il juge ce taux ridicule.",
+          "example_ko": "그는 그 금리가 터무니없다고 봐요.",
+          "note_ko": "남녀 동형. 비슷한 말 absurde."
+        },
+        {
+          "lang": "fr",
+          "word": "le coût de l'emprunt",
+          "pos": "nom masculin",
+          "ko": "차입 비용",
+          "example": "Le coût de l'emprunt a augmenté.",
+          "example_ko": "차입 비용이 올랐어요.",
+          "note_ko": "emprunter = 빌리다, prêter = 빌려주다."
+        },
+        {
+          "lang": "fr",
+          "word": "rembourser",
+          "pos": "verbe",
+          "ko": "갚다, 환불하다",
+          "example": "Il faut rembourser la dette.",
+          "example_ko": "빚을 갚아야 해요.",
+          "note_ko": "명사 le remboursement. 환불에도 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "presser",
+          "pos": "verbe",
+          "ko": "재촉하다",
+          "example": "Ils pressent la banque de baisser les taux.",
+          "example_ko": "그들은 은행에 금리를 내리라고 재촉해요.",
+          "note_ko": "presser qqn de + 동사원형. 과즙을 '짜다'도 presser."
+        },
+        {
+          "lang": "fr",
+          "word": "un affrontement",
+          "pos": "nom masculin",
+          "ko": "충돌, 대립",
+          "example": "C'est un nouvel affrontement entre les deux camps.",
+          "example_ko": "양측 사이의 또 한 번의 충돌이에요.",
+          "note_ko": "동사 affronter. 스포츠·정치 모두."
+        },
+        {
+          "lang": "fr",
+          "word": "indépendant",
+          "pos": "adjectif",
+          "ko": "독립적인",
+          "example": "La banque centrale est indépendante.",
+          "example_ko": "중앙은행은 독립적이에요.",
+          "note_ko": "여성형 indépendante. 명사 l'indépendance."
+        },
+        {
+          "lang": "fr",
+          "word": "une banque centrale",
+          "pos": "nom féminin",
+          "ko": "중앙은행",
+          "example": "La banque centrale fixe les taux directeurs.",
+          "example_ko": "중앙은행이 기준 금리를 정해요.",
+          "note_ko": "la Réserve fédérale (la Fed), la BCE(유럽 중앙은행)."
+        },
+        {
+          "lang": "fr",
+          "word": "limoger",
+          "pos": "verbe",
+          "ko": "해임하다",
+          "example": "Il a tenté de limoger la gouverneure.",
+          "example_ko": "그는 총재를 해임하려 했어요.",
+          "note_ko": "강한 해임. 일반적인 해고는 licencier."
+        },
+        {
+          "lang": "fr",
+          "word": "une accusation",
+          "pos": "nom féminin",
+          "ko": "혐의, 비난",
+          "example": "Elle conteste ces accusations.",
+          "example_ko": "그녀는 그 혐의를 부인해요.",
+          "note_ko": "porter une accusation = 비난하다. 동사 accuser."
+        },
+        {
+          "lang": "fr",
+          "word": "en suspens",
+          "pos": "locution",
+          "ko": "미결인, 보류된",
+          "example": "La décision est encore en suspens.",
+          "example_ko": "결정은 아직 보류돼 있어요.",
+          "note_ko": "laisser en suspens = 결정하지 않고 두다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A decision that is 'pending' is…",
+          "choices": [
+            "still waiting to be made",
+            "already cancelled",
+            "completely secret"
+          ],
+          "answer": 0,
+          "explain_ko": "pending = 결정을 기다리는."
+        },
+        {
+          "lang": "fr",
+          "q": "Une décision « en suspens » est…",
+          "choices": [
+            "une décision pas encore prise",
+            "une décision annulée",
+            "une décision secrète"
+          ],
+          "answer": 0,
+          "explain_ko": "en suspens = 보류된."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+          "accessed": "2026-12-09"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+          "accessed": "2026-12-09"
+        },
+        {
+          "name": "The Guardian (US politics live)",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-09",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-09/f3ae0bcc6161a26a.mp3",
+            "2026-12-09/157ca2a950329759.mp3",
+            "2026-12-09/3bc2b9e2072d710f.mp3"
+          ],
+          "normal": [
+            "2026-12-09/dea399c05796f104.mp3",
+            "2026-12-09/0a3bc1c6577ad3d3.mp3",
+            "2026-12-09/52629cc7bde9b0cd.mp3",
+            "2026-12-09/7c88c8d56278d8f8.mp3",
+            "2026-12-09/d570149d961b4251.mp3",
+            "2026-12-09/e31f973f7319e4ff.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-09/f6803cc670ba11b6.mp3",
+            "2026-12-09/7ed8fb7597ec709c.mp3",
+            "2026-12-09/a6d6eb4847d32dde.mp3"
+          ],
+          "normal": [
+            "2026-12-09/08539857541edd4d.mp3",
+            "2026-12-09/6ebbcb1d6139733c.mp3",
+            "2026-12-09/d070e0922c088bd8.mp3",
+            "2026-12-09/2429af6e41324ffd.mp3",
+            "2026-12-09/365c75790c9cee93.mp3",
+            "2026-12-09/4dc98f5d98594187.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-09/ef6a5fca5e247ac8.mp3",
+          "2026-12-09/6abd968842419413.mp3",
+          "2026-12-09/f08415733b1ab8ca.mp3",
+          "2026-12-09/bf887707e043c604.mp3",
+          "2026-12-09/879feaf46dc71a24.mp3",
+          "2026-12-09/0b87d4540971d4b2.mp3",
+          "2026-12-09/1cf1dded075ba477.mp3",
+          "2026-12-09/4393c1fdcb125eeb.mp3",
+          "2026-12-09/1934cd46b05f6249.mp3",
+          "2026-12-09/80d1f653a45480bd.mp3",
+          "2026-12-09/04d806df0b5ca9b6.mp3",
+          "2026-12-09/94672c039292fd4d.mp3",
+          "2026-12-09/408fa13927fd2a8b.mp3",
+          "2026-12-09/26d2d624486871cd.mp3",
+          "2026-12-09/3ea554bd1bbc57f2.mp3",
+          "2026-12-09/694b8e2a48a9b20a.mp3",
+          "2026-12-09/6b46e9a68ab64151.mp3",
+          "2026-12-09/ed4bd53bbb582087.mp3",
+          "2026-12-09/50c0a6a037c95b6f.mp3",
+          "2026-12-09/d66ee81a0c427dad.mp3",
+          "2026-12-09/afcf02a85a660397.mp3",
+          "2026-12-09/6c1569088e5a2d6c.mp3",
+          "2026-12-09/95c350e363f97927.mp3",
+          "2026-12-09/46ac14fd8d13dfed.mp3",
+          "2026-12-09/b0c851fbf7881880.mp3",
+          "2026-12-09/0db2cd2a60f6b199.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.077,
+              0.154,
+              0.308,
+              0.385,
+              0.462,
+              0.538,
+              0.769,
+              0.846,
+              0.923
+            ],
+            [
+              0.164,
+              0.415,
+              0.498,
+              0.582,
+              0.749,
+              0.833
+            ],
+            [
+              0.133,
+              0.249,
+              0.308,
+              0.366,
+              0.424,
+              0.541,
+              0.599,
+              0.657,
+              0.774,
+              0.832,
+              0.89
+            ]
+          ],
+          "normal": [
+            [
+              0.015,
+              0.035,
+              0.055,
+              0.114,
+              0.154,
+              0.173,
+              0.232,
+              0.272,
+              0.292,
+              0.311,
+              0.371,
+              0.39,
+              0.41,
+              0.43,
+              0.469,
+              0.489,
+              0.509,
+              0.568,
+              0.588,
+              0.607,
+              0.713,
+              0.732,
+              0.79,
+              0.828,
+              0.847,
+              0.885,
+              0.904,
+              0.923,
+              0.962
+            ],
+            [
+              0.021,
+              0.087,
+              0.131,
+              0.153,
+              0.174,
+              0.196,
+              0.218,
+              0.262,
+              0.284,
+              0.372,
+              0.394,
+              0.438,
+              0.533,
+              0.555,
+              0.578,
+              0.645,
+              0.668,
+              0.69,
+              0.713,
+              0.758,
+              0.78,
+              0.803,
+              0.871,
+              0.893,
+              0.938,
+              0.961
+            ],
+            [
+              0.08,
+              0.119,
+              0.159,
+              0.237,
+              0.276,
+              0.315,
+              0.354,
+              0.393,
+              0.534,
+              0.597,
+              0.629,
+              0.693,
+              0.725,
+              0.757,
+              0.82,
+              0.852,
+              0.884,
+              0.916
+            ],
+            [
+              0.044,
+              0.107,
+              0.128,
+              0.169,
+              0.19,
+              0.211,
+              0.231,
+              0.252,
+              0.273,
+              0.294,
+              0.374,
+              0.391,
+              0.461,
+              0.513,
+              0.566,
+              0.594,
+              0.634,
+              0.674,
+              0.694,
+              0.714,
+              0.734,
+              0.754,
+              0.794,
+              0.814,
+              0.853,
+              0.893,
+              0.913,
+              0.933,
+              0.953
+            ],
+            [
+              0.044,
+              0.059,
+              0.075,
+              0.09,
+              0.122,
+              0.137,
+              0.153,
+              0.184,
+              0.199,
+              0.215,
+              0.246,
+              0.262,
+              0.277,
+              0.293,
+              0.309,
+              0.324,
+              0.386,
+              0.418,
+              0.476,
+              0.493,
+              0.511,
+              0.528,
+              0.563,
+              0.633,
+              0.65,
+              0.668,
+              0.685,
+              0.703,
+              0.72,
+              0.773,
+              0.808,
+              0.825,
+              0.86,
+              0.93,
+              0.948,
+              0.965
+            ],
+            [
+              0.101,
+              0.15,
+              0.2,
+              0.347,
+              0.396,
+              0.445,
+              0.544,
+              0.593,
+              0.642,
+              0.74,
+              0.789
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.111,
+              0.155,
+              0.244,
+              0.332,
+              0.51,
+              0.598,
+              0.731,
+              0.775,
+              0.82,
+              0.864
+            ],
+            [
+              0.137,
+              0.215,
+              0.372,
+              0.451,
+              0.529,
+              0.686,
+              0.765,
+              0.843,
+              0.922
+            ],
+            [
+              0.109,
+              0.246,
+              0.315,
+              0.383,
+              0.52,
+              0.657,
+              0.726,
+              0.931
+            ]
+          ],
+          "normal": [
+            [
+              0.045,
+              0.064,
+              0.103,
+              0.16,
+              0.237,
+              0.275,
+              0.314,
+              0.371,
+              0.391,
+              0.41,
+              0.429,
+              0.448,
+              0.467,
+              0.486,
+              0.582,
+              0.602,
+              0.662,
+              0.681,
+              0.701,
+              0.76,
+              0.78,
+              0.8,
+              0.859,
+              0.879,
+              0.899
+            ],
+            [
+              0.05,
+              0.07,
+              0.112,
+              0.154,
+              0.175,
+              0.195,
+              0.237,
+              0.258,
+              0.279,
+              0.321,
+              0.383,
+              0.404,
+              0.425,
+              0.502,
+              0.555,
+              0.573,
+              0.59,
+              0.608,
+              0.66,
+              0.678,
+              0.713,
+              0.731,
+              0.748,
+              0.801,
+              0.818,
+              0.871,
+              0.889,
+              0.906,
+              0.924,
+              0.941
+            ],
+            [
+              0.056,
+              0.077,
+              0.098,
+              0.139,
+              0.202,
+              0.223,
+              0.243,
+              0.285,
+              0.306,
+              0.434,
+              0.483,
+              0.507,
+              0.531,
+              0.556,
+              0.628,
+              0.653,
+              0.701,
+              0.726,
+              0.75,
+              0.774,
+              0.847,
+              0.871,
+              0.896
+            ],
+            [
+              0.034,
+              0.055,
+              0.065,
+              0.107,
+              0.117,
+              0.128,
+              0.138,
+              0.149,
+              0.159,
+              0.17,
+              0.214,
+              0.285,
+              0.381,
+              0.405,
+              0.429,
+              0.5,
+              0.537,
+              0.552,
+              0.582,
+              0.597,
+              0.628,
+              0.643,
+              0.658,
+              0.673,
+              0.704,
+              0.719,
+              0.734,
+              0.749,
+              0.779,
+              0.795,
+              0.825,
+              0.84,
+              0.855,
+              0.886,
+              0.901,
+              0.931,
+              0.946
+            ],
+            [
+              0.036,
+              0.05,
+              0.064,
+              0.092,
+              0.106,
+              0.133,
+              0.189,
+              0.203,
+              0.217,
+              0.259,
+              0.273,
+              0.287,
+              0.314,
+              0.342,
+              0.43,
+              0.445,
+              0.46,
+              0.475,
+              0.504,
+              0.534,
+              0.549,
+              0.578,
+              0.608,
+              0.623,
+              0.667,
+              0.682,
+              0.726,
+              0.756,
+              0.803,
+              0.835,
+              0.851,
+              0.867,
+              0.931,
+              0.947
+            ],
+            [
+              0.081,
+              0.115,
+              0.218,
+              0.252,
+              0.286,
+              0.321,
+              0.389,
+              0.458,
+              0.492,
+              0.56,
+              0.594,
+              0.629,
+              0.766,
+              0.8,
+              0.834
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-09-02",
+      "category": "technology",
+      "region": {
+        "country": "US",
+        "city": "San Francisco",
+        "lat": 37.77,
+        "lng": -122.42
+      },
+      "headline": {
+        "en": "Anthropic Bars Claude AI From Being Used to Break Encryption",
+        "ko": "Anthropic, 암호 해독 방법 개발에 Claude 사용 금지",
+        "fr": "Anthropic interdit l'usage de Claude pour casser le chiffrement"
+      },
+      "hook": {
+        "en": "Could AI one day crack the codes that protect your bank?",
+        "ko": "AI가 언젠가 은행을 지키는 암호를 깰 수 있을까요?",
+        "fr": "L'IA pourrait-elle un jour casser les codes qui protègent votre banque ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "An AI company has banned one risky use of its AI.",
+            "It does not want the AI to help break secret codes.",
+            "A British minister welcomed the decision."
+          ],
+          "easy_ko": [
+            "한 AI 회사가 위험한 사용 방식 하나를 금지했어요.",
+            "AI가 비밀 암호를 깨는 데 쓰이길 원하지 않아요.",
+            "영국 장관은 이 결정을 환영했어요."
+          ],
+          "normal": [
+            "Anthropic has announced that it is barring the use of its Claude AI models to develop new or improved methods for breaking widely used cryptography.",
+            "The company has also expanded its cyber safeguards to enforce the ban, and says AI abilities in maths and cryptography are improving rapidly.",
+            "Cryptography uses complex maths to protect data from unauthorised access, including information stored or transmitted by banking apps and online databases.",
+            "Anthropic and OpenAI have both recently warned that AI could be used to target newly discovered vulnerabilities across the internet, and have called for urgent action.",
+            "Anthropic's chief architect, Sam McCandlish, said the aim is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.",
+            "The UK digital government minister, Ian Murray, welcomed the move and said he would encourage all AI companies to do the same."
+          ],
+          "normal_ko": [
+            "Anthropic은 널리 쓰이는 암호를 깨는 새롭거나 개선된 방법을 개발하는 데 자사 AI 모델 Claude를 쓰지 못하게 막겠다고 발표했습니다.",
+            "회사는 금지를 지키게 하려고 사이버 안전장치도 늘렸고, 수학과 암호 분야 AI 능력이 빠르게 좋아지고 있다고 말합니다.",
+            "암호는 복잡한 수학으로 은행 앱과 온라인 데이터베이스가 저장하거나 보내는 정보를 무단 접근으로부터 지킵니다.",
+            "Anthropic과 OpenAI는 최근 AI가 인터넷에서 새로 발견된 취약점을 노리는 데 쓰일 수 있다고 경고하며 시급한 조치를 촉구했습니다.",
+            "Anthropic의 최고 설계 책임자 샘 맥캔들리시는 Claude를 가능한 한 오용하기 어렵게 만들면서 점점 강력해지는 AI를 방어하는 쪽에 쥐여 주는 것이 목표라고 말했습니다.",
+            "영국의 디지털 정부 담당 장관 이언 머리는 이 조치를 환영하며 모든 AI 회사가 같은 조치를 하길 권하겠다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Une entreprise d'IA a interdit un usage risqué de son IA.",
+            "Elle ne veut pas que l'IA aide à casser des codes secrets.",
+            "Un ministre britannique a salué cette décision."
+          ],
+          "normal": [
+            "Anthropic a annoncé qu'elle interdit d'utiliser ses modèles d'IA Claude pour développer des méthodes nouvelles ou améliorées de cassage de la cryptographie largement utilisée.",
+            "L'entreprise a aussi renforcé ses garde-fous de cybersécurité pour faire respecter l'interdiction, et dit que les capacités de l'IA en mathématiques et en cryptographie progressent rapidement.",
+            "La cryptographie utilise des mathématiques complexes pour protéger les données contre tout accès non autorisé, y compris les informations stockées ou transmises par les applications bancaires et les bases de données en ligne.",
+            "Anthropic et OpenAI ont toutes deux averti récemment que l'IA pourrait servir à cibler des vulnérabilités récemment découvertes sur Internet, et ont appelé à une action urgente.",
+            "L'architecte en chef d'Anthropic, Sam McCandlish, a dit que le but est de rendre Claude aussi difficile que possible à détourner, tout en mettant une IA de plus en plus puissante entre les mains des défenseurs.",
+            "Le ministre britannique chargé de l'administration numérique, Ian Murray, a salué cette décision et dit qu'il encouragerait toutes les entreprises d'IA à faire de même."
+          ],
+          "normal_ko": [
+            "Anthropic은 널리 쓰이는 암호를 깨는 새롭거나 개선된 방법을 개발하는 데 자사 AI 모델 Claude를 쓰지 못하게 막겠다고 발표했습니다.",
+            "회사는 금지를 지키게 하려고 사이버 안전장치도 늘렸고, 수학과 암호 분야 AI 능력이 빠르게 좋아지고 있다고 말합니다.",
+            "암호는 복잡한 수학으로 은행 앱과 온라인 데이터베이스가 저장하거나 보내는 정보를 무단 접근으로부터 지킵니다.",
+            "Anthropic과 OpenAI는 최근 AI가 인터넷에서 새로 발견된 취약점을 노리는 데 쓰일 수 있다고 경고하며 시급한 조치를 촉구했습니다.",
+            "Anthropic의 최고 설계 책임자 샘 맥캔들리시는 Claude를 가능한 한 오용하기 어렵게 만들면서 점점 강력해지는 AI를 방어하는 쪽에 쥐여 주는 것이 목표라고 말했습니다.",
+            "영국의 디지털 정부 담당 장관 이언 머리는 이 조치를 환영하며 모든 AI 회사가 같은 조치를 하길 권하겠다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "암호는 은행 앱, 온라인 쇼핑, 메신저 같은 곳에서 우리 정보를 지키는 기본 장치예요. 이 기사는 AI가 암호를 깨는 데 악용될 수 있다는 우려에 한 AI 회사가 어떻게 대응했는지를 다뤄요. 그 회사가 이 앱과 이 글을 돕는 AI(Claude)를 만든 곳이라서, 평가 없이 보도된 내용과 발언만 적었어요. France 24 원문은 열리지 않아 요약만 확인했어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "bar",
+          "pos": "verb",
+          "ko": "금지하다",
+          "example": "The company barred its staff from using the tool.",
+          "example_ko": "회사는 직원들이 그 도구를 쓰지 못하게 막았어요.",
+          "note_ko": "bar A from ~ing = A가 ~하는 것을 금지하다."
+        },
+        {
+          "lang": "en",
+          "word": "cryptography",
+          "pos": "noun",
+          "ko": "암호학, 암호 기술",
+          "example": "Cryptography protects online banking.",
+          "example_ko": "암호 기술이 온라인 뱅킹을 지켜요.",
+          "note_ko": "형용사 cryptographic. 줄여서 crypto(암호화폐 뜻도 있어요)."
+        },
+        {
+          "lang": "en",
+          "word": "safeguard",
+          "pos": "noun",
+          "ko": "보호 장치, 안전장치",
+          "example": "The firm added new safeguards.",
+          "example_ko": "회사는 새 안전장치를 추가했어요.",
+          "note_ko": "동사로도: safeguard data(정보를 지키다)."
+        },
+        {
+          "lang": "en",
+          "word": "enforce",
+          "pos": "verb",
+          "ko": "(규칙을) 시행하다, 집행하다",
+          "example": "Officials must enforce the rules.",
+          "example_ko": "당국은 규칙을 집행해야 해요.",
+          "note_ko": "enforce a ban = 금지를 실제로 지키게 하다. 명사 enforcement."
+        },
+        {
+          "lang": "en",
+          "word": "rapidly",
+          "pos": "adverb",
+          "ko": "빠르게",
+          "example": "The technology is improving rapidly.",
+          "example_ko": "그 기술은 빠르게 발전하고 있어요.",
+          "note_ko": "형용사 rapid. 비슷한 말 quickly(더 일상적)."
+        },
+        {
+          "lang": "en",
+          "word": "unauthorised",
+          "pos": "adjective",
+          "ko": "허가받지 않은",
+          "example": "Unauthorised access is a crime.",
+          "example_ko": "무단 접근은 범죄예요.",
+          "note_ko": "영국식 철자(미국식 unauthorized). 반대 authorised."
+        },
+        {
+          "lang": "en",
+          "word": "transmit",
+          "pos": "verb",
+          "ko": "전송하다",
+          "example": "The app transmits data over the internet.",
+          "example_ko": "그 앱은 인터넷으로 데이터를 전송해요.",
+          "note_ko": "명사 transmission. 질병을 '옮기다'에도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "vulnerability",
+          "pos": "noun",
+          "ko": "취약점, 약점",
+          "example": "Hackers look for vulnerabilities in software.",
+          "example_ko": "해커들은 소프트웨어의 취약점을 찾아요.",
+          "note_ko": "형용사 vulnerable. 사람의 '약한 처지'도 vulnerability."
+        },
+        {
+          "lang": "en",
+          "word": "target",
+          "pos": "verb",
+          "ko": "겨냥하다, 노리다",
+          "example": "The attack targeted hospitals.",
+          "example_ko": "그 공격은 병원을 노렸어요.",
+          "note_ko": "명사로는 '표적, 목표'."
+        },
+        {
+          "lang": "en",
+          "word": "urgent",
+          "pos": "adjective",
+          "ko": "시급한",
+          "example": "Urgent action is needed.",
+          "example_ko": "시급한 조치가 필요해요.",
+          "note_ko": "명사 urgency. 비슷한 말 pressing."
+        },
+        {
+          "lang": "en",
+          "word": "misuse",
+          "pos": "verb",
+          "ko": "오용하다",
+          "example": "Someone could misuse the tool.",
+          "example_ko": "누군가 그 도구를 오용할 수 있어요.",
+          "note_ko": "명사로도 misuse(오용). 발음이 다름: 명사 [미스유스], 동사 [미스유즈]."
+        },
+        {
+          "lang": "en",
+          "word": "defender",
+          "pos": "noun",
+          "ko": "방어하는 쪽, 수비수",
+          "example": "Defenders must fix flaws quickly.",
+          "example_ko": "방어하는 쪽은 결함을 빨리 고쳐야 해요.",
+          "note_ko": "보안에서는 공격자(attacker)의 반대. 축구의 '수비수'도 defender."
+        },
+        {
+          "lang": "en",
+          "word": "encourage",
+          "pos": "verb",
+          "ko": "장려하다, 권하다",
+          "example": "Officials encourage firms to share data.",
+          "example_ko": "당국은 기업에 정보를 공유하라고 권해요.",
+          "note_ko": "encourage A to + 동사. 반대말 discourage."
+        },
+        {
+          "lang": "fr",
+          "word": "interdire",
+          "pos": "verbe",
+          "ko": "금지하다",
+          "example": "L'entreprise interdit cet usage.",
+          "example_ko": "회사는 그 사용을 금지해요.",
+          "note_ko": "명사 une interdiction. interdire à qqn de + 동사."
+        },
+        {
+          "lang": "fr",
+          "word": "la cryptographie",
+          "pos": "nom féminin",
+          "ko": "암호학",
+          "example": "La cryptographie protège les paiements.",
+          "example_ko": "암호 기술이 결제를 지켜요.",
+          "note_ko": "chiffrement(암호화)와 가까워요. 형용사 cryptographique."
+        },
+        {
+          "lang": "fr",
+          "word": "un garde-fou",
+          "pos": "nom masculin",
+          "ko": "안전장치",
+          "example": "Ils ont ajouté de nouveaux garde-fous.",
+          "example_ko": "그들은 새 안전장치를 추가했어요.",
+          "note_ko": "복수 des garde-fous. 원래 '난간'."
+        },
+        {
+          "lang": "fr",
+          "word": "faire respecter",
+          "pos": "locution verbale",
+          "ko": "(규칙을) 지키게 하다",
+          "example": "La police doit faire respecter la loi.",
+          "example_ko": "경찰은 법을 지키게 해야 해요.",
+          "note_ko": "respecter = 지키다. faire respecter une interdiction."
+        },
+        {
+          "lang": "fr",
+          "word": "rapidement",
+          "pos": "adverbe",
+          "ko": "빠르게",
+          "example": "La technologie progresse rapidement.",
+          "example_ko": "기술이 빠르게 발전해요.",
+          "note_ko": "형용사 rapide. 비슷한 말 vite."
+        },
+        {
+          "lang": "fr",
+          "word": "non autorisé",
+          "pos": "adjectif",
+          "ko": "허가받지 않은",
+          "example": "L'accès non autorisé est interdit.",
+          "example_ko": "무단 접근은 금지돼요.",
+          "note_ko": "여성형 non autorisée. 동사 autoriser."
+        },
+        {
+          "lang": "fr",
+          "word": "transmettre",
+          "pos": "verbe",
+          "ko": "전송하다, 전하다",
+          "example": "L'application transmet les données.",
+          "example_ko": "그 앱은 데이터를 전송해요.",
+          "note_ko": "과거분사 transmis. 병을 '옮기다'도 transmettre."
+        },
+        {
+          "lang": "fr",
+          "word": "une vulnérabilité",
+          "pos": "nom féminin",
+          "ko": "취약점",
+          "example": "Ils cherchent une vulnérabilité dans le logiciel.",
+          "example_ko": "그들은 소프트웨어의 취약점을 찾아요.",
+          "note_ko": "형용사 vulnérable. 보안 용어로 une faille도 많이 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "cibler",
+          "pos": "verbe",
+          "ko": "겨냥하다",
+          "example": "L'attaque cible les hôpitaux.",
+          "example_ko": "그 공격은 병원을 노려요.",
+          "note_ko": "명사 une cible(표적)."
+        },
+        {
+          "lang": "fr",
+          "word": "urgent",
+          "pos": "adjectif",
+          "ko": "시급한",
+          "example": "Une action urgente est nécessaire.",
+          "example_ko": "시급한 조치가 필요해요.",
+          "note_ko": "여성형 urgente. 명사 l'urgence."
+        },
+        {
+          "lang": "fr",
+          "word": "un usage abusif",
+          "pos": "nom masculin",
+          "ko": "오용, 남용",
+          "example": "Ils craignent un usage abusif de l'outil.",
+          "example_ko": "그들은 그 도구의 오용을 걱정해요.",
+          "note_ko": "détourner(악용하다)도 비슷한 표현. abus = 남용."
+        },
+        {
+          "lang": "fr",
+          "word": "un défenseur",
+          "pos": "nom masculin",
+          "ko": "방어하는 쪽, 수비수",
+          "example": "Les défenseurs doivent corriger les failles.",
+          "example_ko": "방어하는 쪽은 결함을 고쳐야 해요.",
+          "note_ko": "여성 une défenseuse. 동사 défendre."
+        },
+        {
+          "lang": "fr",
+          "word": "encourager",
+          "pos": "verbe",
+          "ko": "장려하다",
+          "example": "Le ministre encourage les entreprises à agir.",
+          "example_ko": "장관은 기업들에 행동하라고 장려해요.",
+          "note_ko": "encourager qqn à + 동사. 반대 décourager."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'safeguard' is something that…",
+          "choices": [
+            "protects against a risk",
+            "causes a risk",
+            "hides the news"
+          ],
+          "answer": 0,
+          "explain_ko": "safeguard = 보호 장치."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « garde-fou » sert à…",
+          "choices": [
+            "empêcher un danger ou un abus",
+            "créer un risque",
+            "cacher une information"
+          ],
+          "answer": 0,
+          "explain_ko": "garde-fou = 안전장치."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+          "accessed": "2026-12-09"
+        },
+        {
+          "name": "France 24 (summary only)",
+          "url": "https://www.france24.com/en/video/20261209-anthropic-bars-claude-use-for-new-methods-to-break-encryption",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-09",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-09/ce05d0197897940c.mp3",
+            "2026-12-09/b0882c3e25c14903.mp3",
+            "2026-12-09/b1f82aebbd9a7cb6.mp3"
+          ],
+          "normal": [
+            "2026-12-09/0b0bec424f202fb2.mp3",
+            "2026-12-09/e42afda6a00cbf2e.mp3",
+            "2026-12-09/00b510618aa605b7.mp3",
+            "2026-12-09/3cbca2c535803d36.mp3",
+            "2026-12-09/831a56f84b0d9346.mp3",
+            "2026-12-09/88374b3015a3c85c.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-09/186b8a17481bf4e4.mp3",
+            "2026-12-09/2cad51f5b4fd2033.mp3",
+            "2026-12-09/959f203b8a729dc9.mp3"
+          ],
+          "normal": [
+            "2026-12-09/1a7f64c85e673046.mp3",
+            "2026-12-09/ac75640c259cd437.mp3",
+            "2026-12-09/1b31850e1f57dadb.mp3",
+            "2026-12-09/d5587d63c0a86cf4.mp3",
+            "2026-12-09/a9d8b2154c761683.mp3",
+            "2026-12-09/f75ee0ad4aaedad1.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-09/cf85f846e0d7be83.mp3",
+          "2026-12-09/e9a62c39e636e683.mp3",
+          "2026-12-09/626cf78431b96eec.mp3",
+          "2026-12-09/429bd22735470ed9.mp3",
+          "2026-12-09/fe2b769cd0493b78.mp3",
+          "2026-12-09/8d937282cb4fead0.mp3",
+          "2026-12-09/95e587d423512610.mp3",
+          "2026-12-09/b5f6ca91e44b4579.mp3",
+          "2026-12-09/122cb1fcfb1f44ee.mp3",
+          "2026-12-09/d08cf35cb6e71575.mp3",
+          "2026-12-09/ea48fc295d678c5e.mp3",
+          "2026-12-09/f3761ab62860f713.mp3",
+          "2026-12-09/629893fd07f08295.mp3",
+          "2026-12-09/f493a802d691fd0b.mp3",
+          "2026-12-09/4b80ba2d8737c7ca.mp3",
+          "2026-12-09/f10152576c6b3069.mp3",
+          "2026-12-09/30c725984d61e1c1.mp3",
+          "2026-12-09/776eaf49a9f31d5c.mp3",
+          "2026-12-09/942e7a2a85e049e5.mp3",
+          "2026-12-09/822012286b2a44b6.mp3",
+          "2026-12-09/f377d0e6caa45e15.mp3",
+          "2026-12-09/b2e9af40109d6554.mp3",
+          "2026-12-09/4f3593ebddb83e06.mp3",
+          "2026-12-09/909f0c4e50c90a6d.mp3",
+          "2026-12-09/3bd336dd777524b6.mp3",
+          "2026-12-09/282f0559c1d7f468.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.109,
+              0.166,
+              0.224,
+              0.395,
+              0.452,
+              0.509,
+              0.567,
+              0.681,
+              0.738,
+              0.795,
+              0.852
+            ],
+            [
+              0.113,
+              0.18,
+              0.247,
+              0.314,
+              0.381,
+              0.448,
+              0.515,
+              0.582,
+              0.649,
+              0.716,
+              0.849
+            ],
+            [
+              0,
+              0.083,
+              0.25,
+              0.5,
+              0.667,
+              0.75
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.075,
+              0.1,
+              0.15,
+              0.175,
+              0.2,
+              0.225,
+              0.275,
+              0.3,
+              0.325,
+              0.35,
+              0.375,
+              0.4,
+              0.425,
+              0.475,
+              0.5,
+              0.575,
+              0.6,
+              0.625,
+              0.675,
+              0.725,
+              0.75,
+              0.8,
+              0.875,
+              0.9
+            ],
+            [
+              0,
+              0.022,
+              0.088,
+              0.11,
+              0.155,
+              0.199,
+              0.221,
+              0.265,
+              0.331,
+              0.354,
+              0.398,
+              0.42,
+              0.481,
+              0.505,
+              0.529,
+              0.552,
+              0.647,
+              0.671,
+              0.695,
+              0.718,
+              0.813,
+              0.837,
+              0.908
+            ],
+            [
+              0.093,
+              0.174,
+              0.194,
+              0.234,
+              0.254,
+              0.274,
+              0.314,
+              0.354,
+              0.374,
+              0.454,
+              0.54,
+              0.603,
+              0.686,
+              0.707,
+              0.728,
+              0.77,
+              0.79,
+              0.832,
+              0.853,
+              0.874,
+              0.915
+            ],
+            [
+              0.056,
+              0.113,
+              0.132,
+              0.189,
+              0.208,
+              0.227,
+              0.284,
+              0.303,
+              0.322,
+              0.341,
+              0.36,
+              0.379,
+              0.398,
+              0.417,
+              0.455,
+              0.493,
+              0.55,
+              0.664,
+              0.702,
+              0.721,
+              0.824,
+              0.843,
+              0.863,
+              0.883,
+              0.903,
+              0.942
+            ],
+            [
+              0.049,
+              0.109,
+              0.129,
+              0.216,
+              0.246,
+              0.322,
+              0.342,
+              0.362,
+              0.382,
+              0.402,
+              0.422,
+              0.442,
+              0.462,
+              0.482,
+              0.502,
+              0.522,
+              0.562,
+              0.582,
+              0.622,
+              0.642,
+              0.681,
+              0.761,
+              0.821,
+              0.841,
+              0.861,
+              0.881,
+              0.901,
+              0.921
+            ],
+            [
+              0,
+              0.026,
+              0.053,
+              0.132,
+              0.211,
+              0.29,
+              0.317,
+              0.416,
+              0.475,
+              0.504,
+              0.533,
+              0.562,
+              0.591,
+              0.621,
+              0.65,
+              0.737,
+              0.767,
+              0.796,
+              0.883,
+              0.912,
+              0.942,
+              0.971
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.084,
+              0.134,
+              0.282,
+              0.331,
+              0.38,
+              0.528,
+              0.577,
+              0.676,
+              0.775,
+              0.824,
+              0.873
+            ],
+            [
+              0.212,
+              0.266,
+              0.319,
+              0.373,
+              0.426,
+              0.48,
+              0.533,
+              0.587,
+              0.64,
+              0.747,
+              0.801,
+              0.854
+            ],
+            [
+              0.202,
+              0.246,
+              0.334,
+              0.511,
+              0.555,
+              0.644,
+              0.688
+            ]
+          ],
+          "normal": [
+            [
+              0.044,
+              0.096,
+              0.114,
+              0.166,
+              0.183,
+              0.235,
+              0.305,
+              0.322,
+              0.357,
+              0.375,
+              0.392,
+              0.409,
+              0.479,
+              0.497,
+              0.531,
+              0.566,
+              0.584,
+              0.653,
+              0.671,
+              0.705,
+              0.723,
+              0.74,
+              0.81,
+              0.845
+            ],
+            [
+              0.033,
+              0.078,
+              0.094,
+              0.124,
+              0.17,
+              0.185,
+              0.231,
+              0.247,
+              0.338,
+              0.354,
+              0.369,
+              0.415,
+              0.516,
+              0.53,
+              0.545,
+              0.559,
+              0.573,
+              0.631,
+              0.645,
+              0.659,
+              0.674,
+              0.745,
+              0.759,
+              0.774,
+              0.831,
+              0.86
+            ],
+            [
+              0.037,
+              0.052,
+              0.112,
+              0.157,
+              0.172,
+              0.246,
+              0.276,
+              0.291,
+              0.336,
+              0.351,
+              0.381,
+              0.396,
+              0.411,
+              0.44,
+              0.455,
+              0.551,
+              0.565,
+              0.595,
+              0.61,
+              0.669,
+              0.698,
+              0.713,
+              0.743,
+              0.758,
+              0.772,
+              0.831,
+              0.861,
+              0.876,
+              0.891,
+              0.905,
+              0.92,
+              0.95,
+              0.964
+            ],
+            [
+              0.036,
+              0.09,
+              0.108,
+              0.163,
+              0.181,
+              0.199,
+              0.217,
+              0.272,
+              0.308,
+              0.326,
+              0.344,
+              0.381,
+              0.417,
+              0.435,
+              0.471,
+              0.49,
+              0.599,
+              0.635,
+              0.689,
+              0.708,
+              0.802,
+              0.815,
+              0.829,
+              0.871,
+              0.885,
+              0.898,
+              0.926
+            ],
+            [
+              0.042,
+              0.094,
+              0.111,
+              0.128,
+              0.223,
+              0.235,
+              0.27,
+              0.287,
+              0.305,
+              0.322,
+              0.339,
+              0.357,
+              0.374,
+              0.392,
+              0.409,
+              0.426,
+              0.461,
+              0.513,
+              0.531,
+              0.565,
+              0.583,
+              0.635,
+              0.652,
+              0.67,
+              0.705,
+              0.722,
+              0.739,
+              0.757,
+              0.774,
+              0.791,
+              0.809,
+              0.844,
+              0.861,
+              0.878,
+              0.896,
+              0.913
+            ],
+            [
+              0.052,
+              0.069,
+              0.102,
+              0.168,
+              0.201,
+              0.218,
+              0.301,
+              0.4,
+              0.422,
+              0.508,
+              0.525,
+              0.559,
+              0.576,
+              0.627,
+              0.645,
+              0.662,
+              0.679,
+              0.764,
+              0.781,
+              0.799,
+              0.85,
+              0.867,
+              0.884,
+              0.901,
+              0.918
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-09-03",
+      "category": "politics",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.86,
+        "lng": 2.31
+      },
+      "headline": {
+        "en": "French Government Forces Through Part of the Budget, Triggering No-Confidence Motions",
+        "ko": "프랑스 정부, 예산 일부 강행 처리… 불신임 동의안 이어져",
+        "fr": "Budget : le gouvernement déclenche le 49.3, deux motions de censure déposées"
+      },
+      "hook": {
+        "en": "What if a government could pass a budget without a vote?",
+        "ko": "정부가 표결 없이 예산을 통과시킬 수 있다면 어떨까요?",
+        "fr": "Et si un gouvernement pouvait faire adopter un budget sans vote ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The French government used a special power on its budget.",
+            "It allows a text to pass without a vote.",
+            "The opposition has now filed motions to topple the government."
+          ],
+          "easy_ko": [
+            "프랑스 정부가 예산에 특별한 권한을 썼어요.",
+            "이 권한으로는 표결 없이 법안이 통과돼요.",
+            "야당은 이제 정부를 무너뜨릴 불신임 동의안을 냈어요."
+          ],
+          "normal": [
+            "France's government used a constitutional power on Tuesday to force part of next year's budget, the social security bill, through the National Assembly.",
+            "Prime Minister Sébastien Lecornu invoked Article 49.3, which lets a government pass a text without a vote unless parliament topples it with a no-confidence motion.",
+            "The move triggered two no-confidence motions from the left, which are due to be examined on Friday morning.",
+            "Lecornu is expected to use the power several times this week, including on the revenue and spending sections of the bill.",
+            "An economist interviewed by France 24, Renaud Foucart of Lancaster University, argues that the budget will make France's financial situation even worse.",
+            "The outcome of the censure votes was not yet known in the sources we read."
+          ],
+          "normal_ko": [
+            "프랑스 정부는 화요일 헌법상 권한을 써서 내년도 예산의 일부인 사회보장예산안을 국민의회에서 강행 처리했습니다.",
+            "세바스티앵 르코르뉘 총리는 의회가 불신임 동의로 정부를 무너뜨리지 않는 한 표결 없이 법안을 통과시킬 수 있는 헌법 49조 3항을 발동했습니다.",
+            "이 조치로 좌파가 낸 불신임 동의안 두 건이 나왔고, 금요일 오전에 심의될 예정입니다.",
+            "르코르뉘 총리는 이번 주에 이 권한을 여러 번 쓸 것으로 보이며, 법안의 세입 부분과 지출 부분도 포함됩니다.",
+            "France 24가 인터뷰한 랭커스터대 경제학자 르노 푸카르는 이 예산이 프랑스의 재정 상황을 더 악화시킬 것이라고 주장합니다.",
+            "불신임 표결의 결과는 우리가 읽은 자료에서는 아직 알려지지 않았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le gouvernement français a utilisé un pouvoir spécial sur son budget.",
+            "Il permet d'adopter un texte sans vote.",
+            "L'opposition a déposé des motions pour renverser le gouvernement."
+          ],
+          "normal": [
+            "Le gouvernement français a utilisé mardi un pouvoir constitutionnel pour faire adopter de force une partie du budget de l'an prochain, le projet de loi de financement de la Sécurité sociale, à l'Assemblée nationale.",
+            "Le Premier ministre Sébastien Lecornu a invoqué l'article 49.3, qui permet à un gouvernement de faire adopter un texte sans vote, sauf si le Parlement le renverse par une motion de censure.",
+            "Cette décision a déclenché deux motions de censure de la gauche, qui doivent être examinées vendredi matin.",
+            "Sébastien Lecornu devrait utiliser ce pouvoir plusieurs fois cette semaine, y compris sur les volets recettes et dépenses du projet de loi.",
+            "Un économiste interrogé par France 24, Renaud Foucart, de l'université de Lancaster, estime que ce budget aggravera encore la situation financière de la France.",
+            "Le résultat des votes de censure n'était pas encore connu dans les sources consultées."
+          ],
+          "normal_ko": [
+            "프랑스 정부는 화요일 헌법상 권한을 써서 내년도 예산의 일부인 사회보장예산안을 국민의회에서 강행 처리했습니다.",
+            "세바스티앵 르코르뉘 총리는 의회가 불신임 동의로 정부를 무너뜨리지 않는 한 표결 없이 법안을 통과시킬 수 있는 헌법 49조 3항을 발동했습니다.",
+            "이 조치로 좌파가 낸 불신임 동의안 두 건이 나왔고, 금요일 오전에 심의될 예정입니다.",
+            "르코르뉘 총리는 이번 주에 이 권한을 여러 번 쓸 것으로 보이며, 법안의 세입 부분과 지출 부분도 포함됩니다.",
+            "France 24가 인터뷰한 랭커스터대 경제학자 르노 푸카르는 이 예산이 프랑스의 재정 상황을 더 악화시킬 것이라고 주장합니다.",
+            "불신임 표결의 결과는 우리가 읽은 자료에서는 아직 알려지지 않았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "프랑스 헌법 49조 3항은 정부가 책임을 걸고 법안을 표결 없이 통과시키는 방법이에요. 대신 야당은 불신임 동의안을 낼 수 있고, 그게 통과되면 정부가 물러나야 해요. 프랑스는 의회에서 어느 쪽도 과반이 아니어서 예산을 통과시키기 어려운 상황이에요. 이 글은 France 24·Le Monde의 목록 요약과 France 24 영상 설명, 검색 결과로만 확인해서 표결 결과는 적지 못했어요. 경제학자의 부정적 평가는 한 사람의 의견이에요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "constitutional",
+          "pos": "adjective",
+          "ko": "헌법의",
+          "example": "The court examined a constitutional question.",
+          "example_ko": "법원은 헌법 문제를 심리했어요.",
+          "note_ko": "명사 constitution(헌법·체질). constitutional right = 헌법상 권리."
+        },
+        {
+          "lang": "en",
+          "word": "force through",
+          "pos": "phrasal verb",
+          "ko": "(반대를 무릅쓰고) 밀어붙여 통과시키다",
+          "example": "The government forced the bill through parliament.",
+          "example_ko": "정부는 법안을 의회에서 밀어붙여 통과시켰어요.",
+          "note_ko": "force A through = A를 강행 처리하다."
+        },
+        {
+          "lang": "en",
+          "word": "social security",
+          "pos": "noun",
+          "ko": "사회보장(제도)",
+          "example": "The social security budget is very large.",
+          "example_ko": "사회보장 예산은 아주 커요.",
+          "note_ko": "프랑스어 la Sécurité sociale. 의료·연금·가족 수당을 포괄."
+        },
+        {
+          "lang": "en",
+          "word": "invoke",
+          "pos": "verb",
+          "ko": "(법·권리를) 발동하다, 들먹이다",
+          "example": "The minister invoked a special rule.",
+          "example_ko": "장관은 특별 규정을 발동했어요.",
+          "note_ko": "invoke the law = 법에 호소하다. 명사 invocation."
+        },
+        {
+          "lang": "en",
+          "word": "topple",
+          "pos": "verb",
+          "ko": "(정부를) 무너뜨리다",
+          "example": "The vote could topple the government.",
+          "example_ko": "그 표결은 정부를 무너뜨릴 수 있어요.",
+          "note_ko": "원래 '넘어지다'. topple a government = 정권을 쓰러뜨리다."
+        },
+        {
+          "lang": "en",
+          "word": "no-confidence motion",
+          "pos": "noun",
+          "ko": "불신임 동의(안)",
+          "example": "The opposition filed a no-confidence motion.",
+          "example_ko": "야당은 불신임 동의안을 제출했어요.",
+          "note_ko": "table / pass a motion = 안건을 내다 / 가결하다. 프랑스어로는 une motion de censure."
+        },
+        {
+          "lang": "en",
+          "word": "trigger",
+          "pos": "verb",
+          "ko": "촉발하다",
+          "example": "The decision triggered a political crisis.",
+          "example_ko": "그 결정은 정치 위기를 촉발했어요.",
+          "note_ko": "총의 '방아쇠'에서 온 말. 명사로도 trigger."
+        },
+        {
+          "lang": "en",
+          "word": "examine",
+          "pos": "verb",
+          "ko": "(공식적으로) 심의하다, 살펴보다",
+          "example": "Lawmakers will examine the motion on Friday.",
+          "example_ko": "의원들은 금요일에 그 안건을 심의할 거예요.",
+          "note_ko": "의사가 '진찰하다'도 examine. 명사 examination."
+        },
+        {
+          "lang": "en",
+          "word": "revenue",
+          "pos": "noun",
+          "ko": "수입, 세입",
+          "example": "Tax revenue fell last year.",
+          "example_ko": "세수가 지난해 줄었어요.",
+          "note_ko": "정부는 세입(revenue), 기업은 매출(revenue). 반대 expenditure."
+        },
+        {
+          "lang": "en",
+          "word": "spending",
+          "pos": "noun",
+          "ko": "지출",
+          "example": "Public spending keeps rising.",
+          "example_ko": "공공 지출이 계속 늘어요.",
+          "note_ko": "spend 동사의 명사형. government spending = 정부 지출."
+        },
+        {
+          "lang": "en",
+          "word": "economist",
+          "pos": "noun",
+          "ko": "경제학자",
+          "example": "An economist warned about the deficit.",
+          "example_ko": "한 경제학자가 적자를 경고했어요.",
+          "note_ko": "economy(경제), economic(경제의), economical(절약되는)을 구분."
+        },
+        {
+          "lang": "en",
+          "word": "argue",
+          "pos": "verb",
+          "ko": "주장하다",
+          "example": "She argues that the plan will fail.",
+          "example_ko": "그녀는 그 계획이 실패할 것이라고 주장해요.",
+          "note_ko": "'말다툼하다'도 argue. 뉴스에서는 '(논리적으로) 주장하다'."
+        },
+        {
+          "lang": "en",
+          "word": "outcome",
+          "pos": "noun",
+          "ko": "결과",
+          "example": "The outcome of the vote is unclear.",
+          "example_ko": "표결 결과가 불분명해요.",
+          "note_ko": "result보다 '최종적으로 나온 결과'의 느낌."
+        },
+        {
+          "lang": "fr",
+          "word": "constitutionnel",
+          "pos": "adjectif",
+          "ko": "헌법의",
+          "example": "Le Conseil constitutionnel examine la loi.",
+          "example_ko": "헌법재판소가 그 법을 심사해요.",
+          "note_ko": "여성형 constitutionnelle. la Constitution = 헌법."
+        },
+        {
+          "lang": "fr",
+          "word": "passer en force",
+          "pos": "locution verbale",
+          "ko": "강행 처리하다",
+          "example": "Le gouvernement veut passer en force.",
+          "example_ko": "정부는 밀어붙여 통과시키려 해요.",
+          "note_ko": "faire adopter de force도 비슷한 표현."
+        },
+        {
+          "lang": "fr",
+          "word": "la Sécurité sociale",
+          "pos": "nom féminin",
+          "ko": "사회보장(제도)",
+          "example": "Le budget de la Sécurité sociale est examiné.",
+          "example_ko": "사회보장 예산이 심의되고 있어요.",
+          "note_ko": "줄여서 la Sécu. PLFSS = 사회보장 재정 법안."
+        },
+        {
+          "lang": "fr",
+          "word": "invoquer",
+          "pos": "verbe",
+          "ko": "(법·조항을) 들어 발동하다",
+          "example": "Le Premier ministre a invoqué l'article 49.3.",
+          "example_ko": "총리가 49조 3항을 발동했어요.",
+          "note_ko": "invoquer une raison = 이유를 들다. 명사 une invocation."
+        },
+        {
+          "lang": "fr",
+          "word": "renverser",
+          "pos": "verbe",
+          "ko": "(정부를) 무너뜨리다",
+          "example": "La motion pourrait renverser le gouvernement.",
+          "example_ko": "그 동의안은 정부를 무너뜨릴 수 있어요.",
+          "note_ko": "renverser le gouvernement = 정부를 쓰러뜨리다. '엎다, 쏟다'도 renverser."
+        },
+        {
+          "lang": "fr",
+          "word": "une motion de censure",
+          "pos": "nom féminin",
+          "ko": "불신임 동의안",
+          "example": "La gauche a déposé une motion de censure.",
+          "example_ko": "좌파가 불신임 동의안을 냈어요.",
+          "note_ko": "adopter / rejeter une motion de censure = 가결하다 / 부결하다."
+        },
+        {
+          "lang": "fr",
+          "word": "déclencher",
+          "pos": "verbe",
+          "ko": "촉발하다",
+          "example": "Cette décision a déclenché une crise.",
+          "example_ko": "그 결정은 위기를 촉발했어요.",
+          "note_ko": "명사 un déclencheur. 장치를 '작동시키다'도."
+        },
+        {
+          "lang": "fr",
+          "word": "examiner",
+          "pos": "verbe",
+          "ko": "심의하다, 검토하다",
+          "example": "L'Assemblée examinera la motion vendredi.",
+          "example_ko": "국민의회는 금요일에 그 안건을 심의할 거예요.",
+          "note_ko": "시험 '치르다'는 passer un examen. 명사 un examen."
+        },
+        {
+          "lang": "fr",
+          "word": "les recettes",
+          "pos": "nom féminin pluriel",
+          "ko": "세입, 수입",
+          "example": "Les recettes fiscales ont baissé.",
+          "example_ko": "세수가 줄었어요.",
+          "note_ko": "단수 une recette는 '요리 레시피'도 됩니다. 반대 les dépenses."
+        },
+        {
+          "lang": "fr",
+          "word": "les dépenses",
+          "pos": "nom féminin pluriel",
+          "ko": "지출",
+          "example": "Les dépenses publiques augmentent.",
+          "example_ko": "공공 지출이 늘고 있어요.",
+          "note_ko": "dépenser = 쓰다. les dépenses de l'État = 국가 지출."
+        },
+        {
+          "lang": "fr",
+          "word": "un économiste",
+          "pos": "nom masculin",
+          "ko": "경제학자",
+          "example": "Un économiste alerte sur le déficit.",
+          "example_ko": "한 경제학자가 적자를 경고해요.",
+          "note_ko": "남녀 동형(un/une économiste). 형용사 économique."
+        },
+        {
+          "lang": "fr",
+          "word": "estimer",
+          "pos": "verbe",
+          "ko": "~라고 판단하다",
+          "example": "Il estime que le budget aggravera la situation.",
+          "example_ko": "그는 예산이 상황을 악화시킬 것이라고 판단해요.",
+          "note_ko": "'추정하다·존중하다'란 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "un résultat",
+          "pos": "nom masculin",
+          "ko": "결과",
+          "example": "Le résultat du vote n'est pas connu.",
+          "example_ko": "표결 결과는 알려지지 않았어요.",
+          "note_ko": "complément: l'issue(최종 결말)도 비슷."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'topple' a government means to…",
+          "choices": [
+            "make it lose power",
+            "give it more money",
+            "move its office"
+          ],
+          "answer": 0,
+          "explain_ko": "topple = 무너뜨리다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Renverser un gouvernement », c'est…",
+          "choices": [
+            "le faire tomber",
+            "le soutenir",
+            "le renommer"
+          ],
+          "answer": 0,
+          "explain_ko": "renverser = 무너뜨리다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "France 24 (summary only)",
+          "url": "https://www.france24.com/en/video/20261209-french-govt-forces-through-partial-budget-triggers-no-confidence-motions",
+          "accessed": "2026-12-09"
+        },
+        {
+          "name": "Le Monde (live, summary only)",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-senat-debute-le-vote-solennel-sur-le-projet-de-loi-de-finances_6819389_823448.html",
+          "accessed": "2026-12-09"
+        },
+        {
+          "name": "LCP (search summary)",
+          "url": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-09",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-09/97a4659dad9502e0.mp3",
+            "2026-12-09/6a7a353b0465ecea.mp3",
+            "2026-12-09/b84a8122628e04a5.mp3"
+          ],
+          "normal": [
+            "2026-12-09/42cfbbfd5c25ea56.mp3",
+            "2026-12-09/86d634a6a0921554.mp3",
+            "2026-12-09/f61c70aedb5c86fc.mp3",
+            "2026-12-09/c0d224eaaf5981b3.mp3",
+            "2026-12-09/a21c32fe77387f8f.mp3",
+            "2026-12-09/6320646133ee3447.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-09/e69b9d0eb0571c0f.mp3",
+            "2026-12-09/62be32d00350e6a2.mp3",
+            "2026-12-09/dc2e9678cfc325e1.mp3"
+          ],
+          "normal": [
+            "2026-12-09/684a9f0ba4ec257f.mp3",
+            "2026-12-09/bc98aeaf70ec1bda.mp3",
+            "2026-12-09/44b88702e82744be.mp3",
+            "2026-12-09/22fec83db2882e5f.mp3",
+            "2026-12-09/4c76298e8c9ff7e3.mp3",
+            "2026-12-09/22870738d183a909.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-09/fa59bbf4756d1fdf.mp3",
+          "2026-12-09/d872ab00455535ee.mp3",
+          "2026-12-09/b843e3422ca5e76f.mp3",
+          "2026-12-09/1e3a0a03f63a5cd6.mp3",
+          "2026-12-09/8f0eaf8228879ae9.mp3",
+          "2026-12-09/98639765dacacf29.mp3",
+          "2026-12-09/7fc09474c9dad151.mp3",
+          "2026-12-09/f0f92b26c522ebd3.mp3",
+          "2026-12-09/076345926a213c94.mp3",
+          "2026-12-09/0c4f2c8b60a0d888.mp3",
+          "2026-12-09/c98d9dc03ca52618.mp3",
+          "2026-12-09/6afbd06ab98d5589.mp3",
+          "2026-12-09/0d4b4b795814f929.mp3",
+          "2026-12-09/ffb30ca64a0c9fcf.mp3",
+          "2026-12-09/c43be0d539a550b0.mp3",
+          "2026-12-09/d2e10623962de951.mp3",
+          "2026-12-09/c271a394fdcab469.mp3",
+          "2026-12-09/84fc7f6ee2b55009.mp3",
+          "2026-12-09/613f901757fcea19.mp3",
+          "2026-12-09/66db9bd86293f19a.mp3",
+          "2026-12-09/344aa998d10cfcf9.mp3",
+          "2026-12-09/6288f0660e1d6c5a.mp3",
+          "2026-12-09/f411911091a8cebf.mp3",
+          "2026-12-09/ecbdfc757bbe41a9.mp3",
+          "2026-12-09/390088a8ff164c7d.mp3",
+          "2026-12-09/dca114910f7720d9.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.067,
+              0.133,
+              0.333,
+              0.4,
+              0.467,
+              0.6,
+              0.733,
+              0.8,
+              0.867
+            ],
+            [
+              0.112,
+              0.185,
+              0.331,
+              0.404,
+              0.477,
+              0.55,
+              0.623,
+              0.769,
+              0.843
+            ],
+            [
+              0,
+              0.063,
+              0.313,
+              0.375,
+              0.438,
+              0.5,
+              0.625,
+              0.688,
+              0.75,
+              0.813
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.02,
+              0.081,
+              0.101,
+              0.121,
+              0.221,
+              0.262,
+              0.282,
+              0.322,
+              0.342,
+              0.362,
+              0.382,
+              0.403,
+              0.423,
+              0.443,
+              0.483,
+              0.503,
+              0.543,
+              0.624,
+              0.663,
+              0.705,
+              0.747,
+              0.874
+            ],
+            [
+              0,
+              0.019,
+              0.075,
+              0.132,
+              0.188,
+              0.226,
+              0.263,
+              0.314,
+              0.339,
+              0.363,
+              0.388,
+              0.461,
+              0.486,
+              0.51,
+              0.535,
+              0.584,
+              0.608,
+              0.633,
+              0.682,
+              0.755,
+              0.78,
+              0.804,
+              0.829,
+              0.853,
+              0.951
+            ],
+            [
+              0.071,
+              0.107,
+              0.142,
+              0.213,
+              0.248,
+              0.39,
+              0.461,
+              0.496,
+              0.532,
+              0.586,
+              0.616,
+              0.646,
+              0.675,
+              0.705,
+              0.735,
+              0.824,
+              0.854,
+              0.913
+            ],
+            [
+              0,
+              0.095,
+              0.127,
+              0.191,
+              0.223,
+              0.254,
+              0.286,
+              0.35,
+              0.445,
+              0.477,
+              0.509,
+              0.576,
+              0.655,
+              0.682,
+              0.708,
+              0.788,
+              0.814,
+              0.867,
+              0.92,
+              0.947,
+              0.973
+            ],
+            [
+              0.026,
+              0.047,
+              0.132,
+              0.196,
+              0.217,
+              0.238,
+              0.3,
+              0.336,
+              0.372,
+              0.39,
+              0.444,
+              0.574,
+              0.619,
+              0.641,
+              0.663,
+              0.707,
+              0.729,
+              0.751,
+              0.773,
+              0.839,
+              0.906,
+              0.95
+            ],
+            [
+              0,
+              0.059,
+              0.176,
+              0.235,
+              0.294,
+              0.412,
+              0.471,
+              0.529,
+              0.588,
+              0.647,
+              0.706,
+              0.765,
+              0.824,
+              0.882,
+              0.941
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.104,
+              0.145,
+              0.268,
+              0.35,
+              0.391,
+              0.554,
+              0.595,
+              0.677,
+              0.759,
+              0.8,
+              0.841
+            ],
+            [
+              0.227,
+              0.289,
+              0.413,
+              0.598,
+              0.66,
+              0.722,
+              0.784
+            ],
+            [
+              0.094,
+              0.27,
+              0.314,
+              0.446,
+              0.49,
+              0.577,
+              0.621,
+              0.753,
+              0.797
+            ]
+          ],
+          "normal": [
+            [
+              0.049,
+              0.063,
+              0.105,
+              0.134,
+              0.148,
+              0.205,
+              0.233,
+              0.247,
+              0.275,
+              0.346,
+              0.36,
+              0.375,
+              0.417,
+              0.431,
+              0.445,
+              0.459,
+              0.488,
+              0.502,
+              0.53,
+              0.544,
+              0.559,
+              0.602,
+              0.617,
+              0.645,
+              0.66,
+              0.674,
+              0.688,
+              0.731,
+              0.746,
+              0.76,
+              0.817,
+              0.866,
+              0.88,
+              0.921
+            ],
+            [
+              0.015,
+              0.031,
+              0.064,
+              0.097,
+              0.146,
+              0.196,
+              0.212,
+              0.261,
+              0.294,
+              0.34,
+              0.359,
+              0.398,
+              0.417,
+              0.436,
+              0.494,
+              0.513,
+              0.532,
+              0.59,
+              0.609,
+              0.628,
+              0.647,
+              0.725,
+              0.741,
+              0.758,
+              0.775,
+              0.808,
+              0.825,
+              0.858,
+              0.875,
+              0.892,
+              0.925,
+              0.942
+            ],
+            [
+              0.104,
+              0.133,
+              0.218,
+              0.247,
+              0.332,
+              0.36,
+              0.417,
+              0.445,
+              0.502,
+              0.531,
+              0.559,
+              0.645,
+              0.67,
+              0.695,
+              0.72,
+              0.82,
+              0.895
+            ],
+            [
+              0.055,
+              0.124,
+              0.194,
+              0.24,
+              0.333,
+              0.356,
+              0.403,
+              0.449,
+              0.472,
+              0.495,
+              0.59,
+              0.611,
+              0.652,
+              0.673,
+              0.693,
+              0.735,
+              0.776,
+              0.797,
+              0.838,
+              0.859,
+              0.9,
+              0.921
+            ],
+            [
+              0.071,
+              0.088,
+              0.157,
+              0.226,
+              0.243,
+              0.26,
+              0.312,
+              0.354,
+              0.407,
+              0.422,
+              0.496,
+              0.511,
+              0.621,
+              0.652,
+              0.668,
+              0.684,
+              0.715,
+              0.778,
+              0.809,
+              0.825,
+              0.872,
+              0.919,
+              0.934,
+              0.95
+            ],
+            [
+              0.084,
+              0.12,
+              0.229,
+              0.265,
+              0.301,
+              0.337,
+              0.409,
+              0.481,
+              0.517,
+              0.589,
+              0.661,
+              0.698,
+              0.734,
+              0.77
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-09-04",
+      "category": "science",
+      "region": {
+        "country": "ET",
+        "city": "Afar region",
+        "lat": 11.5,
+        "lng": 40.9
+      },
+      "headline": {
+        "en": "Oldest Known Elephant Butchery Found in Ethiopia, About 2.6 Million Years Old",
+        "ko": "에티오피아서 약 260만 년 전 코끼리 해체 흔적 발견… 가장 오래된 사례",
+        "fr": "Éthiopie : la plus ancienne trace connue de dépeçage d'éléphant, vieille de 2,6 millions d'années"
+      },
+      "hook": {
+        "en": "How did early humans take on the biggest animal around?",
+        "ko": "초기 인류는 가장 큰 동물을 어떻게 상대했을까요?",
+        "fr": "Comment les premiers humains s'attaquaient-ils au plus gros animal ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Scientists found a very old elephant skeleton in Ethiopia.",
+            "Early humans used stone tools to cut its meat.",
+            "They probably worked together as a team."
+          ],
+          "easy_ko": [
+            "과학자들이 에티오피아에서 아주 오래된 코끼리 뼈를 찾았어요.",
+            "초기 인류가 돌 도구로 그 고기를 잘랐어요.",
+            "아마 한 팀으로 함께 일했을 거예요."
+          ],
+          "normal": [
+            "Researchers say they have found the oldest known evidence of elephant butchery, at a site in the Afar region of Ethiopia dating back to about 2.6 million years ago.",
+            "The remains of a 10-tonne elephant showed cut marks from stone tools as well as tooth marks from wild carnivores, suggesting early humans competed with them for the carcass.",
+            "The team, led by David Braun of George Washington University, unearthed more than 500 flaked stone tools and two hammerstones, along with hundreds of bone and tooth fragments.",
+            "Braun said the elephant most likely died of natural causes on a muddy shore at the edge of a lake.",
+            "The BBC says the find pushes back the date of such evidence in Africa by more than half a million years, and shows that teamwork and technology mattered even for the earliest humans.",
+            "An outside expert, Matt Pope of University College London, said sites with such preservation are rare, and that this one shows a group of early humans working together."
+          ],
+          "normal_ko": [
+            "연구자들은 에티오피아 아파르 지역의 약 260만 년 전 유적지에서 코끼리를 해체한 가장 오래된 증거를 찾았다고 밝혔습니다.",
+            "10톤짜리 코끼리의 유해에는 돌 도구로 낸 칼자국과 야생 육식동물의 이빨 자국이 함께 있어, 초기 인류가 사체를 두고 이들과 경쟁했다는 것을 시사합니다.",
+            "조지워싱턴대 데이비드 브라운이 이끈 연구팀은 가공한 석기 500여 점과 망치돌 두 점, 뼈와 이빨 조각 수백 개를 발굴했습니다.",
+            "브라운은 코끼리가 호수 가장자리의 질척한 물가에서 자연적인 원인으로 죽었을 가능성이 크다고 말했습니다.",
+            "BBC는 이번 발견이 아프리카에서 이런 증거의 연대를 50만 년 넘게 끌어올렸고, 가장 초기의 인류에게도 협동과 기술이 중요했음을 보여 준다고 전합니다.",
+            "연구에 참여하지 않은 런던대 유니버시티칼리지의 맷 포프는 이렇게 보존이 잘 된 유적은 드물고 초기 인류 집단이 함께 일한 모습을 보여 준다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Des scientifiques ont trouvé un très vieux squelette d'éléphant en Éthiopie.",
+            "Les premiers humains ont utilisé des outils en pierre pour en couper la viande.",
+            "Ils ont sans doute travaillé en équipe."
+          ],
+          "normal": [
+            "Des chercheurs disent avoir trouvé la plus ancienne trace connue de dépeçage d'éléphant, sur un site de la région Afar, en Éthiopie, remontant à environ 2,6 millions d'années.",
+            "Les restes d'un éléphant de 10 tonnes portaient des traces de coupe d'outils en pierre ainsi que des marques de dents de carnivores sauvages, ce qui suggère que les premiers humains rivalisaient avec eux pour la carcasse.",
+            "L'équipe, dirigée par David Braun de l'université George Washington, a mis au jour plus de 500 outils en pierre taillée et deux percuteurs, ainsi que des centaines de fragments d'os et de dents.",
+            "David Braun a dit que l'éléphant est très probablement mort de causes naturelles sur une berge boueuse au bord d'un lac.",
+            "Selon la BBC, cette trouvaille repousse de plus d'un demi-million d'années la date de telles preuves en Afrique, et montre que le travail d'équipe et la technologie comptaient même pour les tout premiers humains.",
+            "Un expert extérieur, Matt Pope de l'University College London, a dit que les sites aussi bien conservés sont rares, et que celui-ci montre un groupe de premiers humains travaillant ensemble."
+          ],
+          "normal_ko": [
+            "연구자들은 에티오피아 아파르 지역의 약 260만 년 전 유적지에서 코끼리를 해체한 가장 오래된 증거를 찾았다고 밝혔습니다.",
+            "10톤짜리 코끼리의 유해에는 돌 도구로 낸 칼자국과 야생 육식동물의 이빨 자국이 함께 있어, 초기 인류가 사체를 두고 이들과 경쟁했다는 것을 시사합니다.",
+            "조지워싱턴대 데이비드 브라운이 이끈 연구팀은 가공한 석기 500여 점과 망치돌 두 점, 뼈와 이빨 조각 수백 개를 발굴했습니다.",
+            "브라운은 코끼리가 호수 가장자리의 질척한 물가에서 자연적인 원인으로 죽었을 가능성이 크다고 말했습니다.",
+            "BBC는 이번 발견이 아프리카에서 이런 증거의 연대를 50만 년 넘게 끌어올렸고, 가장 초기의 인류에게도 협동과 기술이 중요했음을 보여 준다고 전합니다.",
+            "연구에 참여하지 않은 런던대 유니버시티칼리지의 맷 포프는 이렇게 보존이 잘 된 유적은 드물고 초기 인류 집단이 함께 일한 모습을 보여 준다고 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "코끼리는 육지에서 가장 큰 동물이라, 혼자서는 해체할 수 없어서 여럿이 협동하고 무거운 돌 도구가 필요했을 거예요. 사체를 노리는 하이에나, 악어 같은 동물과 경쟁했다는 흔적도 함께 나왔어요. Guardian은 260만 년 전, BBC는 250만 년 넘게라고 적어서 표현이 조금 달라요. 연구는 학술지 Nature에 실렸고, 직접 참여하지 않은 전문가의 평가도 함께 전해졌어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "butchery",
+          "pos": "noun",
+          "ko": "(동물을) 도축·해체함",
+          "example": "The site shows evidence of butchery.",
+          "example_ko": "그 유적지에는 해체한 증거가 있어요.",
+          "note_ko": "동사 butcher(도축하다). butcher는 '정육점 주인'. 대량 학살도 비유로 butchery."
+        },
+        {
+          "lang": "en",
+          "word": "date back to",
+          "pos": "phrasal verb",
+          "ko": "~까지 거슬러 올라가다",
+          "example": "The tools date back to 2.6 million years ago.",
+          "example_ko": "그 도구들은 260만 년 전으로 거슬러 올라가요.",
+          "note_ko": "date from과 비슷. 연대를 말할 때 dating to도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "remains",
+          "pos": "noun",
+          "ko": "유해, 잔해",
+          "example": "The remains were found in a lake basin.",
+          "example_ko": "유해가 호수 분지에서 발견됐어요.",
+          "note_ko": "항상 복수형. human remains = 인골."
+        },
+        {
+          "lang": "en",
+          "word": "tonne",
+          "pos": "noun",
+          "ko": "(미터법) 톤",
+          "example": "The elephant weighed ten tonnes.",
+          "example_ko": "그 코끼리는 10톤이었어요.",
+          "note_ko": "영국식 tonne(1,000kg), 미국식 ton은 약 907kg(short ton)."
+        },
+        {
+          "lang": "en",
+          "word": "carnivore",
+          "pos": "noun",
+          "ko": "육식동물",
+          "example": "Lions and hyenas are carnivores.",
+          "example_ko": "사자와 하이에나는 육식동물이에요.",
+          "note_ko": "초식동물 herbivore, 잡식동물 omnivore."
+        },
+        {
+          "lang": "en",
+          "word": "compete",
+          "pos": "verb",
+          "ko": "경쟁하다",
+          "example": "Early humans competed with hyenas for food.",
+          "example_ko": "초기 인류는 먹이를 두고 하이에나와 경쟁했어요.",
+          "note_ko": "compete with / against ~, compete for ~. 명사 competition."
+        },
+        {
+          "lang": "en",
+          "word": "carcass",
+          "pos": "noun",
+          "ko": "(동물의) 사체",
+          "example": "Hyenas fought over the carcass.",
+          "example_ko": "하이에나들이 사체를 두고 싸웠어요.",
+          "note_ko": "발음 [카커스]. 사람에게는 쓰지 않아요."
+        },
+        {
+          "lang": "en",
+          "word": "unearth",
+          "pos": "verb",
+          "ko": "발굴하다, 찾아내다",
+          "example": "Archaeologists unearthed ancient tools.",
+          "example_ko": "고고학자들이 고대 도구를 발굴했어요.",
+          "note_ko": "earth(땅)에서 파내다. 숨은 사실을 '밝혀내다'에도."
+        },
+        {
+          "lang": "en",
+          "word": "flaked",
+          "pos": "adjective",
+          "ko": "(돌을) 떼어 내 다듬은",
+          "example": "The site contained flaked stone tools.",
+          "example_ko": "그 유적지에는 떼어 내 만든 석기가 있었어요.",
+          "note_ko": "flake = 얇은 조각. 석기는 돌을 쳐서 조각을 떼어 만들어요."
+        },
+        {
+          "lang": "en",
+          "word": "hammerstone",
+          "pos": "noun",
+          "ko": "망치돌(석기를 만드는 돌)",
+          "example": "A hammerstone was used to strike other rocks.",
+          "example_ko": "망치돌은 다른 돌을 내리치는 데 쓰였어요.",
+          "note_ko": "hammer + stone. 고고학 전문 용어."
+        },
+        {
+          "lang": "en",
+          "word": "fragment",
+          "pos": "noun",
+          "ko": "조각, 파편",
+          "example": "Hundreds of bone fragments were found.",
+          "example_ko": "뼛조각 수백 개가 발견됐어요.",
+          "note_ko": "발음 [프래그먼트]. 동사로는 '산산이 쪼개다'."
+        },
+        {
+          "lang": "en",
+          "word": "push back",
+          "pos": "phrasal verb",
+          "ko": "(시기를) 앞으로 당기다·늦추다",
+          "example": "The find pushes back the date by half a million years.",
+          "example_ko": "그 발견은 연대를 50만 년 앞당겨요.",
+          "note_ko": "일정은 '미루다', 과학 연대는 '더 과거로 올리다'. 문맥 주의."
+        },
+        {
+          "lang": "en",
+          "word": "preservation",
+          "pos": "noun",
+          "ko": "보존(상태)",
+          "example": "The preservation of the bones is remarkable.",
+          "example_ko": "뼈의 보존 상태가 놀라워요.",
+          "note_ko": "동사 preserve. 보존 상태가 좋다 = well preserved."
+        },
+        {
+          "lang": "fr",
+          "word": "le dépeçage",
+          "pos": "nom masculin",
+          "ko": "(동물의) 해체",
+          "example": "Le dépeçage de l'animal a laissé des traces.",
+          "example_ko": "동물을 해체한 흔적이 남았어요.",
+          "note_ko": "동사 dépecer. 정육점 일은 la boucherie."
+        },
+        {
+          "lang": "fr",
+          "word": "remonter à",
+          "pos": "locution verbale",
+          "ko": "~까지 거슬러 올라가다",
+          "example": "Ces outils remontent à 2,6 millions d'années.",
+          "example_ko": "이 도구들은 260만 년 전으로 거슬러 올라가요.",
+          "note_ko": "remonter dans le temps = 시간을 거슬러 올라가다."
+        },
+        {
+          "lang": "fr",
+          "word": "les restes",
+          "pos": "nom masculin pluriel",
+          "ko": "유해, 잔해",
+          "example": "On a retrouvé les restes d'un éléphant.",
+          "example_ko": "코끼리의 유해가 발견됐어요.",
+          "note_ko": "les restes humains = 인골. 요리 '남은 음식'도 les restes."
+        },
+        {
+          "lang": "fr",
+          "word": "une tonne",
+          "pos": "nom féminin",
+          "ko": "톤",
+          "example": "L'éléphant pesait dix tonnes.",
+          "example_ko": "그 코끼리는 10톤이었어요.",
+          "note_ko": "des tonnes de ~ = 엄청 많은 ~(구어)."
+        },
+        {
+          "lang": "fr",
+          "word": "un carnivore",
+          "pos": "nom masculin",
+          "ko": "육식동물",
+          "example": "Le lion est un carnivore.",
+          "example_ko": "사자는 육식동물이에요.",
+          "note_ko": "반대 un herbivore."
+        },
+        {
+          "lang": "fr",
+          "word": "rivaliser",
+          "pos": "verbe",
+          "ko": "경쟁하다",
+          "example": "Les humains rivalisaient avec les hyènes.",
+          "example_ko": "인류는 하이에나와 경쟁했어요.",
+          "note_ko": "rivaliser avec ~. 명사 un rival."
+        },
+        {
+          "lang": "fr",
+          "word": "une carcasse",
+          "pos": "nom féminin",
+          "ko": "(동물의) 사체, 뼈대",
+          "example": "Les hyènes se disputent la carcasse.",
+          "example_ko": "하이에나들이 사체를 두고 다퉈요.",
+          "note_ko": "자동차·건물의 '뼈대, 껍데기'도 une carcasse."
+        },
+        {
+          "lang": "fr",
+          "word": "mettre au jour",
+          "pos": "locution verbale",
+          "ko": "발굴하다",
+          "example": "Les chercheurs ont mis au jour des outils.",
+          "example_ko": "연구자들이 도구를 발굴했어요.",
+          "note_ko": "au jour = 햇빛 속으로. 비슷한 말 exhumer."
+        },
+        {
+          "lang": "fr",
+          "word": "taillé",
+          "pos": "adjectif",
+          "ko": "(돌을) 깎아 만든",
+          "example": "Ils ont trouvé des outils en pierre taillée.",
+          "example_ko": "그들은 깎아 만든 석기를 찾았어요.",
+          "note_ko": "la pierre taillée = 타제석기(Paleolithic). 동사 tailler(깎다)."
+        },
+        {
+          "lang": "fr",
+          "word": "un percuteur",
+          "pos": "nom masculin",
+          "ko": "망치돌",
+          "example": "Un percuteur servait à frapper la pierre.",
+          "example_ko": "망치돌은 돌을 치는 데 쓰였어요.",
+          "note_ko": "고고학 용어. frapper = 치다."
+        },
+        {
+          "lang": "fr",
+          "word": "un fragment",
+          "pos": "nom masculin",
+          "ko": "조각",
+          "example": "Des centaines de fragments d'os ont été trouvés.",
+          "example_ko": "뼛조각 수백 개가 발견됐어요.",
+          "note_ko": "동사 fragmenter. 비슷한 말 un morceau."
+        },
+        {
+          "lang": "fr",
+          "word": "repousser",
+          "pos": "verbe",
+          "ko": "(시기를) 앞당기다·늦추다, 물리치다",
+          "example": "Cette découverte repousse la date de 500 000 ans.",
+          "example_ko": "이 발견은 연대를 50만 년 끌어올려요.",
+          "note_ko": "일정을 '미루다'에도 repousser. 적을 '물리치다'도."
+        },
+        {
+          "lang": "fr",
+          "word": "la conservation",
+          "pos": "nom féminin",
+          "ko": "보존",
+          "example": "La conservation des os est remarquable.",
+          "example_ko": "뼈의 보존 상태가 놀라워요.",
+          "note_ko": "bien conservé = 보존이 잘 된. 음식 보관도 la conservation."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'carcass' is…",
+          "choices": [
+            "the body of a dead animal",
+            "a kind of stone tool",
+            "a type of lake"
+          ],
+          "answer": 0,
+          "explain_ko": "carcass = 동물 사체."
+        },
+        {
+          "lang": "fr",
+          "q": "Une « carcasse » d'éléphant est…",
+          "choices": [
+            "le corps d'un éléphant mort",
+            "un outil",
+            "un lac"
+          ],
+          "answer": 0,
+          "explain_ko": "carcasse = 동물 사체."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
+          "accessed": "2026-12-09"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-09",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-09/009708c81266a78c.mp3",
+            "2026-12-09/0d925aab370868d8.mp3",
+            "2026-12-09/45ccc0278c309332.mp3"
+          ],
+          "normal": [
+            "2026-12-09/0cb1ef2286a25ed7.mp3",
+            "2026-12-09/d9bd382a55125a0d.mp3",
+            "2026-12-09/644f17244fc0436c.mp3",
+            "2026-12-09/87e2d4f8bf2d56c4.mp3",
+            "2026-12-09/33364667884b4f26.mp3",
+            "2026-12-09/0884f64b5b789629.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-09/3f1ad1aa8bb63fc3.mp3",
+            "2026-12-09/37053b4346eaa4ec.mp3",
+            "2026-12-09/ea24ab5045f21597.mp3"
+          ],
+          "normal": [
+            "2026-12-09/1ce98aafab0a4f1f.mp3",
+            "2026-12-09/b3b1bfd7ee83e930.mp3",
+            "2026-12-09/df40d03a74edd0ed.mp3",
+            "2026-12-09/a2cd65bb47547f7d.mp3",
+            "2026-12-09/5ff72a09efaac7f8.mp3",
+            "2026-12-09/24a39d53318115e0.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-09/527f669957a9b654.mp3",
+          "2026-12-09/0909483c1636dea7.mp3",
+          "2026-12-09/61fccc3a215c5277.mp3",
+          "2026-12-09/1b715b8d0cf7b244.mp3",
+          "2026-12-09/bf46142a8b84979c.mp3",
+          "2026-12-09/51f510f4b1c9cbdb.mp3",
+          "2026-12-09/670f93a5ef8c199c.mp3",
+          "2026-12-09/44510f2294820807.mp3",
+          "2026-12-09/603896433cc92620.mp3",
+          "2026-12-09/abc77738685a2cad.mp3",
+          "2026-12-09/1f6847f87be00047.mp3",
+          "2026-12-09/131472128d66e314.mp3",
+          "2026-12-09/c7e30166e3a453f2.mp3",
+          "2026-12-09/4d1824eed2f427e4.mp3",
+          "2026-12-09/eeacefb47f34564c.mp3",
+          "2026-12-09/aca56f80b5be996a.mp3",
+          "2026-12-09/6e2b7a0dcde9ad5c.mp3",
+          "2026-12-09/2d644957d7398c2f.mp3",
+          "2026-12-09/bc3bd2fc8243179f.mp3",
+          "2026-12-09/875102edcfba6222.mp3",
+          "2026-12-09/4b3eed24be39b806.mp3",
+          "2026-12-09/ccbc78de0395a318.mp3",
+          "2026-12-09/dab738c0ed80bfae.mp3",
+          "2026-12-09/204ed56729dc9f82.mp3",
+          "2026-12-09/aa9b641248366302.mp3",
+          "2026-12-09/59b171ca41a37a66.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.212,
+              0.294,
+              0.335,
+              0.375,
+              0.457,
+              0.498,
+              0.62,
+              0.743,
+              0.784
+            ],
+            [
+              0.156,
+              0.3,
+              0.445,
+              0.517,
+              0.59,
+              0.662,
+              0.734,
+              0.806,
+              0.879
+            ],
+            [
+              0.239,
+              0.302,
+              0.491,
+              0.554,
+              0.743,
+              0.806,
+              0.869
+            ]
+          ],
+          "normal": [
+            [
+              0.042,
+              0.095,
+              0.112,
+              0.13,
+              0.147,
+              0.165,
+              0.183,
+              0.218,
+              0.236,
+              0.288,
+              0.306,
+              0.359,
+              0.453,
+              0.474,
+              0.495,
+              0.516,
+              0.537,
+              0.558,
+              0.6,
+              0.642,
+              0.663,
+              0.726,
+              0.768,
+              0.789,
+              0.811,
+              0.853,
+              0.895,
+              0.937,
+              0.958
+            ],
+            [
+              0.039,
+              0.064,
+              0.114,
+              0.139,
+              0.163,
+              0.188,
+              0.263,
+              0.287,
+              0.312,
+              0.337,
+              0.362,
+              0.387,
+              0.412,
+              0.436,
+              0.461,
+              0.486,
+              0.511,
+              0.536,
+              0.561,
+              0.585,
+              0.692,
+              0.748,
+              0.785,
+              0.822,
+              0.859,
+              0.878,
+              0.896,
+              0.915,
+              0.933
+            ],
+            [
+              0.038,
+              0.056,
+              0.074,
+              0.092,
+              0.11,
+              0.146,
+              0.164,
+              0.182,
+              0.201,
+              0.255,
+              0.384,
+              0.435,
+              0.46,
+              0.485,
+              0.536,
+              0.561,
+              0.587,
+              0.612,
+              0.638,
+              0.663,
+              0.771,
+              0.808,
+              0.827,
+              0.864,
+              0.883,
+              0.901,
+              0.92,
+              0.938
+            ],
+            [
+              0.149,
+              0.177,
+              0.206,
+              0.235,
+              0.322,
+              0.351,
+              0.438,
+              0.467,
+              0.496,
+              0.582,
+              0.611,
+              0.64,
+              0.669,
+              0.727,
+              0.756,
+              0.785,
+              0.814,
+              0.843,
+              0.871,
+              0.9
+            ],
+            [
+              0.033,
+              0.054,
+              0.074,
+              0.095,
+              0.115,
+              0.135,
+              0.156,
+              0.176,
+              0.196,
+              0.217,
+              0.237,
+              0.257,
+              0.318,
+              0.339,
+              0.4,
+              0.42,
+              0.441,
+              0.461,
+              0.481,
+              0.502,
+              0.542,
+              0.604,
+              0.623,
+              0.641,
+              0.66,
+              0.697,
+              0.716,
+              0.791,
+              0.828,
+              0.865,
+              0.884,
+              0.903,
+              0.94
+            ],
+            [
+              0.036,
+              0.059,
+              0.104,
+              0.165,
+              0.183,
+              0.201,
+              0.219,
+              0.308,
+              0.344,
+              0.436,
+              0.456,
+              0.476,
+              0.496,
+              0.516,
+              0.596,
+              0.616,
+              0.636,
+              0.656,
+              0.676,
+              0.696,
+              0.716,
+              0.736,
+              0.756,
+              0.776,
+              0.796,
+              0.836,
+              0.876,
+              0.916
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.118,
+              0.156,
+              0.311,
+              0.35,
+              0.427,
+              0.465,
+              0.504,
+              0.543,
+              0.62,
+              0.736,
+              0.775
+            ],
+            [
+              0.098,
+              0.14,
+              0.222,
+              0.304,
+              0.346,
+              0.51,
+              0.551,
+              0.634,
+              0.675,
+              0.716,
+              0.757,
+              0.799,
+              0.881,
+              0.922
+            ],
+            [
+              0.173,
+              0.249,
+              0.324,
+              0.399,
+              0.474,
+              0.7,
+              0.775
+            ]
+          ],
+          "normal": [
+            [
+              0.048,
+              0.065,
+              0.099,
+              0.116,
+              0.15,
+              0.183,
+              0.2,
+              0.217,
+              0.251,
+              0.268,
+              0.302,
+              0.319,
+              0.369,
+              0.453,
+              0.466,
+              0.478,
+              0.49,
+              0.503,
+              0.515,
+              0.54,
+              0.565,
+              0.578,
+              0.643,
+              0.72,
+              0.746,
+              0.823,
+              0.874,
+              0.926
+            ],
+            [
+              0.05,
+              0.066,
+              0.082,
+              0.098,
+              0.145,
+              0.161,
+              0.192,
+              0.208,
+              0.24,
+              0.256,
+              0.271,
+              0.287,
+              0.303,
+              0.335,
+              0.35,
+              0.366,
+              0.398,
+              0.414,
+              0.429,
+              0.461,
+              0.477,
+              0.493,
+              0.508,
+              0.556,
+              0.624,
+              0.638,
+              0.653,
+              0.682,
+              0.697,
+              0.711,
+              0.741,
+              0.77,
+              0.828,
+              0.857,
+              0.872,
+              0.887,
+              0.901
+            ],
+            [
+              0.042,
+              0.089,
+              0.144,
+              0.162,
+              0.198,
+              0.217,
+              0.235,
+              0.326,
+              0.345,
+              0.428,
+              0.445,
+              0.462,
+              0.478,
+              0.495,
+              0.512,
+              0.529,
+              0.563,
+              0.596,
+              0.613,
+              0.63,
+              0.663,
+              0.68,
+              0.697,
+              0.778,
+              0.81,
+              0.826,
+              0.842,
+              0.874,
+              0.89,
+              0.922,
+              0.938,
+              0.954,
+              0.97
+            ],
+            [
+              0.11,
+              0.169,
+              0.198,
+              0.228,
+              0.257,
+              0.286,
+              0.375,
+              0.404,
+              0.433,
+              0.522,
+              0.551,
+              0.581,
+              0.61,
+              0.698,
+              0.728,
+              0.757,
+              0.786,
+              0.816,
+              0.845,
+              0.875,
+              0.904
+            ],
+            [
+              0.041,
+              0.082,
+              0.103,
+              0.16,
+              0.176,
+              0.209,
+              0.242,
+              0.258,
+              0.275,
+              0.291,
+              0.356,
+              0.389,
+              0.406,
+              0.422,
+              0.438,
+              0.455,
+              0.471,
+              0.487,
+              0.572,
+              0.587,
+              0.602,
+              0.617,
+              0.633,
+              0.663,
+              0.694,
+              0.709,
+              0.724,
+              0.785,
+              0.816,
+              0.831,
+              0.846,
+              0.861,
+              0.877,
+              0.907
+            ],
+            [
+              0.071,
+              0.088,
+              0.123,
+              0.22,
+              0.236,
+              0.253,
+              0.27,
+              0.355,
+              0.388,
+              0.468,
+              0.485,
+              0.502,
+              0.519,
+              0.536,
+              0.554,
+              0.588,
+              0.605,
+              0.657,
+              0.674,
+              0.691,
+              0.708,
+              0.725,
+              0.777,
+              0.794,
+              0.811,
+              0.828,
+              0.845,
+              0.88,
+              0.914,
+              0.966
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}
