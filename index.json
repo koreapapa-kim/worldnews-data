@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-10",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-10-01",
+          "ko": "「아메리칸 파이」 가수 돈 맥클린, 81세로 별세",
+          "en": "Don McLean, Singer of American Pie, Dies at 81",
+          "fr": "Don McLean, l'auteur de « American Pie », est mort à 81 ans",
+          "category": "culture",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-10-02",
+          "ko": "페스티벌에서 모기는 맥주 마신 사람과 같이 잔 사람을 더 좋아한다, 연구 결과",
+          "en": "Mosquitoes Prefer Beer Drinkers and Bed-Sharers at Festivals, Study Says",
+          "fr": "Dans les festivals, les moustiques préfèrent les buveurs de bière et ceux qui ont dormi accompagnés, selon une étude",
+          "category": "science",
+          "country": "NL"
+        },
+        {
+          "id": "2026-12-10-03",
+          "ko": "가디 에이젠코트, 이스라엘 총리 취임… 네타냐후 퇴진",
+          "en": "Gadi Eisenkot Sworn In as Israel's Prime Minister, Ousting Benjamin Netanyahu",
+          "fr": "Gadi Eisenkot devient Premier ministre d'Israël et évince Benjamin Netanyahu",
+          "category": "politics",
+          "country": "IL"
+        },
+        {
+          "id": "2026-12-10-04",
+          "ko": "프랑스 재벌 볼로레를 때린 남성, \"후회 없다\"",
+          "en": "Man Who Slapped French Billionaire Bolloré Says 'I Regret Nothing'",
+          "fr": "L'homme qui a giflé Vincent Bolloré : « Je ne regrette rien »",
+          "category": "society",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "count": 4,
       "headlines": [
@@ -1662,6 +1700,6 @@
       ]
     }
   ],
-  "latest": "2026-12-09",
-  "updated_at": "2026-12-09T16:50:10.192Z"
+  "latest": "2026-12-10",
+  "updated_at": "2026-12-11T00:43:06.860Z"
 }
