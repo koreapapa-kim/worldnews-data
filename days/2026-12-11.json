@@ -1,0 +1,3306 @@
+{
+  "schema": 1,
+  "date": "2026-12-11",
+  "stories": [
+    {
+      "id": "2026-12-11-01",
+      "category": "crime",
+      "region": {
+        "country": "GB",
+        "city": "Bristol",
+        "lat": 51.45,
+        "lng": -2.59
+      },
+      "headline": {
+        "en": "Two Sisters Convicted of Cheating Elderly Men in 'Romance Fraud'; Police Issue Warning",
+        "ko": "노인을 노린 '로맨스 사기' 자매 유죄… 경찰 경고",
+        "fr": "Deux sœurs condamnées pour avoir escroqué des hommes âgés ; la police lance une alerte"
+      },
+      "hook": {
+        "en": "Could a wedding be a sham designed to drain a man's savings?",
+        "ko": "결혼식이 한 사람의 재산을 빼내려는 위장일 수 있을까요?",
+        "fr": "Un mariage peut-il être une mascarade pour vider les économies d'un homme ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Two sisters in England tricked older men to get money.",
+            "One of them even married a man almost fifty years older.",
+            "A court found them guilty, and police warn others."
+          ],
+          "easy_ko": [
+            "영국의 두 자매가 돈을 얻으려고 나이 든 남성들을 속였어요.",
+            "그중 한 명은 거의 50살 많은 남성과 결혼까지 했어요.",
+            "법원은 유죄로 판단했고, 경찰은 다른 사람들에게 경고해요."
+          ],
+          "normal": [
+            "Police and the charity Age UK have issued a warning about romance fraudsters after two sisters were convicted of cheating elderly men out of money and property.",
+            "Marie Larkin married a man almost half a century older than her in 2017, then passed him on to her sister, Caroline Herne, so she could target a second elderly man.",
+            "Both women were sentenced at Bristol crown court to suspended prison terms, and police believe they made about £300,000.",
+            "The judge said the marriage was a sham and that it was clearly a trap, adding that the women showed no remorse.",
+            "Detectives said the women approached isolated and vulnerable men in settings such as doctors' surgeries and supermarkets, and the men were so flattered that it was hard to make them see they were victims.",
+            "Police urge people to be nosy about lonely neighbours who suddenly have new visitors, and Age UK says criminals exploit people who are lonely or bereaved."
+          ],
+          "normal_ko": [
+            "경찰과 노인 지원 단체 Age UK가 '로맨스 사기범'에 대한 경고를 냈습니다. 두 자매가 나이 든 남성들의 돈과 재산을 가로챈 혐의로 유죄 판결을 받았기 때문입니다.",
+            "마리 라킨은 2017년 자신보다 거의 반세기 많은 남성과 결혼한 뒤, 두 번째 노인 남성을 노리려고 그 남성을 언니·동생 캐럴라인 헌에게 '넘겼습니다'.",
+            "두 사람은 브리스틀 형사법원에서 집행유예가 붙은 징역형을 선고받았고, 경찰은 이들이 약 30만 파운드를 챙겼다고 봅니다.",
+            "판사는 결혼이 위장이었고 분명한 덫이었다고 말했으며, 이들이 뉘우침이 없었다고 덧붙였습니다.",
+            "수사관들은 이들이 병원 진료소나 슈퍼마켓 같은 곳에서 고립되고 취약한 남성들에게 접근했고, 남성들이 관심에 우쭐해서 자신이 피해자임을 깨닫게 하기 어려웠다고 말했습니다.",
+            "경찰은 혼자 사는 이웃에게 갑자기 낯선 방문객이 생기면 호기심을 갖고 물어보라고 당부하고, Age UK는 범죄자들이 외롭거나 상을 당한 사람을 이용한다고 말합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Deux sœurs en Angleterre ont trompé des hommes âgés pour avoir de l'argent.",
+            "L'une d'elles a même épousé un homme presque cinquante ans plus âgé.",
+            "Un tribunal les a déclarées coupables, et la police met en garde."
+          ],
+          "normal": [
+            "La police et l'association Age UK ont lancé une alerte sur les escrocs sentimentaux après la condamnation de deux sœurs qui avaient dépouillé des hommes âgés de leur argent et de leurs biens.",
+            "Marie Larkin a épousé en 2017 un homme de près d'un demi-siècle son aîné, puis l'a « passé » à sa sœur, Caroline Herne, pour pouvoir viser un deuxième homme âgé.",
+            "Les deux femmes ont été condamnées par le tribunal de Bristol à des peines de prison avec sursis, et la police estime qu'elles ont gagné environ 300 000 livres.",
+            "Le juge a dit que le mariage était une mascarade et que c'était clairement un piège, en ajoutant que les femmes n'avaient montré aucun remords.",
+            "Les enquêteurs ont expliqué que les femmes abordaient des hommes isolés et vulnérables dans des lieux comme les cabinets médicaux et les supermarchés, et que ces hommes étaient si flattés qu'il était difficile de leur faire comprendre qu'ils étaient des victimes.",
+            "La police invite chacun à se montrer curieux quand un voisin isolé reçoit soudain de nouveaux visiteurs, et Age UK rappelle que les criminels exploitent les personnes seules ou endeuillées."
+          ],
+          "normal_ko": [
+            "경찰과 노인 지원 단체 Age UK가 '로맨스 사기범'에 대한 경고를 냈습니다. 두 자매가 나이 든 남성들의 돈과 재산을 가로챈 혐의로 유죄 판결을 받았기 때문입니다.",
+            "마리 라킨은 2017년 자신보다 거의 반세기 많은 남성과 결혼한 뒤, 두 번째 노인 남성을 노리려고 그 남성을 언니·동생 캐럴라인 헌에게 '넘겼습니다'.",
+            "두 사람은 브리스틀 형사법원에서 집행유예가 붙은 징역형을 선고받았고, 경찰은 이들이 약 30만 파운드를 챙겼다고 봅니다.",
+            "판사는 결혼이 위장이었고 분명한 덫이었다고 말했으며, 이들이 뉘우침이 없었다고 덧붙였습니다.",
+            "수사관들은 이들이 병원 진료소나 슈퍼마켓 같은 곳에서 고립되고 취약한 남성들에게 접근했고, 남성들이 관심에 우쭐해서 자신이 피해자임을 깨닫게 하기 어려웠다고 말했습니다.",
+            "경찰은 혼자 사는 이웃에게 갑자기 낯선 방문객이 생기면 호기심을 갖고 물어보라고 당부하고, Age UK는 범죄자들이 외롭거나 상을 당한 사람을 이용한다고 말합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "이 기사는 Guardian 한 곳만 확인했어요. 판결 내용, 판사의 말, 경찰 설명은 모두 그 기사에 나온 것이라 '누가 말했다'로 적었어요. 피해 남성들의 이름은 쓰지 않았어요. 경찰은 피해 남성들이 관심을 받아 우쭐했기 때문에 자신이 피해자라는 사실을 받아들이게 하는 것이 가장 어려웠다고 말했어요. 이런 점이 로맨스 사기를 알아채기 어렵게 만들어요. 의심스러운 일이 있으면 가까운 사람에게 먼저 알리고 경찰이나 은행에 문의하라는 것이 기사의 당부예요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "romance fraud",
+          "pos": "noun",
+          "ko": "로맨스 사기(연애 감정을 이용한 사기)",
+          "example": "Romance fraud can cost victims their savings.",
+          "example_ko": "로맨스 사기는 피해자의 저축을 앗아갈 수 있어요.",
+          "note_ko": "romance scam이라고도 해요. fraudster = 사기꾼."
+        },
+        {
+          "lang": "en",
+          "word": "convict",
+          "pos": "verb",
+          "ko": "유죄를 선고하다",
+          "example": "She was convicted of fraud.",
+          "example_ko": "그녀는 사기로 유죄 판결을 받았어요.",
+          "note_ko": "be convicted of ~ = ~로 유죄 판결을 받다. 명사 a conviction."
+        },
+        {
+          "lang": "en",
+          "word": "cheat someone out of",
+          "pos": "phrasal verb",
+          "ko": "~를 속여서 ~를 빼앗다",
+          "example": "They cheated him out of his savings.",
+          "example_ko": "그들은 그를 속여 저축을 빼앗았어요.",
+          "note_ko": "cheat A out of B 구조. 단순 cheat(부정행위)와 구별."
+        },
+        {
+          "lang": "en",
+          "word": "suspended sentence",
+          "pos": "noun",
+          "ko": "집행유예",
+          "example": "He received a two-year suspended sentence.",
+          "example_ko": "그는 2년 집행유예를 받았어요.",
+          "note_ko": "suspend = 일시 중지하다. 조건을 어기면 실제로 복역해요."
+        },
+        {
+          "lang": "en",
+          "word": "sham",
+          "pos": "noun/adjective",
+          "ko": "속임수, 위장(의)",
+          "example": "The marriage was a sham.",
+          "example_ko": "그 결혼은 위장이었어요.",
+          "note_ko": "a sham marriage = 위장 결혼. 비슷한 말 fake, pretense."
+        },
+        {
+          "lang": "en",
+          "word": "trap",
+          "pos": "noun",
+          "ko": "덫, 함정",
+          "example": "It was clearly a trap.",
+          "example_ko": "그것은 분명한 덫이었어요.",
+          "note_ko": "set a trap = 덫을 놓다. fall into a trap = 덫에 걸리다."
+        },
+        {
+          "lang": "en",
+          "word": "remorse",
+          "pos": "noun",
+          "ko": "뉘우침, 후회",
+          "example": "He showed no remorse.",
+          "example_ko": "그는 뉘우침을 보이지 않았어요.",
+          "note_ko": "재판에서 자주 나오는 단어. 형용사 remorseful."
+        },
+        {
+          "lang": "en",
+          "word": "groom",
+          "pos": "verb",
+          "ko": "(범죄 목적으로) 길들이다, 가까워지다",
+          "example": "Fraudsters groom their victims online.",
+          "example_ko": "사기범들은 온라인에서 피해자를 서서히 길들여요.",
+          "note_ko": "원래는 말을 손질하다. 명사 grooming. 신뢰를 쌓아 이용하는 행위."
+        },
+        {
+          "lang": "en",
+          "word": "isolated",
+          "pos": "adjective",
+          "ko": "고립된, 외따로 떨어진",
+          "example": "Isolated people are easy targets.",
+          "example_ko": "고립된 사람들은 쉬운 표적이에요.",
+          "note_ko": "isolate(고립시키다)의 과거분사형 형용사. 명사 isolation."
+        },
+        {
+          "lang": "en",
+          "word": "vulnerable",
+          "pos": "adjective",
+          "ko": "취약한, 상처받기 쉬운",
+          "example": "Older people can be vulnerable to scams.",
+          "example_ko": "노인들은 사기에 취약할 수 있어요.",
+          "note_ko": "발음 [벌너러블]. 명사 vulnerability."
+        },
+        {
+          "lang": "en",
+          "word": "flatter",
+          "pos": "verb",
+          "ko": "아첨하다, 우쭐하게 만들다",
+          "example": "He was flattered by the attention.",
+          "example_ko": "그는 관심에 우쭐해졌어요.",
+          "note_ko": "be flattered = 기분이 좋아지다. 명사 flattery(아첨)."
+        },
+        {
+          "lang": "en",
+          "word": "bereaved",
+          "pos": "adjective",
+          "ko": "(가족을) 여읜",
+          "example": "She was recently bereaved.",
+          "example_ko": "그녀는 최근에 가족을 잃었어요.",
+          "note_ko": "the bereaved = 유족. 명사 bereavement."
+        },
+        {
+          "lang": "en",
+          "word": "exploit",
+          "pos": "verb",
+          "ko": "이용하다, 착취하다",
+          "example": "Criminals exploit lonely people.",
+          "example_ko": "범죄자들은 외로운 사람들을 이용해요.",
+          "note_ko": "명사 exploitation. 악의적으로 이용한다는 뜻으로 자주 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "une arnaque sentimentale",
+          "pos": "nom féminin",
+          "ko": "로맨스 사기",
+          "example": "Une arnaque sentimentale peut coûter ses économies.",
+          "example_ko": "로맨스 사기는 저축을 앗아갈 수 있어요.",
+          "note_ko": "un(e) escroc(que) = 사기꾼. 영어 romance scam."
+        },
+        {
+          "lang": "fr",
+          "word": "condamner",
+          "pos": "verbe",
+          "ko": "유죄를 선고하다",
+          "example": "Elle a été condamnée pour fraude.",
+          "example_ko": "그녀는 사기로 유죄 판결을 받았어요.",
+          "note_ko": "être condamné(e) à ~ = ~형을 선고받다."
+        },
+        {
+          "lang": "fr",
+          "word": "escroquer",
+          "pos": "verbe",
+          "ko": "속여서 빼앗다",
+          "example": "Ils l'ont escroqué de ses économies.",
+          "example_ko": "그들은 그를 속여 저축을 빼앗았어요.",
+          "note_ko": "escroquer qqn de qqch. 명사 une escroquerie."
+        },
+        {
+          "lang": "fr",
+          "word": "une peine avec sursis",
+          "pos": "nom féminin",
+          "ko": "집행유예",
+          "example": "Il a reçu une peine de prison avec sursis.",
+          "example_ko": "그는 집행유예 징역형을 받았어요.",
+          "note_ko": "sursis = 유예. 조건을 어기면 실제 복역."
+        },
+        {
+          "lang": "fr",
+          "word": "un mariage blanc",
+          "pos": "nom masculin",
+          "ko": "위장 결혼",
+          "example": "Les juges ont parlé d'un mariage blanc.",
+          "example_ko": "판사들은 위장 결혼이라고 말했어요.",
+          "note_ko": "'하얀 결혼'이 아니라 체류증 등을 노린 가짜 결혼."
+        },
+        {
+          "lang": "fr",
+          "word": "un piège",
+          "pos": "nom masculin",
+          "ko": "덫, 함정",
+          "example": "C'était clairement un piège.",
+          "example_ko": "그것은 분명한 덫이었어요.",
+          "note_ko": "tendre un piège = 덫을 놓다."
+        },
+        {
+          "lang": "fr",
+          "word": "le remords",
+          "pos": "nom masculin",
+          "ko": "뉘우침",
+          "example": "Elle n'a montré aucun remords.",
+          "example_ko": "그녀는 뉘우침을 보이지 않았어요.",
+          "note_ko": "주로 단수로 쓰이고, 복수 les remords도 가능."
+        },
+        {
+          "lang": "fr",
+          "word": "isolé",
+          "pos": "adjectif",
+          "ko": "고립된",
+          "example": "Les personnes isolées sont des cibles.",
+          "example_ko": "고립된 사람들이 표적이에요.",
+          "note_ko": "여성형 isolée. 명사 l'isolement."
+        },
+        {
+          "lang": "fr",
+          "word": "vulnérable",
+          "pos": "adjectif",
+          "ko": "취약한",
+          "example": "Les personnes âgées sont parfois vulnérables.",
+          "example_ko": "노인들은 때로 취약해요.",
+          "note_ko": "남녀 동형. 명사 la vulnérabilité."
+        },
+        {
+          "lang": "fr",
+          "word": "flatter",
+          "pos": "verbe",
+          "ko": "우쭐하게 하다, 아첨하다",
+          "example": "Il était flatté par cette attention.",
+          "example_ko": "그는 그 관심에 우쭐했어요.",
+          "note_ko": "être flatté(e) = 기분이 좋다. 명사 la flatterie."
+        },
+        {
+          "lang": "fr",
+          "word": "endeuillé",
+          "pos": "adjectif",
+          "ko": "상을 당한",
+          "example": "Elle est récemment endeuillée.",
+          "example_ko": "그녀는 최근 상을 당했어요.",
+          "note_ko": "le deuil = 상, 애도. 비슷한 말 en deuil."
+        },
+        {
+          "lang": "fr",
+          "word": "exploiter",
+          "pos": "verbe",
+          "ko": "이용하다",
+          "example": "Les escrocs exploitent la solitude.",
+          "example_ko": "사기꾼들은 외로움을 이용해요.",
+          "note_ko": "'개발하다·활용하다'도 돼요. 명사 l'exploitation."
+        },
+        {
+          "lang": "fr",
+          "word": "une emprise",
+          "pos": "nom féminin",
+          "ko": "지배력, 영향력",
+          "example": "Elles avaient une emprise sur lui.",
+          "example_ko": "그녀들은 그에게 영향력이 있었어요.",
+          "note_ko": "avoir une emprise sur qqn = ~를 좌지우지하다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'sham' marriage is one that is…",
+          "choices": [
+            "not genuine",
+            "very short",
+            "very expensive"
+          ],
+          "answer": 0,
+          "explain_ko": "sham = 위장된, 진짜가 아닌."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « mariage blanc » est un mariage…",
+          "choices": [
+            "qui n'est pas sincère",
+            "très court",
+            "très cher"
+          ],
+          "answer": 0,
+          "explain_ko": "mariage blanc = 위장 결혼."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/police-romance-fraud-warning-sisters-cheat-elderly-man",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-11",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-11/866510c24293605a.mp3",
+            "2026-12-11/8b45fd158d151ef3.mp3",
+            "2026-12-11/530c7a3dbc778beb.mp3"
+          ],
+          "normal": [
+            "2026-12-11/25ee6e1f0ea3b81f.mp3",
+            "2026-12-11/d3e3943a5b82fef0.mp3",
+            "2026-12-11/0ee32e24edd58d7e.mp3",
+            "2026-12-11/17e84c840cbfc721.mp3",
+            "2026-12-11/5c82f114bffff6e2.mp3",
+            "2026-12-11/52568433826e6f31.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-11/6ce40f46c800491f.mp3",
+            "2026-12-11/c9c33140a605ad13.mp3",
+            "2026-12-11/069777c0084aa88c.mp3"
+          ],
+          "normal": [
+            "2026-12-11/e4997ae3c8fea03e.mp3",
+            "2026-12-11/295b3597340841b1.mp3",
+            "2026-12-11/2432611b27fa18ec.mp3",
+            "2026-12-11/3e1b83422defcf68.mp3",
+            "2026-12-11/141b4e14882c539a.mp3",
+            "2026-12-11/08b6e1c652ada44b.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-11/e8b9947b5b26e97a.mp3",
+          "2026-12-11/991d962f57003c21.mp3",
+          "2026-12-11/77e51aebaf48d0c9.mp3",
+          "2026-12-11/715754cc7dadd6d4.mp3",
+          "2026-12-11/acc98101d12a6930.mp3",
+          "2026-12-11/e2696ce1e6d10a5b.mp3",
+          "2026-12-11/e489a12c330baf59.mp3",
+          "2026-12-11/3669eaf53b1ee72e.mp3",
+          "2026-12-11/5a8a68f170a7a9f9.mp3",
+          "2026-12-11/4ed7d855a17373ec.mp3",
+          "2026-12-11/a7ab3db3f1935e6e.mp3",
+          "2026-12-11/428a54e151c98b1b.mp3",
+          "2026-12-11/987584f722019667.mp3",
+          "2026-12-11/24070cfa39b244df.mp3",
+          "2026-12-11/7e3b70bed898e118.mp3",
+          "2026-12-11/d57d017e86139673.mp3",
+          "2026-12-11/95ba328cc22071eb.mp3",
+          "2026-12-11/fb87d974451f6c02.mp3",
+          "2026-12-11/376ef6396d2fc311.mp3",
+          "2026-12-11/0d839274b66a7745.mp3",
+          "2026-12-11/abe7c2ae795161ce.mp3",
+          "2026-12-11/d3db55e3856cf778.mp3",
+          "2026-12-11/40375820ca8b0e29.mp3",
+          "2026-12-11/86b0a9315f82c0e7.mp3",
+          "2026-12-11/e5537c93929d80cc.mp3",
+          "2026-12-11/ec93d5e973d7c84d.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.068,
+              0.205,
+              0.273,
+              0.409,
+              0.478,
+              0.614,
+              0.682,
+              0.75,
+              0.819
+            ],
+            [
+              0,
+              0.059,
+              0.119,
+              0.178,
+              0.297,
+              0.416,
+              0.475,
+              0.535,
+              0.653,
+              0.772,
+              0.832
+            ],
+            [
+              0,
+              0.083,
+              0.167,
+              0.25,
+              0.333,
+              0.5,
+              0.583,
+              0.75,
+              0.833
+            ]
+          ],
+          "normal": [
+            [
+              0.042,
+              0.086,
+              0.108,
+              0.129,
+              0.195,
+              0.217,
+              0.238,
+              0.26,
+              0.304,
+              0.325,
+              0.369,
+              0.412,
+              0.456,
+              0.499,
+              0.543,
+              0.565,
+              0.608,
+              0.63,
+              0.674,
+              0.695,
+              0.739,
+              0.804,
+              0.826,
+              0.848,
+              0.869,
+              0.913,
+              0.935
+            ],
+            [
+              0,
+              0.04,
+              0.079,
+              0.119,
+              0.139,
+              0.159,
+              0.198,
+              0.218,
+              0.238,
+              0.297,
+              0.337,
+              0.357,
+              0.377,
+              0.397,
+              0.497,
+              0.518,
+              0.539,
+              0.56,
+              0.581,
+              0.602,
+              0.623,
+              0.665,
+              0.727,
+              0.786,
+              0.804,
+              0.822,
+              0.84,
+              0.875,
+              0.893,
+              0.929,
+              0.982
+            ],
+            [
+              0.032,
+              0.062,
+              0.122,
+              0.152,
+              0.212,
+              0.242,
+              0.302,
+              0.332,
+              0.362,
+              0.392,
+              0.452,
+              0.512,
+              0.589,
+              0.619,
+              0.678,
+              0.738,
+              0.767,
+              0.797,
+              0.856
+            ],
+            [
+              0.059,
+              0.09,
+              0.122,
+              0.153,
+              0.184,
+              0.247,
+              0.278,
+              0.309,
+              0.34,
+              0.372,
+              0.403,
+              0.434,
+              0.465,
+              0.528,
+              0.559,
+              0.684,
+              0.743,
+              0.773,
+              0.803,
+              0.863,
+              0.893,
+              0.923
+            ],
+            [
+              0.037,
+              0.081,
+              0.096,
+              0.111,
+              0.14,
+              0.17,
+              0.214,
+              0.229,
+              0.273,
+              0.288,
+              0.302,
+              0.332,
+              0.347,
+              0.361,
+              0.391,
+              0.435,
+              0.45,
+              0.521,
+              0.545,
+              0.57,
+              0.595,
+              0.62,
+              0.644,
+              0.694,
+              0.719,
+              0.743,
+              0.768,
+              0.793,
+              0.818,
+              0.843,
+              0.867,
+              0.892,
+              0.917,
+              0.942
+            ],
+            [
+              0.035,
+              0.075,
+              0.095,
+              0.115,
+              0.135,
+              0.155,
+              0.195,
+              0.235,
+              0.296,
+              0.336,
+              0.356,
+              0.416,
+              0.436,
+              0.456,
+              0.555,
+              0.579,
+              0.603,
+              0.627,
+              0.651,
+              0.723,
+              0.771,
+              0.794,
+              0.818,
+              0.842,
+              0.914,
+              0.938
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.155,
+              0.2,
+              0.245,
+              0.289,
+              0.424,
+              0.468,
+              0.558,
+              0.603,
+              0.648,
+              0.737,
+              0.782,
+              0.871,
+              0.916
+            ],
+            [
+              0.128,
+              0.174,
+              0.22,
+              0.267,
+              0.313,
+              0.451,
+              0.497,
+              0.543,
+              0.635,
+              0.728,
+              0.774,
+              0.82
+            ],
+            [
+              0.083,
+              0.127,
+              0.257,
+              0.301,
+              0.345,
+              0.475,
+              0.6,
+              0.649,
+              0.697,
+              0.795,
+              0.843,
+              0.892
+            ]
+          ],
+          "normal": [
+            [
+              0.072,
+              0.09,
+              0.126,
+              0.143,
+              0.215,
+              0.232,
+              0.25,
+              0.268,
+              0.304,
+              0.321,
+              0.357,
+              0.375,
+              0.393,
+              0.428,
+              0.499,
+              0.535,
+              0.553,
+              0.624,
+              0.642,
+              0.66,
+              0.677,
+              0.695,
+              0.731,
+              0.784,
+              0.802,
+              0.82,
+              0.855,
+              0.873,
+              0.891,
+              0.909,
+              0.927,
+              0.944,
+              0.962
+            ],
+            [
+              0.029,
+              0.066,
+              0.102,
+              0.12,
+              0.174,
+              0.193,
+              0.247,
+              0.265,
+              0.283,
+              0.302,
+              0.32,
+              0.338,
+              0.392,
+              0.41,
+              0.476,
+              0.482,
+              0.487,
+              0.492,
+              0.502,
+              0.539,
+              0.554,
+              0.569,
+              0.583,
+              0.628,
+              0.687,
+              0.713,
+              0.765,
+              0.816,
+              0.842,
+              0.894,
+              0.919
+            ],
+            [
+              0.047,
+              0.066,
+              0.086,
+              0.106,
+              0.125,
+              0.165,
+              0.224,
+              0.243,
+              0.263,
+              0.322,
+              0.342,
+              0.381,
+              0.401,
+              0.42,
+              0.44,
+              0.46,
+              0.499,
+              0.538,
+              0.628,
+              0.648,
+              0.668,
+              0.707,
+              0.747,
+              0.767,
+              0.787,
+              0.826,
+              0.886,
+              0.925,
+              0.965
+            ],
+            [
+              0.063,
+              0.087,
+              0.111,
+              0.134,
+              0.158,
+              0.182,
+              0.205,
+              0.253,
+              0.3,
+              0.324,
+              0.395,
+              0.419,
+              0.442,
+              0.49,
+              0.537,
+              0.561,
+              0.632,
+              0.652,
+              0.713,
+              0.733,
+              0.754,
+              0.774,
+              0.815,
+              0.855,
+              0.896
+            ],
+            [
+              0.054,
+              0.067,
+              0.106,
+              0.119,
+              0.159,
+              0.172,
+              0.185,
+              0.199,
+              0.238,
+              0.251,
+              0.264,
+              0.304,
+              0.317,
+              0.357,
+              0.37,
+              0.383,
+              0.396,
+              0.41,
+              0.423,
+              0.462,
+              0.502,
+              0.515,
+              0.528,
+              0.609,
+              0.623,
+              0.638,
+              0.652,
+              0.667,
+              0.696,
+              0.71,
+              0.739,
+              0.754,
+              0.783,
+              0.826,
+              0.841,
+              0.855,
+              0.87,
+              0.899,
+              0.913,
+              0.942,
+              0.957
+            ],
+            [
+              0.056,
+              0.072,
+              0.104,
+              0.135,
+              0.167,
+              0.183,
+              0.199,
+              0.23,
+              0.262,
+              0.278,
+              0.294,
+              0.325,
+              0.373,
+              0.405,
+              0.436,
+              0.452,
+              0.484,
+              0.576,
+              0.596,
+              0.616,
+              0.635,
+              0.675,
+              0.695,
+              0.715,
+              0.774,
+              0.814,
+              0.834,
+              0.873,
+              0.893,
+              0.913
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-11-02",
+      "category": "health",
+      "region": {
+        "country": "US",
+        "city": "New York",
+        "lat": 40.71,
+        "lng": -74
+      },
+      "headline": {
+        "en": "Two Young Runners Died After Marathons; Doctors Question Whether 'Rhabdo' Was the Cause",
+        "ko": "마라톤 뒤 젊은 주자 두 명 사망… 의사들 \"횡문근융해증 때문일 가능성 낮다\"",
+        "fr": "Deux jeunes coureurs morts après un marathon : des médecins doutent que la rhabdomyolyse soit en cause"
+      },
+      "hook": {
+        "en": "Can a rare muscle injury really be fatal for a healthy young runner?",
+        "ko": "드문 근육 손상이 건강한 젊은 주자에게 정말 치명적일 수 있을까요?",
+        "fr": "Une rare lésion musculaire peut-elle vraiment tuer un jeune coureur en bonne santé ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Two young runners died after big marathons in the United States.",
+            "Their families said a muscle problem caused it.",
+            "Six doctors say that is very unlikely."
+          ],
+          "easy_ko": [
+            "미국의 큰 마라톤 뒤 젊은 주자 두 명이 숨졌어요.",
+            "가족들은 근육 문제 때문이라고 했어요.",
+            "의사 여섯 명은 그럴 가능성이 매우 낮다고 말해요."
+          ],
+          "normal": [
+            "Two young marathon runners in the United States collapsed and died, and their families said the cause was rhabdomyolysis, a rare condition in which muscle cells break down.",
+            "The two runners were 24 and 25 years old and ran the New York City and Philadelphia marathons.",
+            "But six physicians told the Guardian that the condition is very unlikely to be the main reason someone collapses during a race.",
+            "They explained that dangerous complications such as kidney failure normally appear hours or days afterwards, so an underlying heart problem is more plausible.",
+            "None of the doctors treated the runners, so they said they cannot be certain, and one family is still waiting for the medical examiner's report.",
+            "The doctors stressed that marathons are generally safe, since a study found about one cardiac death per 500,000 finishers."
+          ],
+          "normal_ko": [
+            "미국의 젊은 마라톤 주자 두 명이 쓰러져 숨졌고, 가족들은 근육 세포가 파괴되는 드문 질환인 횡문근융해증이 원인이라고 말했습니다.",
+            "두 주자는 24세와 25세였고 뉴욕 마라톤과 필라델피아 마라톤에 참가했습니다.",
+            "그러나 의사 여섯 명은 Guardian에 이 질환이 경주 중 쓰러지는 주된 원인일 가능성은 매우 낮다고 말했습니다.",
+            "신부전 같은 위험한 합병증은 보통 몇 시간에서 며칠 뒤에 나타나므로, 근본적인 심장 문제가 더 그럴듯하다고 설명했습니다.",
+            "의사들은 이 주자들을 직접 치료하지 않아 확신할 수 없다고 했고, 한 가족은 아직 검시관의 보고서를 기다리고 있습니다.",
+            "의사들은 마라톤이 대체로 안전하다고 강조했는데, 한 연구에서 완주자 50만 명당 심장 관련 사망이 약 한 명이었기 때문입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Deux jeunes coureurs sont morts après de grands marathons aux États-Unis.",
+            "Leurs familles ont parlé d'un problème musculaire.",
+            "Six médecins disent que c'est très peu probable."
+          ],
+          "normal": [
+            "Deux jeunes marathoniens américains se sont effondrés puis sont morts, et leurs familles ont expliqué qu'ils avaient succombé à une rhabdomyolyse, une affection rare où les cellules musculaires se détruisent.",
+            "Les deux coureurs avaient 24 et 25 ans et participaient aux marathons de New York et de Philadelphie.",
+            "Mais six médecins ont dit au Guardian que cette affection est très peu probable comme cause principale d'un malaise pendant une course.",
+            "Ils ont expliqué que les complications dangereuses, comme l'insuffisance rénale, apparaissent normalement des heures ou des jours plus tard, et qu'un problème cardiaque sous-jacent est donc plus plausible.",
+            "Aucun des médecins n'a soigné les coureurs, ils ne peuvent donc pas être certains, et une famille attend toujours le rapport du médecin légiste.",
+            "Les médecins ont insisté sur le fait que les marathons sont généralement sûrs, car une étude a relevé environ un décès cardiaque pour 500 000 finissants."
+          ],
+          "normal_ko": [
+            "미국의 젊은 마라톤 주자 두 명이 쓰러져 숨졌고, 가족들은 근육 세포가 파괴되는 드문 질환인 횡문근융해증이 원인이라고 말했습니다.",
+            "두 주자는 24세와 25세였고 뉴욕 마라톤과 필라델피아 마라톤에 참가했습니다.",
+            "그러나 의사 여섯 명은 Guardian에 이 질환이 경주 중 쓰러지는 주된 원인일 가능성은 매우 낮다고 말했습니다.",
+            "신부전 같은 위험한 합병증은 보통 몇 시간에서 며칠 뒤에 나타나므로, 근본적인 심장 문제가 더 그럴듯하다고 설명했습니다.",
+            "의사들은 이 주자들을 직접 치료하지 않아 확신할 수 없다고 했고, 한 가족은 아직 검시관의 보고서를 기다리고 있습니다.",
+            "의사들은 마라톤이 대체로 안전하다고 강조했는데, 한 연구에서 완주자 50만 명당 심장 관련 사망이 약 한 명이었기 때문입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "두 분을 잃은 가족의 슬픔이 큰 일이라, 이 글에서는 이름과 날짜를 최소한만 썼어요. 가족이 들은 설명(횡문근융해증)과 의사들의 의견(가능성이 낮다)이 달라서 서로 비교해 적었는데, 사인은 아직 확정된 게 아니에요. 검시관 보고서가 나와야 알 수 있고, 기사에 따르면 석 달 이상 걸릴 수도 있어요. 마라톤이 위험하다는 뜻이 아니라는 점도 기사가 강조해요. 건강에 걱정이 있으면 달리기 전에 의사와 상담하세요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "collapse",
+          "pos": "verb",
+          "ko": "쓰러지다, 무너지다",
+          "example": "He collapsed near the finish line.",
+          "example_ko": "그는 결승선 근처에서 쓰러졌어요.",
+          "note_ko": "명사로도 collapse. 건물·정권이 무너질 때도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "rhabdomyolysis",
+          "pos": "noun",
+          "ko": "횡문근융해증(근육 세포가 파괴되는 질환)",
+          "example": "Rhabdomyolysis can damage the kidneys.",
+          "example_ko": "횡문근융해증은 신장을 손상시킬 수 있어요.",
+          "note_ko": "줄여서 rhabdo. 발음이 어려운 의학 용어."
+        },
+        {
+          "lang": "en",
+          "word": "endurance",
+          "pos": "noun",
+          "ko": "지구력, 인내",
+          "example": "Marathons test endurance.",
+          "example_ko": "마라톤은 지구력을 시험해요.",
+          "note_ko": "an endurance event = 오래 달리는 종목. 동사 endure."
+        },
+        {
+          "lang": "en",
+          "word": "underlying",
+          "pos": "adjective",
+          "ko": "근본적인, 잠재된",
+          "example": "She had an underlying heart condition.",
+          "example_ko": "그녀에게는 기저 심장 질환이 있었어요.",
+          "note_ko": "an underlying cause = 근본 원인. under + lie."
+        },
+        {
+          "lang": "en",
+          "word": "kidney failure",
+          "pos": "noun",
+          "ko": "신부전",
+          "example": "Severe cases can lead to kidney failure.",
+          "example_ko": "심한 경우 신부전으로 이어질 수 있어요.",
+          "note_ko": "kidney = 신장. 의학 기사 필수 표현."
+        },
+        {
+          "lang": "en",
+          "word": "cardiac",
+          "pos": "adjective",
+          "ko": "심장의",
+          "example": "He suffered a cardiac event.",
+          "example_ko": "그는 심장 관련 사고를 겪었어요.",
+          "note_ko": "cardiac arrest = 심정지. 일상어는 heart."
+        },
+        {
+          "lang": "en",
+          "word": "misattribute",
+          "pos": "verb",
+          "ko": "(원인을) 잘못 돌리다",
+          "example": "Doctors warned against misattributing the deaths.",
+          "example_ko": "의사들은 사망 원인을 잘못 돌리지 말라고 경고했어요.",
+          "note_ko": "attribute A to B = A를 B 탓으로 보다. mis- = 잘못."
+        },
+        {
+          "lang": "en",
+          "word": "unlikely",
+          "pos": "adjective",
+          "ko": "~할 것 같지 않은",
+          "example": "It is very unlikely.",
+          "example_ko": "그럴 가능성은 매우 낮아요.",
+          "note_ko": "반대말 likely. 확률이 낮다는 표현."
+        },
+        {
+          "lang": "en",
+          "word": "medical examiner",
+          "pos": "noun",
+          "ko": "검시관",
+          "example": "The medical examiner will determine the cause of death.",
+          "example_ko": "검시관이 사망 원인을 판단할 거예요.",
+          "note_ko": "미국의 사망 원인 조사 담당자. 영국은 coroner."
+        },
+        {
+          "lang": "en",
+          "word": "autopsy",
+          "pos": "noun",
+          "ko": "부검",
+          "example": "An autopsy may confirm the cause.",
+          "example_ko": "부검으로 사인을 확인할 수 있어요.",
+          "note_ko": "발음 [오톱시]. 동사로는 쓰지 않아요."
+        },
+        {
+          "lang": "en",
+          "word": "propagate",
+          "pos": "verb",
+          "ko": "퍼뜨리다, 확산시키다",
+          "example": "Rumours propagate on social media.",
+          "example_ko": "소문이 소셜 미디어에서 퍼져요.",
+          "note_ko": "명사 propagation. 비슷한 말 spread."
+        },
+        {
+          "lang": "en",
+          "word": "perception",
+          "pos": "noun",
+          "ko": "인식, 통념",
+          "example": "There is a perception that running is dangerous.",
+          "example_ko": "달리기가 위험하다는 통념이 있어요.",
+          "note_ko": "동사 perceive. 사실과 다를 수 있는 '인상'."
+        },
+        {
+          "lang": "en",
+          "word": "outweigh",
+          "pos": "verb",
+          "ko": "~보다 더 크다, 능가하다",
+          "example": "The benefits outweigh the risks.",
+          "example_ko": "이익이 위험보다 커요.",
+          "note_ko": "out + weigh. 명사 형태는 없고 주로 동사로."
+        },
+        {
+          "lang": "fr",
+          "word": "s'effondrer",
+          "pos": "verbe",
+          "ko": "쓰러지다, 무너지다",
+          "example": "Il s'est effondré près de l'arrivée.",
+          "example_ko": "그는 결승선 근처에서 쓰러졌어요.",
+          "note_ko": "비유로 '붕괴하다'도 돼요. 명사 un effondrement."
+        },
+        {
+          "lang": "fr",
+          "word": "la rhabdomyolyse",
+          "pos": "nom féminin",
+          "ko": "횡문근융해증",
+          "example": "La rhabdomyolyse peut atteindre les reins.",
+          "example_ko": "횡문근융해증은 신장을 손상시킬 수 있어요.",
+          "note_ko": "의학 용어. 복잡한 철자 rh-abdo-myo-lyse."
+        },
+        {
+          "lang": "fr",
+          "word": "l'endurance",
+          "pos": "nom féminin",
+          "ko": "지구력",
+          "example": "Le marathon demande de l'endurance.",
+          "example_ko": "마라톤은 지구력이 필요해요.",
+          "note_ko": "une épreuve d'endurance = 지구력 종목."
+        },
+        {
+          "lang": "fr",
+          "word": "sous-jacent",
+          "pos": "adjectif",
+          "ko": "근본적인, 잠재된",
+          "example": "Il avait un problème cardiaque sous-jacent.",
+          "example_ko": "그에게는 기저 심장 문제가 있었어요.",
+          "note_ko": "여성형 sous-jacente. sous + gésir(놓여 있다)."
+        },
+        {
+          "lang": "fr",
+          "word": "l'insuffisance rénale",
+          "pos": "nom féminin",
+          "ko": "신부전",
+          "example": "Elle a développé une insuffisance rénale.",
+          "example_ko": "그녀는 신부전이 생겼어요.",
+          "note_ko": "rénal = 신장의. un rein = 신장."
+        },
+        {
+          "lang": "fr",
+          "word": "cardiaque",
+          "pos": "adjectif",
+          "ko": "심장의",
+          "example": "Il a eu un arrêt cardiaque.",
+          "example_ko": "그는 심정지를 겪었어요.",
+          "note_ko": "남녀 동형. un cardiaque = 심장병 환자."
+        },
+        {
+          "lang": "fr",
+          "word": "attribuer",
+          "pos": "verbe",
+          "ko": "(~의 탓으로) 돌리다",
+          "example": "On a attribué le décès à une maladie.",
+          "example_ko": "사망은 한 질환 탓으로 돌려졌어요.",
+          "note_ko": "attribuer A à B. 영어 attribute."
+        },
+        {
+          "lang": "fr",
+          "word": "peu probable",
+          "pos": "locution",
+          "ko": "가능성이 낮은",
+          "example": "C'est très peu probable.",
+          "example_ko": "그럴 가능성은 매우 낮아요.",
+          "note_ko": "probable의 반대는 improbable. peu probable도 많이 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "un médecin légiste",
+          "pos": "nom masculin",
+          "ko": "법의관, 검시관",
+          "example": "Le médecin légiste rendra son rapport.",
+          "example_ko": "법의관이 보고서를 낼 거예요.",
+          "note_ko": "여성형 une médecin légiste."
+        },
+        {
+          "lang": "fr",
+          "word": "une autopsie",
+          "pos": "nom féminin",
+          "ko": "부검",
+          "example": "Une autopsie sera pratiquée.",
+          "example_ko": "부검이 시행될 거예요.",
+          "note_ko": "pratiquer une autopsie = 부검하다."
+        },
+        {
+          "lang": "fr",
+          "word": "propager",
+          "pos": "verbe",
+          "ko": "퍼뜨리다",
+          "example": "La rumeur se propage vite en ligne.",
+          "example_ko": "소문이 온라인에서 빨리 퍼져요.",
+          "note_ko": "se propager = 퍼지다. 명사 la propagation."
+        },
+        {
+          "lang": "fr",
+          "word": "une perception",
+          "pos": "nom féminin",
+          "ko": "인식, 통념",
+          "example": "Il existe une perception erronée du risque.",
+          "example_ko": "위험에 대한 잘못된 인식이 있어요.",
+          "note_ko": "동사 percevoir. 영어와 철자 거의 같음."
+        },
+        {
+          "lang": "fr",
+          "word": "l'emporter sur",
+          "pos": "locution verbale",
+          "ko": "~보다 앞서다, 능가하다",
+          "example": "Les bénéfices l'emportent sur les risques.",
+          "example_ko": "이익이 위험보다 커요.",
+          "note_ko": "l'emporter = 이기다. l'emporter sur qqch 구조."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "An 'underlying' cause is one that is…",
+          "choices": [
+            "deeper and less obvious",
+            "very loud",
+            "very recent"
+          ],
+          "answer": 0,
+          "explain_ko": "underlying = 겉으로 드러나지 않는 근본적인."
+        },
+        {
+          "lang": "fr",
+          "q": "Un problème « sous-jacent » est…",
+          "choices": [
+            "caché en profondeur",
+            "très bruyant",
+            "très récent"
+          ],
+          "answer": 0,
+          "explain_ko": "sous-jacent = 근본적인, 숨은."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/11/us-runners-deaths-rhabdo-cardiac",
+          "accessed": "2026-12-11"
+        },
+        {
+          "name": "STAT (search summary only)",
+          "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "name": "The Boston Globe (search summary only)",
+          "url": "https://www.bostonglobe.com/2026/12/07/business/deaths-two-young-marathoners-raise-new-research-questions-about-rhabdomyolysis/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-11",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-11/e3a3ff4c04a1267b.mp3",
+            "2026-12-11/c0fc62b89389c2d6.mp3",
+            "2026-12-11/96c54ebc04b18cca.mp3"
+          ],
+          "normal": [
+            "2026-12-11/ee0e20989a367481.mp3",
+            "2026-12-11/eb49b64191ea5ebb.mp3",
+            "2026-12-11/ad4cbbae31fcaac9.mp3",
+            "2026-12-11/47ad956836784065.mp3",
+            "2026-12-11/03ab7e3523a839b5.mp3",
+            "2026-12-11/7a540e718adb15d3.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-11/5be7678ec8124be8.mp3",
+            "2026-12-11/c3a20f2341905c7a.mp3",
+            "2026-12-11/d2fe18e52e8aaad0.mp3"
+          ],
+          "normal": [
+            "2026-12-11/e2ceea8e3fb31609.mp3",
+            "2026-12-11/f895ef0a11289dec.mp3",
+            "2026-12-11/b976e92c100115c1.mp3",
+            "2026-12-11/401ca114483e9cfc.mp3",
+            "2026-12-11/8a25f388f381552f.mp3",
+            "2026-12-11/0142ce8df40b82fa.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-11/1ec1acfea7c5a089.mp3",
+          "2026-12-11/75984243af2cc7a6.mp3",
+          "2026-12-11/d95a6dcb10586d0a.mp3",
+          "2026-12-11/acad35d309e01e51.mp3",
+          "2026-12-11/2da8d9f1a5e5fcbd.mp3",
+          "2026-12-11/a9934e400d4bcbd9.mp3",
+          "2026-12-11/d5a0a863deb175e3.mp3",
+          "2026-12-11/d8b6a1839f6a906c.mp3",
+          "2026-12-11/dcb69ff02c8a587c.mp3",
+          "2026-12-11/3fbc0ee16a3a56ee.mp3",
+          "2026-12-11/5af800a813307a60.mp3",
+          "2026-12-11/17f0b7a7f6f0cb02.mp3",
+          "2026-12-11/f205cd2c2306594b.mp3",
+          "2026-12-11/7a3650c712dc80b0.mp3",
+          "2026-12-11/edff2b0bf736512a.mp3",
+          "2026-12-11/516756f41bcd5da5.mp3",
+          "2026-12-11/e2c07f8e8599983f.mp3",
+          "2026-12-11/1f3325573f92414c.mp3",
+          "2026-12-11/8ece6dae43018da3.mp3",
+          "2026-12-11/ed90f296113b6f42.mp3",
+          "2026-12-11/01774b2c920ca6ac.mp3",
+          "2026-12-11/1c689bfdf2c45c64.mp3",
+          "2026-12-11/b3006458b4dcc4d5.mp3",
+          "2026-12-11/2e2a482b21d51db9.mp3",
+          "2026-12-11/9439b77d7cc92c9b.mp3",
+          "2026-12-11/97fb9f139119f810.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.063,
+              0.125,
+              0.25,
+              0.313,
+              0.438,
+              0.5,
+              0.688,
+              0.75,
+              0.813,
+              0.938
+            ],
+            [
+              0.148,
+              0.212,
+              0.406,
+              0.47,
+              0.535,
+              0.599,
+              0.728,
+              0.793
+            ],
+            [
+              0,
+              0.083,
+              0.25,
+              0.333,
+              0.417,
+              0.5,
+              0.667
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.022,
+              0.044,
+              0.11,
+              0.153,
+              0.175,
+              0.197,
+              0.241,
+              0.263,
+              0.307,
+              0.329,
+              0.391,
+              0.412,
+              0.434,
+              0.498,
+              0.519,
+              0.541,
+              0.562,
+              0.584,
+              0.733,
+              0.757,
+              0.781,
+              0.854,
+              0.878,
+              0.903,
+              0.927,
+              0.951,
+              0.976
+            ],
+            [
+              0,
+              0.037,
+              0.074,
+              0.148,
+              0.185,
+              0.259,
+              0.296,
+              0.37,
+              0.407,
+              0.444,
+              0.481,
+              0.519,
+              0.556,
+              0.593,
+              0.63,
+              0.704,
+              0.741,
+              0.889
+            ],
+            [
+              0,
+              0.029,
+              0.057,
+              0.143,
+              0.171,
+              0.2,
+              0.257,
+              0.286,
+              0.314,
+              0.4,
+              0.429,
+              0.486,
+              0.6,
+              0.629,
+              0.657,
+              0.686,
+              0.714,
+              0.771,
+              0.829,
+              0.886,
+              0.943,
+              0.971
+            ],
+            [
+              0,
+              0.025,
+              0.074,
+              0.098,
+              0.172,
+              0.27,
+              0.295,
+              0.319,
+              0.368,
+              0.417,
+              0.491,
+              0.54,
+              0.565,
+              0.589,
+              0.614,
+              0.731,
+              0.753,
+              0.776,
+              0.843,
+              0.865,
+              0.91,
+              0.933,
+              0.955
+            ],
+            [
+              0,
+              0.026,
+              0.053,
+              0.079,
+              0.132,
+              0.158,
+              0.185,
+              0.237,
+              0.264,
+              0.29,
+              0.316,
+              0.343,
+              0.395,
+              0.422,
+              0.545,
+              0.568,
+              0.591,
+              0.659,
+              0.682,
+              0.704,
+              0.75,
+              0.773,
+              0.795,
+              0.864,
+              0.955
+            ],
+            [
+              0,
+              0.028,
+              0.083,
+              0.11,
+              0.138,
+              0.22,
+              0.248,
+              0.358,
+              0.428,
+              0.458,
+              0.488,
+              0.549,
+              0.579,
+              0.639,
+              0.669,
+              0.729,
+              0.759,
+              0.789,
+              0.91
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.091,
+              0.138,
+              0.184,
+              0.278,
+              0.325,
+              0.372,
+              0.465,
+              0.512,
+              0.559,
+              0.699,
+              0.746
+            ],
+            [
+              0.126,
+              0.19,
+              0.317,
+              0.38,
+              0.508,
+              0.571,
+              0.698
+            ],
+            [
+              0.24,
+              0.298,
+              0.474,
+              0.533,
+              0.591,
+              0.65,
+              0.708,
+              0.767
+            ]
+          ],
+          "normal": [
+            [
+              0.038,
+              0.054,
+              0.07,
+              0.135,
+              0.199,
+              0.215,
+              0.231,
+              0.279,
+              0.295,
+              0.311,
+              0.357,
+              0.372,
+              0.387,
+              0.418,
+              0.433,
+              0.479,
+              0.494,
+              0.525,
+              0.57,
+              0.586,
+              0.601,
+              0.693,
+              0.712,
+              0.771,
+              0.79,
+              0.81,
+              0.829,
+              0.868,
+              0.927,
+              0.946
+            ],
+            [
+              0.112,
+              0.14,
+              0.169,
+              0.225,
+              0.282,
+              0.339,
+              0.368,
+              0.424,
+              0.453,
+              0.481,
+              0.595,
+              0.624,
+              0.709,
+              0.737,
+              0.766,
+              0.794,
+              0.823,
+              0.851
+            ],
+            [
+              0.073,
+              0.098,
+              0.124,
+              0.202,
+              0.228,
+              0.254,
+              0.28,
+              0.332,
+              0.358,
+              0.384,
+              0.461,
+              0.487,
+              0.513,
+              0.539,
+              0.591,
+              0.617,
+              0.643,
+              0.72,
+              0.746,
+              0.798,
+              0.85,
+              0.876
+            ],
+            [
+              0.047,
+              0.063,
+              0.079,
+              0.128,
+              0.144,
+              0.16,
+              0.224,
+              0.3,
+              0.318,
+              0.393,
+              0.467,
+              0.514,
+              0.562,
+              0.578,
+              0.593,
+              0.609,
+              0.625,
+              0.641,
+              0.657,
+              0.71,
+              0.728,
+              0.747,
+              0.784,
+              0.839,
+              0.876,
+              0.894,
+              0.912,
+              0.931
+            ],
+            [
+              0.034,
+              0.075,
+              0.095,
+              0.156,
+              0.177,
+              0.218,
+              0.238,
+              0.342,
+              0.37,
+              0.399,
+              0.427,
+              0.455,
+              0.483,
+              0.511,
+              0.613,
+              0.634,
+              0.654,
+              0.695,
+              0.736,
+              0.777,
+              0.797,
+              0.838,
+              0.858,
+              0.92
+            ],
+            [
+              0.033,
+              0.053,
+              0.113,
+              0.134,
+              0.194,
+              0.214,
+              0.234,
+              0.254,
+              0.274,
+              0.294,
+              0.354,
+              0.374,
+              0.454,
+              0.517,
+              0.535,
+              0.553,
+              0.589,
+              0.607,
+              0.661,
+              0.716,
+              0.734,
+              0.77,
+              0.824,
+              0.842,
+              0.878,
+              0.914
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-11-03",
+      "category": "disaster",
+      "region": {
+        "country": "MV",
+        "city": "Malé",
+        "lat": 4.18,
+        "lng": 73.51
+      },
+      "headline": {
+        "en": "Cyclone Kaani Hits the Maldives as Two Cyclones Swirl on Either Side of the Equator",
+        "ko": "사이클론 카아니, 몰디브 강타… 적도 양쪽에 사이클론 두 개",
+        "fr": "Le cyclone Kaani frappe les Maldives alors que deux cyclones tournent de part et d'autre de l'équateur"
+      },
+      "hook": {
+        "en": "What does it take for a cyclone to reach the Maldives?",
+        "ko": "사이클론이 몰디브에 닿으려면 무엇이 필요할까요?",
+        "fr": "Que faut-il pour qu'un cyclone atteigne les Maldives ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A strong storm called Kaani hit the Maldives.",
+            "The islands are low, so people moved to safe places.",
+            "Another cyclone was also growing in the Indian Ocean."
+          ],
+          "easy_ko": [
+            "카아니라는 강한 폭풍이 몰디브를 덮쳤어요.",
+            "섬이 낮아서 사람들이 안전한 곳으로 옮겼어요.",
+            "인도양에서는 다른 사이클론도 커지고 있었어요."
+          ],
+          "normal": [
+            "Cyclone Kaani made landfall in the Maldives on Friday, south of the capital Malé, with sustained winds of up to about 120km/h.",
+            "President Mohamed Muizzu had declared a state of national disaster, and about 4,000 people were moved into temporary shelters.",
+            "The tourism ministry ordered hotels and tour operators to suspend water activities such as diving and snorkelling.",
+            "Days earlier, the same storm brought torrential rain to Sri Lanka, triggering floods and landslides that forced hundreds to evacuate.",
+            "Meteorologists have been fascinated because Kaani and Cyclone Bertrand were swirling on opposite sides of the equator at once, and no cyclone has ever been observed crossing it.",
+            "Le Monde described the landfall as the first in the Maldives since 1878, but the damage and casualties had not been reported by the sources used here."
+          ],
+          "normal_ko": [
+            "사이클론 카아니가 금요일 수도 말레 남쪽으로 몰디브에 상륙했고, 지속 풍속은 최대 시속 약 120km였습니다.",
+            "모하메드 무이주 대통령은 국가 재난 상태를 선포했고, 약 4천 명이 임시 대피소로 옮겨졌습니다.",
+            "관광부는 호텔과 여행사에 다이빙 같은 물놀이 활동을 중단하라고 명령했습니다.",
+            "며칠 전 같은 폭풍이 스리랑카에 폭우를 쏟아 홍수와 산사태를 일으켰고, 수백 명이 대피했습니다.",
+            "카아니와 사이클론 베르트랑이 적도 양쪽에서 동시에 돌고 있고 지금껏 적도를 넘은 사이클론이 관측된 적이 없어서 기상학자들이 흥미롭게 지켜보고 있습니다.",
+            "Le Monde는 이번 상륙을 몰디브에서 1878년 이후 처음이라고 표현했지만, 피해와 사상자는 이 글에서 쓴 출처에서 보도되지 않았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Une forte tempête appelée Kaani a frappé les Maldives.",
+            "Les îles sont basses, donc les gens sont partis vers des abris.",
+            "Un autre cyclone grossissait aussi dans l'océan Indien."
+          ],
+          "normal": [
+            "Le cyclone Kaani a touché terre aux Maldives vendredi, au sud de la capitale Malé, avec des vents soutenus pouvant atteindre environ 120 km/h.",
+            "Le président Mohamed Muizzu avait déclaré l'état de catastrophe nationale, et environ 4 000 personnes ont été installées dans des abris temporaires.",
+            "Le ministère du Tourisme a ordonné aux hôtels et aux voyagistes de suspendre les activités nautiques comme la plongée.",
+            "Quelques jours plus tôt, la même tempête avait apporté des pluies torrentielles au Sri Lanka, provoquant des inondations et des glissements de terrain qui ont forcé des centaines de personnes à évacuer.",
+            "Les météorologues sont fascinés car Kaani et le cyclone Bertrand tournaient de part et d'autre de l'équateur en même temps, et aucun cyclone n'a jamais été observé en train de le franchir.",
+            "Le Monde a décrit cet événement comme le premier à toucher les Maldives depuis 1878, mais les dégâts et le bilan humain n'étaient pas rapportés par les sources utilisées ici."
+          ],
+          "normal_ko": [
+            "사이클론 카아니가 금요일 수도 말레 남쪽으로 몰디브에 상륙했고, 지속 풍속은 최대 시속 약 120km였습니다.",
+            "모하메드 무이주 대통령은 국가 재난 상태를 선포했고, 약 4천 명이 임시 대피소로 옮겨졌습니다.",
+            "관광부는 호텔과 여행사에 다이빙 같은 물놀이 활동을 중단하라고 명령했습니다.",
+            "며칠 전 같은 폭풍이 스리랑카에 폭우를 쏟아 홍수와 산사태를 일으켰고, 수백 명이 대피했습니다.",
+            "카아니와 사이클론 베르트랑이 적도 양쪽에서 동시에 돌고 있고 지금껏 적도를 넘은 사이클론이 관측된 적이 없어서 기상학자들이 흥미롭게 지켜보고 있습니다.",
+            "Le Monde는 이번 상륙을 몰디브에서 1878년 이후 처음이라고 표현했지만, 피해와 사상자는 이 글에서 쓴 출처에서 보도되지 않았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "사이클론은 따뜻한 바다 위에서 커지고, 지구가 자전하는 힘(코리올리 효과) 때문에 소용돌이가 만들어져요. 적도 가까이에서는 이 힘이 약해서 사이클론이 잘 생기지 않아요. 그래서 적도 양쪽에서 동시에 사이클론이 돌고 있는 게 희귀하다고 말하는 거예요. 몰디브는 가장 높은 곳도 해발 몇 미터밖에 안 되는 낮은 섬들이라 폭풍의 영향이 커요. '1878년 이후 처음'은 Le Monde 제목에서 본 표현이라 보도에 따르면으로 적었어요. 피해는 아직 확인하지 못했어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "landfall",
+          "pos": "noun",
+          "ko": "(폭풍이) 육지에 닿음, 상륙",
+          "example": "The cyclone made landfall on Friday.",
+          "example_ko": "사이클론은 금요일에 상륙했어요.",
+          "note_ko": "make landfall = 상륙하다. 배가 육지에 닿는 것에서."
+        },
+        {
+          "lang": "en",
+          "word": "sustained winds",
+          "pos": "noun",
+          "ko": "지속 풍속",
+          "example": "Sustained winds reached 120km/h.",
+          "example_ko": "지속 풍속이 시속 120km에 달했어요.",
+          "note_ko": "gusts(순간 돌풍)와 구별. 기상 뉴스 단골."
+        },
+        {
+          "lang": "en",
+          "word": "gust",
+          "pos": "noun",
+          "ko": "돌풍",
+          "example": "Gusts of 80mph were recorded.",
+          "example_ko": "시속 80마일의 돌풍이 관측됐어요.",
+          "note_ko": "a gust of wind. 동사 gust(돌풍이 불다)."
+        },
+        {
+          "lang": "en",
+          "word": "state of national disaster",
+          "pos": "noun",
+          "ko": "국가 재난 상태",
+          "example": "The president declared a state of national disaster.",
+          "example_ko": "대통령은 국가 재난 상태를 선포했어요.",
+          "note_ko": "declare a state of ~ = ~ 상태를 선포하다. 비슷한 말 state of emergency."
+        },
+        {
+          "lang": "en",
+          "word": "evacuate",
+          "pos": "verb",
+          "ko": "대피시키다, 대피하다",
+          "example": "Hundreds had to evacuate.",
+          "example_ko": "수백 명이 대피해야 했어요.",
+          "note_ko": "명사 evacuation. be evacuated = 대피당하다."
+        },
+        {
+          "lang": "en",
+          "word": "shelter",
+          "pos": "noun",
+          "ko": "대피소, 피난처",
+          "example": "Families moved into temporary shelters.",
+          "example_ko": "가족들이 임시 대피소로 옮겼어요.",
+          "note_ko": "동사로도 shelter(피하다). take shelter = 대피하다."
+        },
+        {
+          "lang": "en",
+          "word": "torrential",
+          "pos": "adjective",
+          "ko": "(비가) 억수같이 쏟아지는",
+          "example": "Torrential rain caused floods.",
+          "example_ko": "폭우가 홍수를 일으켰어요.",
+          "note_ko": "torrent = 급류. torrential rain = 장대비."
+        },
+        {
+          "lang": "en",
+          "word": "landslide",
+          "pos": "noun",
+          "ko": "산사태",
+          "example": "Landslides blocked the road.",
+          "example_ko": "산사태가 길을 막았어요.",
+          "note_ko": "정치에서 landslide victory = 압승이라는 뜻도."
+        },
+        {
+          "lang": "en",
+          "word": "meteorologist",
+          "pos": "noun",
+          "ko": "기상학자",
+          "example": "Meteorologists are watching both storms.",
+          "example_ko": "기상학자들이 두 폭풍을 지켜보고 있어요.",
+          "note_ko": "meteorology = 기상학. 일기예보관 weather forecaster."
+        },
+        {
+          "lang": "en",
+          "word": "swirl",
+          "pos": "verb",
+          "ko": "소용돌이치다",
+          "example": "Two storms were swirling over the ocean.",
+          "example_ko": "두 폭풍이 바다 위에서 소용돌이치고 있었어요.",
+          "note_ko": "swirl around = 빙빙 돌다. 소용돌이는 명사로도."
+        },
+        {
+          "lang": "en",
+          "word": "equator",
+          "pos": "noun",
+          "ko": "적도",
+          "example": "The island lies near the equator.",
+          "example_ko": "그 섬은 적도 가까이에 있어요.",
+          "note_ko": "형용사 equatorial. 위도 0도."
+        },
+        {
+          "lang": "en",
+          "word": "low-lying",
+          "pos": "adjective",
+          "ko": "(지대가) 낮은",
+          "example": "Low-lying islands are vulnerable.",
+          "example_ko": "지대가 낮은 섬들은 취약해요.",
+          "note_ko": "low + lie의 현재분사. 해수면 가까운 땅."
+        },
+        {
+          "lang": "en",
+          "word": "suspend",
+          "pos": "verb",
+          "ko": "중단하다",
+          "example": "Water activities were suspended.",
+          "example_ko": "수상 활동이 중단됐어요.",
+          "note_ko": "일시 중지하다. 명사 suspension."
+        },
+        {
+          "lang": "fr",
+          "word": "toucher terre",
+          "pos": "locution verbale",
+          "ko": "(폭풍이) 상륙하다",
+          "example": "Le cyclone a touché terre vendredi.",
+          "example_ko": "사이클론이 금요일에 상륙했어요.",
+          "note_ko": "'땅을 만지다'에서. 비슷한 말 atterrir (비행기)."
+        },
+        {
+          "lang": "fr",
+          "word": "des vents soutenus",
+          "pos": "nom masculin pluriel",
+          "ko": "지속 풍속",
+          "example": "Des vents soutenus de 120 km/h.",
+          "example_ko": "시속 120km의 지속풍.",
+          "note_ko": "rafale = 돌풍과 구별."
+        },
+        {
+          "lang": "fr",
+          "word": "une rafale",
+          "pos": "nom féminin",
+          "ko": "돌풍",
+          "example": "Des rafales à 130 km/h.",
+          "example_ko": "시속 130km의 돌풍.",
+          "note_ko": "une rafale de vent. 총·기관총의 연발도 rafale."
+        },
+        {
+          "lang": "fr",
+          "word": "l'état de catastrophe naturelle",
+          "pos": "nom masculin",
+          "ko": "재난 상태",
+          "example": "Le président a décrété l'état de catastrophe.",
+          "example_ko": "대통령이 재난 상태를 선포했어요.",
+          "note_ko": "décréter = 선포하다. l'état d'urgence = 비상사태."
+        },
+        {
+          "lang": "fr",
+          "word": "évacuer",
+          "pos": "verbe",
+          "ko": "대피시키다",
+          "example": "Des centaines de personnes ont été évacuées.",
+          "example_ko": "수백 명이 대피했어요.",
+          "note_ko": "명사 une évacuation."
+        },
+        {
+          "lang": "fr",
+          "word": "un abri",
+          "pos": "nom masculin",
+          "ko": "대피소",
+          "example": "Ils ont rejoint un abri temporaire.",
+          "example_ko": "그들은 임시 대피소로 갔어요.",
+          "note_ko": "à l'abri = 안전한 곳에. abriter = 보호하다."
+        },
+        {
+          "lang": "fr",
+          "word": "torrentiel",
+          "pos": "adjectif",
+          "ko": "억수같은",
+          "example": "Des pluies torrentielles ont inondé la ville.",
+          "example_ko": "폭우가 도시를 덮쳤어요.",
+          "note_ko": "여성형 torrentielle. un torrent = 급류."
+        },
+        {
+          "lang": "fr",
+          "word": "un glissement de terrain",
+          "pos": "nom masculin",
+          "ko": "산사태",
+          "example": "Un glissement de terrain a bloqué la route.",
+          "example_ko": "산사태가 길을 막았어요.",
+          "note_ko": "glisser = 미끄러지다."
+        },
+        {
+          "lang": "fr",
+          "word": "un météorologue",
+          "pos": "nom masculin",
+          "ko": "기상학자",
+          "example": "Les météorologues suivent la tempête.",
+          "example_ko": "기상학자들이 폭풍을 추적해요.",
+          "note_ko": "여성 une météorologue. la météo = 일기예보."
+        },
+        {
+          "lang": "fr",
+          "word": "tourbillonner",
+          "pos": "verbe",
+          "ko": "소용돌이치다",
+          "example": "Deux cyclones tourbillonnent dans l'océan.",
+          "example_ko": "두 사이클론이 바다에서 소용돌이쳐요.",
+          "note_ko": "un tourbillon = 소용돌이."
+        },
+        {
+          "lang": "fr",
+          "word": "l'équateur",
+          "pos": "nom masculin",
+          "ko": "적도",
+          "example": "L'archipel est proche de l'équateur.",
+          "example_ko": "그 군도는 적도에 가까워요.",
+          "note_ko": "형용사 équatorial."
+        },
+        {
+          "lang": "fr",
+          "word": "de faible altitude",
+          "pos": "locution",
+          "ko": "고도가 낮은",
+          "example": "Des îles de faible altitude.",
+          "example_ko": "고도가 낮은 섬들.",
+          "note_ko": "altitude = 해발고도. 비슷한 말 plat."
+        },
+        {
+          "lang": "fr",
+          "word": "suspendre",
+          "pos": "verbe",
+          "ko": "중단하다",
+          "example": "Les activités nautiques sont suspendues.",
+          "example_ko": "수상 활동이 중단됐어요.",
+          "note_ko": "명사 la suspension."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "'Landfall' is when a storm…",
+          "choices": [
+            "reaches land",
+            "leaves the sea",
+            "gets weaker"
+          ],
+          "answer": 0,
+          "explain_ko": "landfall = 폭풍이 육지에 닿는 것."
+        },
+        {
+          "lang": "fr",
+          "q": "Quand un cyclone « touche terre », il…",
+          "choices": [
+            "atteint la côte",
+            "s'éloigne",
+            "disparaît"
+          ],
+          "answer": 0,
+          "explain_ko": "toucher terre = 상륙하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
+          "accessed": "2026-12-11"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+          "accessed": "2026-12-11"
+        },
+        {
+          "name": "Le Monde (headline only)",
+          "url": "https://www.lemonde.fr/international/article/2026/12/11/aux-maldives-un-cyclone-touche-terre-une-premiere-depuis-1878_6820666_3210.html",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-11",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-11/84622b973421412e.mp3",
+            "2026-12-11/ea68d2b237845f3f.mp3",
+            "2026-12-11/bce5c0536afc21b2.mp3"
+          ],
+          "normal": [
+            "2026-12-11/ebbbb31389e3e33e.mp3",
+            "2026-12-11/e47f7bff8ef76ee5.mp3",
+            "2026-12-11/f231d2b6fa27a0d6.mp3",
+            "2026-12-11/0981680a92512078.mp3",
+            "2026-12-11/2af9caf9498c8884.mp3",
+            "2026-12-11/2449a47d121b115c.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-11/820466690602aa19.mp3",
+            "2026-12-11/9589fccdb60786de.mp3",
+            "2026-12-11/1f8196908cca04f5.mp3"
+          ],
+          "normal": [
+            "2026-12-11/85ee6afe4c96cacf.mp3",
+            "2026-12-11/0bc0368158834f73.mp3",
+            "2026-12-11/db81d371ba4506fb.mp3",
+            "2026-12-11/178ee25ddd1d6c81.mp3",
+            "2026-12-11/71b1962e62e648df.mp3",
+            "2026-12-11/7982df6748b3b3a6.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-11/d989f1cd389a27e0.mp3",
+          "2026-12-11/129dea7437d6e8bc.mp3",
+          "2026-12-11/ca80569a941e7cd7.mp3",
+          "2026-12-11/c92e31a8c3d8ff3b.mp3",
+          "2026-12-11/df6baa8fa3192e31.mp3",
+          "2026-12-11/657944d914ef0aaf.mp3",
+          "2026-12-11/cec5b08019c34c36.mp3",
+          "2026-12-11/dbc76555493ef40a.mp3",
+          "2026-12-11/914775dd426272e6.mp3",
+          "2026-12-11/13eb26cb38f37d07.mp3",
+          "2026-12-11/82e08182beac28f7.mp3",
+          "2026-12-11/94f228d8f43a86da.mp3",
+          "2026-12-11/9a7c48590be1a5a4.mp3",
+          "2026-12-11/6093016d2c973b5f.mp3",
+          "2026-12-11/eb2ffc21e1515688.mp3",
+          "2026-12-11/8a7e9b6a2c0e474f.mp3",
+          "2026-12-11/5a956cfa73e869e3.mp3",
+          "2026-12-11/a020d1b91db1e6c0.mp3",
+          "2026-12-11/9e4cebf94d3c92d8.mp3",
+          "2026-12-11/00e871e6b2ee5724.mp3",
+          "2026-12-11/0e5f866112583fd5.mp3",
+          "2026-12-11/a730eed89ba7ff21.mp3",
+          "2026-12-11/81ea86d2ef9c24a7.mp3",
+          "2026-12-11/6af3314946a674d9.mp3",
+          "2026-12-11/15e1a578841f8967.mp3",
+          "2026-12-11/d75a0387c8e876cd.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.101,
+              0.185,
+              0.268,
+              0.352,
+              0.435,
+              0.602,
+              0.686,
+              0.769
+            ],
+            [
+              0.108,
+              0.162,
+              0.271,
+              0.326,
+              0.477,
+              0.554,
+              0.63,
+              0.706,
+              0.782,
+              0.859
+            ],
+            [
+              0,
+              0.187,
+              0.313,
+              0.375,
+              0.5,
+              0.625,
+              0.688,
+              0.75,
+              0.875
+            ]
+          ],
+          "normal": [
+            [
+              0.031,
+              0.076,
+              0.121,
+              0.143,
+              0.188,
+              0.211,
+              0.234,
+              0.279,
+              0.301,
+              0.358,
+              0.384,
+              0.41,
+              0.435,
+              0.512,
+              0.602,
+              0.639,
+              0.714,
+              0.751,
+              0.788,
+              0.825,
+              0.862,
+              0.937
+            ],
+            [
+              0,
+              0.077,
+              0.128,
+              0.18,
+              0.205,
+              0.257,
+              0.282,
+              0.308,
+              0.334,
+              0.41,
+              0.538,
+              0.565,
+              0.62,
+              0.701,
+              0.728,
+              0.756,
+              0.783,
+              0.837,
+              0.946
+            ],
+            [
+              0.032,
+              0.061,
+              0.12,
+              0.208,
+              0.267,
+              0.325,
+              0.355,
+              0.384,
+              0.501,
+              0.531,
+              0.589,
+              0.648,
+              0.765,
+              0.795,
+              0.824,
+              0.883,
+              0.912
+            ],
+            [
+              0.058,
+              0.089,
+              0.193,
+              0.221,
+              0.248,
+              0.276,
+              0.303,
+              0.386,
+              0.413,
+              0.441,
+              0.468,
+              0.578,
+              0.656,
+              0.682,
+              0.708,
+              0.76,
+              0.786,
+              0.813,
+              0.865,
+              0.891
+            ],
+            [
+              0,
+              0.102,
+              0.122,
+              0.143,
+              0.204,
+              0.245,
+              0.286,
+              0.306,
+              0.347,
+              0.388,
+              0.408,
+              0.449,
+              0.469,
+              0.53,
+              0.551,
+              0.571,
+              0.591,
+              0.653,
+              0.673,
+              0.712,
+              0.734,
+              0.756,
+              0.801,
+              0.823,
+              0.867,
+              0.889,
+              0.934,
+              0.978
+            ],
+            [
+              0,
+              0.028,
+              0.057,
+              0.114,
+              0.142,
+              0.199,
+              0.227,
+              0.256,
+              0.284,
+              0.312,
+              0.341,
+              0.398,
+              0.426,
+              0.571,
+              0.594,
+              0.617,
+              0.663,
+              0.685,
+              0.754,
+              0.777,
+              0.8,
+              0.823,
+              0.869,
+              0.892,
+              0.915,
+              0.938,
+              0.961
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.12,
+              0.176,
+              0.232,
+              0.344,
+              0.512,
+              0.624,
+              0.68,
+              0.792,
+              0.848
+            ],
+            [
+              0.108,
+              0.172,
+              0.235,
+              0.299,
+              0.363,
+              0.427,
+              0.49,
+              0.554,
+              0.618,
+              0.745,
+              0.809,
+              0.873
+            ],
+            [
+              0.117,
+              0.18,
+              0.243,
+              0.369,
+              0.558,
+              0.685,
+              0.748,
+              0.874
+            ]
+          ],
+          "normal": [
+            [
+              0.055,
+              0.077,
+              0.122,
+              0.167,
+              0.189,
+              0.234,
+              0.257,
+              0.279,
+              0.324,
+              0.414,
+              0.433,
+              0.452,
+              0.471,
+              0.49,
+              0.548,
+              0.606,
+              0.647,
+              0.668,
+              0.689,
+              0.751,
+              0.792,
+              0.834,
+              0.896,
+              0.937
+            ],
+            [
+              0.052,
+              0.074,
+              0.117,
+              0.182,
+              0.225,
+              0.269,
+              0.334,
+              0.377,
+              0.399,
+              0.464,
+              0.554,
+              0.573,
+              0.63,
+              0.648,
+              0.686,
+              0.724,
+              0.742,
+              0.78,
+              0.836,
+              0.855,
+              0.874,
+              0.912
+            ],
+            [
+              0.159,
+              0.183,
+              0.256,
+              0.28,
+              0.329,
+              0.353,
+              0.426,
+              0.45,
+              0.499,
+              0.523,
+              0.548,
+              0.596,
+              0.62,
+              0.669,
+              0.693,
+              0.791,
+              0.864,
+              0.888,
+              0.912
+            ],
+            [
+              0.095,
+              0.126,
+              0.141,
+              0.157,
+              0.21,
+              0.226,
+              0.241,
+              0.272,
+              0.303,
+              0.35,
+              0.365,
+              0.381,
+              0.427,
+              0.442,
+              0.458,
+              0.525,
+              0.57,
+              0.585,
+              0.645,
+              0.66,
+              0.675,
+              0.72,
+              0.735,
+              0.766,
+              0.781,
+              0.796,
+              0.826,
+              0.841,
+              0.871,
+              0.886,
+              0.916,
+              0.931
+            ],
+            [
+              0.045,
+              0.063,
+              0.154,
+              0.172,
+              0.227,
+              0.245,
+              0.282,
+              0.3,
+              0.318,
+              0.355,
+              0.391,
+              0.428,
+              0.446,
+              0.464,
+              0.483,
+              0.501,
+              0.519,
+              0.574,
+              0.592,
+              0.61,
+              0.669,
+              0.685,
+              0.716,
+              0.747,
+              0.763,
+              0.794,
+              0.826,
+              0.873,
+              0.888,
+              0.904,
+              0.92,
+              0.935
+            ],
+            [
+              0.049,
+              0.07,
+              0.09,
+              0.11,
+              0.15,
+              0.17,
+              0.231,
+              0.251,
+              0.271,
+              0.311,
+              0.331,
+              0.372,
+              0.392,
+              0.432,
+              0.472,
+              0.601,
+              0.616,
+              0.631,
+              0.66,
+              0.675,
+              0.69,
+              0.72,
+              0.75,
+              0.78,
+              0.795,
+              0.84,
+              0.855,
+              0.87,
+              0.885,
+              0.945
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-11-04",
+      "category": "politics",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.86,
+        "lng": 2.34
+      },
+      "headline": {
+        "en": "French PM Lecornu Survives No-Confidence Votes, Then Uses 49.3 Again on the 2027 Budget",
+        "ko": "프랑스 르코르뉴 총리, 불신임안 넘기고 2027 예산에 또 49.3조",
+        "fr": "Lecornu survit aux motions de censure puis recourt de nouveau au 49.3 pour le budget 2027"
+      },
+      "hook": {
+        "en": "How can a government pass a budget without a vote?",
+        "ko": "정부는 표결 없이 어떻게 예산을 통과시킬 수 있을까요?",
+        "fr": "Comment un gouvernement peut-il faire passer un budget sans vote ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "France's prime minister kept his job after two votes.",
+            "Then he used a special rule to move the budget forward.",
+            "His government is weak and needs help from others."
+          ],
+          "easy_ko": [
+            "프랑스 총리는 두 번의 표결 뒤에도 자리를 지켰어요.",
+            "그다음 그는 특별한 규정을 써서 예산을 앞으로 밀고 갔어요.",
+            "그의 정부는 약해서 다른 세력의 도움이 필요해요."
+          ],
+          "normal": [
+            "French Prime Minister Sébastien Lecornu survived two no-confidence votes on Friday, according to France 24.",
+            "Straight afterwards he invoked Article 49.3 again to advance next year's budget without a parliamentary vote.",
+            "The mechanism lets a government force a bill through unless lawmakers topple it with a no-confidence motion.",
+            "France 24 reported that the far right declined to topple the government, which underscores how much his minority government depends on it.",
+            "Le Monde reported that the Socialists, the Communists and the Greens would file new motions of censure over the revenue part of the 2027 finance bill.",
+            "Lecornu earlier used the same tool on a social security bill, and his weak government remains exposed to repeated threats."
+          ],
+          "normal_ko": [
+            "France 24에 따르면 프랑스의 세바스티앵 르코르뉴 총리는 금요일 불신임안 두 건에서 살아남았습니다.",
+            "곧바로 그는 의회 표결 없이 내년 예산을 진행시키려고 헌법 49.3조를 다시 발동했습니다.",
+            "이 제도는 의원들이 불신임안으로 정부를 쓰러뜨리지 않는 한 정부가 법안을 밀어붙일 수 있게 해 줍니다.",
+            "France 24는 극우가 정부를 무너뜨리지 않기로 했다고 전했고, 이는 소수 정부가 극우에 얼마나 의존하는지를 보여 줍니다.",
+            "Le Monde는 사회당·공산당·녹색당이 2027년 재정법안의 세입 부분에 대해 새 불신임안을 제출할 것이라고 전했습니다.",
+            "르코르뉴는 앞서 사회보장 법안에도 같은 수단을 썼고, 약한 정부는 거듭된 위협에 노출돼 있습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le Premier ministre français a gardé son poste après deux votes.",
+            "Ensuite, il a utilisé une règle spéciale pour faire avancer le budget.",
+            "Son gouvernement est fragile et a besoin d'autres forces."
+          ],
+          "normal": [
+            "Le Premier ministre français Sébastien Lecornu a survécu vendredi à deux motions de censure, selon France 24.",
+            "Aussitôt après, il a de nouveau activé l'article 49.3 pour faire avancer le budget de l'an prochain sans vote du Parlement.",
+            "Ce mécanisme permet à un gouvernement d'imposer un texte, sauf si les députés le renversent par une motion de censure.",
+            "France 24 a rapporté que l'extrême droite a renoncé à faire tomber le gouvernement, ce qui souligne à quel point son gouvernement minoritaire dépend d'elle.",
+            "Le Monde a indiqué que les socialistes, les communistes et les écologistes déposeraient de nouvelles motions de censure sur la partie recettes du projet de loi de finances 2027.",
+            "Plus tôt, Sébastien Lecornu avait utilisé le même outil sur un projet de loi de financement de la Sécurité sociale, et son gouvernement fragile reste exposé à des menaces répétées."
+          ],
+          "normal_ko": [
+            "France 24에 따르면 프랑스의 세바스티앵 르코르뉴 총리는 금요일 불신임안 두 건에서 살아남았습니다.",
+            "곧바로 그는 의회 표결 없이 내년 예산을 진행시키려고 헌법 49.3조를 다시 발동했습니다.",
+            "이 제도는 의원들이 불신임안으로 정부를 쓰러뜨리지 않는 한 정부가 법안을 밀어붙일 수 있게 해 줍니다.",
+            "France 24는 극우가 정부를 무너뜨리지 않기로 했다고 전했고, 이는 소수 정부가 극우에 얼마나 의존하는지를 보여 줍니다.",
+            "Le Monde는 사회당·공산당·녹색당이 2027년 재정법안의 세입 부분에 대해 새 불신임안을 제출할 것이라고 전했습니다.",
+            "르코르뉴는 앞서 사회보장 법안에도 같은 수단을 썼고, 약한 정부는 거듭된 위협에 노출돼 있습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "프랑스 헌법 49.3조는 정부가 법안을 표결 없이 통과시키는 방법이에요. 대신 의원들이 불신임안을 내서 과반이 찬성하면 정부가 무너져요. 그래서 불신임안이 나오는 것이 자연스러운 절차예요. 이 기사는 France 24의 RSS 요약과 Le Monde 제목만 확인했고 본문은 읽지 못해서 표결 숫자는 쓰지 않았어요. 극우(국민연합)가 정부를 쓰러뜨리지 않은 이유는 요약에 나오지 않아요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "no-confidence vote",
+          "pos": "noun",
+          "ko": "불신임 투표",
+          "example": "The government survived a no-confidence vote.",
+          "example_ko": "정부는 불신임 투표에서 살아남았어요.",
+          "note_ko": "a motion of no confidence. 통과되면 정부가 물러나요."
+        },
+        {
+          "lang": "en",
+          "word": "survive",
+          "pos": "verb",
+          "ko": "살아남다, 버텨내다",
+          "example": "The prime minister survived two votes.",
+          "example_ko": "총리는 두 번의 표결에서 살아남았어요.",
+          "note_ko": "명사 survival, survivor."
+        },
+        {
+          "lang": "en",
+          "word": "invoke",
+          "pos": "verb",
+          "ko": "(법·권한을) 발동하다, 내세우다",
+          "example": "He invoked a special constitutional power.",
+          "example_ko": "그는 특별한 헌법 권한을 발동했어요.",
+          "note_ko": "invoke an article = 조항을 적용하다. 명사 invocation."
+        },
+        {
+          "lang": "en",
+          "word": "constitutional",
+          "pos": "adjective",
+          "ko": "헌법의",
+          "example": "It is a constitutional mechanism.",
+          "example_ko": "그것은 헌법상의 제도예요.",
+          "note_ko": "constitution = 헌법. 반대말 unconstitutional."
+        },
+        {
+          "lang": "en",
+          "word": "minority government",
+          "pos": "noun",
+          "ko": "소수 정부",
+          "example": "A minority government needs allies.",
+          "example_ko": "소수 정부는 동맹이 필요해요.",
+          "note_ko": "과반 의석이 없는 정부. 반대 majority government."
+        },
+        {
+          "lang": "en",
+          "word": "underscore",
+          "pos": "verb",
+          "ko": "강조하다, 부각하다",
+          "example": "The vote underscores his weakness.",
+          "example_ko": "그 표결은 그의 약점을 부각해요.",
+          "note_ko": "원래 '밑줄 긋다'. 비슷한 말 highlight, emphasise."
+        },
+        {
+          "lang": "en",
+          "word": "far right",
+          "pos": "noun",
+          "ko": "극우",
+          "example": "The far right holds many seats.",
+          "example_ko": "극우가 많은 의석을 차지해요.",
+          "note_ko": "the far left = 극좌. far-right party = 극우 정당."
+        },
+        {
+          "lang": "en",
+          "word": "topple",
+          "pos": "verb",
+          "ko": "쓰러뜨리다, 무너뜨리다",
+          "example": "Lawmakers tried to topple the government.",
+          "example_ko": "의원들은 정부를 무너뜨리려 했어요.",
+          "note_ko": "원래 '넘어뜨리다'. 정부를 무너뜨릴 때도."
+        },
+        {
+          "lang": "en",
+          "word": "ram through",
+          "pos": "phrasal verb",
+          "ko": "(법안을) 밀어붙이다",
+          "example": "They rammed the bill through parliament.",
+          "example_ko": "그들은 법안을 의회에서 밀어붙였어요.",
+          "note_ko": "ram = 들이받다. 반대 의견을 무시하고 통과시킬 때."
+        },
+        {
+          "lang": "en",
+          "word": "social security",
+          "pos": "noun",
+          "ko": "사회보장",
+          "example": "The social security budget is under debate.",
+          "example_ko": "사회보장 예산이 논의되고 있어요.",
+          "note_ko": "영국에서는 보통 national insurance와 구별."
+        },
+        {
+          "lang": "en",
+          "word": "motion of censure",
+          "pos": "noun",
+          "ko": "불신임안",
+          "example": "The left filed a motion of censure.",
+          "example_ko": "좌파가 불신임안을 제출했어요.",
+          "note_ko": "프랑스 motion de censure의 영어 번역."
+        },
+        {
+          "lang": "en",
+          "word": "revenue",
+          "pos": "noun",
+          "ko": "세입, 수입",
+          "example": "The revenue part of the bill is controversial.",
+          "example_ko": "법안의 세입 부분이 논란이에요.",
+          "note_ko": "tax revenue = 세수. 반대말 expenditure."
+        },
+        {
+          "lang": "en",
+          "word": "exposed",
+          "pos": "adjective",
+          "ko": "노출된, 위험에 처한",
+          "example": "The government is exposed to threats.",
+          "example_ko": "정부는 위협에 노출돼 있어요.",
+          "note_ko": "be exposed to ~ = ~에 노출되다."
+        },
+        {
+          "lang": "fr",
+          "word": "une motion de censure",
+          "pos": "nom féminin",
+          "ko": "불신임안",
+          "example": "La gauche a déposé une motion de censure.",
+          "example_ko": "좌파가 불신임안을 제출했어요.",
+          "note_ko": "déposer une motion = 제출하다. 가결되면 정부가 물러나요."
+        },
+        {
+          "lang": "fr",
+          "word": "survivre",
+          "pos": "verbe",
+          "ko": "살아남다",
+          "example": "Le gouvernement a survécu aux votes.",
+          "example_ko": "정부는 표결에서 살아남았어요.",
+          "note_ko": "불규칙 동사(vivre와 같음)."
+        },
+        {
+          "lang": "fr",
+          "word": "invoquer",
+          "pos": "verbe",
+          "ko": "(법·권한을) 내세우다",
+          "example": "Il a invoqué l'article 49.3.",
+          "example_ko": "그는 49.3조를 내세웠어요.",
+          "note_ko": "명사 une invocation."
+        },
+        {
+          "lang": "fr",
+          "word": "constitutionnel",
+          "pos": "adjectif",
+          "ko": "헌법의",
+          "example": "C'est un mécanisme constitutionnel.",
+          "example_ko": "그것은 헌법상의 제도예요.",
+          "note_ko": "여성형 constitutionnelle. la Constitution = 헌법."
+        },
+        {
+          "lang": "fr",
+          "word": "un gouvernement minoritaire",
+          "pos": "nom masculin",
+          "ko": "소수 정부",
+          "example": "Un gouvernement minoritaire doit négocier.",
+          "example_ko": "소수 정부는 협상해야 해요.",
+          "note_ko": "minoritaire = 소수의. 반대 majoritaire."
+        },
+        {
+          "lang": "fr",
+          "word": "souligner",
+          "pos": "verbe",
+          "ko": "강조하다",
+          "example": "Ce vote souligne sa dépendance.",
+          "example_ko": "이 표결은 그의 의존을 강조해요.",
+          "note_ko": "원래 '밑줄 긋다'. 비슷한 말 mettre en évidence."
+        },
+        {
+          "lang": "fr",
+          "word": "l'extrême droite",
+          "pos": "nom féminin",
+          "ko": "극우",
+          "example": "L'extrême droite refuse de faire tomber le gouvernement.",
+          "example_ko": "극우는 정부를 무너뜨리길 거부해요.",
+          "note_ko": "l'extrême gauche = 극좌."
+        },
+        {
+          "lang": "fr",
+          "word": "renverser",
+          "pos": "verbe",
+          "ko": "무너뜨리다, 뒤집다",
+          "example": "Les députés veulent renverser le gouvernement.",
+          "example_ko": "의원들은 정부를 무너뜨리려 해요.",
+          "note_ko": "renverser un gouvernement. 컵을 쏟을 때도."
+        },
+        {
+          "lang": "fr",
+          "word": "faire passer en force",
+          "pos": "locution verbale",
+          "ko": "밀어붙여 통과시키다",
+          "example": "Il a fait passer le texte en force.",
+          "example_ko": "그는 법안을 밀어붙여 통과시켰어요.",
+          "note_ko": "en force = 힘으로. 49.3조 설명에 자주 나와요."
+        },
+        {
+          "lang": "fr",
+          "word": "la Sécurité sociale",
+          "pos": "nom féminin",
+          "ko": "사회보장(제도)",
+          "example": "Le budget de la Sécurité sociale est voté chaque année.",
+          "example_ko": "사회보장 예산은 매년 표결돼요.",
+          "note_ko": "대문자 S. 프랑스 건강·연금 제도 전체."
+        },
+        {
+          "lang": "fr",
+          "word": "les recettes",
+          "pos": "nom féminin pluriel",
+          "ko": "세입, 수입",
+          "example": "La partie recettes du budget est contestée.",
+          "example_ko": "예산의 세입 부분이 논란이에요.",
+          "note_ko": "les dépenses = 지출. 요리법(recette)과 같은 단어."
+        },
+        {
+          "lang": "fr",
+          "word": "un projet de loi de finances",
+          "pos": "nom masculin",
+          "ko": "재정법안(예산안)",
+          "example": "Le projet de loi de finances est examiné.",
+          "example_ko": "재정법안이 심의되고 있어요.",
+          "note_ko": "약칭 PLF. 정부가 내는 예산안."
+        },
+        {
+          "lang": "fr",
+          "word": "exposé à",
+          "pos": "locution",
+          "ko": "~에 노출된",
+          "example": "Le gouvernement est exposé à des menaces.",
+          "example_ko": "정부는 위협에 노출돼 있어요.",
+          "note_ko": "s'exposer à = ~에 노출되다. 과거분사 exposé."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'minority government' is one that…",
+          "choices": [
+            "lacks a majority in parliament",
+            "has no leader",
+            "governs a small country"
+          ],
+          "answer": 0,
+          "explain_ko": "minority government = 의회 과반 의석이 없는 정부."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « gouvernement minoritaire » est un gouvernement…",
+          "choices": [
+            "sans majorité au Parlement",
+            "sans chef",
+            "d'un petit pays"
+          ],
+          "answer": 0,
+          "explain_ko": "minoritaire = 과반이 아닌."
+        }
+      ],
+      "sources": [
+        {
+          "name": "France 24 (RSS summary only)",
+          "url": "https://www.france24.com/en/video/20261211-french-pm-survives-no-confidence-votes-as-far-right-declines-to-topple-govt",
+          "accessed": "2026-12-11"
+        },
+        {
+          "name": "France 24 (RSS summary only)",
+          "url": "https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
+          "accessed": "2026-12-11"
+        },
+        {
+          "name": "Le Monde (live headline and summary only)",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-rejet-des-premieres-motions-de-censure-nouveau-49-3-ce-qu-il-faut-savoir-du-marathon-budgetaire-vendredi-a-13-heures_6819389_823448.html",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-11",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-11/f8f2d94d40c8bc86.mp3",
+            "2026-12-11/dd2e51a738c244c9.mp3",
+            "2026-12-11/52679fe8f90ccd39.mp3"
+          ],
+          "normal": [
+            "2026-12-11/5068601bd7bc2b5c.mp3",
+            "2026-12-11/66294e9d2350aa90.mp3",
+            "2026-12-11/4c166f84d139a52f.mp3",
+            "2026-12-11/a3b554af2fea667d.mp3",
+            "2026-12-11/1253e457fa2658a1.mp3",
+            "2026-12-11/518b8c8b3a827e53.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-11/3a5f4f82b6324abe.mp3",
+            "2026-12-11/41895cd98e0f97a2.mp3",
+            "2026-12-11/981d0a6214cc3b6e.mp3"
+          ],
+          "normal": [
+            "2026-12-11/4e563cb498fc41d9.mp3",
+            "2026-12-11/9673511d5f342756.mp3",
+            "2026-12-11/d25880d5fe141515.mp3",
+            "2026-12-11/8b49e5c67627e129.mp3",
+            "2026-12-11/4b04e33974b55487.mp3",
+            "2026-12-11/74ae303d442444c5.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-11/04d6df409afadb07.mp3",
+          "2026-12-11/16bb67db993a286a.mp3",
+          "2026-12-11/30346d689d4bda31.mp3",
+          "2026-12-11/843bc81a1e21fbad.mp3",
+          "2026-12-11/4f9f890a3daf4a07.mp3",
+          "2026-12-11/e7e8c7018b804609.mp3",
+          "2026-12-11/cc502f7faa82fc44.mp3",
+          "2026-12-11/977ecdf0340b031a.mp3",
+          "2026-12-11/b2b88de6f68ac5d3.mp3",
+          "2026-12-11/bba979e481896d11.mp3",
+          "2026-12-11/de74db27fcd3c388.mp3",
+          "2026-12-11/3f9dcdfee5aec5d9.mp3",
+          "2026-12-11/3264c35ee6b90e35.mp3",
+          "2026-12-11/6b3c1faf48831dfe.mp3",
+          "2026-12-11/9696288dfa072f0b.mp3",
+          "2026-12-11/09cdb49c536f7669.mp3",
+          "2026-12-11/fde3b33e0406db0d.mp3",
+          "2026-12-11/fe84e10d212e6a6d.mp3",
+          "2026-12-11/18ea6ad257553dcd.mp3",
+          "2026-12-11/c20a38d97d3fc838.mp3",
+          "2026-12-11/f28b50eca21d9e6e.mp3",
+          "2026-12-11/b09973ed86c127b6.mp3",
+          "2026-12-11/1c23cbba6131702b.mp3",
+          "2026-12-11/facfe763db251d1f.mp3",
+          "2026-12-11/c801ded41494696b.mp3",
+          "2026-12-11/139e669e5650fcb6.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.132,
+              0.2,
+              0.268,
+              0.471,
+              0.538,
+              0.606,
+              0.674,
+              0.809,
+              0.877
+            ],
+            [
+              0.147,
+              0.208,
+              0.269,
+              0.33,
+              0.391,
+              0.512,
+              0.573,
+              0.634,
+              0.695,
+              0.756,
+              0.878
+            ],
+            [
+              0.122,
+              0.185,
+              0.372,
+              0.435,
+              0.497,
+              0.559,
+              0.622,
+              0.684,
+              0.747
+            ]
+          ],
+          "normal": [
+            [
+              0.067,
+              0.098,
+              0.129,
+              0.221,
+              0.314,
+              0.406,
+              0.468,
+              0.499,
+              0.622,
+              0.653,
+              0.683,
+              0.769,
+              0.85,
+              0.877,
+              0.904
+            ],
+            [
+              0.084,
+              0.114,
+              0.204,
+              0.234,
+              0.294,
+              0.355,
+              0.415,
+              0.475,
+              0.505,
+              0.565,
+              0.595,
+              0.625,
+              0.685,
+              0.746,
+              0.776,
+              0.926
+            ],
+            [
+              0.105,
+              0.137,
+              0.233,
+              0.265,
+              0.297,
+              0.393,
+              0.425,
+              0.457,
+              0.489,
+              0.52,
+              0.584,
+              0.68,
+              0.712,
+              0.744,
+              0.776,
+              0.808,
+              0.936
+            ],
+            [
+              0.046,
+              0.074,
+              0.129,
+              0.185,
+              0.213,
+              0.241,
+              0.269,
+              0.296,
+              0.352,
+              0.38,
+              0.408,
+              0.436,
+              0.594,
+              0.614,
+              0.675,
+              0.695,
+              0.716,
+              0.736,
+              0.817,
+              0.879,
+              0.919,
+              0.94
+            ],
+            [
+              0.038,
+              0.058,
+              0.077,
+              0.115,
+              0.135,
+              0.154,
+              0.225,
+              0.251,
+              0.326,
+              0.352,
+              0.377,
+              0.402,
+              0.428,
+              0.453,
+              0.478,
+              0.529,
+              0.554,
+              0.604,
+              0.655,
+              0.68,
+              0.756,
+              0.781,
+              0.807,
+              0.832,
+              0.908,
+              0.958
+            ],
+            [
+              0.085,
+              0.159,
+              0.209,
+              0.233,
+              0.258,
+              0.283,
+              0.308,
+              0.333,
+              0.357,
+              0.407,
+              0.506,
+              0.599,
+              0.625,
+              0.651,
+              0.676,
+              0.754,
+              0.805,
+              0.857,
+              0.883,
+              0.934
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.101,
+              0.153,
+              0.257,
+              0.361,
+              0.466,
+              0.518,
+              0.622,
+              0.674,
+              0.726,
+              0.83,
+              0.883
+            ],
+            [
+              0.124,
+              0.297,
+              0.33,
+              0.364,
+              0.498,
+              0.532,
+              0.566,
+              0.633,
+              0.666,
+              0.7,
+              0.801,
+              0.834
+            ],
+            [
+              0.174,
+              0.232,
+              0.404,
+              0.462,
+              0.577,
+              0.634,
+              0.692,
+              0.807,
+              0.864
+            ]
+          ],
+          "normal": [
+            [
+              0.08,
+              0.105,
+              0.154,
+              0.204,
+              0.254,
+              0.329,
+              0.404,
+              0.429,
+              0.504,
+              0.578,
+              0.603,
+              0.628,
+              0.678,
+              0.703,
+              0.784,
+              0.842,
+              0.871
+            ],
+            [
+              0.061,
+              0.127,
+              0.191,
+              0.216,
+              0.241,
+              0.267,
+              0.317,
+              0.392,
+              0.443,
+              0.493,
+              0.518,
+              0.543,
+              0.619,
+              0.644,
+              0.694,
+              0.719,
+              0.744,
+              0.794,
+              0.82,
+              0.845,
+              0.87
+            ],
+            [
+              0.069,
+              0.095,
+              0.174,
+              0.226,
+              0.253,
+              0.279,
+              0.358,
+              0.436,
+              0.463,
+              0.547,
+              0.572,
+              0.596,
+              0.621,
+              0.695,
+              0.719,
+              0.769,
+              0.793,
+              0.818,
+              0.867,
+              0.892
+            ],
+            [
+              0.059,
+              0.079,
+              0.12,
+              0.141,
+              0.202,
+              0.223,
+              0.264,
+              0.284,
+              0.305,
+              0.366,
+              0.387,
+              0.407,
+              0.448,
+              0.469,
+              0.581,
+              0.602,
+              0.622,
+              0.664,
+              0.684,
+              0.705,
+              0.725,
+              0.746,
+              0.808,
+              0.89,
+              0.931
+            ],
+            [
+              0.05,
+              0.067,
+              0.084,
+              0.101,
+              0.153,
+              0.17,
+              0.187,
+              0.259,
+              0.277,
+              0.329,
+              0.347,
+              0.365,
+              0.435,
+              0.505,
+              0.523,
+              0.558,
+              0.593,
+              0.61,
+              0.645,
+              0.663,
+              0.681,
+              0.716,
+              0.751,
+              0.768,
+              0.803,
+              0.821,
+              0.839,
+              0.856,
+              0.891
+            ],
+            [
+              0.065,
+              0.086,
+              0.132,
+              0.177,
+              0.222,
+              0.253,
+              0.313,
+              0.328,
+              0.343,
+              0.374,
+              0.389,
+              0.404,
+              0.434,
+              0.449,
+              0.464,
+              0.479,
+              0.525,
+              0.54,
+              0.555,
+              0.615,
+              0.697,
+              0.713,
+              0.729,
+              0.777,
+              0.809,
+              0.825,
+              0.872,
+              0.888,
+              0.904,
+              0.936
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}

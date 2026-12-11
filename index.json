@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-11",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-11-01",
+          "ko": "노인을 노린 '로맨스 사기' 자매 유죄… 경찰 경고",
+          "en": "Two Sisters Convicted of Cheating Elderly Men in 'Romance Fraud'; Police Issue Warning",
+          "fr": "Deux sœurs condamnées pour avoir escroqué des hommes âgés ; la police lance une alerte",
+          "category": "crime",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-11-02",
+          "ko": "마라톤 뒤 젊은 주자 두 명 사망… 의사들 \"횡문근융해증 때문일 가능성 낮다\"",
+          "en": "Two Young Runners Died After Marathons; Doctors Question Whether 'Rhabdo' Was the Cause",
+          "fr": "Deux jeunes coureurs morts après un marathon : des médecins doutent que la rhabdomyolyse soit en cause",
+          "category": "health",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-11-03",
+          "ko": "사이클론 카아니, 몰디브 강타… 적도 양쪽에 사이클론 두 개",
+          "en": "Cyclone Kaani Hits the Maldives as Two Cyclones Swirl on Either Side of the Equator",
+          "fr": "Le cyclone Kaani frappe les Maldives alors que deux cyclones tournent de part et d'autre de l'équateur",
+          "category": "disaster",
+          "country": "MV"
+        },
+        {
+          "id": "2026-12-11-04",
+          "ko": "프랑스 르코르뉴 총리, 불신임안 넘기고 2027 예산에 또 49.3조",
+          "en": "French PM Lecornu Survives No-Confidence Votes, Then Uses 49.3 Again on the 2027 Budget",
+          "fr": "Lecornu survit aux motions de censure puis recourt de nouveau au 49.3 pour le budget 2027",
+          "category": "politics",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "count": 4,
       "headlines": [
@@ -1700,6 +1738,6 @@
       ]
     }
   ],
-  "latest": "2026-12-10",
-  "updated_at": "2026-12-11T00:43:06.860Z"
+  "latest": "2026-12-11",
+  "updated_at": "2026-12-11T16:02:44.322Z"
 }
