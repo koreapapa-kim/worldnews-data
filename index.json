@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-12",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-12-01",
+          "ko": "세계 최고령자 117세 별세… 116세 미국 여성이 뒤를 이어",
+          "en": "World's Oldest Person, 117, Dies; a 116-Year-Old American Takes the Title",
+          "fr": "La doyenne de l'humanité meurt à 117 ans ; une Américaine de 116 ans lui succède",
+          "category": "society",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-12-02",
+          "ko": "BBC '테크 나우', 라플란드의 첨단 순록 목동을 찾아가다",
+          "en": "BBC's Tech Now Visits Lapland's High-Tech Reindeer Herders",
+          "fr": "Tech Now de la BBC visite les éleveurs de rennes high-tech de Laponie",
+          "category": "technology",
+          "country": "FI"
+        },
+        {
+          "id": "2026-12-12-03",
+          "ko": "세르비아 화약 공장 폭발로 최소 11명 사망, 1,700명 넘게 부상",
+          "en": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure More Than 1,700",
+          "fr": "Des explosions dans une usine d'explosifs en Serbie font au moins 11 morts et plus de 1 700 blessés",
+          "category": "disaster",
+          "country": "RS"
+        },
+        {
+          "id": "2026-12-12-04",
+          "ko": "마린 르펜의 도전자로 떠오른 강경파 다비드 리스나르는 누구인가",
+          "en": "Who Is David Lisnard, the Hardliner Emerging as a Challenger to Marine Le Pen?",
+          "fr": "Qui est David Lisnard, le radical qui émerge comme challenger de Marine Le Pen ?",
+          "category": "politics",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "count": 4,
       "headlines": [
@@ -1738,6 +1776,6 @@
       ]
     }
   ],
-  "latest": "2026-12-11",
-  "updated_at": "2026-12-11T16:02:44.322Z"
+  "latest": "2026-12-12",
+  "updated_at": "2026-12-12T16:23:20.106Z"
 }
