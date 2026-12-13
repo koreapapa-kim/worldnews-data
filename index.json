@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-13",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-13-01",
+          "ko": "미국 규제 당국, 환경 검토 없이 궤도 데이터센터 최대 100만 개 승인",
+          "en": "US Regulator Approves a Million Orbital Datacenters Without an Environmental Review",
+          "fr": "Le régulateur américain autorise un million de centres de données en orbite sans étude d'impact",
+          "category": "tech",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-13-02",
+          "ko": "미국 곳곳에서 지하철 폭행 희생자 추모 집회… '재키를 위한 정의'란 무엇인가",
+          "en": "Rallies Across the US Honour Subway Attack Victim as Communities Debate What 'Justice for Jacky' Means",
+          "fr": "Des rassemblements dans tout le pays rendent hommage à Jacky Liang ; que signifie « justice pour Jacky » ?",
+          "category": "crime",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-13-03",
+          "ko": "트럼프 주최 마이애미 G20 개막 앞두고… 푸틴은 화상 참석, 젤렌스키는 초청 안 돼",
+          "en": "World Leaders Gather in Miami for a Trump-Hosted G20, With Putin on Video and No Zelenskyy",
+          "fr": "Le G20 de Miami organisé par Trump : Poutine en visioconférence, Zelensky non invité",
+          "category": "politics",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-13-04",
+          "ko": "프랑스, 한때 추문으로 여겨진 캉캉의 공식 문화유산 인정 추진",
+          "en": "France Seeks Official Heritage Recognition for the Cancan, a Dance Once Seen as Scandalous",
+          "fr": "La France veut faire reconnaître le french cancan, longtemps jugé scandaleux, comme patrimoine culturel",
+          "category": "culture",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "count": 4,
       "headlines": [
@@ -1776,6 +1814,6 @@
       ]
     }
   ],
-  "latest": "2026-12-12",
-  "updated_at": "2026-12-12T16:23:20.106Z"
+  "latest": "2026-12-13",
+  "updated_at": "2026-12-13T15:40:11.342Z"
 }

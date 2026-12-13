@@ -1,0 +1,3236 @@
+{
+  "schema": 1,
+  "date": "2026-12-13",
+  "stories": [
+    {
+      "id": "2026-12-13-01",
+      "category": "tech",
+      "region": {
+        "country": "US",
+        "city": "Washington, D.C.",
+        "lat": 38.9,
+        "lng": -77.04
+      },
+      "headline": {
+        "en": "US Regulator Approves a Million Orbital Datacenters Without an Environmental Review",
+        "ko": "미국 규제 당국, 환경 검토 없이 궤도 데이터센터 최대 100만 개 승인",
+        "fr": "Le régulateur américain autorise un million de centres de données en orbite sans étude d'impact"
+      },
+      "hook": {
+        "en": "Should a giant fleet of datacenters in orbit need an environmental review?",
+        "ko": "궤도에 띄울 거대한 데이터센터 무리에 환경 검토가 필요할까요?",
+        "fr": "Une immense flotte de centres de données en orbite devrait-elle faire l'objet d'une étude d'impact ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A US agency approved a huge plan for datacenters in space.",
+            "It did not order an environmental review first.",
+            "Experts worry about pollution from rockets and falling parts."
+          ],
+          "easy_ko": [
+            "미국의 한 기관이 우주 데이터센터라는 거대한 계획을 승인했어요.",
+            "먼저 환경 검토를 하라고 하지는 않았어요.",
+            "전문가들은 로켓과 떨어지는 부품이 일으킬 오염을 걱정해요."
+          ],
+          "normal": [
+            "The Federal Communications Commission, under the Trump administration, has approved SpaceX's plan for a network called Starmind of up to a million datacenters in orbit.",
+            "The permit lasts 15 years, and Blue Origin and other companies are asking for similar approval.",
+            "The agency rejected calls for an environmental review, saying in part that space is not American territory, though it asked SpaceX for more detail on handling debris.",
+            "An attorney for the group Public Employees for Environmental Responsibility called the lack of any review reckless, and the group says it could sue.",
+            "Advocates warn that launches and re-entering debris release rare metals and other pollutants, while the number of active satellites has grown from about 1,400 to about 15,000 in a decade.",
+            "A former government space official has also said that datacenters in orbit are probably not feasible."
+          ],
+          "normal_ko": [
+            "트럼프 행정부의 연방통신위원회(FCC)가 스페이스X의 '스타마인드' 계획, 즉 궤도에 최대 100만 개의 데이터센터를 띄우는 계획을 승인했습니다.",
+            "허가 기간은 15년이고, 블루 오리진 등 다른 기업들도 비슷한 승인을 요청하고 있습니다.",
+            "이 기관은 환경 검토 요구를 받아들이지 않으면서, 우주는 미국 영토가 아니라는 점을 이유 중 하나로 들었고, 다만 스페이스X에 잔해 처리에 대한 자세한 정보를 요구했습니다.",
+            "환경 단체 '환경 책임을 위한 공무원들(Peer)'의 변호사는 검토가 전혀 없는 것이 무모하다고 말했고, 이 단체는 소송을 낼 수 있다고 합니다.",
+            "환경 단체들은 발사와 대기권으로 다시 들어오는 잔해가 희귀 금속 등 오염 물질을 내놓는다고 경고하는데, 활성 위성은 10년 만에 약 1,400개에서 약 1만 5천 개로 늘었습니다.",
+            "정부 우주 분야에서 일했던 한 전문가는 궤도 데이터센터가 아마 실현 가능하지 않을 것이라고도 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Une agence américaine a approuvé un énorme projet de centres de données dans l'espace.",
+            "Elle n'a pas demandé d'étude sur l'environnement avant.",
+            "Des experts s'inquiètent de la pollution due aux fusées et aux débris."
+          ],
+          "normal": [
+            "La Commission fédérale des communications, sous l'administration Trump, a approuvé le projet de SpaceX, un réseau appelé Starmind pouvant compter jusqu'à un million de centres de données en orbite.",
+            "Le permis dure 15 ans, et Blue Origin et d'autres entreprises demandent une autorisation semblable.",
+            "L'agence a rejeté les demandes d'étude d'impact environnemental, disant notamment que l'espace n'est pas un territoire américain, tout en demandant à SpaceX plus de détails sur la gestion des débris.",
+            "Une avocate du groupe Public Employees for Environmental Responsibility a jugé l'absence de toute étude imprudente, et le groupe dit pouvoir porter plainte.",
+            "Des défenseurs de l'environnement avertissent que les lancements et les débris qui retombent libèrent des métaux rares et d'autres polluants, alors que le nombre de satellites actifs est passé d'environ 1 400 à environ 15 000 en dix ans.",
+            "Un ancien responsable spatial du gouvernement a aussi dit que des centres de données en orbite ne sont probablement pas réalisables."
+          ],
+          "normal_ko": [
+            "트럼프 행정부의 연방통신위원회(FCC)가 스페이스X의 '스타마인드' 계획, 즉 궤도에 최대 100만 개의 데이터센터를 띄우는 계획을 승인했습니다.",
+            "허가 기간은 15년이고, 블루 오리진 등 다른 기업들도 비슷한 승인을 요청하고 있습니다.",
+            "이 기관은 환경 검토 요구를 받아들이지 않으면서, 우주는 미국 영토가 아니라는 점을 이유 중 하나로 들었고, 다만 스페이스X에 잔해 처리에 대한 자세한 정보를 요구했습니다.",
+            "환경 단체 '환경 책임을 위한 공무원들(Peer)'의 변호사는 검토가 전혀 없는 것이 무모하다고 말했고, 이 단체는 소송을 낼 수 있다고 합니다.",
+            "환경 단체들은 발사와 대기권으로 다시 들어오는 잔해가 희귀 금속 등 오염 물질을 내놓는다고 경고하는데, 활성 위성은 10년 만에 약 1,400개에서 약 1만 5천 개로 늘었습니다.",
+            "정부 우주 분야에서 일했던 한 전문가는 궤도 데이터센터가 아마 실현 가능하지 않을 것이라고도 말했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "이 기사는 Guardian 한 곳만 읽었어요. 허가가 난 것(최대 100만 개, 15년)은 기사에 쓰인 사실이고, 환경에 미칠 영향은 환경 단체와 전문가들의 '우려'예요. 실제로 100만 개가 모두 만들어진다는 뜻은 아니에요. FCC는 우주가 미국 영토가 아니라서 환경법(NEPA) 검토 의무가 없다는 입장이고, 반대하는 쪽은 법에 따라 검토해야 한다고 주장해요. 제목은 '트럼프의 승인'이라고 했지만 승인한 기관은 FCC예요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "orbital",
+          "pos": "adjective",
+          "ko": "궤도의",
+          "example": "Orbital datacenters would circle the Earth.",
+          "example_ko": "궤도 데이터센터는 지구를 돌게 돼요.",
+          "note_ko": "orbit(궤도) + -al. in orbit = 궤도에서."
+        },
+        {
+          "lang": "en",
+          "word": "authorise",
+          "pos": "verb",
+          "ko": "허가하다",
+          "example": "The agency authorised the network.",
+          "example_ko": "그 기관은 그 네트워크를 허가했어요.",
+          "note_ko": "영국식 철자(미국식 authorize). 명사 authorisation."
+        },
+        {
+          "lang": "en",
+          "word": "permit",
+          "pos": "noun",
+          "ko": "허가증",
+          "example": "It granted a 15-year permit.",
+          "example_ko": "15년짜리 허가를 내줬어요.",
+          "note_ko": "동사로는 [퍼밋]처럼 강세가 뒤. 명사는 앞."
+        },
+        {
+          "lang": "en",
+          "word": "territory",
+          "pos": "noun",
+          "ko": "영토",
+          "example": "Space is not American territory, it said.",
+          "example_ko": "우주는 미국 영토가 아니라고 했어요.",
+          "note_ko": "형용사 territorial. 동물의 '영역'도 territory."
+        },
+        {
+          "lang": "en",
+          "word": "advocate",
+          "pos": "noun",
+          "ko": "옹호자, 운동가",
+          "example": "Advocates say the review is required.",
+          "example_ko": "운동가들은 검토가 필요하다고 해요.",
+          "note_ko": "동사로는 [애드버케잇]: 지지하다."
+        },
+        {
+          "lang": "en",
+          "word": "reckless",
+          "pos": "adjective",
+          "ko": "무모한",
+          "example": "Experts call the decision reckless.",
+          "example_ko": "전문가들은 그 결정이 무모하다고 해요.",
+          "note_ko": "reckless driving = 난폭 운전. 반대말 cautious."
+        },
+        {
+          "lang": "en",
+          "word": "debris",
+          "pos": "noun",
+          "ko": "잔해",
+          "example": "Debris falls back to Earth.",
+          "example_ko": "잔해가 지구로 떨어져요.",
+          "note_ko": "발음 [더브리]. 'ㅅ'은 소리 나지 않아요."
+        },
+        {
+          "lang": "en",
+          "word": "mitigate",
+          "pos": "verb",
+          "ko": "완화하다",
+          "example": "SpaceX must mitigate the debris.",
+          "example_ko": "스페이스X는 잔해 문제를 완화해야 해요.",
+          "note_ko": "mitigate risk = 위험을 줄이다. 명사 mitigation."
+        },
+        {
+          "lang": "en",
+          "word": "petition",
+          "pos": "noun",
+          "ko": "청원(서)",
+          "example": "The group filed a legal petition.",
+          "example_ko": "그 단체는 법적 청원을 냈어요.",
+          "note_ko": "동사로도 petition. sign a petition = 청원에 서명하다."
+        },
+        {
+          "lang": "en",
+          "word": "pollute",
+          "pos": "verb",
+          "ko": "오염시키다",
+          "example": "Launches pollute the atmosphere.",
+          "example_ko": "발사는 대기를 오염시켜요.",
+          "note_ko": "명사 pollution, 오염 물질은 pollutant."
+        },
+        {
+          "lang": "en",
+          "word": "contaminate",
+          "pos": "verb",
+          "ko": "오염시키다(더럽히다)",
+          "example": "Rare metals contaminated the aerosols.",
+          "example_ko": "희귀 금속이 에어로졸을 오염시켰어요.",
+          "note_ko": "pollute보다 '불순물이 섞이다' 느낌. 명사 contamination."
+        },
+        {
+          "lang": "en",
+          "word": "feasible",
+          "pos": "adjective",
+          "ko": "실현 가능한",
+          "example": "Experts doubt it is feasible.",
+          "example_ko": "전문가들은 그것이 실현 가능하다고 보지 않아요.",
+          "note_ko": "비슷한 말 viable, workable. 명사 feasibility."
+        },
+        {
+          "lang": "en",
+          "word": "manoeuvre",
+          "pos": "verb",
+          "ko": "(능숙하게) 움직이다, 기동하다",
+          "example": "It is hard to manoeuvre in space.",
+          "example_ko": "우주에서는 움직이기 어려워요.",
+          "note_ko": "영국식 철자(미국식 maneuver). 명사로 '작전, 책략'."
+        },
+        {
+          "lang": "fr",
+          "word": "orbital",
+          "pos": "adjectif",
+          "ko": "궤도의",
+          "example": "Des centres de données orbitaux.",
+          "example_ko": "궤도에 있는 데이터센터들.",
+          "note_ko": "남성 복수 orbitaux. 명사 une orbite."
+        },
+        {
+          "lang": "fr",
+          "word": "autoriser",
+          "pos": "verbe",
+          "ko": "허가하다",
+          "example": "L'agence a autorisé le réseau.",
+          "example_ko": "그 기관은 네트워크를 허가했어요.",
+          "note_ko": "명사 une autorisation."
+        },
+        {
+          "lang": "fr",
+          "word": "un permis",
+          "pos": "nom masculin",
+          "ko": "허가증",
+          "example": "Il a obtenu un permis de quinze ans.",
+          "example_ko": "그는 15년짜리 허가를 받았어요.",
+          "note_ko": "le permis de conduire = 운전면허."
+        },
+        {
+          "lang": "fr",
+          "word": "un territoire",
+          "pos": "nom masculin",
+          "ko": "영토",
+          "example": "L'espace n'est pas un territoire américain.",
+          "example_ko": "우주는 미국 영토가 아니에요.",
+          "note_ko": "형용사 territorial."
+        },
+        {
+          "lang": "fr",
+          "word": "un défenseur",
+          "pos": "nom masculin",
+          "ko": "옹호자",
+          "example": "Les défenseurs de l'environnement s'inquiètent.",
+          "example_ko": "환경 옹호자들은 걱정해요.",
+          "note_ko": "여성 une défenseuse. 동사 défendre."
+        },
+        {
+          "lang": "fr",
+          "word": "imprudent",
+          "pos": "adjectif",
+          "ko": "경솔한, 무모한",
+          "example": "Une décision imprudente.",
+          "example_ko": "무모한 결정.",
+          "note_ko": "여성형 imprudente. 반대 prudent."
+        },
+        {
+          "lang": "fr",
+          "word": "les débris",
+          "pos": "nom masculin pluriel",
+          "ko": "잔해",
+          "example": "Les débris retombent sur Terre.",
+          "example_ko": "잔해가 지구로 떨어져요.",
+          "note_ko": "보통 복수. 단수 un débris는 드물어요."
+        },
+        {
+          "lang": "fr",
+          "word": "atténuer",
+          "pos": "verbe",
+          "ko": "완화하다",
+          "example": "Il doit atténuer l'impact des débris.",
+          "example_ko": "그는 잔해의 영향을 줄여야 해요.",
+          "note_ko": "명사 une atténuation. 비슷한 말 réduire."
+        },
+        {
+          "lang": "fr",
+          "word": "une pétition",
+          "pos": "nom féminin",
+          "ko": "청원",
+          "example": "Le groupe a déposé une pétition.",
+          "example_ko": "그 단체는 청원을 냈어요.",
+          "note_ko": "signer une pétition = 청원에 서명하다."
+        },
+        {
+          "lang": "fr",
+          "word": "polluer",
+          "pos": "verbe",
+          "ko": "오염시키다",
+          "example": "Les lancements polluent l'atmosphère.",
+          "example_ko": "발사는 대기를 오염시켜요.",
+          "note_ko": "명사 la pollution."
+        },
+        {
+          "lang": "fr",
+          "word": "contaminer",
+          "pos": "verbe",
+          "ko": "오염시키다",
+          "example": "Des métaux ont contaminé les aérosols.",
+          "example_ko": "금속이 에어로졸을 오염시켰어요.",
+          "note_ko": "명사 la contamination."
+        },
+        {
+          "lang": "fr",
+          "word": "réalisable",
+          "pos": "adjectif",
+          "ko": "실현 가능한",
+          "example": "Ce projet n'est pas réalisable.",
+          "example_ko": "이 계획은 실현 가능하지 않아요.",
+          "note_ko": "réaliser = 실현하다. 남녀 동형."
+        },
+        {
+          "lang": "fr",
+          "word": "manœuvrer",
+          "pos": "verbe",
+          "ko": "(기계를) 다루다, 기동하다",
+          "example": "Il est difficile de manœuvrer dans l'espace.",
+          "example_ko": "우주에서는 움직이기 어려워요.",
+          "note_ko": "명사 une manœuvre. 발음 [마느브레]."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If something is 'feasible', it is…",
+          "choices": [
+            "possible to do",
+            "very dangerous",
+            "already finished"
+          ],
+          "answer": 0,
+          "explain_ko": "feasible = 실현 가능한."
+        },
+        {
+          "lang": "fr",
+          "q": "Un projet « réalisable » est…",
+          "choices": [
+            "possible à faire",
+            "très dangereux",
+            "déjà terminé"
+          ],
+          "answer": 0,
+          "explain_ko": "réalisable = 실현 가능한."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-14",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-13/f2106aad30024acd.mp3",
+            "2026-12-13/9ffb1bd312400503.mp3",
+            "2026-12-13/b3d36d6fdbe525e9.mp3"
+          ],
+          "normal": [
+            "2026-12-13/fb3f13a24dbb63a1.mp3",
+            "2026-12-13/140cf3a5a1cbd8ad.mp3",
+            "2026-12-13/c72649b65b853e66.mp3",
+            "2026-12-13/4b75a9a2b129761c.mp3",
+            "2026-12-13/92d34c3d3086c3a1.mp3",
+            "2026-12-13/5d58477e2197de95.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-13/2e1861c2c848d5d8.mp3",
+            "2026-12-13/3882e4e2bb95cf8b.mp3",
+            "2026-12-13/dff99de031088caa.mp3"
+          ],
+          "normal": [
+            "2026-12-13/c973b79e20c5d58e.mp3",
+            "2026-12-13/d8830e614d239098.mp3",
+            "2026-12-13/80ac48f56f46091a.mp3",
+            "2026-12-13/de41ed90d7d391a6.mp3",
+            "2026-12-13/0f1550b4acb2692d.mp3",
+            "2026-12-13/f49eb77125cf32af.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-13/41300628a8bd40f9.mp3",
+          "2026-12-13/0aafd059fc9059b5.mp3",
+          "2026-12-13/016a60239dd1408d.mp3",
+          "2026-12-13/4d4f2c275887c0dc.mp3",
+          "2026-12-13/febc210f2c6e8348.mp3",
+          "2026-12-13/a90b9e10a3e21b92.mp3",
+          "2026-12-13/32fc272beeba656e.mp3",
+          "2026-12-13/a4caa479d579c558.mp3",
+          "2026-12-13/c650ddb519c008c8.mp3",
+          "2026-12-13/0781206960666835.mp3",
+          "2026-12-13/78bbd4f6b63a16d1.mp3",
+          "2026-12-13/b4b2b8e1a7272e20.mp3",
+          "2026-12-13/5a61a35a07629ce6.mp3",
+          "2026-12-13/db89cdff2b919e19.mp3",
+          "2026-12-13/5d8ba91854244cdf.mp3",
+          "2026-12-13/4e8065689d2e525f.mp3",
+          "2026-12-13/3e50f7ba76a69dba.mp3",
+          "2026-12-13/b727666fcc04a32d.mp3",
+          "2026-12-13/ca1246b95d372cba.mp3",
+          "2026-12-13/62d07395cc5c9dde.mp3",
+          "2026-12-13/ef84405b5672fda3.mp3",
+          "2026-12-13/987cc85f39e5858a.mp3",
+          "2026-12-13/bcf8ff8fe671ac8e.mp3",
+          "2026-12-13/63a9844e18bc5992.mp3",
+          "2026-12-13/7a3e0471bddcefbf.mp3",
+          "2026-12-13/01320ed3243a1af1.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.085,
+              0.135,
+              0.184,
+              0.331,
+              0.43,
+              0.479,
+              0.528,
+              0.577,
+              0.627,
+              0.823,
+              0.873
+            ],
+            [
+              0.062,
+              0.123,
+              0.185,
+              0.246,
+              0.369,
+              0.43,
+              0.737,
+              0.859
+            ],
+            [
+              0,
+              0.119,
+              0.237,
+              0.356,
+              0.534,
+              0.593,
+              0.712,
+              0.771,
+              0.89
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.016,
+              0.063,
+              0.141,
+              0.201,
+              0.247,
+              0.27,
+              0.292,
+              0.407,
+              0.429,
+              0.475,
+              0.521,
+              0.544,
+              0.566,
+              0.589,
+              0.635,
+              0.658,
+              0.703,
+              0.726,
+              0.749,
+              0.772,
+              0.795,
+              0.84,
+              0.932,
+              0.954
+            ],
+            [
+              0,
+              0.022,
+              0.066,
+              0.088,
+              0.132,
+              0.171,
+              0.21,
+              0.25,
+              0.368,
+              0.408,
+              0.487,
+              0.605,
+              0.645,
+              0.724,
+              0.763,
+              0.882
+            ],
+            [
+              0,
+              0.018,
+              0.073,
+              0.11,
+              0.129,
+              0.147,
+              0.165,
+              0.257,
+              0.329,
+              0.35,
+              0.371,
+              0.391,
+              0.412,
+              0.433,
+              0.454,
+              0.475,
+              0.558,
+              0.675,
+              0.698,
+              0.721,
+              0.745,
+              0.791,
+              0.814,
+              0.837,
+              0.884,
+              0.907,
+              0.954
+            ],
+            [
+              0,
+              0.023,
+              0.092,
+              0.114,
+              0.137,
+              0.16,
+              0.206,
+              0.252,
+              0.275,
+              0.389,
+              0.527,
+              0.55,
+              0.572,
+              0.595,
+              0.618,
+              0.664,
+              0.71,
+              0.792,
+              0.822,
+              0.851,
+              0.881,
+              0.911,
+              0.941,
+              0.97
+            ],
+            [
+              0.018,
+              0.07,
+              0.087,
+              0.104,
+              0.121,
+              0.139,
+              0.191,
+              0.225,
+              0.26,
+              0.277,
+              0.312,
+              0.329,
+              0.364,
+              0.446,
+              0.465,
+              0.484,
+              0.521,
+              0.54,
+              0.577,
+              0.633,
+              0.651,
+              0.67,
+              0.689,
+              0.726,
+              0.782,
+              0.801,
+              0.838,
+              0.912,
+              0.931,
+              0.95
+            ],
+            [
+              0,
+              0.034,
+              0.103,
+              0.207,
+              0.241,
+              0.345,
+              0.379,
+              0.448,
+              0.483,
+              0.517,
+              0.655,
+              0.69,
+              0.759,
+              0.793,
+              0.897,
+              0.931
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.145,
+              0.178,
+              0.242,
+              0.372,
+              0.404,
+              0.501,
+              0.533,
+              0.598,
+              0.663,
+              0.695,
+              0.727,
+              0.76,
+              0.824,
+              0.857
+            ],
+            [
+              0.215,
+              0.261,
+              0.308,
+              0.354,
+              0.494,
+              0.587,
+              0.634,
+              0.82
+            ],
+            [
+              0.09,
+              0.137,
+              0.232,
+              0.327,
+              0.374,
+              0.421,
+              0.563,
+              0.61,
+              0.657,
+              0.752,
+              0.799,
+              0.847
+            ]
+          ],
+          "normal": [
+            [
+              0.043,
+              0.057,
+              0.099,
+              0.141,
+              0.155,
+              0.247,
+              0.264,
+              0.347,
+              0.389,
+              0.404,
+              0.45,
+              0.465,
+              0.495,
+              0.511,
+              0.569,
+              0.585,
+              0.618,
+              0.667,
+              0.7,
+              0.733,
+              0.766,
+              0.799,
+              0.815,
+              0.848,
+              0.864,
+              0.881,
+              0.897,
+              0.93,
+              0.946
+            ],
+            [
+              0.042,
+              0.073,
+              0.133,
+              0.164,
+              0.224,
+              0.295,
+              0.328,
+              0.362,
+              0.463,
+              0.497,
+              0.531,
+              0.632,
+              0.699,
+              0.733,
+              0.902
+            ],
+            [
+              0.067,
+              0.097,
+              0.111,
+              0.156,
+              0.171,
+              0.201,
+              0.231,
+              0.261,
+              0.378,
+              0.409,
+              0.441,
+              0.457,
+              0.488,
+              0.504,
+              0.519,
+              0.535,
+              0.582,
+              0.684,
+              0.699,
+              0.715,
+              0.761,
+              0.777,
+              0.808,
+              0.823,
+              0.839,
+              0.87,
+              0.885,
+              0.901,
+              0.932,
+              0.947
+            ],
+            [
+              0.027,
+              0.047,
+              0.11,
+              0.131,
+              0.152,
+              0.194,
+              0.236,
+              0.257,
+              0.362,
+              0.487,
+              0.508,
+              0.55,
+              0.592,
+              0.613,
+              0.634,
+              0.676,
+              0.783,
+              0.804,
+              0.826,
+              0.847,
+              0.869,
+              0.912,
+              0.955
+            ],
+            [
+              0.034,
+              0.047,
+              0.084,
+              0.096,
+              0.146,
+              0.183,
+              0.195,
+              0.207,
+              0.245,
+              0.257,
+              0.269,
+              0.294,
+              0.306,
+              0.331,
+              0.356,
+              0.368,
+              0.393,
+              0.405,
+              0.417,
+              0.43,
+              0.467,
+              0.5,
+              0.517,
+              0.533,
+              0.55,
+              0.566,
+              0.616,
+              0.649,
+              0.665,
+              0.698,
+              0.748,
+              0.765,
+              0.798,
+              0.814,
+              0.864,
+              0.897,
+              0.93,
+              0.946,
+              0.963
+            ],
+            [
+              0.087,
+              0.111,
+              0.158,
+              0.23,
+              0.277,
+              0.301,
+              0.373,
+              0.396,
+              0.444,
+              0.468,
+              0.492,
+              0.515,
+              0.539,
+              0.563,
+              0.611,
+              0.634,
+              0.682,
+              0.706,
+              0.73,
+              0.801,
+              0.825
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-13-02",
+      "category": "crime",
+      "region": {
+        "country": "US",
+        "city": "Brooklyn, New York",
+        "lat": 40.65,
+        "lng": -73.99
+      },
+      "headline": {
+        "en": "Rallies Across the US Honour Subway Attack Victim as Communities Debate What 'Justice for Jacky' Means",
+        "ko": "미국 곳곳에서 지하철 폭행 희생자 추모 집회… '재키를 위한 정의'란 무엇인가",
+        "fr": "Des rassemblements dans tout le pays rendent hommage à Jacky Liang ; que signifie « justice pour Jacky » ?"
+      },
+      "hook": {
+        "en": "What does justice look like after a father is killed on his daily commute?",
+        "ko": "매일 출퇴근하던 아버지가 목숨을 잃은 뒤, 정의는 어떤 모습일까요?",
+        "fr": "À quoi ressemble la justice quand un père meurt sur le trajet de son travail ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A man was beaten on a New York subway platform and died.",
+            "People held rallies in many cities to remember him.",
+            "They disagree about what justice should look like."
+          ],
+          "easy_ko": [
+            "한 남성이 뉴욕 지하철 승강장에서 폭행당해 숨졌어요.",
+            "그를 기리려고 많은 도시에서 집회가 열렸어요.",
+            "사람들은 정의가 어떤 모습이어야 하는지 의견이 달라요."
+          ],
+          "normal": [
+            "Jacky Jie Cai Liang, a 42-year-old Chinese immigrant chef, was beaten on a Brooklyn subway platform after a confrontation with three minors and died of his injuries.",
+            "On Saturday, rallies were held across the United States, and at a Brooklyn vigil his family called for unity rather than revenge.",
+            "Prosecutors are not pursuing hate-crime charges, and the 17-year-old suspect will be tried as an adult on a murder charge.",
+            "A 13-year-old will face family court and a much lighter maximum sentence, which President Trump and other critics say is too lenient.",
+            "Some leaders want tougher policing and harsher penalties for transit crimes, and the mayor and governor have sent extra police and National Guard troops to the subway.",
+            "Other activists say more policing does not make working-class communities feel safe and want more investment in health care and community safety."
+          ],
+          "normal_ko": [
+            "42세의 중국계 이민자 요리사 재키 지에 카이 량은 세 명의 미성년자와 다툰 뒤 브루클린 지하철 승강장에서 폭행당했고, 부상으로 숨졌습니다.",
+            "토요일 미국 곳곳에서 집회가 열렸고, 브루클린의 추모 집회에서 가족은 복수가 아니라 화합을 호소했습니다.",
+            "검찰은 혐오 범죄 혐의를 적용하지 않고 있으며, 17세 피의자는 성인으로서 살인 혐의로 재판받게 됩니다.",
+            "13세 소년은 가정법원에서 훨씬 가벼운 최대 형량을 받게 되는데, 트럼프 대통령 등은 이것이 너무 관대하다고 비판합니다.",
+            "일부 지도자들은 더 강한 치안 활동과 교통 범죄에 대한 더 엄한 처벌을 원하고, 시장과 주지사는 지하철에 경찰과 주방위군을 추가로 보냈습니다.",
+            "다른 활동가들은 경찰을 늘려도 노동자 계층 지역사회가 안전하다고 느끼지 못한다며 의료와 지역 안전에 대한 투자를 요구합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un homme a été battu sur un quai de métro à New York et il est mort.",
+            "Des gens ont organisé des rassemblements dans beaucoup de villes pour lui rendre hommage.",
+            "Ils ne sont pas d'accord sur ce que la justice doit être."
+          ],
+          "normal": [
+            "Jacky Jie Cai Liang, un cuisinier immigré chinois de 42 ans, a été battu sur un quai de métro de Brooklyn après une altercation avec trois mineurs et il est mort de ses blessures.",
+            "Samedi, des rassemblements ont eu lieu dans tout le pays, et lors d'une veillée à Brooklyn, sa famille a appelé à l'unité plutôt qu'à la vengeance.",
+            "Le parquet ne retient pas de circonstance de crime haineux, et le suspect de 17 ans sera jugé comme un adulte pour meurtre.",
+            "Un garçon de 13 ans comparaîtra devant un tribunal pour mineurs et risque une peine maximale bien plus légère, que le président Trump et d'autres jugent trop clémente.",
+            "Certains responsables veulent plus de présence policière et des peines plus sévères pour les délits dans les transports, et le maire et la gouverneure ont envoyé davantage de policiers et de soldats de la Garde nationale dans le métro.",
+            "D'autres militants disent que plus de policiers ne rassure pas les quartiers populaires et réclament plus d'investissements dans la santé et la sécurité locale."
+          ],
+          "normal_ko": [
+            "42세의 중국계 이민자 요리사 재키 지에 카이 량은 세 명의 미성년자와 다툰 뒤 브루클린 지하철 승강장에서 폭행당했고, 부상으로 숨졌습니다.",
+            "토요일 미국 곳곳에서 집회가 열렸고, 브루클린의 추모 집회에서 가족은 복수가 아니라 화합을 호소했습니다.",
+            "검찰은 혐오 범죄 혐의를 적용하지 않고 있으며, 17세 피의자는 성인으로서 살인 혐의로 재판받게 됩니다.",
+            "13세 소년은 가정법원에서 훨씬 가벼운 최대 형량을 받게 되는데, 트럼프 대통령 등은 이것이 너무 관대하다고 비판합니다.",
+            "일부 지도자들은 더 강한 치안 활동과 교통 범죄에 대한 더 엄한 처벌을 원하고, 시장과 주지사는 지하철에 경찰과 주방위군을 추가로 보냈습니다.",
+            "다른 활동가들은 경찰을 늘려도 노동자 계층 지역사회가 안전하다고 느끼지 못한다며 의료와 지역 안전에 대한 투자를 요구합니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "이 사건은 아직 재판 전이고, 피의자들은 혐의를 받는 사람일 뿐이에요. 두 매체(Guardian, BBC)의 날짜 표현이 조금 달라서 '지난달 공격, 이달 초 사망'으로만 적었어요. 검찰과 가족 측 변호사는 증거가 부족해 혐오 범죄로 분류하기 어렵다고 했어요. 정의가 무엇인지에 대해서는 '더 강한 처벌과 치안'을 원하는 쪽과 '경찰 확대보다 지역사회 투자'를 원하는 쪽이 있고, 이것은 사실이 아니라 각자의 의견이에요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "commute",
+          "pos": "noun",
+          "ko": "출퇴근(길)",
+          "example": "He died on his daily commute.",
+          "example_ko": "그는 매일 출퇴근하던 길에 숨졌어요.",
+          "note_ko": "동사로도 commute. 출퇴근하는 사람은 commuter."
+        },
+        {
+          "lang": "en",
+          "word": "immigrant",
+          "pos": "noun",
+          "ko": "(들어온) 이민자",
+          "example": "He was a Chinese immigrant.",
+          "example_ko": "그는 중국계 이민자였어요.",
+          "note_ko": "나가는 이민자는 emigrant. migrant는 이주민 전체."
+        },
+        {
+          "lang": "en",
+          "word": "assault",
+          "pos": "verb",
+          "ko": "폭행하다",
+          "example": "He was assaulted on the platform.",
+          "example_ko": "그는 승강장에서 폭행당했어요.",
+          "note_ko": "명사로 '폭행'. assault and battery는 법률 용어."
+        },
+        {
+          "lang": "en",
+          "word": "confrontation",
+          "pos": "noun",
+          "ko": "대립, 충돌",
+          "example": "A confrontation led to the attack.",
+          "example_ko": "충돌이 공격으로 이어졌어요.",
+          "note_ko": "동사 confront(맞서다)."
+        },
+        {
+          "lang": "en",
+          "word": "vigil",
+          "pos": "noun",
+          "ko": "추모 집회, 밤샘 기도",
+          "example": "The family spoke at a vigil.",
+          "example_ko": "가족은 추모 집회에서 말했어요.",
+          "note_ko": "candlelight vigil = 촛불 추모."
+        },
+        {
+          "lang": "en",
+          "word": "unity",
+          "pos": "noun",
+          "ko": "화합, 단결",
+          "example": "The family called for unity.",
+          "example_ko": "가족은 화합을 호소했어요.",
+          "note_ko": "unite(하나 되다). 반대말 division."
+        },
+        {
+          "lang": "en",
+          "word": "revenge",
+          "pos": "noun",
+          "ko": "복수",
+          "example": "They asked for love, not revenge.",
+          "example_ko": "그들은 복수가 아니라 사랑을 요청했어요.",
+          "note_ko": "take revenge on ~ = ~에게 복수하다. 비슷한 말 vengeance."
+        },
+        {
+          "lang": "en",
+          "word": "prosecutor",
+          "pos": "noun",
+          "ko": "검사, 검찰",
+          "example": "Prosecutors will try him as an adult.",
+          "example_ko": "검찰은 그를 성인으로 기소할 거예요.",
+          "note_ko": "동사 prosecute. 변호사는 defence lawyer."
+        },
+        {
+          "lang": "en",
+          "word": "suspect",
+          "pos": "noun",
+          "ko": "용의자, 피의자",
+          "example": "The suspect is 17 years old.",
+          "example_ko": "피의자는 17세예요.",
+          "note_ko": "동사로는 [서스펙트]: 의심하다."
+        },
+        {
+          "lang": "en",
+          "word": "lenient",
+          "pos": "adjective",
+          "ko": "관대한, 너그러운",
+          "example": "Critics say the sentence is too lenient.",
+          "example_ko": "비판자들은 형이 너무 관대하다고 해요.",
+          "note_ko": "명사 leniency. 반대말 harsh, strict."
+        },
+        {
+          "lang": "en",
+          "word": "penalty",
+          "pos": "noun",
+          "ko": "처벌, 벌칙",
+          "example": "Lawmakers want a higher penalty.",
+          "example_ko": "의원들은 더 높은 처벌을 원해요.",
+          "note_ko": "death penalty = 사형. 비슷한 말 punishment."
+        },
+        {
+          "lang": "en",
+          "word": "policing",
+          "pos": "noun",
+          "ko": "치안 활동",
+          "example": "Some want more policing.",
+          "example_ko": "일부는 더 많은 치안 활동을 원해요.",
+          "note_ko": "동사 police(치안을 유지하다). 경찰은 the police."
+        },
+        {
+          "lang": "en",
+          "word": "grapple with",
+          "pos": "phrasal verb",
+          "ko": "(문제와) 씨름하다",
+          "example": "Communities grapple with the question.",
+          "example_ko": "지역사회는 그 문제와 씨름해요.",
+          "note_ko": "grapple with a problem = 문제와 힘겹게 씨름하다."
+        },
+        {
+          "lang": "fr",
+          "word": "le trajet",
+          "pos": "nom masculin",
+          "ko": "(이동하는) 길, 통근길",
+          "example": "Il est mort sur le trajet du travail.",
+          "example_ko": "그는 출근길에 숨졌어요.",
+          "note_ko": "비슷한 말 le déplacement. 통근자는 un navetteur."
+        },
+        {
+          "lang": "fr",
+          "word": "un immigré",
+          "pos": "nom masculin",
+          "ko": "이민자",
+          "example": "C'était un immigré chinois.",
+          "example_ko": "그는 중국계 이민자였어요.",
+          "note_ko": "여성 une immigrée. 나가는 사람은 un émigré."
+        },
+        {
+          "lang": "fr",
+          "word": "agresser",
+          "pos": "verbe",
+          "ko": "폭행하다",
+          "example": "Il a été agressé sur le quai.",
+          "example_ko": "그는 승강장에서 폭행당했어요.",
+          "note_ko": "명사 une agression."
+        },
+        {
+          "lang": "fr",
+          "word": "une altercation",
+          "pos": "nom féminin",
+          "ko": "말다툼, 충돌",
+          "example": "Une altercation a précédé l'attaque.",
+          "example_ko": "다툼이 공격보다 앞섰어요.",
+          "note_ko": "비슷한 말 une dispute."
+        },
+        {
+          "lang": "fr",
+          "word": "une veillée",
+          "pos": "nom féminin",
+          "ko": "추모의 밤, 밤샘",
+          "example": "La famille a pris la parole lors d'une veillée.",
+          "example_ko": "가족은 추모의 밤에 말했어요.",
+          "note_ko": "veiller = 밤을 새우다, 지키다."
+        },
+        {
+          "lang": "fr",
+          "word": "l'unité",
+          "pos": "nom féminin",
+          "ko": "화합, 단결",
+          "example": "La famille appelle à l'unité.",
+          "example_ko": "가족은 화합을 호소해요.",
+          "note_ko": "un = 하나에서 온 말. 반대 la division."
+        },
+        {
+          "lang": "fr",
+          "word": "la vengeance",
+          "pos": "nom féminin",
+          "ko": "복수",
+          "example": "Ils refusent la vengeance.",
+          "example_ko": "그들은 복수를 거부해요.",
+          "note_ko": "동사 se venger. 비슷한 말 la revanche."
+        },
+        {
+          "lang": "fr",
+          "word": "le parquet",
+          "pos": "nom masculin",
+          "ko": "검찰",
+          "example": "Le parquet n'a pas retenu la circonstance haineuse.",
+          "example_ko": "검찰은 혐오 가중 사유를 적용하지 않았어요.",
+          "note_ko": "원래 '마룻바닥'이라는 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "un suspect",
+          "pos": "nom masculin",
+          "ko": "용의자",
+          "example": "Le suspect a 17 ans.",
+          "example_ko": "용의자는 17세예요.",
+          "note_ko": "여성 une suspecte. 형용사로 '수상한'."
+        },
+        {
+          "lang": "fr",
+          "word": "clément",
+          "pos": "adjectif",
+          "ko": "관대한",
+          "example": "Une peine jugée trop clémente.",
+          "example_ko": "너무 관대하다고 평가된 형.",
+          "note_ko": "여성형 clémente. 명사 la clémence."
+        },
+        {
+          "lang": "fr",
+          "word": "une peine",
+          "pos": "nom féminin",
+          "ko": "형벌, 형",
+          "example": "Il risque une peine de prison.",
+          "example_ko": "그는 징역형을 받을 수 있어요.",
+          "note_ko": "la peine de mort = 사형. 다른 뜻 '슬픔'."
+        },
+        {
+          "lang": "fr",
+          "word": "le maintien de l'ordre",
+          "pos": "nom masculin",
+          "ko": "치안 유지",
+          "example": "Certains réclament plus de maintien de l'ordre.",
+          "example_ko": "일부는 더 많은 치안 활동을 요구해요.",
+          "note_ko": "les forces de l'ordre = 치안 병력."
+        },
+        {
+          "lang": "fr",
+          "word": "se heurter à",
+          "pos": "locution verbale",
+          "ko": "~에 부딪히다, 맞닥뜨리다",
+          "example": "Les communautés se heurtent à cette question.",
+          "example_ko": "지역사회는 이 문제와 맞닥뜨려요.",
+          "note_ko": "se heurter à un obstacle = 장애물에 부딪히다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'lenient' punishment is…",
+          "choices": [
+            "not very strict",
+            "extremely harsh",
+            "impossible to give"
+          ],
+          "answer": 0,
+          "explain_ko": "lenient = 관대한, 엄하지 않은."
+        },
+        {
+          "lang": "fr",
+          "q": "Une peine « clémente » est…",
+          "choices": [
+            "peu sévère",
+            "très dure",
+            "impossible à donner"
+          ],
+          "answer": 0,
+          "explain_ko": "clément = 관대한."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate",
+          "accessed": "2026-12-14"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-14",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-13/7db1ec98c140e3e8.mp3",
+            "2026-12-13/1f217e872b5424bb.mp3",
+            "2026-12-13/d0009569e3c45fc4.mp3"
+          ],
+          "normal": [
+            "2026-12-13/c035c90e2b9ee56e.mp3",
+            "2026-12-13/e9ebd1994f649c60.mp3",
+            "2026-12-13/ef3baad552d69a9f.mp3",
+            "2026-12-13/69db3033380722bd.mp3",
+            "2026-12-13/5cea794f8b94d5d8.mp3",
+            "2026-12-13/446da285e8f73cfd.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-13/42f10de092867358.mp3",
+            "2026-12-13/92eaf43c595c7407.mp3",
+            "2026-12-13/79d8700bcebc461d.mp3"
+          ],
+          "normal": [
+            "2026-12-13/5dceece3e8de165b.mp3",
+            "2026-12-13/442a9ef0ee62cfd8.mp3",
+            "2026-12-13/6f1ed5d65d6acdd6.mp3",
+            "2026-12-13/cfab6a9bee0014fc.mp3",
+            "2026-12-13/1e0e075ecd09a61a.mp3",
+            "2026-12-13/a3e275c7c07c9003.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-13/6f8de67c93306e8e.mp3",
+          "2026-12-13/6c4993ec3184df5e.mp3",
+          "2026-12-13/b1b5f9a403aa2acf.mp3",
+          "2026-12-13/20670c49dd1932fd.mp3",
+          "2026-12-13/c607b0082d7b744e.mp3",
+          "2026-12-13/dd65332422025745.mp3",
+          "2026-12-13/74a8da5af3878f60.mp3",
+          "2026-12-13/fcdf81396726e7e2.mp3",
+          "2026-12-13/8160bd338b698530.mp3",
+          "2026-12-13/31909b2aa559add4.mp3",
+          "2026-12-13/f6bec9e2b0c10c0d.mp3",
+          "2026-12-13/b7f615bf2610d1a9.mp3",
+          "2026-12-13/abe77a2920f8b264.mp3",
+          "2026-12-13/8f353a62994281bb.mp3",
+          "2026-12-13/959a6f72d0b60fe0.mp3",
+          "2026-12-13/0603443d35680326.mp3",
+          "2026-12-13/135fdae720133ef2.mp3",
+          "2026-12-13/4a51e4e030eb0e2f.mp3",
+          "2026-12-13/64700b622e640e98.mp3",
+          "2026-12-13/85d1b027f4d25f67.mp3",
+          "2026-12-13/c686c68c1ebf8d1b.mp3",
+          "2026-12-13/bac837f2a4829edd.mp3",
+          "2026-12-13/f6c8e083244798b6.mp3",
+          "2026-12-13/9a6f6a77980e0ca0.mp3",
+          "2026-12-13/5d1711732abec27d.mp3",
+          "2026-12-13/72a37a97888d2c4c.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.137,
+              0.191,
+              0.245,
+              0.299,
+              0.407,
+              0.461,
+              0.515,
+              0.569,
+              0.623,
+              0.731,
+              0.839,
+              0.893
+            ],
+            [
+              0,
+              0.071,
+              0.143,
+              0.286,
+              0.357,
+              0.5,
+              0.643,
+              0.714,
+              0.929
+            ],
+            [
+              0,
+              0.083,
+              0.333,
+              0.5,
+              0.583,
+              0.75,
+              0.833,
+              0.917
+            ]
+          ],
+          "normal": [
+            [
+              0.048,
+              0.105,
+              0.134,
+              0.162,
+              0.219,
+              0.241,
+              0.284,
+              0.327,
+              0.392,
+              0.455,
+              0.473,
+              0.509,
+              0.527,
+              0.545,
+              0.58,
+              0.616,
+              0.652,
+              0.688,
+              0.705,
+              0.777,
+              0.795,
+              0.813,
+              0.848,
+              0.866,
+              0.884,
+              0.902,
+              0.92
+            ],
+            [
+              0.066,
+              0.092,
+              0.211,
+              0.26,
+              0.284,
+              0.308,
+              0.357,
+              0.382,
+              0.43,
+              0.487,
+              0.511,
+              0.534,
+              0.557,
+              0.603,
+              0.649,
+              0.672,
+              0.742,
+              0.765,
+              0.788,
+              0.857,
+              0.904,
+              0.927
+            ],
+            [
+              0.028,
+              0.139,
+              0.167,
+              0.195,
+              0.251,
+              0.334,
+              0.443,
+              0.472,
+              0.502,
+              0.561,
+              0.62,
+              0.649,
+              0.679,
+              0.708,
+              0.738,
+              0.767,
+              0.826,
+              0.856,
+              0.885,
+              0.944
+            ],
+            [
+              0.028,
+              0.053,
+              0.103,
+              0.127,
+              0.152,
+              0.226,
+              0.251,
+              0.276,
+              0.301,
+              0.325,
+              0.375,
+              0.449,
+              0.542,
+              0.571,
+              0.657,
+              0.686,
+              0.715,
+              0.772,
+              0.83,
+              0.858,
+              0.887,
+              0.916
+            ],
+            [
+              0,
+              0.023,
+              0.069,
+              0.091,
+              0.137,
+              0.206,
+              0.229,
+              0.274,
+              0.343,
+              0.366,
+              0.412,
+              0.493,
+              0.515,
+              0.537,
+              0.559,
+              0.581,
+              0.647,
+              0.669,
+              0.691,
+              0.735,
+              0.779,
+              0.801,
+              0.868,
+              0.89,
+              0.912,
+              0.934,
+              0.956
+            ],
+            [
+              0,
+              0.051,
+              0.128,
+              0.154,
+              0.179,
+              0.256,
+              0.282,
+              0.308,
+              0.333,
+              0.41,
+              0.513,
+              0.538,
+              0.564,
+              0.59,
+              0.615,
+              0.641,
+              0.718,
+              0.744,
+              0.769,
+              0.795,
+              0.821,
+              0.923
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.147,
+              0.185,
+              0.224,
+              0.262,
+              0.339,
+              0.416,
+              0.455,
+              0.493,
+              0.532,
+              0.57,
+              0.647,
+              0.686,
+              0.724,
+              0.763,
+              0.801,
+              0.84,
+              0.878
+            ],
+            [
+              0.133,
+              0.167,
+              0.201,
+              0.235,
+              0.371,
+              0.405,
+              0.541,
+              0.575,
+              0.643,
+              0.677,
+              0.712,
+              0.746,
+              0.78,
+              0.814
+            ],
+            [
+              0.205,
+              0.256,
+              0.307,
+              0.359,
+              0.41,
+              0.512,
+              0.564,
+              0.615,
+              0.666,
+              0.717,
+              0.82,
+              0.871
+            ]
+          ],
+          "normal": [
+            [
+              0.038,
+              0.089,
+              0.114,
+              0.139,
+              0.18,
+              0.197,
+              0.247,
+              0.297,
+              0.331,
+              0.347,
+              0.381,
+              0.428,
+              0.444,
+              0.475,
+              0.506,
+              0.522,
+              0.537,
+              0.553,
+              0.568,
+              0.599,
+              0.615,
+              0.646,
+              0.677,
+              0.693,
+              0.755,
+              0.786,
+              0.802,
+              0.833,
+              0.849,
+              0.864,
+              0.88,
+              0.895,
+              0.911,
+              0.927
+            ],
+            [
+              0.057,
+              0.147,
+              0.167,
+              0.244,
+              0.263,
+              0.282,
+              0.301,
+              0.32,
+              0.34,
+              0.359,
+              0.414,
+              0.437,
+              0.461,
+              0.485,
+              0.532,
+              0.555,
+              0.632,
+              0.652,
+              0.69,
+              0.709,
+              0.767,
+              0.786,
+              0.844,
+              0.882,
+              0.902,
+              0.921
+            ],
+            [
+              0.059,
+              0.084,
+              0.135,
+              0.16,
+              0.211,
+              0.237,
+              0.262,
+              0.338,
+              0.364,
+              0.389,
+              0.485,
+              0.511,
+              0.536,
+              0.587,
+              0.613,
+              0.664,
+              0.69,
+              0.741,
+              0.792,
+              0.817,
+              0.843,
+              0.894,
+              0.92
+            ],
+            [
+              0.046,
+              0.065,
+              0.103,
+              0.121,
+              0.159,
+              0.178,
+              0.253,
+              0.291,
+              0.31,
+              0.367,
+              0.386,
+              0.423,
+              0.442,
+              0.48,
+              0.499,
+              0.518,
+              0.574,
+              0.593,
+              0.612,
+              0.703,
+              0.725,
+              0.747,
+              0.792,
+              0.814,
+              0.836,
+              0.859,
+              0.881,
+              0.903
+            ],
+            [
+              0.035,
+              0.07,
+              0.123,
+              0.141,
+              0.159,
+              0.177,
+              0.212,
+              0.266,
+              0.283,
+              0.301,
+              0.319,
+              0.337,
+              0.372,
+              0.39,
+              0.408,
+              0.443,
+              0.461,
+              0.479,
+              0.542,
+              0.556,
+              0.569,
+              0.583,
+              0.597,
+              0.611,
+              0.652,
+              0.666,
+              0.693,
+              0.735,
+              0.748,
+              0.79,
+              0.804,
+              0.817,
+              0.845,
+              0.859,
+              0.872,
+              0.886,
+              0.928,
+              0.941,
+              0.955
+            ],
+            [
+              0.069,
+              0.09,
+              0.155,
+              0.176,
+              0.198,
+              0.219,
+              0.241,
+              0.305,
+              0.327,
+              0.37,
+              0.391,
+              0.413,
+              0.456,
+              0.52,
+              0.542,
+              0.585,
+              0.607,
+              0.714,
+              0.736,
+              0.757,
+              0.8,
+              0.822,
+              0.843,
+              0.929
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-13-03",
+      "category": "politics",
+      "region": {
+        "country": "US",
+        "city": "Doral, Miami",
+        "lat": 25.81,
+        "lng": -80.34
+      },
+      "headline": {
+        "en": "World Leaders Gather in Miami for a Trump-Hosted G20, With Putin on Video and No Zelenskyy",
+        "ko": "트럼프 주최 마이애미 G20 개막 앞두고… 푸틴은 화상 참석, 젤렌스키는 초청 안 돼",
+        "fr": "Le G20 de Miami organisé par Trump : Poutine en visioconférence, Zelensky non invité"
+      },
+      "hook": {
+        "en": "What happens when the host of the G20 says 'globalism is over'?",
+        "ko": "G20 개최국이 '세계화는 끝났다'고 말하면 어떻게 될까요?",
+        "fr": "Que se passe-t-il quand l'hôte du G20 déclare que « le globalisme est fini » ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "World leaders are meeting in Miami for the G20.",
+            "Russia's president will join by video, but Ukraine's was not invited.",
+            "The US vice-president said the era of globalism is over."
+          ],
+          "easy_ko": [
+            "세계 정상들이 G20 때문에 마이애미에 모여요.",
+            "러시아 대통령은 화상으로 참석하고, 우크라이나 대통령은 초청받지 못했어요.",
+            "미국 부통령은 세계화의 시대가 끝났다고 말했어요."
+          ],
+          "normal": [
+            "Donald Trump is hosting this year's G20 summit at his Doral resort near Miami, followed by a dinner at his Mar-a-Lago club.",
+            "Leaders or senior officials from about 35 countries are expected, including China's Xi Jinping, France's Emmanuel Macron and India's Narendra Modi.",
+            "Russia's Vladimir Putin will join by video link, while Ukraine's Volodymyr Zelenskyy was not invited, which Trump explained by saying Russia is a G20 member and Ukraine is not.",
+            "South Africa has been snubbed, and Saudi Arabia's crown prince is staying away because of escalating attacks by the Houthis.",
+            "The Guardian says few concrete agreements are expected, and the wars in Ukraine and Iran, trade and tariffs are likely to dominate talks.",
+            "On the eve of the summit, Vice-President JD Vance told US executives that the era of globalism is over, according to Asian news reports."
+          ],
+          "normal_ko": [
+            "도널드 트럼프는 올해 G20 정상회의를 마이애미 근처의 자신의 도럴 리조트에서 주최하고, 이어 마러라고 클럽에서 만찬을 엽니다.",
+            "시진핑, 에마뉘엘 마크롱, 나렌드라 모디를 포함해 약 35개국의 정상 또는 고위 관리가 참석할 예정입니다.",
+            "푸틴은 화상으로 참석하고 젤렌스키는 초청받지 못했는데, 트럼프는 러시아는 G20 회원이고 우크라이나는 아니라는 이유를 들었습니다.",
+            "남아프리카공화국은 홀대받았고, 사우디 왕세자는 후티의 공격이 심해져 참석하지 않습니다.",
+            "Guardian은 구체적인 합의는 거의 나오지 않을 것으로 보이며, 우크라이나·이란 전쟁과 무역, 관세가 논의를 지배할 것 같다고 전합니다.",
+            "정상회의 전날 JD 밴스 부통령은 미국 기업인들에게 세계화의 시대는 끝났다고 말했다고 아시아 언론들이 전했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Des dirigeants du monde se retrouvent à Miami pour le G20.",
+            "Le président russe participera en vidéo, mais le président ukrainien n'est pas invité.",
+            "Le vice-président américain a dit que l'ère du globalisme est finie."
+          ],
+          "normal": [
+            "Donald Trump accueille le sommet du G20 de cette année dans son complexe de Doral, près de Miami, suivi d'un dîner dans son club de Mar-a-Lago.",
+            "Des dirigeants ou de hauts responsables d'environ 35 pays sont attendus, dont Xi Jinping, Emmanuel Macron et Narendra Modi.",
+            "Vladimir Poutine participera par liaison vidéo, tandis que Volodymyr Zelensky n'a pas été invité, ce que Trump explique en disant que la Russie est membre du G20 et pas l'Ukraine.",
+            "L'Afrique du Sud a été snobée, et le prince héritier saoudien ne viendra pas à cause de l'escalade des attaques des Houthis.",
+            "Le Guardian dit que peu d'accords concrets sont attendus, et que les guerres en Ukraine et en Iran, le commerce et les droits de douane domineront probablement les discussions.",
+            "À la veille du sommet, le vice-président JD Vance a dit à des dirigeants d'entreprise américains que l'ère du globalisme est finie, selon des médias asiatiques."
+          ],
+          "normal_ko": [
+            "도널드 트럼프는 올해 G20 정상회의를 마이애미 근처의 자신의 도럴 리조트에서 주최하고, 이어 마러라고 클럽에서 만찬을 엽니다.",
+            "시진핑, 에마뉘엘 마크롱, 나렌드라 모디를 포함해 약 35개국의 정상 또는 고위 관리가 참석할 예정입니다.",
+            "푸틴은 화상으로 참석하고 젤렌스키는 초청받지 못했는데, 트럼프는 러시아는 G20 회원이고 우크라이나는 아니라는 이유를 들었습니다.",
+            "남아프리카공화국은 홀대받았고, 사우디 왕세자는 후티의 공격이 심해져 참석하지 않습니다.",
+            "Guardian은 구체적인 합의는 거의 나오지 않을 것으로 보이며, 우크라이나·이란 전쟁과 무역, 관세가 논의를 지배할 것 같다고 전합니다.",
+            "정상회의 전날 JD 밴스 부통령은 미국 기업인들에게 세계화의 시대는 끝났다고 말했다고 아시아 언론들이 전했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "이 글을 쓸 때 정상회의는 아직 열리기 전이라 결과는 몰라요. 일정·참석자·푸틴의 화상 참석·젤렌스키 미초청은 Guardian 본문을 읽고 쓴 내용이에요. 밴스의 '세계화의 시대는 끝났다' 발언은 SCMP와 Japan Times의 제목과 요약만 확인했고 본문은 읽지 못했어요. 트럼프가 이유로 든 말은 트럼프의 주장이고, 이를 두고 다른 나라들과 비판자들의 평가는 다를 수 있어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "summit",
+          "pos": "noun",
+          "ko": "정상회담",
+          "example": "World leaders arrive for a summit.",
+          "example_ko": "세계 정상들이 정상회의를 위해 도착해요.",
+          "note_ko": "원래는 '산꼭대기'. attend a summit = 정상회의에 참석하다."
+        },
+        {
+          "lang": "en",
+          "word": "host",
+          "pos": "verb",
+          "ko": "주최하다",
+          "example": "Trump will host the G20.",
+          "example_ko": "트럼프가 G20을 주최해요.",
+          "note_ko": "명사로 '주인, 주최자'. 반대는 guest."
+        },
+        {
+          "lang": "en",
+          "word": "overshadow",
+          "pos": "verb",
+          "ko": "그늘을 드리우다, 빛을 가리다",
+          "example": "The summit is overshadowed by a lack of deals.",
+          "example_ko": "정상회의는 성과 부족에 가려져 있어요.",
+          "note_ko": "be overshadowed by ~ = ~에 가려지다."
+        },
+        {
+          "lang": "en",
+          "word": "bilateral",
+          "pos": "adjective",
+          "ko": "양자 간의",
+          "example": "He will hold bilateral meetings.",
+          "example_ko": "그는 양자 회담을 가질 거예요.",
+          "note_ko": "bi(둘) + lateral(쪽). 셋 이상은 multilateral."
+        },
+        {
+          "lang": "en",
+          "word": "snub",
+          "pos": "verb",
+          "ko": "무시하다, 홀대하다",
+          "example": "Trump snubbed South Africa.",
+          "example_ko": "트럼프는 남아공을 홀대했어요.",
+          "note_ko": "명사로도 snub. 일부러 외면하는 느낌."
+        },
+        {
+          "lang": "en",
+          "word": "escalate",
+          "pos": "verb",
+          "ko": "확대되다, 악화되다",
+          "example": "Attacks have escalated.",
+          "example_ko": "공격이 확대됐어요.",
+          "note_ko": "명사 escalation. 반대말 de-escalate."
+        },
+        {
+          "lang": "en",
+          "word": "aggressor",
+          "pos": "noun",
+          "ko": "침략자, 공격하는 쪽",
+          "example": "Zelenskyy said we must not forget the aggressor.",
+          "example_ko": "젤렌스키는 침략자가 누구인지 잊지 말라고 했어요.",
+          "note_ko": "동사 aggress는 드물고 형용사 aggressive."
+        },
+        {
+          "lang": "en",
+          "word": "tariff",
+          "pos": "noun",
+          "ko": "관세",
+          "example": "Tariffs are on the agenda.",
+          "example_ko": "관세가 의제에 올라 있어요.",
+          "note_ko": "impose a tariff on ~ = ~에 관세를 부과하다."
+        },
+        {
+          "lang": "en",
+          "word": "deregulation",
+          "pos": "noun",
+          "ko": "규제 완화",
+          "example": "Sessions cover growth and deregulation.",
+          "example_ko": "회의는 성장과 규제 완화를 다뤄요.",
+          "note_ko": "de(없앰) + regulation. 동사 deregulate."
+        },
+        {
+          "lang": "en",
+          "word": "corridor",
+          "pos": "noun",
+          "ko": "회랑, 통로",
+          "example": "They signed a transit corridor deal.",
+          "example_ko": "그들은 운송 회랑 협정에 서명했어요.",
+          "note_ko": "복도라는 뜻도 있어요. economic corridor = 경제 회랑."
+        },
+        {
+          "lang": "en",
+          "word": "globalism",
+          "pos": "noun",
+          "ko": "세계화주의",
+          "example": "Vance said globalism is over.",
+          "example_ko": "밴스는 세계화주의가 끝났다고 했어요.",
+          "note_ko": "비슷한 말 globalization(세계화)이 경제 현상을 가리키는 반면 globalism은 이념에 가까워요."
+        },
+        {
+          "lang": "en",
+          "word": "liability",
+          "pos": "noun",
+          "ko": "부담, 골칫거리",
+          "example": "Offshoring is now a liability, he said.",
+          "example_ko": "그는 해외 이전이 이제 부담이라고 했어요.",
+          "note_ko": "법률에서는 '책임'. 반대말 asset(자산)."
+        },
+        {
+          "lang": "en",
+          "word": "concrete",
+          "pos": "adjective",
+          "ko": "구체적인",
+          "example": "Few concrete deals are expected.",
+          "example_ko": "구체적인 합의는 거의 예상되지 않아요.",
+          "note_ko": "콘크리트도 concrete. 반대말 vague."
+        },
+        {
+          "lang": "fr",
+          "word": "un sommet",
+          "pos": "nom masculin",
+          "ko": "정상회담",
+          "example": "Les dirigeants arrivent pour le sommet.",
+          "example_ko": "정상들이 정상회의를 위해 도착해요.",
+          "note_ko": "원래 '산꼭대기'."
+        },
+        {
+          "lang": "fr",
+          "word": "accueillir",
+          "pos": "verbe",
+          "ko": "맞이하다, 주최하다",
+          "example": "Trump accueille le G20.",
+          "example_ko": "트럼프가 G20을 주최해요.",
+          "note_ko": "불규칙 동사. 명사 un accueil."
+        },
+        {
+          "lang": "fr",
+          "word": "éclipser",
+          "pos": "verbe",
+          "ko": "빛을 가리다",
+          "example": "Le sommet est éclipsé par le manque d'accords.",
+          "example_ko": "정상회의는 성과 부족에 가려져 있어요.",
+          "note_ko": "une éclipse = 일식, 월식."
+        },
+        {
+          "lang": "fr",
+          "word": "bilatéral",
+          "pos": "adjectif",
+          "ko": "양자 간의",
+          "example": "Il tiendra des rencontres bilatérales.",
+          "example_ko": "그는 양자 회담을 가질 거예요.",
+          "note_ko": "여성형 bilatérale. 남성 복수 bilatéraux."
+        },
+        {
+          "lang": "fr",
+          "word": "snober",
+          "pos": "verbe",
+          "ko": "무시하다, 홀대하다",
+          "example": "Il a snobé l'Afrique du Sud.",
+          "example_ko": "그는 남아공을 홀대했어요.",
+          "note_ko": "영어 snob에서 온 말. 명사 un snob."
+        },
+        {
+          "lang": "fr",
+          "word": "s'intensifier",
+          "pos": "verbe",
+          "ko": "격화되다",
+          "example": "Les attaques s'intensifient.",
+          "example_ko": "공격이 격화돼요.",
+          "note_ko": "intense에서 온 말. 비슷한 말 s'aggraver."
+        },
+        {
+          "lang": "fr",
+          "word": "un agresseur",
+          "pos": "nom masculin",
+          "ko": "침략자, 공격자",
+          "example": "N'oublions pas qui est l'agresseur.",
+          "example_ko": "누가 침략자인지 잊지 말자.",
+          "note_ko": "여성 une agresseuse. 동사 agresser."
+        },
+        {
+          "lang": "fr",
+          "word": "un droit de douane",
+          "pos": "nom masculin",
+          "ko": "관세",
+          "example": "Les droits de douane sont à l'ordre du jour.",
+          "example_ko": "관세가 의제에 올라 있어요.",
+          "note_ko": "복수 les droits de douane. 줄여서 les douanes는 세관."
+        },
+        {
+          "lang": "fr",
+          "word": "la déréglementation",
+          "pos": "nom féminin",
+          "ko": "규제 완화",
+          "example": "Des séances sur la croissance et la déréglementation.",
+          "example_ko": "성장과 규제 완화에 대한 회의.",
+          "note_ko": "règle(규칙)에서 온 말. 동사 déréglementer."
+        },
+        {
+          "lang": "fr",
+          "word": "un corridor",
+          "pos": "nom masculin",
+          "ko": "회랑, 통로",
+          "example": "Un corridor de transit a été signé.",
+          "example_ko": "운송 회랑이 서명됐어요.",
+          "note_ko": "복도는 le couloir로 더 많이 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "le globalisme",
+          "pos": "nom masculin",
+          "ko": "세계화주의",
+          "example": "Il dit que le globalisme est fini.",
+          "example_ko": "그는 세계화주의가 끝났다고 말해요.",
+          "note_ko": "la mondialisation = 세계화(현상)."
+        },
+        {
+          "lang": "fr",
+          "word": "un fardeau",
+          "pos": "nom masculin",
+          "ko": "부담, 짐",
+          "example": "C'est devenu un fardeau.",
+          "example_ko": "그것은 부담이 됐어요.",
+          "note_ko": "비슷한 말 une charge, un poids."
+        },
+        {
+          "lang": "fr",
+          "word": "concret",
+          "pos": "adjectif",
+          "ko": "구체적인",
+          "example": "Peu d'accords concrets sont attendus.",
+          "example_ko": "구체적인 합의는 거의 예상되지 않아요.",
+          "note_ko": "여성형 concrète. 반대 abstrait."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'bilateral' meeting involves…",
+          "choices": [
+            "two sides",
+            "many countries",
+            "no one"
+          ],
+          "answer": 0,
+          "explain_ko": "bilateral = 양자 간의(두 편)."
+        },
+        {
+          "lang": "fr",
+          "q": "Une rencontre « bilatérale » réunit…",
+          "choices": [
+            "deux parties",
+            "de nombreux pays",
+            "personne"
+          ],
+          "answer": 0,
+          "explain_ko": "bilatéral = 양자 간의."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "accessed": "2026-12-14"
+        },
+        {
+          "name": "France 24 (summary only)",
+          "url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
+          "accessed": "2026-12-14"
+        },
+        {
+          "name": "SCMP (summary only)",
+          "url": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20",
+          "accessed": "2026-12-14"
+        },
+        {
+          "name": "Japan Times (summary only)",
+          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-14",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-13/5f3a4d714ad22c48.mp3",
+            "2026-12-13/f5ec357f8624a18e.mp3",
+            "2026-12-13/b4501c61305639cd.mp3"
+          ],
+          "normal": [
+            "2026-12-13/1d73ed829a266d9e.mp3",
+            "2026-12-13/1f801d6f79c95b19.mp3",
+            "2026-12-13/5594899476842609.mp3",
+            "2026-12-13/1d4c08e9f235fd75.mp3",
+            "2026-12-13/a1bbd37320cbca59.mp3",
+            "2026-12-13/0f33361e4de03830.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-13/d260435615f1c6eb.mp3",
+            "2026-12-13/ca3122665bc696a1.mp3",
+            "2026-12-13/8a4379cda58ca9fd.mp3"
+          ],
+          "normal": [
+            "2026-12-13/448e9d49ce19d968.mp3",
+            "2026-12-13/a1c0265b4741f4e8.mp3",
+            "2026-12-13/bb6ac9493708c404.mp3",
+            "2026-12-13/bc7801f7cacf9710.mp3",
+            "2026-12-13/2833b3841e5f1b42.mp3",
+            "2026-12-13/e44e0a7f6e61a8ac.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-13/7377d4135573e3e0.mp3",
+          "2026-12-13/a615c8e07e32352b.mp3",
+          "2026-12-13/0fc3f639191d659b.mp3",
+          "2026-12-13/b4fd1a67bfee402d.mp3",
+          "2026-12-13/cfaa1e951e4698e4.mp3",
+          "2026-12-13/ae7ce8c1170d45c1.mp3",
+          "2026-12-13/f4925315f3e0bd0e.mp3",
+          "2026-12-13/b8dc2ee2c08f59f4.mp3",
+          "2026-12-13/9f576f5845e7fe21.mp3",
+          "2026-12-13/fd944b0a2de36f07.mp3",
+          "2026-12-13/1e1a0704ccf05611.mp3",
+          "2026-12-13/91933f61b983c88c.mp3",
+          "2026-12-13/1f682265518c6208.mp3",
+          "2026-12-13/7ce042ec9eb2f968.mp3",
+          "2026-12-13/32ae5f2cef28527f.mp3",
+          "2026-12-13/e56e92c31b89e696.mp3",
+          "2026-12-13/47a7286d86e2760c.mp3",
+          "2026-12-13/ea86320c3a537671.mp3",
+          "2026-12-13/179205f7cdc5e50a.mp3",
+          "2026-12-13/265e92aaee33b32b.mp3",
+          "2026-12-13/bd13b86374fb809a.mp3",
+          "2026-12-13/fced8b8f1f1833f1.mp3",
+          "2026-12-13/0ee9e4282f0a6497.mp3",
+          "2026-12-13/fb5c816d98d29b7e.mp3",
+          "2026-12-13/a55871adb3730371.mp3",
+          "2026-12-13/e5c64a3a816607d2.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.083,
+              0.25,
+              0.333,
+              0.5,
+              0.583,
+              0.75,
+              0.833,
+              0.917
+            ],
+            [
+              0.093,
+              0.179,
+              0.308,
+              0.351,
+              0.394,
+              0.437,
+              0.602,
+              0.654,
+              0.758,
+              0.81,
+              0.862
+            ],
+            [
+              0.124,
+              0.17,
+              0.215,
+              0.445,
+              0.49,
+              0.536,
+              0.628,
+              0.674,
+              0.811,
+              0.857
+            ]
+          ],
+          "normal": [
+            [
+              0.041,
+              0.098,
+              0.126,
+              0.154,
+              0.211,
+              0.239,
+              0.268,
+              0.296,
+              0.353,
+              0.381,
+              0.409,
+              0.466,
+              0.522,
+              0.551,
+              0.607,
+              0.664,
+              0.692,
+              0.721,
+              0.777,
+              0.806,
+              0.834,
+              0.947
+            ],
+            [
+              0.036,
+              0.076,
+              0.096,
+              0.135,
+              0.195,
+              0.215,
+              0.255,
+              0.295,
+              0.335,
+              0.355,
+              0.415,
+              0.481,
+              0.525,
+              0.547,
+              0.637,
+              0.662,
+              0.736,
+              0.785,
+              0.81,
+              0.859,
+              0.933
+            ],
+            [
+              0.037,
+              0.074,
+              0.129,
+              0.166,
+              0.184,
+              0.203,
+              0.221,
+              0.258,
+              0.306,
+              0.324,
+              0.361,
+              0.435,
+              0.49,
+              0.508,
+              0.527,
+              0.598,
+              0.62,
+              0.641,
+              0.684,
+              0.705,
+              0.727,
+              0.769,
+              0.791,
+              0.812,
+              0.834,
+              0.876,
+              0.898,
+              0.94,
+              0.962
+            ],
+            [
+              0.028,
+              0.059,
+              0.153,
+              0.184,
+              0.215,
+              0.291,
+              0.318,
+              0.372,
+              0.454,
+              0.481,
+              0.508,
+              0.536,
+              0.563,
+              0.617,
+              0.672,
+              0.699,
+              0.808,
+              0.862,
+              0.89,
+              0.917
+            ],
+            [
+              0,
+              0.026,
+              0.079,
+              0.106,
+              0.132,
+              0.185,
+              0.265,
+              0.291,
+              0.388,
+              0.416,
+              0.444,
+              0.472,
+              0.5,
+              0.557,
+              0.585,
+              0.682,
+              0.706,
+              0.731,
+              0.78,
+              0.804,
+              0.878,
+              0.902,
+              0.976
+            ],
+            [
+              0.03,
+              0.05,
+              0.07,
+              0.09,
+              0.11,
+              0.13,
+              0.195,
+              0.313,
+              0.337,
+              0.36,
+              0.384,
+              0.408,
+              0.502,
+              0.526,
+              0.549,
+              0.596,
+              0.62,
+              0.691,
+              0.714,
+              0.761,
+              0.832,
+              0.856,
+              0.903,
+              0.926
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.183,
+              0.228,
+              0.363,
+              0.408,
+              0.453,
+              0.498,
+              0.588,
+              0.633,
+              0.723,
+              0.768,
+              0.813
+            ],
+            [
+              0.068,
+              0.104,
+              0.176,
+              0.212,
+              0.391,
+              0.427,
+              0.579,
+              0.614,
+              0.649,
+              0.719,
+              0.824,
+              0.86,
+              0.895
+            ],
+            [
+              0.11,
+              0.152,
+              0.319,
+              0.486,
+              0.528,
+              0.57,
+              0.611,
+              0.653,
+              0.695,
+              0.82,
+              0.862
+            ]
+          ],
+          "normal": [
+            [
+              0.036,
+              0.085,
+              0.109,
+              0.157,
+              0.181,
+              0.23,
+              0.254,
+              0.278,
+              0.302,
+              0.326,
+              0.374,
+              0.399,
+              0.423,
+              0.471,
+              0.495,
+              0.563,
+              0.587,
+              0.611,
+              0.702,
+              0.742,
+              0.761,
+              0.801,
+              0.821,
+              0.841,
+              0.861,
+              0.88
+            ],
+            [
+              0.085,
+              0.108,
+              0.178,
+              0.201,
+              0.224,
+              0.247,
+              0.317,
+              0.386,
+              0.433,
+              0.456,
+              0.479,
+              0.591,
+              0.623,
+              0.655,
+              0.737,
+              0.801,
+              0.844,
+              0.865,
+              0.929
+            ],
+            [
+              0.071,
+              0.119,
+              0.151,
+              0.231,
+              0.247,
+              0.279,
+              0.33,
+              0.358,
+              0.372,
+              0.427,
+              0.469,
+              0.483,
+              0.497,
+              0.525,
+              0.597,
+              0.615,
+              0.633,
+              0.651,
+              0.705,
+              0.723,
+              0.759,
+              0.777,
+              0.795,
+              0.831,
+              0.849,
+              0.867,
+              0.885,
+              0.903,
+              0.921,
+              0.939
+            ],
+            [
+              0.047,
+              0.118,
+              0.141,
+              0.165,
+              0.188,
+              0.236,
+              0.358,
+              0.382,
+              0.406,
+              0.43,
+              0.501,
+              0.549,
+              0.573,
+              0.621,
+              0.644,
+              0.668,
+              0.692,
+              0.716,
+              0.788,
+              0.812,
+              0.883,
+              0.907
+            ],
+            [
+              0.057,
+              0.068,
+              0.092,
+              0.104,
+              0.115,
+              0.127,
+              0.151,
+              0.174,
+              0.186,
+              0.233,
+              0.261,
+              0.288,
+              0.316,
+              0.343,
+              0.371,
+              0.426,
+              0.453,
+              0.481,
+              0.57,
+              0.588,
+              0.624,
+              0.642,
+              0.66,
+              0.677,
+              0.695,
+              0.713,
+              0.784,
+              0.838,
+              0.856
+            ],
+            [
+              0.077,
+              0.096,
+              0.114,
+              0.133,
+              0.151,
+              0.232,
+              0.25,
+              0.322,
+              0.34,
+              0.358,
+              0.376,
+              0.394,
+              0.412,
+              0.43,
+              0.484,
+              0.538,
+              0.61,
+              0.628,
+              0.646,
+              0.664,
+              0.718,
+              0.736,
+              0.81,
+              0.843,
+              0.859,
+              0.892
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-13-04",
+      "category": "culture",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.88,
+        "lng": 2.33
+      },
+      "headline": {
+        "en": "France Seeks Official Heritage Recognition for the Cancan, a Dance Once Seen as Scandalous",
+        "ko": "프랑스, 한때 추문으로 여겨진 캉캉의 공식 문화유산 인정 추진",
+        "fr": "La France veut faire reconnaître le french cancan, longtemps jugé scandaleux, comme patrimoine culturel"
+      },
+      "hook": {
+        "en": "How does a scandalous dance become a national treasure?",
+        "ko": "추문이었던 춤이 어떻게 국가의 보물이 될까요?",
+        "fr": "Comment une danse scandaleuse devient-elle un trésor national ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "France wants the cancan dance to be an official part of its heritage.",
+            "People once found this wild dance scandalous.",
+            "The culture ministry has started the process."
+          ],
+          "easy_ko": [
+            "프랑스는 캉캉 춤을 공식 문화유산으로 올리고 싶어 해요.",
+            "사람들은 한때 이 거친 춤을 추문이라고 여겼어요.",
+            "문화부가 그 절차를 시작했어요."
+          ],
+          "normal": [
+            "The French culture ministry has begun a process to have the French cancan recognised on the country's national list of intangible cultural heritage.",
+            "France 24 reports that the dance was long considered scandalous but, about 200 years after its birth, may be on the verge of official recognition.",
+            "The move is part of a wider plan to support cabaret, the entertainment tradition in which the cancan is best known.",
+            "Intangible cultural heritage covers living traditions such as dances, crafts and festivals rather than buildings.",
+            "The reports are summaries, and the final decision has not been described as made yet."
+          ],
+          "normal_ko": [
+            "프랑스 문화부가 프렌치 캉캉을 국가 무형문화유산 목록에 올리기 위한 절차를 시작했습니다.",
+            "France 24는 이 춤이 오랫동안 추문으로 여겨졌지만 탄생 약 200년이 지난 지금 공식 인정을 눈앞에 두고 있을 수 있다고 전합니다.",
+            "이 조치는 캉캉이 가장 잘 알려진 공연 전통인 카바레를 지원하려는 더 큰 계획의 일부입니다.",
+            "무형문화유산은 건물이 아니라 춤, 기술, 축제 같은 살아 있는 전통을 말합니다.",
+            "이 보도들은 요약만 확인한 것이고, 최종 결정이 이미 내려졌다고는 전해지지 않았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            1
+          ]
+        },
+        "fr": {
+          "easy": [
+            "La France veut que le french cancan fasse officiellement partie de son patrimoine.",
+            "Autrefois, on trouvait cette danse endiablée scandaleuse.",
+            "Le ministère de la Culture a lancé la démarche."
+          ],
+          "normal": [
+            "Le ministère français de la Culture a engagé une démarche pour faire inscrire le french cancan à l'inventaire national du patrimoine culturel immatériel.",
+            "France 24 rapporte que cette danse a longtemps été jugée scandaleuse mais que, environ 200 ans après sa naissance, elle pourrait être proche d'une reconnaissance officielle.",
+            "Cette démarche s'inscrit dans un plan plus large de soutien au cabaret, la tradition de spectacle dans laquelle le cancan est le plus connu.",
+            "Le patrimoine culturel immatériel regroupe des traditions vivantes comme les danses, les savoir-faire et les fêtes, plutôt que des bâtiments.",
+            "Ces reportages sont des résumés, et la décision finale n'est pas présentée comme déjà prise."
+          ],
+          "normal_ko": [
+            "프랑스 문화부가 프렌치 캉캉을 국가 무형문화유산 목록에 올리기 위한 절차를 시작했습니다.",
+            "France 24는 이 춤이 오랫동안 추문으로 여겨졌지만 탄생 약 200년이 지난 지금 공식 인정을 눈앞에 두고 있을 수 있다고 전합니다.",
+            "이 조치는 캉캉이 가장 잘 알려진 공연 전통인 카바레를 지원하려는 더 큰 계획의 일부입니다.",
+            "무형문화유산은 건물이 아니라 춤, 기술, 축제 같은 살아 있는 전통을 말합니다.",
+            "이 보도들은 요약만 확인한 것이고, 최종 결정이 이미 내려졌다고는 전해지지 않았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            1
+          ]
+        }
+      },
+      "ko_note": "이 글은 France 24 영어·프랑스어 요약만 확인했고 본문은 읽지 못했어요. 그래서 '문화부가 등재 절차를 시작했다'까지만 적었고, 최종적으로 등재됐다고 쓰지 않았어요. 무형문화유산(PCI)은 에펠탑 같은 건물이 아니라 춤, 요리, 축제 같은 '살아 있는 전통'을 말해요. 캉캉이 '약 200년 전에 탄생했다'는 것은 France 24의 표현이에요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "intangible",
+          "pos": "adjective",
+          "ko": "무형의",
+          "example": "Intangible heritage includes dances.",
+          "example_ko": "무형 유산에는 춤이 포함돼요.",
+          "note_ko": "tangible(만질 수 있는)의 반대. intangible assets = 무형 자산."
+        },
+        {
+          "lang": "en",
+          "word": "heritage",
+          "pos": "noun",
+          "ko": "유산",
+          "example": "The dance may join the national heritage.",
+          "example_ko": "그 춤은 국가 유산에 오를 수 있어요.",
+          "note_ko": "cultural heritage = 문화유산. inherit(물려받다)와 같은 뿌리."
+        },
+        {
+          "lang": "en",
+          "word": "scandalous",
+          "pos": "adjective",
+          "ko": "추문의, 외설스러운",
+          "example": "The dance was once scandalous.",
+          "example_ko": "그 춤은 한때 추문이었어요.",
+          "note_ko": "명사 scandal. 비슷한 말 shocking."
+        },
+        {
+          "lang": "en",
+          "word": "recognition",
+          "pos": "noun",
+          "ko": "공식 인정",
+          "example": "It is close to official recognition.",
+          "example_ko": "공식 인정에 가까워요.",
+          "note_ko": "동사 recognise. gain recognition = 인정받다."
+        },
+        {
+          "lang": "en",
+          "word": "on the verge of",
+          "pos": "idiom",
+          "ko": "막 ~하려는 참인",
+          "example": "It is on the verge of recognition.",
+          "example_ko": "인정받기 직전이에요.",
+          "note_ko": "on the verge of + 명사/동명사."
+        },
+        {
+          "lang": "en",
+          "word": "initiate",
+          "pos": "verb",
+          "ko": "시작하다, 개시하다",
+          "example": "The ministry initiated a process.",
+          "example_ko": "문화부가 절차를 시작했어요.",
+          "note_ko": "start보다 격식. 명사 initiative(주도권, 계획)."
+        },
+        {
+          "lang": "en",
+          "word": "inventory",
+          "pos": "noun",
+          "ko": "목록, 재고",
+          "example": "It joins the national inventory.",
+          "example_ko": "그것은 국가 목록에 올라요.",
+          "note_ko": "재고 조사도 inventory."
+        },
+        {
+          "lang": "en",
+          "word": "cabaret",
+          "pos": "noun",
+          "ko": "카바레(노래·춤 공연장)",
+          "example": "Cabaret is a Parisian tradition.",
+          "example_ko": "카바레는 파리의 전통이에요.",
+          "note_ko": "발음 [캐버레이]. 프랑스어에서 온 말."
+        },
+        {
+          "lang": "en",
+          "word": "wild",
+          "pos": "adjective",
+          "ko": "거친, 격렬한",
+          "example": "It is a wild, high-kicking dance.",
+          "example_ko": "그것은 거칠고 다리를 높이 차는 춤이에요.",
+          "note_ko": "wild = 야생의, 거친. a wild party = 거친 파티."
+        },
+        {
+          "lang": "en",
+          "word": "tradition",
+          "pos": "noun",
+          "ko": "전통",
+          "example": "Cabaret is a living tradition.",
+          "example_ko": "카바레는 살아 있는 전통이에요.",
+          "note_ko": "형용사 traditional."
+        },
+        {
+          "lang": "en",
+          "word": "craft",
+          "pos": "noun",
+          "ko": "수공예, 기술",
+          "example": "Crafts count as intangible heritage.",
+          "example_ko": "수공예도 무형 유산이에요.",
+          "note_ko": "동사로 '공들여 만들다'. 비슷한 말 handicraft."
+        },
+        {
+          "lang": "en",
+          "word": "flamboyant",
+          "pos": "adjective",
+          "ko": "화려한, 눈에 띄는",
+          "example": "The costumes are flamboyant.",
+          "example_ko": "의상이 화려해요.",
+          "note_ko": "발음 [플램보이언트]. 프랑스어 flamboyant(불꽃 같은)에서 왔어요."
+        },
+        {
+          "lang": "en",
+          "word": "bid",
+          "pos": "noun",
+          "ko": "(공식적인) 신청, 도전",
+          "example": "France made a bid for recognition.",
+          "example_ko": "프랑스는 인정을 받으려 신청했어요.",
+          "note_ko": "a bid to host = 개최지 신청. 동사 '입찰하다'."
+        },
+        {
+          "lang": "fr",
+          "word": "immatériel",
+          "pos": "adjectif",
+          "ko": "무형의",
+          "example": "Le patrimoine immatériel inclut les danses.",
+          "example_ko": "무형 유산에는 춤이 포함돼요.",
+          "note_ko": "여성형 immatérielle. 반대 matériel."
+        },
+        {
+          "lang": "fr",
+          "word": "le patrimoine",
+          "pos": "nom masculin",
+          "ko": "유산",
+          "example": "Le cancan entre au patrimoine.",
+          "example_ko": "캉캉이 유산에 들어가요.",
+          "note_ko": "le patrimoine culturel = 문화유산."
+        },
+        {
+          "lang": "fr",
+          "word": "scandaleux",
+          "pos": "adjectif",
+          "ko": "추문의, 충격적인",
+          "example": "Une danse jugée scandaleuse.",
+          "example_ko": "추문으로 여겨진 춤.",
+          "note_ko": "여성형 scandaleuse. 명사 le scandale."
+        },
+        {
+          "lang": "fr",
+          "word": "la reconnaissance",
+          "pos": "nom féminin",
+          "ko": "인정",
+          "example": "Elle s'approche d'une reconnaissance officielle.",
+          "example_ko": "공식 인정에 가까워요.",
+          "note_ko": "동사 reconnaître. 감사의 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "être sur le point de",
+          "pos": "locution",
+          "ko": "막 ~하려는 참이다",
+          "example": "Elle est sur le point d'être reconnue.",
+          "example_ko": "인정받기 직전이에요.",
+          "note_ko": "être sur le point de + 동사원형."
+        },
+        {
+          "lang": "fr",
+          "word": "engager",
+          "pos": "verbe",
+          "ko": "시작하다, 개시하다",
+          "example": "Le ministère a engagé une démarche.",
+          "example_ko": "문화부가 절차를 시작했어요.",
+          "note_ko": "여러 뜻: 고용하다, 참여시키다."
+        },
+        {
+          "lang": "fr",
+          "word": "un inventaire",
+          "pos": "nom masculin",
+          "ko": "목록, 재고",
+          "example": "Elle figure à l'inventaire national.",
+          "example_ko": "그것은 국가 목록에 올라 있어요.",
+          "note_ko": "faire l'inventaire = 재고를 조사하다."
+        },
+        {
+          "lang": "fr",
+          "word": "le cabaret",
+          "pos": "nom masculin",
+          "ko": "카바레",
+          "example": "Le cabaret est une tradition parisienne.",
+          "example_ko": "카바레는 파리의 전통이에요.",
+          "note_ko": "프랑스어에서 영어로 간 말."
+        },
+        {
+          "lang": "fr",
+          "word": "endiablé",
+          "pos": "adjectif",
+          "ko": "격렬한, 신들린",
+          "example": "Une danse endiablée.",
+          "example_ko": "격렬한 춤.",
+          "note_ko": "여성형 endiablée. diable(악마)에서 왔어요."
+        },
+        {
+          "lang": "fr",
+          "word": "une tradition",
+          "pos": "nom féminin",
+          "ko": "전통",
+          "example": "C'est une tradition vivante.",
+          "example_ko": "그것은 살아 있는 전통이에요.",
+          "note_ko": "형용사 traditionnel."
+        },
+        {
+          "lang": "fr",
+          "word": "un savoir-faire",
+          "pos": "nom masculin",
+          "ko": "기술, 노하우",
+          "example": "Les savoir-faire font partie du patrimoine.",
+          "example_ko": "전통 기술도 유산의 일부예요.",
+          "note_ko": "복수도 les savoir-faire로 변하지 않아요."
+        },
+        {
+          "lang": "fr",
+          "word": "éclatant",
+          "pos": "adjectif",
+          "ko": "화려한, 눈부신",
+          "example": "Des costumes éclatants.",
+          "example_ko": "화려한 의상.",
+          "note_ko": "여성형 éclatante. éclater = 터지다, 빛나다."
+        },
+        {
+          "lang": "fr",
+          "word": "une candidature",
+          "pos": "nom féminin",
+          "ko": "신청, 후보",
+          "example": "La France dépose une candidature.",
+          "example_ko": "프랑스가 신청서를 내요.",
+          "note_ko": "déposer une candidature = 신청하다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "'Intangible' heritage means traditions that you…",
+          "choices": [
+            "cannot touch, like a dance",
+            "can only find in museums",
+            "can buy in shops"
+          ],
+          "answer": 0,
+          "explain_ko": "intangible = 만질 수 없는(무형의). 춤, 축제 같은 것."
+        },
+        {
+          "lang": "fr",
+          "q": "Le patrimoine « immatériel » comprend…",
+          "choices": [
+            "les danses et les traditions",
+            "seulement les bâtiments",
+            "seulement les objets de musée"
+          ],
+          "answer": 0,
+          "explain_ko": "immatériel = 무형의."
+        }
+      ],
+      "sources": [
+        {
+          "name": "France 24 (EN, summary only)",
+          "url": "https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list",
+          "accessed": "2026-12-14"
+        },
+        {
+          "name": "France 24 (FR, summary only)",
+          "url": "https://www.france24.com/fr/france/20261213-deux-cents-ans-apr%C3%A8s-sa-naissance-le-french-cancan-proche-d-une-reconnaissance-officielle",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-14",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-13/f9435b03f15d1837.mp3",
+            "2026-12-13/4c87049f9dab0c97.mp3",
+            "2026-12-13/6593c3c79ec87cc7.mp3"
+          ],
+          "normal": [
+            "2026-12-13/ad63129f460891ba.mp3",
+            "2026-12-13/42db0288a5dd7ca1.mp3",
+            "2026-12-13/d769663ee7864a60.mp3",
+            "2026-12-13/398b475e4f9df89e.mp3",
+            "2026-12-13/e92d4b127a817c69.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-13/a0d9a3cfc4263315.mp3",
+            "2026-12-13/5fef71d8f9abd96a.mp3",
+            "2026-12-13/ff1b59dca2684da6.mp3"
+          ],
+          "normal": [
+            "2026-12-13/de38edd8d221996c.mp3",
+            "2026-12-13/c3d9ce80aafe4901.mp3",
+            "2026-12-13/d592fa34248aa68c.mp3",
+            "2026-12-13/b727eb9e9c66da7e.mp3",
+            "2026-12-13/6bd01a01cacd69f4.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-13/88b0117addce07cb.mp3",
+          "2026-12-13/ed7c14c7bf7efd85.mp3",
+          "2026-12-13/8dcc4c88221a10ab.mp3",
+          "2026-12-13/3e2864e9e41468d3.mp3",
+          "2026-12-13/0968f8ae74afecc6.mp3",
+          "2026-12-13/25b5a8706a0f69a5.mp3",
+          "2026-12-13/fe2bf8ee4686c0fc.mp3",
+          "2026-12-13/5bca886262ee16cc.mp3",
+          "2026-12-13/9a92f9fcfcc53e5a.mp3",
+          "2026-12-13/8d62dc2c735eacc1.mp3",
+          "2026-12-13/70794cdbb83a5f13.mp3",
+          "2026-12-13/a6c202267524d014.mp3",
+          "2026-12-13/06c4f336f099ab4e.mp3",
+          "2026-12-13/33d30cc07adcf396.mp3",
+          "2026-12-13/7e835c80a6ad02ef.mp3",
+          "2026-12-13/c57e4a06af34c3c2.mp3",
+          "2026-12-13/bd311d25e3f5acf1.mp3",
+          "2026-12-13/2a47625b836cbec5.mp3",
+          "2026-12-13/6df15dcf9a7d53d3.mp3",
+          "2026-12-13/92c57c20e927094c.mp3",
+          "2026-12-13/3a982b235bdcbe3e.mp3",
+          "2026-12-13/f3b4438a0268c922.mp3",
+          "2026-12-13/87a90d4d0829b071.mp3",
+          "2026-12-13/f54a08afb960cee3.mp3",
+          "2026-12-13/d70faa067018908e.mp3",
+          "2026-12-13/e2f7e5f719ec7183.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.122,
+              0.164,
+              0.207,
+              0.25,
+              0.336,
+              0.378,
+              0.421,
+              0.464,
+              0.507,
+              0.635,
+              0.678,
+              0.72,
+              0.763
+            ],
+            [
+              0.121,
+              0.211,
+              0.3,
+              0.39,
+              0.48,
+              0.57,
+              0.659
+            ],
+            [
+              0.227,
+              0.29,
+              0.415,
+              0.602,
+              0.665,
+              0.727,
+              0.79
+            ]
+          ],
+          "normal": [
+            [
+              0.051,
+              0.073,
+              0.095,
+              0.14,
+              0.207,
+              0.23,
+              0.274,
+              0.297,
+              0.341,
+              0.364,
+              0.386,
+              0.409,
+              0.431,
+              0.476,
+              0.543,
+              0.565,
+              0.588,
+              0.632,
+              0.699,
+              0.722,
+              0.744,
+              0.811,
+              0.878
+            ],
+            [
+              0,
+              0.026,
+              0.078,
+              0.13,
+              0.156,
+              0.182,
+              0.208,
+              0.235,
+              0.261,
+              0.339,
+              0.417,
+              0.501,
+              0.505,
+              0.51,
+              0.512,
+              0.517,
+              0.519,
+              0.537,
+              0.572,
+              0.608,
+              0.644,
+              0.679,
+              0.715,
+              0.75,
+              0.857
+            ],
+            [
+              0.076,
+              0.104,
+              0.132,
+              0.159,
+              0.187,
+              0.215,
+              0.242,
+              0.298,
+              0.325,
+              0.353,
+              0.408,
+              0.564,
+              0.59,
+              0.694,
+              0.772,
+              0.798,
+              0.824,
+              0.85,
+              0.902,
+              0.928,
+              0.954
+            ],
+            [
+              0.087,
+              0.152,
+              0.216,
+              0.281,
+              0.324,
+              0.367,
+              0.432,
+              0.453,
+              0.475,
+              0.514,
+              0.558,
+              0.601,
+              0.73,
+              0.816,
+              0.859
+            ],
+            [
+              0.08,
+              0.115,
+              0.185,
+              0.22,
+              0.405,
+              0.439,
+              0.473,
+              0.541,
+              0.643,
+              0.677,
+              0.711,
+              0.745,
+              0.813,
+              0.847,
+              0.881
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.129,
+              0.168,
+              0.207,
+              0.247,
+              0.286,
+              0.325,
+              0.364,
+              0.443,
+              0.482,
+              0.639,
+              0.718,
+              0.757,
+              0.796
+            ],
+            [
+              0.125,
+              0.388,
+              0.432,
+              0.52,
+              0.564,
+              0.608,
+              0.74
+            ],
+            [
+              0.128,
+              0.185,
+              0.354,
+              0.41,
+              0.467,
+              0.58,
+              0.636,
+              0.749,
+              0.806
+            ]
+          ],
+          "normal": [
+            [
+              0.09,
+              0.111,
+              0.173,
+              0.215,
+              0.236,
+              0.257,
+              0.298,
+              0.319,
+              0.382,
+              0.403,
+              0.444,
+              0.465,
+              0.486,
+              0.528,
+              0.548,
+              0.569,
+              0.611,
+              0.632,
+              0.694,
+              0.757,
+              0.778,
+              0.84,
+              0.903
+            ],
+            [
+              0.075,
+              0.092,
+              0.126,
+              0.159,
+              0.176,
+              0.193,
+              0.209,
+              0.226,
+              0.26,
+              0.293,
+              0.327,
+              0.377,
+              0.394,
+              0.441,
+              0.505,
+              0.548,
+              0.569,
+              0.612,
+              0.633,
+              0.707,
+              0.724,
+              0.759,
+              0.776,
+              0.793,
+              0.81,
+              0.879
+            ],
+            [
+              0.084,
+              0.11,
+              0.161,
+              0.212,
+              0.237,
+              0.263,
+              0.288,
+              0.314,
+              0.339,
+              0.365,
+              0.416,
+              0.441,
+              0.572,
+              0.595,
+              0.663,
+              0.686,
+              0.731,
+              0.754,
+              0.8,
+              0.822,
+              0.868,
+              0.891,
+              0.913,
+              0.936
+            ],
+            [
+              0.109,
+              0.127,
+              0.181,
+              0.235,
+              0.307,
+              0.343,
+              0.361,
+              0.415,
+              0.451,
+              0.469,
+              0.487,
+              0.54,
+              0.552,
+              0.587,
+              0.598,
+              0.61,
+              0.649,
+              0.729,
+              0.769,
+              0.809
+            ],
+            [
+              0.077,
+              0.11,
+              0.21,
+              0.243,
+              0.276,
+              0.447,
+              0.478,
+              0.509,
+              0.601,
+              0.662,
+              0.693,
+              0.724,
+              0.816,
+              0.846,
+              0.908
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}
