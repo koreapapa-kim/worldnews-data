@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-14",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-14-01",
+          "ko": "러시아, 우크라이나에서 성탄·새해 휴전 확인",
+          "en": "Russia Confirms Christmas and New Year Ceasefires in Ukraine",
+          "fr": "La Russie confirme des cessez-le-feu de Noël et du Nouvel An en Ukraine",
+          "category": "war",
+          "country": "UA"
+        },
+        {
+          "id": "2026-12-14-02",
+          "ko": "스페이스X의 텍사스 주립공원 매입 계획, 야생동물 우려 속에 논란",
+          "en": "SpaceX's Plan to Buy a Texas State Park Faces Scrutiny Over Wildlife Fears",
+          "fr": "Le projet de SpaceX d'acheter un parc d'État du Texas suscite des craintes pour la faune",
+          "category": "environment",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-14-03",
+          "ko": "중국 북서부 지진으로 최소 62명 사망, 영하 날씨 속 구조 작업",
+          "en": "Earthquake in North-West China Kills at Least 62 as Rescuers Race to Find Survivors in Freezing Weather",
+          "fr": "Un séisme dans le nord-ouest de la Chine fait au moins 62 morts ; les secours cherchent des survivants dans le froid",
+          "category": "disaster",
+          "country": "CN"
+        },
+        {
+          "id": "2026-12-14-04",
+          "ko": "드라마 '뤼팽' 주연 오마르 시, 개 입마개 소동으로 벌금 1,000유로",
+          "en": "Lupin Star Omar Sy Fined €1,000 Over Dog Muzzle Row With a French Rail Worker",
+          "fr": "Omar Sy condamné à 1 000 euros d'amende pour outrage envers un contrôleur SNCF",
+          "category": "culture",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "count": 4,
       "headlines": [
@@ -1814,6 +1852,6 @@
       ]
     }
   ],
-  "latest": "2026-12-13",
-  "updated_at": "2026-12-13T15:40:11.342Z"
+  "latest": "2026-12-14",
+  "updated_at": "2026-12-14T16:49:13.871Z"
 }
