@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-15",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-15-01",
+          "ko": "G20에서 트럼프 \"탱고는 둘이 춰야\"… 우크라이나 전쟁 책임 발언에 영국 반박",
+          "en": "At the G20, Trump Says 'It Takes Two to Tango' on Ukraine and Britain Pushes Back",
+          "fr": "Au G20, Trump dit qu'« il faut être deux pour danser le tango » sur l'Ukraine ; Londres répond",
+          "category": "politics",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-15-02",
+          "ko": "워런 버핏, 유언장에 오랜 직원들에게 수백만 달러 남겨",
+          "en": "Warren Buffett Leaves Millions to Longtime Employees in His Will",
+          "fr": "Warren Buffett lègue des millions à ses employés de longue date dans son testament",
+          "category": "economy",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-15-03",
+          "ko": "러시아·우크라이나, 개전 후 최대 규모 포로 교환 시작",
+          "en": "Russia and Ukraine Begin the Largest Prisoner Exchange of the War",
+          "fr": "La Russie et l'Ukraine lancent le plus grand échange de prisonniers de la guerre",
+          "category": "war",
+          "country": "BY"
+        },
+        {
+          "id": "2026-12-15-04",
+          "ko": "프랑스 경쟁당국, 온라인 광고 관행으로 메타에 2억 7,500만 유로 과징금",
+          "en": "France Fines Meta €275 Million Over Online Advertising Practices",
+          "fr": "L'Autorité de la concurrence inflige 275 millions d'euros d'amende à Meta",
+          "category": "business",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "count": 4,
       "headlines": [
@@ -1852,6 +1890,6 @@
       ]
     }
   ],
-  "latest": "2026-12-14",
-  "updated_at": "2026-12-14T16:49:13.871Z"
+  "latest": "2026-12-15",
+  "updated_at": "2026-12-15T15:36:31.581Z"
 }
