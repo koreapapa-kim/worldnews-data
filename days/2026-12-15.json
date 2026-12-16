@@ -13,12 +13,12 @@
       },
       "headline": {
         "en": "At the G20, Trump Says 'It Takes Two to Tango' on Ukraine and Britain Pushes Back",
-        "ko": "G20에서 트럼프 \"탱고는 둘이 춰야\"… 우크라이나 전쟁 책임 발언에 영국 반박",
+        "ko": "G20에서 트럼프 \"손뼉도 마주쳐야 소리가 난다\"… 우크라이나 전쟁 책임 발언에 영국 반박",
         "fr": "Au G20, Trump dit qu'« il faut être deux pour danser le tango » sur l'Ukraine ; Londres répond"
       },
       "hook": {
         "en": "What does 'it takes two to tango' mean when a war has one aggressor?",
-        "ko": "전쟁에 침략자가 한 쪽뿐일 때 '탱고는 둘이 춰야 한다'는 말은 무슨 뜻일까요?",
+        "ko": "전쟁에 침략자가 한 쪽뿐일 때 '손뼉도 마주쳐야 소리가 난다'는 말은 무슨 뜻일까요?",
         "fr": "Que signifie « il faut être deux pour danser » quand une guerre n'a qu'un agresseur ?"
       },
       "summary": {
@@ -42,7 +42,7 @@
             "Trump also said in a speech that there are a few leaders he does not like and a few he does not respect, though he called most of them great people."
           ],
           "normal_ko": [
-            "영국 총리 앤디 버넘이 푸틴만 전쟁을 끝낼 수 있다고 말한 데 대한 질문을 받자, 도널드 트럼프는 G20에서 '탱고는 둘이 춰야 한다'고 말했습니다.",
+            "영국 총리 앤디 버넘이 푸틴만 전쟁을 끝낼 수 있다고 말한 데 대한 질문을 받자, 도널드 트럼프는 G20에서 '손뼉도 마주쳐야 소리가 난다(it takes two to tango)'고 말했습니다.",
             "Guardian은 이 발언이 트럼프가 우크라이나에도 전쟁이 이어지는 데 일부 책임이 있다고 본다는 점을 분명히 했다고 전합니다.",
             "영국 총리실 대변인은 모든 전쟁에는 두 쪽이 있지만 침략자는 한 쪽뿐이라고 답하며 러시아에 병력 철수를 요구했습니다.",
             "푸틴은 화상으로 정상회의에서 연설하며 침공을 옹호했고, 크렘린에 따르면 약 30분만 화면에 머물렀습니다.",
@@ -70,7 +70,7 @@
             "Trump a aussi dit dans un discours qu'il y a quelques dirigeants qu'il n'aime pas et quelques-uns qu'il ne respecte pas, tout en disant que la plupart sont formidables."
           ],
           "normal_ko": [
-            "영국 총리 앤디 버넘이 푸틴만 전쟁을 끝낼 수 있다고 말한 데 대한 질문을 받자, 도널드 트럼프는 G20에서 '탱고는 둘이 춰야 한다'고 말했습니다.",
+            "영국 총리 앤디 버넘이 푸틴만 전쟁을 끝낼 수 있다고 말한 데 대한 질문을 받자, 도널드 트럼프는 G20에서 '손뼉도 마주쳐야 소리가 난다(it takes two to tango)'고 말했습니다.",
             "Guardian은 이 발언이 트럼프가 우크라이나에도 전쟁이 이어지는 데 일부 책임이 있다고 본다는 점을 분명히 했다고 전합니다.",
             "영국 총리실 대변인은 모든 전쟁에는 두 쪽이 있지만 침략자는 한 쪽뿐이라고 답하며 러시아에 병력 철수를 요구했습니다.",
             "푸틴은 화상으로 정상회의에서 연설하며 침공을 옹호했고, 크렘린에 따르면 약 30분만 화면에 머물렀습니다.",
@@ -84,15 +84,15 @@
           ]
         }
       },
-      "ko_note": "'It takes two to tango'는 '손뼉도 마주쳐야 소리가 난다'처럼 '어떤 일은 두 쪽이 함께 만든다'는 영어 관용구예요. 트럼프가 이 말로 우크라이나에도 책임이 있다는 뜻을 비쳤다는 것이 Guardian의 해석이고, 영국 정부는 '침략자는 한 쪽뿐'이라고 반박했어요. 이 글은 Guardian 실시간 기사 한 곳을 읽고 썼어요. 영국 대사의 메모 이야기는 The Times 보도를 Guardian이 전한 것이라 쓰지 않았어요.",
+      "ko_note": "'It takes two to tango'는 글자 그대로는 '탱고는 둘이 춰야 한다'이지만, 우리말로는 '손뼉도 마주쳐야 소리가 난다'에 해당하는 영어 관용구예요. 어떤 일은 한쪽만의 잘못이 아니라는 뜻이에요. 트럼프가 이 말로 우크라이나에도 책임이 있다는 뜻을 비쳤다는 것이 Guardian의 해석이고, 영국 정부는 '침략자는 한 쪽뿐'이라고 반박했어요. 이 글은 Guardian 실시간 기사 한 곳을 읽고 썼어요. 영국 대사의 메모 이야기는 The Times 보도를 Guardian이 전한 것이라 쓰지 않았어요.",
       "vocab": [
         {
           "lang": "en",
           "word": "it takes two to tango",
           "pos": "idiom",
-          "ko": "(일은) 두 쪽이 함께 만든다",
+          "ko": "손뼉도 마주쳐야 소리가 난다",
           "example": "Trump said it takes two to tango.",
-          "example_ko": "트럼프는 탱고는 둘이 춰야 한다고 했어요.",
+          "example_ko": "트럼프는 손뼉도 마주쳐야 소리가 난다고 했어요.",
           "note_ko": "갈등이나 문제에서 양쪽 모두 책임이 있다는 뜻으로 자주 써요."
         },
         {
@@ -207,9 +207,9 @@
           "lang": "fr",
           "word": "il faut être deux pour danser le tango",
           "pos": "locution",
-          "ko": "(일은) 두 쪽이 함께 만든다",
+          "ko": "손뼉도 마주쳐야 소리가 난다",
           "example": "Trump dit qu'il faut être deux pour danser.",
-          "example_ko": "트럼프는 탱고는 둘이 춰야 한다고 말해요.",
+          "example_ko": "트럼프는 손뼉도 마주쳐야 소리가 난다고 말해요.",
           "note_ko": "속담처럼 쓰는 표현. 양쪽에 책임이 있다는 뜻."
         },
         {
