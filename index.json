@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-16",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-16-01",
+          "ko": "미국 연방대법원, 트럼프의 'E. 진 캐럴 명예훼손 판결' 상고 심리하기로",
+          "en": "Supreme Court Agrees to Hear Trump's Appeal of the E Jean Carroll Defamation Judgment",
+          "fr": "La Cour suprême accepte d'examiner l'appel de Trump dans l'affaire de diffamation E. Jean Carroll",
+          "category": "politics",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-16-02",
+          "ko": "영국, TV 수신료 폐지하고 모든 가구가 내는 연 150파운드 'BBC 요금' 추진",
+          "en": "UK Plans a £150 Household Fee for the BBC to Replace the TV Licence",
+          "fr": "Le Royaume-Uni veut remplacer la redevance TV par une contribution de 150 £ pour tous les foyers",
+          "category": "politics",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-16-03",
+          "ko": "미국 4개 주, OpenAI·Anthropic·구글 등 상대로 '초고위험 AI' 소송",
+          "en": "Four US States Sue OpenAI, Anthropic, Google and Others Over 'Ultrahazardous' AI",
+          "fr": "Quatre États américains poursuivent OpenAI, Anthropic, Google et d'autres au sujet d'une IA « ultra-dangereuse »",
+          "category": "technology",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-16-04",
+          "ko": "프랑스, 아우슈비츠 생존자 지네트 콜린카 국가 추모식에 극우 정당 참석 놓고 논란",
+          "en": "France Row Over Far-Right Attendance at National Tribute to Auschwitz Survivor Ginette Kolinka",
+          "fr": "Hommage national à Ginette Kolinka : la présence du RN provoque la polémique",
+          "category": "politics",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "count": 4,
       "headlines": [
@@ -1890,6 +1928,6 @@
       ]
     }
   ],
-  "latest": "2026-12-15",
-  "updated_at": "2026-12-16T01:19:52.510Z"
+  "latest": "2026-12-16",
+  "updated_at": "2026-12-16T15:53:18.638Z"
 }
