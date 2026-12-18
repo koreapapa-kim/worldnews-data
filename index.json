@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-17",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-17-01",
+          "ko": "미국 의회, 중국산 자동차 판매 2042년까지 금지 법안 통과… 트럼프 서명만 남아",
+          "en": "US Lawmakers Vote to Ban Chinese Cars Until at Least 2042",
+          "fr": "Le Congrès américain vote l'interdiction des voitures chinoises jusqu'en 2042 au moins",
+          "category": "economy",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-17-02",
+          "ko": "아시아나항공, 38년 만에 마지막 비행… 대한항공 통합 항공사 출범",
+          "en": "Asiana Airlines Ends Operations After 38 Years as Korean Air Launches Its Merged Airline",
+          "fr": "Asiana Airlines cesse ses activités après 38 ans : Korean Air lance la compagnie fusionnée",
+          "category": "business",
+          "country": "KR"
+        },
+        {
+          "id": "2026-12-17-03",
+          "ko": "EU, 틱톡에 사상 최대 19억 유로 과징금… \"슬롯머신 같은 중독적 설계\"",
+          "en": "EU Fines TikTok a Record €1.9 Billion Over 'Addictive' Design",
+          "fr": "L'UE inflige à TikTok une amende record de 1,9 milliard d'euros pour son design « addictif »",
+          "category": "technology",
+          "country": "BE"
+        },
+        {
+          "id": "2026-12-17-04",
+          "ko": "프랑스, 민법에서 '부부의 성관계 의무' 삭제",
+          "en": "France Scraps the Legal 'Conjugal Duty' for Married Couples",
+          "fr": "La France met fin au « devoir conjugal » dans le code civil",
+          "category": "society",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "count": 4,
       "headlines": [
@@ -1928,6 +1966,6 @@
       ]
     }
   ],
-  "latest": "2026-12-16",
-  "updated_at": "2026-12-16T15:53:18.638Z"
+  "latest": "2026-12-17",
+  "updated_at": "2026-12-18T01:02:32.600Z"
 }

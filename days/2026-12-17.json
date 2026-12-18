@@ -1,0 +1,3478 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "stories": [
+    {
+      "id": "2026-12-17-01",
+      "category": "economy",
+      "region": {
+        "country": "US",
+        "city": "Washington, D.C.",
+        "lat": 38.9,
+        "lng": -77.04
+      },
+      "headline": {
+        "en": "US Lawmakers Vote to Ban Chinese Cars Until at Least 2042",
+        "ko": "미국 의회, 중국산 자동차 판매 2042년까지 금지 법안 통과… 트럼프 서명만 남아",
+        "fr": "Le Congrès américain vote l'interdiction des voitures chinoises jusqu'en 2042 au moins"
+      },
+      "hook": {
+        "en": "Could one country's cars be shut out of America for years?",
+        "ko": "한 나라의 자동차가 몇 년씩 미국 시장에서 아예 막힐 수 있을까요?",
+        "fr": "Les voitures d'un pays entier peuvent-elles être exclues d'Amérique pendant des années ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The US Congress voted to ban Chinese cars.",
+            "The ban would last until at least 2042.",
+            "President Trump must now decide whether to sign it."
+          ],
+          "easy_ko": [
+            "미국 의회가 중국산 자동차를 금지하는 법안을 통과시켰어요.",
+            "금지는 최소 2042년까지 이어져요.",
+            "이제 트럼프 대통령이 서명할지 정해야 해요."
+          ],
+          "normal": [
+            "On Thursday, US lawmakers voted to ban Chinese cars from being sold in America until at least 2042, as Western carmakers face growing pressure from cheaper overseas brands, the BBC reports.",
+            "The bipartisan Connected Vehicle Security Act, backed by both Republicans and Democrats, would ban the import, manufacture and sale of Chinese vehicles and related technology.",
+            "The bill now goes to President Donald Trump, who must decide whether to sign it into law.",
+            "Senator Elissa Slotkin, a Michigan Democrat, said that if Chinese vehicles arrive artificially subsidised, it would be an extinction-level event for the American car industry.",
+            "A spokesperson for the Chinese embassy in Washington said China opposes the ban, calling it protectionism and economic coercion.",
+            "The BBC notes that the measure would be largely symbolic, because high tariffs already keep Chinese cars out of the US.",
+            "The ban would also cover vehicles from Russia, Iran and North Korea, and Trump will have to weigh the risk of new tension with Beijing just days after meeting Xi Jinping at the G20."
+          ],
+          "normal_ko": [
+            "BBC에 따르면 목요일 미국 의회는 서방 자동차 업체들이 값싼 해외 브랜드의 압박을 점점 더 받는 가운데, 중국산 자동차를 최소 2042년까지 미국에서 팔지 못하게 하는 법안을 통과시켰습니다.",
+            "공화당과 민주당이 함께 지지한 '커넥티드 차량 보안법(Connected Vehicle Security Act)'은 중국 차량과 관련 기술의 수입·제조·판매를 모두 금지하는 내용입니다.",
+            "이제 이 법안은 도널드 트럼프 대통령에게 넘어가, 서명해 법으로 만들지 결정하게 됩니다.",
+            "미시간주 민주당 엘리사 슬롯킨 상원의원은 중국 차가 정부 보조금을 등에 업고 들어오면 미국 자동차 산업의 존폐를 흔들 사태가 될 거라고 말했습니다.",
+            "워싱턴 주재 중국 대사관 대변인은 이번 금지에 반대하며 보호무역주의이자 경제적 압박이라고 비판했습니다.",
+            "BBC는 높은 관세가 이미 중국 차의 미국 진출을 막고 있어서, 이번 조치는 상징적 성격이 크다고 짚었습니다.",
+            "이 금지는 러시아·이란·북한 차량에도 적용되고, 트럼프 대통령은 G20에서 시진핑 주석을 만난 지 며칠 만에 베이징과 다시 긴장이 높아질 위험도 따져야 합니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le Congrès américain a voté pour interdire les voitures chinoises.",
+            "L'interdiction durerait au moins jusqu'en 2042.",
+            "Le président Trump doit maintenant décider de signer ou non."
+          ],
+          "normal": [
+            "Jeudi, les parlementaires américains ont voté pour interdire la vente de voitures chinoises aux États-Unis jusqu'en 2042 au moins, alors que les constructeurs occidentaux subissent la pression croissante de marques étrangères moins chères, selon la BBC.",
+            "La loi bipartisane sur la sécurité des véhicules connectés (Connected Vehicle Security Act), soutenue par les républicains et les démocrates, interdirait l'importation, la fabrication et la vente de véhicules chinois et des technologies associées.",
+            "Le texte est maintenant transmis au président Donald Trump, qui doit décider de le promulguer ou non.",
+            "Elissa Slotkin (démocrate, Michigan) a déclaré que si des véhicules chinois arrivaient artificiellement subventionnés, ce serait un événement de niveau « extinction » pour l'industrie automobile américaine.",
+            "Un porte-parole de l'ambassade de Chine à Washington a dit que la Chine s'oppose à l'interdiction, qu'il qualifie de protectionnisme et de coercition économique.",
+            "La BBC souligne que la mesure serait surtout symbolique, car les droits de douane élevés tiennent déjà les voitures chinoises à l'écart du marché américain.",
+            "L'interdiction viserait aussi des véhicules russes, iraniens et nord-coréens, et Trump devra peser le risque de nouvelles tensions avec Pékin, quelques jours après sa rencontre avec Xi Jinping au G20."
+          ],
+          "normal_ko": [
+            "BBC에 따르면 목요일 미국 의회는 서방 자동차 업체들이 값싼 해외 브랜드의 압박을 점점 더 받는 가운데, 중국산 자동차를 최소 2042년까지 미국에서 팔지 못하게 하는 법안을 통과시켰습니다.",
+            "공화당과 민주당이 함께 지지한 '커넥티드 차량 보안법(Connected Vehicle Security Act)'은 중국 차량과 관련 기술의 수입·제조·판매를 모두 금지하는 내용입니다.",
+            "이제 이 법안은 도널드 트럼프 대통령에게 넘어가, 서명해 법으로 만들지 결정하게 됩니다.",
+            "미시간주 민주당 엘리사 슬롯킨 상원의원은 중국 차가 정부 보조금을 등에 업고 들어오면 미국 자동차 산업의 존폐를 흔들 사태가 될 거라고 말했습니다.",
+            "워싱턴 주재 중국 대사관 대변인은 이번 금지에 반대하며 보호무역주의이자 경제적 압박이라고 비판했습니다.",
+            "BBC는 높은 관세가 이미 중국 차의 미국 진출을 막고 있어서, 이번 조치는 상징적 성격이 크다고 짚었습니다.",
+            "이 금지는 러시아·이란·북한 차량에도 적용되고, 트럼프 대통령은 G20에서 시진핑 주석을 만난 지 며칠 만에 베이징과 다시 긴장이 높아질 위험도 따져야 합니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "'커넥티드 카'는 인터넷에 연결돼 데이터를 주고받는 자동차를 말하고, 법 이름도 여기서 따왔어요. 미국에서는 의회가 통과시킨 법안에 대통령이 서명해야 법이 돼요. 중국산 자동차는 높은 관세 때문에 이미 미국에서 사실상 팔리지 않아서, BBC는 이번 법이 실제 시장보다 정치적 메시지의 의미가 크다고 봤어요. 다만 법으로 못 박으면 앞으로 관세가 내려가도 중국 차가 들어올 수 없게 된다는 점이 달라요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "ban",
+          "pos": "verb",
+          "ko": "금지하다",
+          "example": "Lawmakers voted to ban Chinese cars.",
+          "example_ko": "의원들은 중국산 자동차를 금지하기로 표결했어요.",
+          "note_ko": "명사로도 써요(a ban on ~). 비슷한 말 prohibit."
+        },
+        {
+          "lang": "en",
+          "word": "bipartisan",
+          "pos": "adjective",
+          "ko": "(두 정당이 함께하는) 초당적인",
+          "example": "It is a bipartisan bill.",
+          "example_ko": "그것은 초당적인 법안이에요.",
+          "note_ko": "partisan = 당파적인. 미국 뉴스에서 아주 자주 나와요."
+        },
+        {
+          "lang": "en",
+          "word": "import",
+          "pos": "noun",
+          "ko": "수입",
+          "example": "The bill bans the import of Chinese cars.",
+          "example_ko": "그 법안은 중국 차의 수입을 금지해요.",
+          "note_ko": "명사는 [임포트], 동사는 [임포트]로 강세가 달라요(명사 앞, 동사 뒤). 반대는 export."
+        },
+        {
+          "lang": "en",
+          "word": "manufacture",
+          "pos": "verb",
+          "ko": "제조하다",
+          "example": "They cannot manufacture the cars in the US.",
+          "example_ko": "미국에서 그 차들을 제조할 수 없어요.",
+          "note_ko": "명사로도 써요. 비슷한 말 produce, make."
+        },
+        {
+          "lang": "en",
+          "word": "sign into law",
+          "pos": "idiom",
+          "ko": "서명해 법으로 만들다",
+          "example": "The president may sign the bill into law.",
+          "example_ko": "대통령이 법안에 서명해 법으로 만들 수 있어요.",
+          "note_ko": "bill(법안)이 law(법)가 되는 마지막 단계."
+        },
+        {
+          "lang": "en",
+          "word": "subsidised",
+          "pos": "adjective",
+          "ko": "보조금을 받은",
+          "example": "He warned of subsidised Chinese cars.",
+          "example_ko": "그는 보조금을 받은 중국 차를 경고했어요.",
+          "note_ko": "동사 subsidise, 명사 subsidy. 미국식 철자는 subsidized."
+        },
+        {
+          "lang": "en",
+          "word": "extinction-level event",
+          "pos": "noun",
+          "ko": "(업계의) 존폐가 걸린 사태",
+          "example": "He called it an extinction-level event.",
+          "example_ko": "그는 그것을 존폐가 걸린 사태라고 불렀어요.",
+          "note_ko": "원래 생물 대멸종에서 온 말. 과장된 정치 표현으로 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "embassy",
+          "pos": "noun",
+          "ko": "대사관",
+          "example": "The Chinese embassy criticised the ban.",
+          "example_ko": "중국 대사관이 그 금지를 비판했어요.",
+          "note_ko": "대사는 ambassador. 영사관은 consulate."
+        },
+        {
+          "lang": "en",
+          "word": "oppose",
+          "pos": "verb",
+          "ko": "반대하다",
+          "example": "China opposes the measure.",
+          "example_ko": "중국은 그 조치에 반대해요.",
+          "note_ko": "명사 opposition. 반대말 support."
+        },
+        {
+          "lang": "en",
+          "word": "protectionism",
+          "pos": "noun",
+          "ko": "보호무역주의",
+          "example": "Critics call the ban protectionism.",
+          "example_ko": "비판하는 쪽은 그 금지를 보호무역주의라고 불러요.",
+          "note_ko": "자국 산업을 관세·규제로 보호하는 정책. 반대는 free trade."
+        },
+        {
+          "lang": "en",
+          "word": "coercion",
+          "pos": "noun",
+          "ko": "강압",
+          "example": "China called it economic coercion.",
+          "example_ko": "중국은 그것을 경제적 강압이라고 불렀어요.",
+          "note_ko": "동사 coerce. 발음 [코어션]."
+        },
+        {
+          "lang": "en",
+          "word": "symbolic",
+          "pos": "adjective",
+          "ko": "상징적인",
+          "example": "The ban is mostly symbolic.",
+          "example_ko": "그 금지는 대부분 상징적이에요.",
+          "note_ko": "명사 symbol. 반대는 practical, real."
+        },
+        {
+          "lang": "en",
+          "word": "tariff",
+          "pos": "noun",
+          "ko": "관세",
+          "example": "High tariffs already block Chinese cars.",
+          "example_ko": "높은 관세가 이미 중국 차를 막고 있어요.",
+          "note_ko": "import tax라고도 해요. 복수형 tariffs를 자주 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "interdire",
+          "pos": "verbe",
+          "ko": "금지하다",
+          "example": "Le Congrès veut interdire les voitures chinoises.",
+          "example_ko": "의회는 중국산 자동차를 금지하려 해요.",
+          "note_ko": "명사 une interdiction. 반대 autoriser."
+        },
+        {
+          "lang": "fr",
+          "word": "bipartisan",
+          "pos": "adjectif",
+          "ko": "초당적인",
+          "example": "Une loi bipartisane.",
+          "example_ko": "초당적인 법.",
+          "note_ko": "여성형 bipartisane. 미국 정치 기사에서 자주 나와요."
+        },
+        {
+          "lang": "fr",
+          "word": "une importation",
+          "pos": "nom féminin",
+          "ko": "수입",
+          "example": "L'importation de voitures chinoises sera interdite.",
+          "example_ko": "중국 차의 수입이 금지될 거예요.",
+          "note_ko": "동사 importer. 반대 une exportation."
+        },
+        {
+          "lang": "fr",
+          "word": "fabriquer",
+          "pos": "verbe",
+          "ko": "제조하다",
+          "example": "Ils ne pourront pas fabriquer les voitures aux États-Unis.",
+          "example_ko": "미국에서 그 차를 제조할 수 없어요.",
+          "note_ko": "명사 la fabrication."
+        },
+        {
+          "lang": "fr",
+          "word": "promulguer",
+          "pos": "verbe",
+          "ko": "(법을) 공포하다, 서명해 시행하다",
+          "example": "Le président peut promulguer la loi.",
+          "example_ko": "대통령이 법을 공포할 수 있어요.",
+          "note_ko": "프랑스에서도 대통령이 법을 promulguer 해요."
+        },
+        {
+          "lang": "fr",
+          "word": "subventionné",
+          "pos": "adjectif",
+          "ko": "보조금을 받은",
+          "example": "Des véhicules subventionnés par l'État.",
+          "example_ko": "정부 보조금을 받은 차량.",
+          "note_ko": "동사 subventionner, 명사 une subvention."
+        },
+        {
+          "lang": "fr",
+          "word": "une ambassade",
+          "pos": "nom féminin",
+          "ko": "대사관",
+          "example": "L'ambassade de Chine a critiqué la mesure.",
+          "example_ko": "중국 대사관이 그 조치를 비판했어요.",
+          "note_ko": "대사는 un ambassadeur."
+        },
+        {
+          "lang": "fr",
+          "word": "s'opposer à",
+          "pos": "locution verbale",
+          "ko": "~에 반대하다",
+          "example": "La Chine s'oppose à l'interdiction.",
+          "example_ko": "중국은 그 금지에 반대해요.",
+          "note_ko": "명사 une opposition."
+        },
+        {
+          "lang": "fr",
+          "word": "le protectionnisme",
+          "pos": "nom masculin",
+          "ko": "보호무역주의",
+          "example": "Pékin dénonce un protectionnisme.",
+          "example_ko": "베이징은 보호무역주의라고 비판해요.",
+          "note_ko": "반대는 le libre-échange."
+        },
+        {
+          "lang": "fr",
+          "word": "la coercition",
+          "pos": "nom féminin",
+          "ko": "강압",
+          "example": "De la coercition économique.",
+          "example_ko": "경제적 강압.",
+          "note_ko": "동사 contraindre와 같은 계열."
+        },
+        {
+          "lang": "fr",
+          "word": "symbolique",
+          "pos": "adjectif",
+          "ko": "상징적인",
+          "example": "La mesure reste surtout symbolique.",
+          "example_ko": "그 조치는 대부분 상징적이에요.",
+          "note_ko": "남녀 동형. 명사 un symbole."
+        },
+        {
+          "lang": "fr",
+          "word": "un droit de douane",
+          "pos": "nom masculin",
+          "ko": "관세",
+          "example": "Les droits de douane sont déjà élevés.",
+          "example_ko": "관세가 이미 높아요.",
+          "note_ko": "보통 복수형 les droits de douane을 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "peser",
+          "pos": "verbe",
+          "ko": "저울질하다, 따져 보다",
+          "example": "Trump devra peser les risques.",
+          "example_ko": "트럼프는 위험을 따져 봐야 해요.",
+          "note_ko": "'무게가 나가다'라는 뜻도 있어요."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'bipartisan' bill is supported by…",
+          "choices": [
+            "both major parties",
+            "only one party",
+            "no one"
+          ],
+          "answer": 0,
+          "explain_ko": "bipartisan = 두 정당이 함께하는, 초당적인."
+        },
+        {
+          "lang": "fr",
+          "q": "« Promulguer » une loi, c'est…",
+          "choices": [
+            "la signer pour la rendre applicable",
+            "la refuser",
+            "l'oublier"
+          ],
+          "answer": 0,
+          "explain_ko": "promulguer = 공포하다, 시행되게 하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
+          "accessed": "2026-12-18"
+        },
+        {
+          "name": "SCMP (headline only)",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+          "accessed": "2026-12-18"
+        },
+        {
+          "name": "Le Monde (headline only)",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-18",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-17/f5bf07e81cc9e592.mp3",
+            "2026-12-17/ec5509176d8581b0.mp3",
+            "2026-12-17/9fd87ef52a43daba.mp3"
+          ],
+          "normal": [
+            "2026-12-17/7ed5a6208d9f4e73.mp3",
+            "2026-12-17/77d32501f21a8faf.mp3",
+            "2026-12-17/0193a29285d74532.mp3",
+            "2026-12-17/df483c82e168fc28.mp3",
+            "2026-12-17/8ecdadbef31ab0a3.mp3",
+            "2026-12-17/0c9eef389a07f00c.mp3",
+            "2026-12-17/f89664bb9e53dfa9.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-17/e6d8e5c65d74778f.mp3",
+            "2026-12-17/07a3745530f6fad4.mp3",
+            "2026-12-17/91c4e0d9f940e5bc.mp3"
+          ],
+          "normal": [
+            "2026-12-17/3bdc5f20b190b211.mp3",
+            "2026-12-17/fe98b89689d7c525.mp3",
+            "2026-12-17/17e7b3dedc3c6f78.mp3",
+            "2026-12-17/b7c0b8fa13a8bc1d.mp3",
+            "2026-12-17/2c1c8e1c9e81184e.mp3",
+            "2026-12-17/272c9a33328df685.mp3",
+            "2026-12-17/645448729a6b4a08.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-17/95c545194b486819.mp3",
+          "2026-12-17/07a4115f82b673d7.mp3",
+          "2026-12-17/93d3b48e574016e4.mp3",
+          "2026-12-17/bc2e1d1b09c0f4dd.mp3",
+          "2026-12-17/1745eaf318205946.mp3",
+          "2026-12-17/c82c0518367a9df9.mp3",
+          "2026-12-17/6df2e4bd7ee29eb4.mp3",
+          "2026-12-17/60aeec173ba3df71.mp3",
+          "2026-12-17/74d7f8c2d71734b0.mp3",
+          "2026-12-17/eebb7c0abdadfeea.mp3",
+          "2026-12-17/6844917c5a0aa22d.mp3",
+          "2026-12-17/f9f6d4d4613afba8.mp3",
+          "2026-12-17/d62016e93c9b3d56.mp3",
+          "2026-12-17/cf8894e956e883bd.mp3",
+          "2026-12-17/72019f2ed47ffeea.mp3",
+          "2026-12-17/087554cb7f5e27e9.mp3",
+          "2026-12-17/3655cd67214c2735.mp3",
+          "2026-12-17/7ac01c63fe2d1c53.mp3",
+          "2026-12-17/0a53f8b59c266c6d.mp3",
+          "2026-12-17/7446a3856b9806f9.mp3",
+          "2026-12-17/1fd472959d2f8550.mp3",
+          "2026-12-17/41eefa4c86baaa2b.mp3",
+          "2026-12-17/fb0f910992ed2971.mp3",
+          "2026-12-17/33e88a9aa80a69f4.mp3",
+          "2026-12-17/04f16733a9a0e13b.mp3",
+          "2026-12-17/d3288f01b697bd67.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.1,
+              0.2,
+              0.4,
+              0.5,
+              0.6,
+              0.7,
+              0.9
+            ],
+            [
+              0,
+              0.091,
+              0.182,
+              0.273,
+              0.364,
+              0.545,
+              0.636,
+              0.727
+            ],
+            [
+              0,
+              0.231,
+              0.308,
+              0.385,
+              0.462,
+              0.615,
+              0.769,
+              0.846,
+              0.923
+            ]
+          ],
+          "normal": [
+            [
+              0.038,
+              0.059,
+              0.13,
+              0.147,
+              0.197,
+              0.213,
+              0.23,
+              0.247,
+              0.28,
+              0.297,
+              0.313,
+              0.33,
+              0.347,
+              0.363,
+              0.43,
+              0.463,
+              0.48,
+              0.497,
+              0.581,
+              0.59,
+              0.609,
+              0.637,
+              0.646,
+              0.665,
+              0.683,
+              0.693,
+              0.711,
+              0.739,
+              0.757,
+              0.814,
+              0.871
+            ],
+            [
+              0.043,
+              0.059,
+              0.123,
+              0.155,
+              0.187,
+              0.25,
+              0.278,
+              0.298,
+              0.318,
+              0.338,
+              0.419,
+              0.439,
+              0.509,
+              0.511,
+              0.512,
+              0.514,
+              0.544,
+              0.641,
+              0.666,
+              0.69,
+              0.714,
+              0.763,
+              0.812,
+              0.837,
+              0.885
+            ],
+            [
+              0,
+              0.04,
+              0.08,
+              0.121,
+              0.161,
+              0.201,
+              0.322,
+              0.402,
+              0.541,
+              0.579,
+              0.617,
+              0.694,
+              0.77,
+              0.809,
+              0.847,
+              0.885,
+              0.962
+            ],
+            [
+              0,
+              0.054,
+              0.108,
+              0.144,
+              0.162,
+              0.216,
+              0.32,
+              0.338,
+              0.355,
+              0.373,
+              0.409,
+              0.445,
+              0.481,
+              0.57,
+              0.624,
+              0.642,
+              0.66,
+              0.678,
+              0.696,
+              0.785,
+              0.821,
+              0.839,
+              0.857,
+              0.928,
+              0.946
+            ],
+            [
+              0.109,
+              0.132,
+              0.224,
+              0.247,
+              0.27,
+              0.316,
+              0.385,
+              0.408,
+              0.477,
+              0.5,
+              0.546,
+              0.592,
+              0.615,
+              0.673,
+              0.717,
+              0.738,
+              0.826,
+              0.848,
+              0.936
+            ],
+            [
+              0.062,
+              0.087,
+              0.112,
+              0.137,
+              0.161,
+              0.186,
+              0.235,
+              0.26,
+              0.285,
+              0.359,
+              0.448,
+              0.511,
+              0.543,
+              0.606,
+              0.701,
+              0.733,
+              0.796,
+              0.828,
+              0.86,
+              0.891,
+              0.923
+            ],
+            [
+              0.013,
+              0.03,
+              0.047,
+              0.064,
+              0.099,
+              0.133,
+              0.168,
+              0.185,
+              0.253,
+              0.297,
+              0.318,
+              0.34,
+              0.423,
+              0.444,
+              0.465,
+              0.487,
+              0.508,
+              0.53,
+              0.551,
+              0.572,
+              0.594,
+              0.615,
+              0.636,
+              0.679,
+              0.701,
+              0.743,
+              0.765,
+              0.786,
+              0.829,
+              0.872,
+              0.893,
+              0.936,
+              0.957,
+              0.979
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.121,
+              0.163,
+              0.248,
+              0.417,
+              0.46,
+              0.545,
+              0.587,
+              0.714,
+              0.757,
+              0.841
+            ],
+            [
+              0.135,
+              0.363,
+              0.534,
+              0.591,
+              0.648,
+              0.761
+            ],
+            [
+              0.171,
+              0.221,
+              0.319,
+              0.368,
+              0.417,
+              0.564,
+              0.711,
+              0.76,
+              0.859,
+              0.908
+            ]
+          ],
+          "normal": [
+            [
+              0.032,
+              0.097,
+              0.11,
+              0.158,
+              0.207,
+              0.219,
+              0.244,
+              0.256,
+              0.292,
+              0.305,
+              0.317,
+              0.329,
+              0.353,
+              0.378,
+              0.39,
+              0.439,
+              0.463,
+              0.5,
+              0.512,
+              0.56,
+              0.584,
+              0.596,
+              0.608,
+              0.644,
+              0.692,
+              0.716,
+              0.728,
+              0.752,
+              0.776,
+              0.788,
+              0.812,
+              0.848,
+              0.86,
+              0.899,
+              0.934,
+              0.952
+            ],
+            [
+              0.031,
+              0.043,
+              0.055,
+              0.104,
+              0.117,
+              0.129,
+              0.178,
+              0.19,
+              0.227,
+              0.264,
+              0.301,
+              0.325,
+              0.374,
+              0.419,
+              0.437,
+              0.443,
+              0.449,
+              0.473,
+              0.479,
+              0.485,
+              0.503,
+              0.527,
+              0.559,
+              0.577,
+              0.649,
+              0.667,
+              0.685,
+              0.704,
+              0.722,
+              0.776,
+              0.812,
+              0.83,
+              0.848,
+              0.921
+            ],
+            [
+              0.054,
+              0.091,
+              0.128,
+              0.165,
+              0.275,
+              0.349,
+              0.386,
+              0.46,
+              0.533,
+              0.598,
+              0.626,
+              0.655,
+              0.74,
+              0.768,
+              0.796,
+              0.881,
+              0.91
+            ],
+            [
+              0.04,
+              0.071,
+              0.092,
+              0.135,
+              0.261,
+              0.274,
+              0.312,
+              0.325,
+              0.337,
+              0.35,
+              0.388,
+              0.414,
+              0.452,
+              0.516,
+              0.597,
+              0.605,
+              0.621,
+              0.629,
+              0.654,
+              0.662,
+              0.678,
+              0.686,
+              0.711,
+              0.747,
+              0.766,
+              0.825,
+              0.903
+            ],
+            [
+              0.053,
+              0.072,
+              0.15,
+              0.169,
+              0.227,
+              0.247,
+              0.266,
+              0.285,
+              0.344,
+              0.363,
+              0.382,
+              0.402,
+              0.421,
+              0.44,
+              0.479,
+              0.499,
+              0.604,
+              0.621,
+              0.673,
+              0.69,
+              0.759,
+              0.776,
+              0.793,
+              0.845
+            ],
+            [
+              0.051,
+              0.074,
+              0.096,
+              0.14,
+              0.163,
+              0.185,
+              0.229,
+              0.274,
+              0.318,
+              0.455,
+              0.474,
+              0.493,
+              0.512,
+              0.531,
+              0.55,
+              0.607,
+              0.626,
+              0.664,
+              0.683,
+              0.721,
+              0.759,
+              0.778,
+              0.816,
+              0.834,
+              0.872
+            ],
+            [
+              0.041,
+              0.098,
+              0.141,
+              0.17,
+              0.184,
+              0.227,
+              0.278,
+              0.325,
+              0.34,
+              0.432,
+              0.444,
+              0.457,
+              0.482,
+              0.507,
+              0.519,
+              0.544,
+              0.556,
+              0.581,
+              0.606,
+              0.631,
+              0.667,
+              0.707,
+              0.727,
+              0.767,
+              0.787,
+              0.827,
+              0.867,
+              0.887,
+              0.927,
+              0.947
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-17-02",
+      "category": "business",
+      "region": {
+        "country": "KR",
+        "city": "Seoul",
+        "lat": 37.57,
+        "lng": 126.98
+      },
+      "headline": {
+        "en": "Asiana Airlines Ends Operations After 38 Years as Korean Air Launches Its Merged Airline",
+        "ko": "아시아나항공, 38년 만에 마지막 비행… 대한항공 통합 항공사 출범",
+        "fr": "Asiana Airlines cesse ses activités après 38 ans : Korean Air lance la compagnie fusionnée"
+      },
+      "hook": {
+        "en": "What happens when two rival airlines merge into one?",
+        "ko": "라이벌 항공사 두 곳이 하나로 합쳐지면 어떻게 될까요?",
+        "fr": "Que se passe-t-il quand deux compagnies aériennes rivales n'en forment plus qu'une ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Asiana Airlines has flown its final flight.",
+            "Korean Air has taken it over and now runs one big airline.",
+            "Some people worry that tickets could get more expensive."
+          ],
+          "easy_ko": [
+            "아시아나항공이 마지막 비행을 마쳤어요.",
+            "대한항공이 이를 인수해 이제 하나의 큰 항공사가 됐어요.",
+            "일부는 항공권이 비싸질까 걱정해요."
+          ],
+          "normal": [
+            "On Thursday, Korean Air launched its integrated airline after absorbing Asiana Airlines, which ceased operations after 38 years.",
+            "The merger came six years after Korean Air announced its plan to acquire its longtime rival in November 2020.",
+            "The combined carrier is now South Korea's only full-service airline, with about 230 aircraft, around 28,000 employees and estimated annual revenue of roughly 23 trillion won.",
+            "To win regulatory approval at home and abroad, Korean Air gave up traffic rights on four overlapping European routes and sold Asiana's cargo business.",
+            "Asiana's chief executive, Song Bo-young, has been chosen to lead the combined company.",
+            "One of Asiana's final flights, from Tokyo's Haneda Airport, landed at Seoul's Gimpo Airport on Wednesday night, where union members greeted the crew with bouquets.",
+            "Challenges remain, including differences in corporate culture, and there are concerns that Korean Air's bigger market share could limit choice and raise fares."
+          ],
+          "normal_ko": [
+            "목요일 대한항공은 38년 만에 운항을 멈춘 아시아나항공을 흡수해 통합 항공사를 출범시켰습니다.",
+            "이번 합병은 대한항공이 오랜 라이벌을 인수하겠다고 발표한 2020년 11월로부터 6년 만입니다.",
+            "통합 항공사는 이제 한국 유일의 대형 항공사로, 항공기 약 230대와 직원 약 2만 8,000명, 추정 연매출 약 23조 원 규모입니다.",
+            "국내외 규제 당국의 승인을 받기 위해 대한항공은 겹치는 유럽 4개 노선의 운수권을 넘겼고 아시아나의 화물 사업도 팔았습니다.",
+            "아시아나의 송보영 대표가 통합 항공사를 이끌도록 낙점됐습니다.",
+            "아시아나의 마지막 비행 가운데 하나인 도쿄 하네다발 항공편이 수요일 밤 서울 김포공항에 도착했고, 노조원들이 꽃다발로 승무원들을 맞았습니다.",
+            "기업 문화 차이 같은 과제가 남아 있고, 대한항공의 시장 점유율이 커져 선택지가 줄고 운임이 오르지 않을까 하는 우려도 있습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Asiana Airlines a effectué son dernier vol.",
+            "Korean Air l'a absorbée et exploite maintenant une seule grande compagnie.",
+            "Certains craignent que les billets deviennent plus chers."
+          ],
+          "normal": [
+            "Jeudi, Korean Air a lancé sa compagnie intégrée après avoir absorbé Asiana Airlines, qui a cessé ses activités après 38 ans.",
+            "La fusion intervient six ans après l'annonce, en novembre 2020, du projet de Korean Air de racheter sa rivale de longue date.",
+            "La compagnie issue de la fusion est désormais la seule compagnie classique de Corée du Sud, avec environ 230 avions, quelque 28 000 salariés et un chiffre d'affaires annuel estimé à environ 23 000 milliards de wons.",
+            "Pour obtenir l'aval des autorités au pays comme à l'étranger, Korean Air a cédé des droits de trafic sur quatre routes européennes qui se chevauchaient et vendu l'activité cargo d'Asiana.",
+            "La direction de la nouvelle entité a été confiée à Song Bo-young, jusqu'ici à la tête d'Asiana.",
+            "Un des derniers vols d'Asiana, venu de l'aéroport de Haneda à Tokyo, a atterri à Gimpo, à Séoul, mercredi soir, où des syndicalistes ont accueilli l'équipage avec des bouquets.",
+            "Des défis demeurent, comme les différences de culture d'entreprise, et certains craignent que la part de marché accrue de Korean Air limite le choix et fasse monter les prix."
+          ],
+          "normal_ko": [
+            "목요일 대한항공은 38년 만에 운항을 멈춘 아시아나항공을 흡수해 통합 항공사를 출범시켰습니다.",
+            "이번 합병은 대한항공이 오랜 라이벌을 인수하겠다고 발표한 2020년 11월로부터 6년 만입니다.",
+            "통합 항공사는 이제 한국 유일의 대형 항공사로, 항공기 약 230대와 직원 약 2만 8,000명, 추정 연매출 약 23조 원 규모입니다.",
+            "국내외 규제 당국의 승인을 받기 위해 대한항공은 겹치는 유럽 4개 노선의 운수권을 넘겼고 아시아나의 화물 사업도 팔았습니다.",
+            "아시아나의 송보영 대표가 통합 항공사를 이끌도록 낙점됐습니다.",
+            "아시아나의 마지막 비행 가운데 하나인 도쿄 하네다발 항공편이 수요일 밤 서울 김포공항에 도착했고, 노조원들이 꽃다발로 승무원들을 맞았습니다.",
+            "기업 문화 차이 같은 과제가 남아 있고, 대한항공의 시장 점유율이 커져 선택지가 줄고 운임이 오르지 않을까 하는 우려도 있습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "대한항공이 2024년 12월 아시아나항공 지분 63.9%를 약 1조 5,000억 원에 사들이면서 합병이 본격화됐고, 이번에 통합 항공사가 정식 출범했어요. 한국의 대형 항공사(풀서비스 캐리어)가 두 곳에서 한 곳으로 줄어든 거예요. 두 회사의 마일리지와 운영을 합치는 일이 계속 진행되고 있어서, 이용자는 앞으로 마일리지 통합이나 운임 변화를 지켜볼 필요가 있어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "integrated",
+          "pos": "adjective",
+          "ko": "통합된",
+          "example": "The integrated airline launched on Thursday.",
+          "example_ko": "통합 항공사가 목요일에 출범했어요.",
+          "note_ko": "동사 integrate, 명사 integration."
+        },
+        {
+          "lang": "en",
+          "word": "cease",
+          "pos": "verb",
+          "ko": "중단하다, 끝나다",
+          "example": "Asiana ceased operations.",
+          "example_ko": "아시아나는 운항을 중단했어요.",
+          "note_ko": "cease operations = 영업을 종료하다. 비슷한 말 stop, end(격식체)."
+        },
+        {
+          "lang": "en",
+          "word": "acquire",
+          "pos": "verb",
+          "ko": "인수하다, 획득하다",
+          "example": "Korean Air plans to acquire its rival.",
+          "example_ko": "대한항공은 라이벌을 인수할 계획이에요.",
+          "note_ko": "명사 acquisition(인수). 기업 인수에서 자주 나와요."
+        },
+        {
+          "lang": "en",
+          "word": "rival",
+          "pos": "noun",
+          "ko": "라이벌, 경쟁자",
+          "example": "Asiana was a longtime rival.",
+          "example_ko": "아시아나는 오랜 라이벌이었어요.",
+          "note_ko": "형용사로도 써요(a rival firm). 비슷한 말 competitor."
+        },
+        {
+          "lang": "en",
+          "word": "full-service",
+          "pos": "adjective",
+          "ko": "(기내식 등을 제공하는) 대형 항공사의",
+          "example": "It is the only full-service carrier.",
+          "example_ko": "그곳은 유일한 대형 항공사예요.",
+          "note_ko": "반대는 low-cost carrier(저비용항공사)."
+        },
+        {
+          "lang": "en",
+          "word": "revenue",
+          "pos": "noun",
+          "ko": "매출, 수입",
+          "example": "Annual revenue is about 23 trillion won.",
+          "example_ko": "연매출은 약 23조 원이에요.",
+          "note_ko": "profit(이익)과 달라요: revenue는 비용을 빼기 전 총수입."
+        },
+        {
+          "lang": "en",
+          "word": "regulatory",
+          "pos": "adjective",
+          "ko": "규제의, 규제 당국의",
+          "example": "They needed regulatory approval.",
+          "example_ko": "그들은 규제 당국의 승인이 필요했어요.",
+          "note_ko": "regulator = 규제 당국, regulation = 규제."
+        },
+        {
+          "lang": "en",
+          "word": "overlapping",
+          "pos": "adjective",
+          "ko": "겹치는",
+          "example": "They gave up overlapping routes.",
+          "example_ko": "그들은 겹치는 노선을 내놨어요.",
+          "note_ko": "동사 overlap. 합병 심사에서 자주 나오는 말."
+        },
+        {
+          "lang": "en",
+          "word": "cargo",
+          "pos": "noun",
+          "ko": "화물",
+          "example": "The cargo business was sold.",
+          "example_ko": "화물 사업이 매각됐어요.",
+          "note_ko": "배·비행기의 화물. 육상 화물은 freight도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "union",
+          "pos": "noun",
+          "ko": "노동조합",
+          "example": "Union members greeted the crew.",
+          "example_ko": "노조원들이 승무원들을 맞았어요.",
+          "note_ko": "labour union / trade union. '연합, 결합'이라는 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "bouquet",
+          "pos": "noun",
+          "ko": "꽃다발",
+          "example": "They presented bouquets to the crew.",
+          "example_ko": "그들은 승무원들에게 꽃다발을 건넸어요.",
+          "note_ko": "발음 [부케이]. 결혼식 부케와 같은 말."
+        },
+        {
+          "lang": "en",
+          "word": "corporate culture",
+          "pos": "noun",
+          "ko": "기업 문화",
+          "example": "The two firms have different corporate cultures.",
+          "example_ko": "두 회사는 기업 문화가 달라요.",
+          "note_ko": "합병 기사에서 흔한 어려움으로 등장해요."
+        },
+        {
+          "lang": "en",
+          "word": "fare",
+          "pos": "noun",
+          "ko": "(교통) 운임, 요금",
+          "example": "Higher fares worry passengers.",
+          "example_ko": "높아진 운임이 승객들을 걱정시켜요.",
+          "note_ko": "price보다 교통 요금에만 써요(bus fare, airfare)."
+        },
+        {
+          "lang": "fr",
+          "word": "intégré",
+          "pos": "adjectif",
+          "ko": "통합된",
+          "example": "La compagnie intégrée a été lancée jeudi.",
+          "example_ko": "통합 항공사가 목요일에 출범했어요.",
+          "note_ko": "동사 intégrer."
+        },
+        {
+          "lang": "fr",
+          "word": "cesser",
+          "pos": "verbe",
+          "ko": "중단하다",
+          "example": "Asiana a cessé ses activités.",
+          "example_ko": "아시아나는 영업을 중단했어요.",
+          "note_ko": "cesser de + 동사원형 = ~하기를 그만두다."
+        },
+        {
+          "lang": "fr",
+          "word": "racheter",
+          "pos": "verbe",
+          "ko": "인수하다",
+          "example": "Korean Air a voulu racheter sa rivale.",
+          "example_ko": "대한항공은 라이벌을 인수하려 했어요.",
+          "note_ko": "원래 '다시 사다'. 기업 인수에서 자주 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "un rival / une rivale",
+          "pos": "nom",
+          "ko": "라이벌",
+          "example": "Une rivale de longue date.",
+          "example_ko": "오랜 라이벌.",
+          "note_ko": "비슷한 말 un concurrent."
+        },
+        {
+          "lang": "fr",
+          "word": "une compagnie classique",
+          "pos": "nom féminin",
+          "ko": "대형(풀서비스) 항공사",
+          "example": "La seule compagnie classique du pays.",
+          "example_ko": "나라에 하나뿐인 대형 항공사.",
+          "note_ko": "반대는 une compagnie à bas coûts(저비용항공사)."
+        },
+        {
+          "lang": "fr",
+          "word": "un chiffre d'affaires",
+          "pos": "nom masculin",
+          "ko": "매출",
+          "example": "Le chiffre d'affaires dépasse 23 000 milliards de wons.",
+          "example_ko": "매출이 23조 원을 넘어요.",
+          "note_ko": "줄여서 le CA. 이익은 le bénéfice."
+        },
+        {
+          "lang": "fr",
+          "word": "réglementaire",
+          "pos": "adjectif",
+          "ko": "규제의",
+          "example": "Une autorisation réglementaire.",
+          "example_ko": "규제 당국의 승인.",
+          "note_ko": "명사 la réglementation."
+        },
+        {
+          "lang": "fr",
+          "word": "se chevaucher",
+          "pos": "verbe pronominal",
+          "ko": "겹치다",
+          "example": "Les routes se chevauchaient.",
+          "example_ko": "노선들이 겹쳤어요.",
+          "note_ko": "chevaucher = 말을 타다에서 온 말."
+        },
+        {
+          "lang": "fr",
+          "word": "le fret",
+          "pos": "nom masculin",
+          "ko": "화물",
+          "example": "L'activité fret a été vendue.",
+          "example_ko": "화물 사업이 매각됐어요.",
+          "note_ko": "항공·해상 화물 모두 le fret."
+        },
+        {
+          "lang": "fr",
+          "word": "un syndicat",
+          "pos": "nom masculin",
+          "ko": "노동조합",
+          "example": "Les syndicats ont accueilli l'équipage.",
+          "example_ko": "노조가 승무원들을 맞았어요.",
+          "note_ko": "syndicaliste = 노조원."
+        },
+        {
+          "lang": "fr",
+          "word": "un bouquet",
+          "pos": "nom masculin",
+          "ko": "꽃다발",
+          "example": "Un bouquet de fleurs.",
+          "example_ko": "꽃다발.",
+          "note_ko": "영어 bouquet의 어원이 프랑스어예요."
+        },
+        {
+          "lang": "fr",
+          "word": "la culture d'entreprise",
+          "pos": "nom féminin",
+          "ko": "기업 문화",
+          "example": "La culture d'entreprise diffère.",
+          "example_ko": "기업 문화가 달라요.",
+          "note_ko": "합병 후 통합 과제의 단골."
+        },
+        {
+          "lang": "fr",
+          "word": "un tarif",
+          "pos": "nom masculin",
+          "ko": "요금",
+          "example": "Les tarifs pourraient augmenter.",
+          "example_ko": "요금이 오를 수 있어요.",
+          "note_ko": "un billet = 표, le prix du billet = 항공권 값."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'cease operations' means to…",
+          "choices": [
+            "stop working as a business",
+            "start a new business",
+            "grow bigger"
+          ],
+          "answer": 0,
+          "explain_ko": "cease operations = 영업을 종료하다."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « syndicat » est…",
+          "choices": [
+            "une organisation de travailleurs",
+            "une compagnie aérienne",
+            "un type d'avion"
+          ],
+          "answer": 0,
+          "explain_ko": "syndicat = 노동조합."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yonhap News Agency",
+          "url": "https://m-en.yna.co.kr/view/AEN20261216002551320",
+          "accessed": "2026-12-18"
+        },
+        {
+          "name": "NHK World-Japan",
+          "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-18",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-17/78069352b4519b4c.mp3",
+            "2026-12-17/8c9bda5c37d74c58.mp3",
+            "2026-12-17/f161946bbc8e3901.mp3"
+          ],
+          "normal": [
+            "2026-12-17/50f01540b61bc24c.mp3",
+            "2026-12-17/002865d3175d1e4b.mp3",
+            "2026-12-17/8ce3fb67134639cd.mp3",
+            "2026-12-17/5a7c48a8525b8892.mp3",
+            "2026-12-17/a229f667b8d4a7a4.mp3",
+            "2026-12-17/9bb98df20acabaf2.mp3",
+            "2026-12-17/c14b1369eab7fe9e.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-17/3652508146beab36.mp3",
+            "2026-12-17/765e46739da359c1.mp3",
+            "2026-12-17/af71cc7058f38130.mp3"
+          ],
+          "normal": [
+            "2026-12-17/2e0e42f9a5487ed4.mp3",
+            "2026-12-17/e1f4ec4da7080c3e.mp3",
+            "2026-12-17/5ab71c40e038e119.mp3",
+            "2026-12-17/ed410e300a0ad131.mp3",
+            "2026-12-17/04487da63e939730.mp3",
+            "2026-12-17/b3b64a63792fba7b.mp3",
+            "2026-12-17/b3cefe48330b3013.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-17/5ebf982f42cc8ef2.mp3",
+          "2026-12-17/ea6938cbd9ac4038.mp3",
+          "2026-12-17/f88d022eaa148b7a.mp3",
+          "2026-12-17/23bb450e50bd08e5.mp3",
+          "2026-12-17/f36e22ec0b07e25a.mp3",
+          "2026-12-17/1cab7f11494c58eb.mp3",
+          "2026-12-17/8bbf8c54dd58b42c.mp3",
+          "2026-12-17/23075f6a5dc8b00a.mp3",
+          "2026-12-17/4d406dda65182574.mp3",
+          "2026-12-17/24d8a856574f7521.mp3",
+          "2026-12-17/08d66fd550f7394d.mp3",
+          "2026-12-17/86e6103f297bf581.mp3",
+          "2026-12-17/88d5ea43cd8477d6.mp3",
+          "2026-12-17/b9f3b32f850ac64a.mp3",
+          "2026-12-17/64fb0c74ad20c8ed.mp3",
+          "2026-12-17/2283e7591a7f6fcb.mp3",
+          "2026-12-17/987eb52895ad39aa.mp3",
+          "2026-12-17/912081e9afdce021.mp3",
+          "2026-12-17/e12db097c3e1b338.mp3",
+          "2026-12-17/7931a5c93e44bd2d.mp3",
+          "2026-12-17/5b24fb9b5b7e665e.mp3",
+          "2026-12-17/0dbd5f6b2671a3f7.mp3",
+          "2026-12-17/3dacaf38a48c11ab.mp3",
+          "2026-12-17/c8b51f8b45594b28.mp3",
+          "2026-12-17/e5648877c34f47d7.mp3",
+          "2026-12-17/828acf75fc722200.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.273,
+              0.455,
+              0.545,
+              0.636,
+              0.727,
+              0.909
+            ],
+            [
+              0.112,
+              0.217,
+              0.269,
+              0.321,
+              0.426,
+              0.478,
+              0.583,
+              0.635,
+              0.687,
+              0.739,
+              0.792,
+              0.844
+            ],
+            [
+              0,
+              0.072,
+              0.145,
+              0.289,
+              0.362,
+              0.506,
+              0.578,
+              0.651,
+              0.723
+            ]
+          ],
+          "normal": [
+            [
+              0.054,
+              0.079,
+              0.17,
+              0.219,
+              0.244,
+              0.269,
+              0.294,
+              0.369,
+              0.419,
+              0.469,
+              0.544,
+              0.618,
+              0.711,
+              0.735,
+              0.759,
+              0.855,
+              0.903,
+              0.951
+            ],
+            [
+              0,
+              0.033,
+              0.098,
+              0.13,
+              0.163,
+              0.196,
+              0.261,
+              0.326,
+              0.359,
+              0.424,
+              0.456,
+              0.489,
+              0.522,
+              0.587,
+              0.62,
+              0.685,
+              0.75,
+              0.783,
+              0.88
+            ],
+            [
+              0.055,
+              0.072,
+              0.108,
+              0.143,
+              0.161,
+              0.179,
+              0.196,
+              0.232,
+              0.267,
+              0.32,
+              0.388,
+              0.406,
+              0.443,
+              0.48,
+              0.537,
+              0.572,
+              0.642,
+              0.677,
+              0.694,
+              0.747,
+              0.782,
+              0.834,
+              0.852,
+              0.887,
+              0.922,
+              0.957
+            ],
+            [
+              0,
+              0.018,
+              0.036,
+              0.127,
+              0.182,
+              0.2,
+              0.218,
+              0.236,
+              0.315,
+              0.364,
+              0.388,
+              0.413,
+              0.437,
+              0.486,
+              0.51,
+              0.535,
+              0.559,
+              0.657,
+              0.731,
+              0.755,
+              0.78,
+              0.804,
+              0.878,
+              0.927
+            ],
+            [
+              0,
+              0.143,
+              0.191,
+              0.382,
+              0.43,
+              0.55,
+              0.587,
+              0.625,
+              0.7,
+              0.737,
+              0.775,
+              0.812,
+              0.887
+            ],
+            [
+              0,
+              0.023,
+              0.046,
+              0.115,
+              0.162,
+              0.185,
+              0.208,
+              0.254,
+              0.323,
+              0.411,
+              0.433,
+              0.456,
+              0.479,
+              0.524,
+              0.569,
+              0.591,
+              0.659,
+              0.729,
+              0.753,
+              0.803,
+              0.852,
+              0.877,
+              0.901,
+              0.926,
+              0.951
+            ],
+            [
+              0,
+              0.06,
+              0.166,
+              0.225,
+              0.284,
+              0.304,
+              0.363,
+              0.465,
+              0.49,
+              0.516,
+              0.541,
+              0.592,
+              0.618,
+              0.669,
+              0.694,
+              0.745,
+              0.796,
+              0.822,
+              0.847,
+              0.898,
+              0.924,
+              0.949,
+              0.975
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.203,
+              0.358,
+              0.462,
+              0.514,
+              0.669,
+              0.721,
+              0.825
+            ],
+            [
+              0.083,
+              0.171,
+              0.215,
+              0.259,
+              0.391,
+              0.435,
+              0.523,
+              0.655,
+              0.699,
+              0.743,
+              0.788
+            ],
+            [
+              0.222,
+              0.342,
+              0.403,
+              0.463,
+              0.523,
+              0.644,
+              0.765,
+              0.825
+            ]
+          ],
+          "normal": [
+            [
+              0.077,
+              0.172,
+              0.211,
+              0.23,
+              0.249,
+              0.287,
+              0.306,
+              0.364,
+              0.421,
+              0.459,
+              0.497,
+              0.555,
+              0.612,
+              0.665,
+              0.683,
+              0.701,
+              0.736,
+              0.753,
+              0.824,
+              0.859,
+              0.894
+            ],
+            [
+              0.059,
+              0.082,
+              0.13,
+              0.201,
+              0.224,
+              0.248,
+              0.295,
+              0.366,
+              0.393,
+              0.446,
+              0.589,
+              0.61,
+              0.652,
+              0.673,
+              0.714,
+              0.735,
+              0.756,
+              0.819,
+              0.84,
+              0.882,
+              0.903,
+              0.945
+            ],
+            [
+              0.024,
+              0.036,
+              0.072,
+              0.097,
+              0.109,
+              0.121,
+              0.146,
+              0.158,
+              0.194,
+              0.207,
+              0.219,
+              0.255,
+              0.292,
+              0.304,
+              0.329,
+              0.341,
+              0.377,
+              0.406,
+              0.45,
+              0.479,
+              0.532,
+              0.561,
+              0.589,
+              0.618,
+              0.661,
+              0.675,
+              0.69,
+              0.704,
+              0.733,
+              0.761,
+              0.804,
+              0.818,
+              0.861,
+              0.89,
+              0.919,
+              0.947,
+              0.962
+            ],
+            [
+              0.05,
+              0.066,
+              0.115,
+              0.148,
+              0.164,
+              0.229,
+              0.245,
+              0.262,
+              0.278,
+              0.294,
+              0.396,
+              0.43,
+              0.448,
+              0.465,
+              0.499,
+              0.516,
+              0.534,
+              0.551,
+              0.585,
+              0.603,
+              0.62,
+              0.637,
+              0.689,
+              0.706,
+              0.723,
+              0.775,
+              0.792,
+              0.826,
+              0.895,
+              0.93
+            ],
+            [
+              0.094,
+              0.119,
+              0.192,
+              0.216,
+              0.241,
+              0.289,
+              0.363,
+              0.387,
+              0.436,
+              0.485,
+              0.509,
+              0.533,
+              0.647,
+              0.724,
+              0.75,
+              0.776,
+              0.801
+            ],
+            [
+              0.023,
+              0.039,
+              0.055,
+              0.088,
+              0.104,
+              0.178,
+              0.207,
+              0.222,
+              0.266,
+              0.281,
+              0.326,
+              0.34,
+              0.403,
+              0.415,
+              0.449,
+              0.461,
+              0.484,
+              0.496,
+              0.527,
+              0.565,
+              0.594,
+              0.616,
+              0.637,
+              0.724,
+              0.745,
+              0.81,
+              0.875,
+              0.918,
+              0.94
+            ],
+            [
+              0.066,
+              0.083,
+              0.117,
+              0.208,
+              0.226,
+              0.244,
+              0.297,
+              0.315,
+              0.351,
+              0.449,
+              0.47,
+              0.51,
+              0.53,
+              0.551,
+              0.571,
+              0.591,
+              0.611,
+              0.652,
+              0.692,
+              0.713,
+              0.753,
+              0.773,
+              0.814,
+              0.834,
+              0.854,
+              0.874,
+              0.895,
+              0.935,
+              0.955
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-17-03",
+      "category": "technology",
+      "region": {
+        "country": "BE",
+        "city": "Brussels",
+        "lat": 50.85,
+        "lng": 4.35
+      },
+      "headline": {
+        "en": "EU Fines TikTok a Record €1.9 Billion Over 'Addictive' Design",
+        "ko": "EU, 틱톡에 사상 최대 19억 유로 과징금… \"슬롯머신 같은 중독적 설계\"",
+        "fr": "L'UE inflige à TikTok une amende record de 1,9 milliard d'euros pour son design « addictif »"
+      },
+      "hook": {
+        "en": "Should an app be fined for being too hard to put down?",
+        "ko": "내려놓기가 너무 어렵다는 이유로 앱에 벌금을 물릴 수 있을까요?",
+        "fr": "Une application peut-elle être sanctionnée parce qu'elle est trop difficile à lâcher ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The EU has fined TikTok a record €1.9 billion.",
+            "It says the app is designed to be addictive.",
+            "TikTok disagrees and will appeal."
+          ],
+          "easy_ko": [
+            "EU가 틱톡에 사상 최대인 19억 유로의 과징금을 물렸어요.",
+            "앱이 중독되도록 설계됐다는 이유예요.",
+            "틱톡은 동의하지 않고 이의를 제기할 거예요."
+          ],
+          "normal": [
+            "On Thursday, the European Commission fined TikTok €1.9 billion, the biggest penalty it has ever issued under its Digital Services Act.",
+            "The Commission said the Chinese-owned app failed to deal with the risks of its addictive design for its 189 million users in the EU, especially minors.",
+            "Features such as autoplay and highly personalised feeds, it said, make it extremely hard for users to disengage.",
+            "Henna Virkkunen, the EU commissioner for technology, said the app 'functions like a slot machine, that even minors can access 24/7'.",
+            "TikTok has until May 2027 to present an action plan, and the EU says it must change its design, for example by disabling infinite scroll and adding screen-time breaks.",
+            "TikTok said it strongly disagrees, called the decision political and not based on objective evidence, and said it will appeal.",
+            "It also faces separate EU investigations into its recommendation algorithm and its handling of children's privacy."
+          ],
+          "normal_ko": [
+            "목요일 유럽연합 집행위원회는 디지털서비스법(DSA)에 따라 지금까지 내린 가장 큰 과징금인 19억 유로를 틱톡에 부과했습니다.",
+            "집행위는 중국 기업 소유의 이 앱이 EU 이용자 1억 8,900만 명, 특히 청소년에게 미치는 중독적 설계의 위험을 제대로 다루지 않았다고 밝혔습니다.",
+            "자동 재생과 고도로 개인화된 피드 같은 기능 때문에 이용자가 앱에서 빠져나오기가 극도로 어렵다는 겁니다.",
+            "EU 기술 담당 집행위원 헤나 비르쿠넨은 이 앱이 '미성년자도 하루 24시간 접근할 수 있는 슬롯머신처럼 작동한다'고 말했습니다.",
+            "틱톡은 2027년 5월까지 실행 계획을 내야 하고, EU는 무한 스크롤을 끄고 사용 시간 휴식을 넣는 등 설계를 바꿔야 한다고 밝혔습니다.",
+            "틱톡은 강하게 반대한다며, 이번 결정이 객관적 증거가 아니라 정치적 이유에 따른 것이라고 말하고 이의를 제기하겠다고 했습니다.",
+            "틱톡은 추천 알고리즘과 아동 개인정보 처리를 둘러싼 별도의 EU 조사도 받고 있습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "L'UE a infligé à TikTok une amende record de 1,9 milliard d'euros.",
+            "Elle estime que l'application est conçue pour rendre accro.",
+            "TikTok n'est pas d'accord et fera appel."
+          ],
+          "normal": [
+            "Jeudi, la Commission européenne a infligé à TikTok une amende de 1,9 milliard d'euros, la plus lourde jamais prononcée au titre de son règlement sur les services numériques.",
+            "La Commission affirme que l'application, détenue par un groupe chinois, n'a pas traité les risques de son design addictif pour ses 189 millions d'utilisateurs dans l'UE, en particulier les mineurs.",
+            "Selon elle, des fonctions comme la lecture automatique et les fils très personnalisés rendent extrêmement difficile de décrocher.",
+            "Henna Virkkunen, commissaire européenne chargée de la technologie, a déclaré que l'application « fonctionne comme une machine à sous, accessible même aux mineurs 24 heures sur 24 ».",
+            "TikTok a jusqu'en mai 2027 pour présenter un plan d'action, et l'UE exige qu'elle change son design, par exemple en désactivant le défilement infini et en ajoutant des pauses.",
+            "TikTok se dit fortement en désaccord, juge la décision politique et non fondée sur des preuves objectives, et annonce un appel.",
+            "Elle fait aussi l'objet d'enquêtes distinctes de l'UE sur son algorithme de recommandation et sur la protection de la vie privée des enfants."
+          ],
+          "normal_ko": [
+            "목요일 유럽연합 집행위원회는 디지털서비스법(DSA)에 따라 지금까지 내린 가장 큰 과징금인 19억 유로를 틱톡에 부과했습니다.",
+            "집행위는 중국 기업 소유의 이 앱이 EU 이용자 1억 8,900만 명, 특히 청소년에게 미치는 중독적 설계의 위험을 제대로 다루지 않았다고 밝혔습니다.",
+            "자동 재생과 고도로 개인화된 피드 같은 기능 때문에 이용자가 앱에서 빠져나오기가 극도로 어렵다는 겁니다.",
+            "EU 기술 담당 집행위원 헤나 비르쿠넨은 이 앱이 '미성년자도 하루 24시간 접근할 수 있는 슬롯머신처럼 작동한다'고 말했습니다.",
+            "틱톡은 2027년 5월까지 실행 계획을 내야 하고, EU는 무한 스크롤을 끄고 사용 시간 휴식을 넣는 등 설계를 바꿔야 한다고 밝혔습니다.",
+            "틱톡은 강하게 반대한다며, 이번 결정이 객관적 증거가 아니라 정치적 이유에 따른 것이라고 말하고 이의를 제기하겠다고 했습니다.",
+            "틱톡은 추천 알고리즘과 아동 개인정보 처리를 둘러싼 별도의 EU 조사도 받고 있습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "디지털서비스법(DSA)은 EU가 큰 온라인 플랫폼에 이용자 보호 의무를 지우는 법이에요. 위험을 평가하고 줄이지 않으면 큰 과징금을 물릴 수 있어요. '무한 스크롤'은 끝없이 내려 볼 수 있는 화면, '자동 재생'은 영상이 저절로 이어서 나오는 기능이에요. 이번 결정은 청소년만이 아니라 성인 이용자의 과다 사용까지 플랫폼 설계의 문제로 본 점이 눈에 띄어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "fine",
+          "pos": "verb",
+          "ko": "벌금·과징금을 물리다",
+          "example": "The EU fined TikTok.",
+          "example_ko": "EU가 틱톡에 과징금을 물렸어요.",
+          "note_ko": "명사로도 써요(a heavy fine). '괜찮은'이라는 형용사 fine과 다른 단어처럼 느껴져요."
+        },
+        {
+          "lang": "en",
+          "word": "penalty",
+          "pos": "noun",
+          "ko": "처벌, 과징금",
+          "example": "It is the biggest penalty so far.",
+          "example_ko": "지금까지 가장 큰 과징금이에요.",
+          "note_ko": "penalty payment(과태료), penalty kick(페널티킥)."
+        },
+        {
+          "lang": "en",
+          "word": "addictive",
+          "pos": "adjective",
+          "ko": "중독성이 있는",
+          "example": "The design is addictive.",
+          "example_ko": "그 설계는 중독성이 있어요.",
+          "note_ko": "명사 addiction, 사람은 addict."
+        },
+        {
+          "lang": "en",
+          "word": "minor",
+          "pos": "noun",
+          "ko": "미성년자",
+          "example": "Even minors can access it.",
+          "example_ko": "미성년자도 접근할 수 있어요.",
+          "note_ko": "형용사로는 '작은, 사소한'. 반대 major."
+        },
+        {
+          "lang": "en",
+          "word": "autoplay",
+          "pos": "noun",
+          "ko": "자동 재생",
+          "example": "Autoplay keeps the next video coming.",
+          "example_ko": "자동 재생은 다음 영상을 계속 틀어요.",
+          "note_ko": "auto(자동) + play."
+        },
+        {
+          "lang": "en",
+          "word": "personalised",
+          "pos": "adjective",
+          "ko": "개인 맞춤형의",
+          "example": "Feeds are highly personalised.",
+          "example_ko": "피드는 매우 개인 맞춤형이에요.",
+          "note_ko": "미국식 철자 personalized. 동사 personalise."
+        },
+        {
+          "lang": "en",
+          "word": "disengage",
+          "pos": "verb",
+          "ko": "빠져나오다, 손을 떼다",
+          "example": "It is hard to disengage.",
+          "example_ko": "빠져나오기가 어려워요.",
+          "note_ko": "engage(몰두하다)의 반대. 명사 disengagement."
+        },
+        {
+          "lang": "en",
+          "word": "slot machine",
+          "pos": "noun",
+          "ko": "슬롯머신",
+          "example": "It functions like a slot machine.",
+          "example_ko": "그것은 슬롯머신처럼 작동해요.",
+          "note_ko": "중독적인 보상 구조를 비유할 때 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "infinite scroll",
+          "pos": "noun",
+          "ko": "무한 스크롤",
+          "example": "The EU wants infinite scroll turned off.",
+          "example_ko": "EU는 무한 스크롤을 끄라고 해요.",
+          "note_ko": "끝없이 아래로 내려도 새 글이 계속 나오는 화면 방식."
+        },
+        {
+          "lang": "en",
+          "word": "safeguard",
+          "pos": "noun",
+          "ko": "보호 장치",
+          "example": "TikTok must add effective safeguards.",
+          "example_ko": "틱톡은 실효성 있는 보호 장치를 넣어야 해요.",
+          "note_ko": "동사로도 써요(safeguard children)."
+        },
+        {
+          "lang": "en",
+          "word": "appeal",
+          "pos": "verb",
+          "ko": "이의를 제기하다, 항소하다",
+          "example": "TikTok will appeal the decision.",
+          "example_ko": "틱톡은 그 결정에 이의를 제기할 거예요.",
+          "note_ko": "appeal against/to. 명사로도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "objective",
+          "pos": "adjective",
+          "ko": "객관적인",
+          "example": "It says the decision lacks objective evidence.",
+          "example_ko": "결정에 객관적 증거가 없다고 주장해요.",
+          "note_ko": "반대는 subjective. 명사로는 '목표'."
+        },
+        {
+          "lang": "en",
+          "word": "recommendation algorithm",
+          "pos": "noun",
+          "ko": "추천 알고리즘",
+          "example": "The EU is probing the recommendation algorithm.",
+          "example_ko": "EU는 추천 알고리즘을 조사하고 있어요.",
+          "note_ko": "무엇을 보여 줄지 정하는 규칙. probe = 조사하다."
+        },
+        {
+          "lang": "fr",
+          "word": "infliger une amende",
+          "pos": "locution verbale",
+          "ko": "과징금을 물리다",
+          "example": "L'UE a infligé une amende à TikTok.",
+          "example_ko": "EU가 틱톡에 과징금을 물렸어요.",
+          "note_ko": "infliger = (벌 등을) 주다."
+        },
+        {
+          "lang": "fr",
+          "word": "une sanction",
+          "pos": "nom féminin",
+          "ko": "제재, 처벌",
+          "example": "La plus lourde sanction à ce jour.",
+          "example_ko": "지금까지 가장 무거운 제재.",
+          "note_ko": "동사 sanctionner."
+        },
+        {
+          "lang": "fr",
+          "word": "addictif",
+          "pos": "adjectif",
+          "ko": "중독성이 있는",
+          "example": "Un design addictif.",
+          "example_ko": "중독적인 설계.",
+          "note_ko": "여성형 addictive. 명사 l'addiction."
+        },
+        {
+          "lang": "fr",
+          "word": "un mineur",
+          "pos": "nom masculin",
+          "ko": "미성년자",
+          "example": "Même les mineurs y ont accès.",
+          "example_ko": "미성년자도 접근할 수 있어요.",
+          "note_ko": "여성 une mineure. 반대 un majeur."
+        },
+        {
+          "lang": "fr",
+          "word": "la lecture automatique",
+          "pos": "nom féminin",
+          "ko": "자동 재생",
+          "example": "La lecture automatique enchaîne les vidéos.",
+          "example_ko": "자동 재생은 영상을 이어서 틀어요.",
+          "note_ko": "영어 autoplay에 해당해요."
+        },
+        {
+          "lang": "fr",
+          "word": "personnalisé",
+          "pos": "adjectif",
+          "ko": "맞춤형의",
+          "example": "Des fils très personnalisés.",
+          "example_ko": "매우 맞춤화된 피드.",
+          "note_ko": "동사 personnaliser."
+        },
+        {
+          "lang": "fr",
+          "word": "décrocher",
+          "pos": "verbe",
+          "ko": "(몰입에서) 빠져나오다",
+          "example": "Il est difficile de décrocher.",
+          "example_ko": "빠져나오기가 어려워요.",
+          "note_ko": "원래 '걸린 것을 떼다, 전화를 끊다'."
+        },
+        {
+          "lang": "fr",
+          "word": "une machine à sous",
+          "pos": "nom féminin",
+          "ko": "슬롯머신",
+          "example": "Elle fonctionne comme une machine à sous.",
+          "example_ko": "그것은 슬롯머신처럼 작동해요.",
+          "note_ko": "sou = 옛날 동전."
+        },
+        {
+          "lang": "fr",
+          "word": "le défilement infini",
+          "pos": "nom masculin",
+          "ko": "무한 스크롤",
+          "example": "Désactiver le défilement infini.",
+          "example_ko": "무한 스크롤을 끄다.",
+          "note_ko": "défiler = 스크롤하다, 행진하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une garantie",
+          "pos": "nom féminin",
+          "ko": "보호 장치, 보증",
+          "example": "Des garanties pour les mineurs.",
+          "example_ko": "미성년자를 위한 보호 장치.",
+          "note_ko": "문맥에 따라 '보증'."
+        },
+        {
+          "lang": "fr",
+          "word": "faire appel",
+          "pos": "locution verbale",
+          "ko": "항소하다, 이의를 제기하다",
+          "example": "TikTok va faire appel.",
+          "example_ko": "틱톡은 이의를 제기할 거예요.",
+          "note_ko": "un appel = 항소."
+        },
+        {
+          "lang": "fr",
+          "word": "objectif",
+          "pos": "adjectif",
+          "ko": "객관적인",
+          "example": "Des preuves objectives.",
+          "example_ko": "객관적인 증거.",
+          "note_ko": "명사 un objectif는 '목표'."
+        },
+        {
+          "lang": "fr",
+          "word": "un algorithme de recommandation",
+          "pos": "nom masculin",
+          "ko": "추천 알고리즘",
+          "example": "Une enquête sur l'algorithme de recommandation.",
+          "example_ko": "추천 알고리즘에 대한 조사.",
+          "note_ko": "enquêter = 조사하다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If something is 'addictive', it is…",
+          "choices": [
+            "hard to stop using",
+            "easy to forget",
+            "very cheap"
+          ],
+          "answer": 0,
+          "explain_ko": "addictive = 중독성이 있는, 끊기 어려운."
+        },
+        {
+          "lang": "fr",
+          "q": "« Décrocher » d'une application, c'est…",
+          "choices": [
+            "arrêter de l'utiliser",
+            "la télécharger",
+            "la payer"
+          ],
+          "answer": 0,
+          "explain_ko": "décrocher = 빠져나오다, 끊다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+          "accessed": "2026-12-18"
+        },
+        {
+          "name": "CBC News (Associated Press)",
+          "url": "https://www.cbc.ca/news/business/brussels-eu-tiktok-penalty-9.7465099",
+          "accessed": "2026-12-18"
+        },
+        {
+          "name": "NPR (headline only)",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-18",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-17/e23bf8526220ddff.mp3",
+            "2026-12-17/522490ec4ebffa50.mp3",
+            "2026-12-17/106d1ff19323866d.mp3"
+          ],
+          "normal": [
+            "2026-12-17/5d0f7e5704aa2a32.mp3",
+            "2026-12-17/cbf0685e89e34793.mp3",
+            "2026-12-17/4fca2c2c8b63235b.mp3",
+            "2026-12-17/da92b2917041c38f.mp3",
+            "2026-12-17/211bf350b3bd6ef6.mp3",
+            "2026-12-17/67239ca44f38575f.mp3",
+            "2026-12-17/072b076a4dc1aff6.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-17/5eaac2206f446e09.mp3",
+            "2026-12-17/7ac2c6ccaa95b5ed.mp3",
+            "2026-12-17/605d30beeebff056.mp3"
+          ],
+          "normal": [
+            "2026-12-17/8f78a90fabf4e455.mp3",
+            "2026-12-17/fd04765af0eb3b86.mp3",
+            "2026-12-17/7697e1195688ae5a.mp3",
+            "2026-12-17/599b83d7c0479fae.mp3",
+            "2026-12-17/fd3cc4b7daca68e9.mp3",
+            "2026-12-17/5b601024a978e19b.mp3",
+            "2026-12-17/3bf88a3e4b39d08e.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-17/140f58cbeae3f114.mp3",
+          "2026-12-17/34613751f804e181.mp3",
+          "2026-12-17/44d761e0db590692.mp3",
+          "2026-12-17/16114489e69008a5.mp3",
+          "2026-12-17/9c412eadb882046a.mp3",
+          "2026-12-17/3c9794e7400ca9cc.mp3",
+          "2026-12-17/93c6d4867fb89aa5.mp3",
+          "2026-12-17/091e66a83cfc3ad5.mp3",
+          "2026-12-17/535262a9ecc8756c.mp3",
+          "2026-12-17/d0c0074887036bec.mp3",
+          "2026-12-17/714fccf0f4e7cdc9.mp3",
+          "2026-12-17/c4025827ea526e4f.mp3",
+          "2026-12-17/377cf7728d81fcf5.mp3",
+          "2026-12-17/8b4b5e284f16a536.mp3",
+          "2026-12-17/e4170a3f88bad8b9.mp3",
+          "2026-12-17/d173e0f59d1b62a7.mp3",
+          "2026-12-17/49160bf755ace7db.mp3",
+          "2026-12-17/bb80af4343050440.mp3",
+          "2026-12-17/5df95cc2fa455149.mp3",
+          "2026-12-17/0db1d01526581ee5.mp3",
+          "2026-12-17/2d3ac6aeafecece6.mp3",
+          "2026-12-17/072d9b30f284a9d4.mp3",
+          "2026-12-17/764e4566e9736a7e.mp3",
+          "2026-12-17/29f85a583e506b5f.mp3",
+          "2026-12-17/76fb6064f867dcab.mp3",
+          "2026-12-17/8167302e67de0e2d.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.063,
+              0.131,
+              0.199,
+              0.267,
+              0.335,
+              0.47,
+              0.538,
+              0.674,
+              0.81
+            ],
+            [
+              0.223,
+              0.28,
+              0.337,
+              0.394,
+              0.452,
+              0.509,
+              0.624,
+              0.681,
+              0.738
+            ],
+            [
+              0.134,
+              0.293,
+              0.531,
+              0.61,
+              0.689
+            ]
+          ],
+          "normal": [
+            [
+              0.05,
+              0.077,
+              0.162,
+              0.186,
+              0.255,
+              0.325,
+              0.348,
+              0.395,
+              0.441,
+              0.488,
+              0.511,
+              0.558,
+              0.627,
+              0.651,
+              0.674,
+              0.721,
+              0.767,
+              0.814,
+              0.837,
+              0.907,
+              0.953
+            ],
+            [
+              0.023,
+              0.047,
+              0.118,
+              0.142,
+              0.166,
+              0.238,
+              0.262,
+              0.286,
+              0.309,
+              0.333,
+              0.357,
+              0.381,
+              0.405,
+              0.429,
+              0.453,
+              0.524,
+              0.572,
+              0.596,
+              0.62,
+              0.668,
+              0.716,
+              0.763,
+              0.787,
+              0.811,
+              0.835,
+              0.931
+            ],
+            [
+              0.052,
+              0.105,
+              0.131,
+              0.157,
+              0.236,
+              0.263,
+              0.315,
+              0.421,
+              0.447,
+              0.473,
+              0.516,
+              0.548,
+              0.58,
+              0.707,
+              0.739,
+              0.771,
+              0.834,
+              0.866
+            ],
+            [
+              0.053,
+              0.091,
+              0.161,
+              0.18,
+              0.199,
+              0.274,
+              0.293,
+              0.392,
+              0.419,
+              0.445,
+              0.472,
+              0.525,
+              0.552,
+              0.579,
+              0.605,
+              0.709,
+              0.735,
+              0.787,
+              0.84,
+              0.866,
+              0.918
+            ],
+            [
+              0.029,
+              0.072,
+              0.094,
+              0.136,
+              0.158,
+              0.222,
+              0.243,
+              0.286,
+              0.308,
+              0.35,
+              0.403,
+              0.423,
+              0.444,
+              0.465,
+              0.486,
+              0.507,
+              0.528,
+              0.548,
+              0.569,
+              0.631,
+              0.651,
+              0.692,
+              0.712,
+              0.773,
+              0.834,
+              0.854,
+              0.874,
+              0.915,
+              0.955
+            ],
+            [
+              0.024,
+              0.081,
+              0.11,
+              0.139,
+              0.197,
+              0.334,
+              0.357,
+              0.381,
+              0.45,
+              0.543,
+              0.567,
+              0.59,
+              0.613,
+              0.636,
+              0.706,
+              0.836,
+              0.859,
+              0.882,
+              0.905,
+              0.928
+            ],
+            [
+              0.064,
+              0.09,
+              0.143,
+              0.169,
+              0.248,
+              0.275,
+              0.406,
+              0.459,
+              0.485,
+              0.617,
+              0.696,
+              0.722,
+              0.748,
+              0.801,
+              0.827,
+              0.88
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.102,
+              0.142,
+              0.182,
+              0.303,
+              0.344,
+              0.424,
+              0.465,
+              0.545,
+              0.626,
+              0.666,
+              0.747,
+              0.828
+            ],
+            [
+              0.121,
+              0.17,
+              0.267,
+              0.316,
+              0.511,
+              0.56,
+              0.657,
+              0.706,
+              0.755
+            ],
+            [
+              0.156,
+              0.293,
+              0.362,
+              0.43,
+              0.568,
+              0.637,
+              0.774
+            ]
+          ],
+          "normal": [
+            [
+              0.065,
+              0.102,
+              0.121,
+              0.177,
+              0.232,
+              0.251,
+              0.307,
+              0.326,
+              0.363,
+              0.382,
+              0.419,
+              0.438,
+              0.475,
+              0.512,
+              0.572,
+              0.59,
+              0.609,
+              0.627,
+              0.663,
+              0.718,
+              0.736,
+              0.754,
+              0.772,
+              0.79,
+              0.827,
+              0.845,
+              0.863,
+              0.9
+            ],
+            [
+              0.07,
+              0.085,
+              0.131,
+              0.161,
+              0.176,
+              0.26,
+              0.303,
+              0.317,
+              0.332,
+              0.346,
+              0.413,
+              0.429,
+              0.445,
+              0.476,
+              0.492,
+              0.524,
+              0.54,
+              0.556,
+              0.588,
+              0.635,
+              0.651,
+              0.667,
+              0.699,
+              0.73,
+              0.81,
+              0.826,
+              0.841,
+              0.857,
+              0.921,
+              0.937
+            ],
+            [
+              0.062,
+              0.119,
+              0.195,
+              0.219,
+              0.266,
+              0.29,
+              0.314,
+              0.361,
+              0.48,
+              0.504,
+              0.528,
+              0.552,
+              0.576,
+              0.695,
+              0.718,
+              0.79,
+              0.861,
+              0.885
+            ],
+            [
+              0.051,
+              0.086,
+              0.169,
+              0.212,
+              0.255,
+              0.283,
+              0.298,
+              0.312,
+              0.399,
+              0.416,
+              0.467,
+              0.484,
+              0.552,
+              0.569,
+              0.603,
+              0.62,
+              0.637,
+              0.671,
+              0.688,
+              0.729,
+              0.784,
+              0.802,
+              0.82,
+              0.856,
+              0.892,
+              0.91,
+              0.928,
+              0.965
+            ],
+            [
+              0.048,
+              0.086,
+              0.105,
+              0.143,
+              0.162,
+              0.218,
+              0.237,
+              0.294,
+              0.313,
+              0.332,
+              0.409,
+              0.431,
+              0.452,
+              0.494,
+              0.516,
+              0.537,
+              0.558,
+              0.626,
+              0.642,
+              0.673,
+              0.688,
+              0.75,
+              0.766,
+              0.812,
+              0.859,
+              0.874,
+              0.89,
+              0.936,
+              0.952
+            ],
+            [
+              0.068,
+              0.114,
+              0.138,
+              0.161,
+              0.207,
+              0.23,
+              0.357,
+              0.38,
+              0.403,
+              0.472,
+              0.564,
+              0.587,
+              0.61,
+              0.656,
+              0.679,
+              0.702,
+              0.725,
+              0.822,
+              0.843,
+              0.885,
+              0.906
+            ],
+            [
+              0.142,
+              0.165,
+              0.187,
+              0.232,
+              0.276,
+              0.321,
+              0.365,
+              0.388,
+              0.41,
+              0.432,
+              0.455,
+              0.521,
+              0.544,
+              0.655,
+              0.678,
+              0.7,
+              0.722,
+              0.789,
+              0.811,
+              0.834,
+              0.856,
+              0.9,
+              0.923
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-17-04",
+      "category": "society",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.86,
+        "lng": 2.35
+      },
+      "headline": {
+        "en": "France Scraps the Legal 'Conjugal Duty' for Married Couples",
+        "ko": "프랑스, 민법에서 '부부의 성관계 의무' 삭제",
+        "fr": "La France met fin au « devoir conjugal » dans le code civil"
+      },
+      "hook": {
+        "en": "Can a law force married couples to have sex?",
+        "ko": "법으로 부부에게 성관계를 요구할 수 있을까요?",
+        "fr": "Une loi peut-elle imposer des relations sexuelles aux couples mariés ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "France has changed its law on marriage.",
+            "Married people no longer have a legal duty to have sex.",
+            "The idea had existed since the 19th century."
+          ],
+          "easy_ko": [
+            "프랑스가 결혼에 관한 법을 바꿨어요.",
+            "부부에게는 더 이상 성관계를 해야 할 법적 의무가 없어요.",
+            "이 개념은 19세기부터 있었어요."
+          ],
+          "normal": [
+            "On Thursday, French lawmakers voted to remove the 'conjugal duty' from the civil code, according to French and international media.",
+            "Under the change, the law now states explicitly that marriage does not create an obligation for spouses to have sexual relations.",
+            "That duty had been part of French law since the 19th century, franceinfo reports.",
+            "France 24 says human rights organisations had pressed for the change after some French courts granted divorces because a spouse refused to have sex.",
+            "The reform also follows a ruling against France by the European Court of Human Rights, according to France 24 and Le Monde.",
+            "Le Monde describes it as a tool against sexual violence within couples and for the freedom to make decisions about one's own body.",
+            "This summary is based on franceinfo's text and on France 24 and Le Monde summaries, because their full articles could not be read."
+          ],
+          "normal_ko": [
+            "프랑스·국제 언론에 따르면 목요일 프랑스 의회는 민법에서 '부부의 의무(devoir conjugal)'를 삭제하기로 표결했습니다.",
+            "이번 개정으로 법에는 결혼이 부부에게 성관계를 해야 할 의무를 만들지 않는다는 점이 명확히 적히게 됩니다.",
+            "franceinfo에 따르면 이 의무는 19세기부터 프랑스 법의 일부였습니다.",
+            "France 24는 일부 프랑스 법원이 배우자가 성관계를 거부했다는 이유로 이혼을 인정하자 인권 단체들이 개정을 요구해 왔다고 전했습니다.",
+            "France 24와 Le Monde에 따르면 이번 개혁은 유럽인권재판소가 프랑스에 불리하게 판단한 것에 따른 후속 조치이기도 합니다.",
+            "Le Monde는 이를 부부 사이 성폭력에 맞서고 자기 몸에 대한 결정의 자유를 지키기 위한 수단이라고 설명합니다.",
+            "이 요약은 franceinfo 본문과 France 24·Le Monde의 요약문을 바탕으로 했으며, 두 매체의 전체 기사는 읽지 못했습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "La France a modifié sa loi sur le mariage.",
+            "Les époux n'ont plus de devoir légal d'avoir des relations sexuelles.",
+            "Cette idée existait depuis le XIXe siècle."
+          ],
+          "normal": [
+            "Jeudi, les parlementaires français ont voté la suppression du « devoir conjugal » du code civil, selon des médias français et internationaux.",
+            "Avec ce changement, la loi précise désormais explicitement que le mariage ne crée aucune obligation pour les époux d'avoir des relations sexuelles.",
+            "Ce devoir faisait partie du droit français depuis le XIXe siècle, rappelle franceinfo.",
+            "Selon France 24, des organisations de défense des droits humains réclamaient ce changement après que certains tribunaux français ont prononcé des divorces parce qu'un conjoint refusait des relations sexuelles.",
+            "La réforme fait aussi suite à une condamnation de la France par la Cour européenne des droits de l'homme, selon France 24 et Le Monde.",
+            "Le Monde la présente comme un outil contre les violences sexuelles au sein du couple et pour la liberté de disposer de son corps.",
+            "Ce résumé s'appuie sur le texte de franceinfo et sur les résumés de France 24 et du Monde, dont les articles complets n'ont pas pu être lus."
+          ],
+          "normal_ko": [
+            "프랑스·국제 언론에 따르면 목요일 프랑스 의회는 민법에서 '부부의 의무(devoir conjugal)'를 삭제하기로 표결했습니다.",
+            "이번 개정으로 법에는 결혼이 부부에게 성관계를 해야 할 의무를 만들지 않는다는 점이 명확히 적히게 됩니다.",
+            "franceinfo에 따르면 이 의무는 19세기부터 프랑스 법의 일부였습니다.",
+            "France 24는 일부 프랑스 법원이 배우자가 성관계를 거부했다는 이유로 이혼을 인정하자 인권 단체들이 개정을 요구해 왔다고 전했습니다.",
+            "France 24와 Le Monde에 따르면 이번 개혁은 유럽인권재판소가 프랑스에 불리하게 판단한 것에 따른 후속 조치이기도 합니다.",
+            "Le Monde는 이를 부부 사이 성폭력에 맞서고 자기 몸에 대한 결정의 자유를 지키기 위한 수단이라고 설명합니다.",
+            "이 요약은 franceinfo 본문과 France 24·Le Monde의 요약문을 바탕으로 했으며, 두 매체의 전체 기사는 읽지 못했습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "프랑스 민법은 19세기부터 부부에게 '공동생활의 의무'를 두었고, 법원은 이를 성관계 의무로 해석해 온 적이 있어요. 그 때문에 배우자가 성관계를 거부했다는 이유로 이혼 책임을 묻는 판결이 나온 적도 있었어요. 이번 개정은 결혼했다고 해서 상대의 동의 없이 성관계를 요구할 권리가 생기지 않는다는 점을 법에 분명히 적은 거예요. 한국에서도 부부 사이 성폭력 문제는 오래 논의돼 온 주제예요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "lawmaker",
+          "pos": "noun",
+          "ko": "국회의원, 입법자",
+          "example": "French lawmakers voted on Thursday.",
+          "example_ko": "프랑스 의원들이 목요일에 표결했어요.",
+          "note_ko": "legislator도 같은 뜻. 미국에서는 congressman도 써요."
+        },
+        {
+          "lang": "en",
+          "word": "civil code",
+          "pos": "noun",
+          "ko": "민법전",
+          "example": "The duty was written in the civil code.",
+          "example_ko": "그 의무는 민법전에 적혀 있었어요.",
+          "note_ko": "프랑스는 1804년 나폴레옹 민법전이 유명해요."
+        },
+        {
+          "lang": "en",
+          "word": "spouse",
+          "pos": "noun",
+          "ko": "배우자",
+          "example": "A spouse refused.",
+          "example_ko": "배우자가 거부했어요.",
+          "note_ko": "남편·아내 모두 가리키는 중립적인 말. 복수는 spouses."
+        },
+        {
+          "lang": "en",
+          "word": "obligation",
+          "pos": "noun",
+          "ko": "의무",
+          "example": "Marriage creates no obligation to have sex.",
+          "example_ko": "결혼은 성관계 의무를 만들지 않아요.",
+          "note_ko": "동사 oblige. 비슷한 말 duty."
+        },
+        {
+          "lang": "en",
+          "word": "explicitly",
+          "pos": "adverb",
+          "ko": "명확하게, 분명히",
+          "example": "The law now states it explicitly.",
+          "example_ko": "법은 이제 그것을 분명히 밝혀요.",
+          "note_ko": "형용사 explicit. 반대는 implicitly(암묵적으로)."
+        },
+        {
+          "lang": "en",
+          "word": "abolish",
+          "pos": "verb",
+          "ko": "폐지하다",
+          "example": "France voted to abolish the doctrine.",
+          "example_ko": "프랑스는 그 원칙을 폐지하기로 했어요.",
+          "note_ko": "명사 abolition. 비슷한 말 scrap, repeal."
+        },
+        {
+          "lang": "en",
+          "word": "press for",
+          "pos": "phrasal verb",
+          "ko": "~을 강하게 요구하다",
+          "example": "Groups pressed for the change.",
+          "example_ko": "단체들이 그 변화를 강하게 요구했어요.",
+          "note_ko": "press for reform. 비슷한 말 push for."
+        },
+        {
+          "lang": "en",
+          "word": "grant",
+          "pos": "verb",
+          "ko": "(허가·판결을) 내주다, 인정하다",
+          "example": "Courts granted divorces.",
+          "example_ko": "법원이 이혼을 인정했어요.",
+          "note_ko": "grant a request/divorce. take for granted = 당연하게 여기다."
+        },
+        {
+          "lang": "en",
+          "word": "divorce",
+          "pos": "noun",
+          "ko": "이혼",
+          "example": "A court granted the divorce.",
+          "example_ko": "법원이 이혼을 인정했어요.",
+          "note_ko": "동사로도 써요(divorce someone)."
+        },
+        {
+          "lang": "en",
+          "word": "ruling",
+          "pos": "noun",
+          "ko": "판결, 결정",
+          "example": "It follows a ruling by the European Court of Human Rights.",
+          "example_ko": "그것은 유럽인권재판소의 판결에 따른 거예요.",
+          "note_ko": "rule on ~ = ~에 대해 판결하다."
+        },
+        {
+          "lang": "en",
+          "word": "human rights",
+          "pos": "noun",
+          "ko": "인권",
+          "example": "Human rights groups welcomed the move.",
+          "example_ko": "인권 단체들이 그 조치를 환영했어요.",
+          "note_ko": "항상 복수형 rights를 써요."
+        },
+        {
+          "lang": "en",
+          "word": "sexual violence",
+          "pos": "noun",
+          "ko": "성폭력",
+          "example": "The reform targets sexual violence in couples.",
+          "example_ko": "그 개혁은 부부 사이 성폭력을 겨냥해요.",
+          "note_ko": "violence는 셀 수 없는 명사."
+        },
+        {
+          "lang": "en",
+          "word": "consent",
+          "pos": "noun",
+          "ko": "동의",
+          "example": "Sex requires consent.",
+          "example_ko": "성관계에는 동의가 필요해요.",
+          "note_ko": "동사 consent. 반대는 refusal."
+        },
+        {
+          "lang": "fr",
+          "word": "un parlementaire",
+          "pos": "nom masculin",
+          "ko": "국회의원",
+          "example": "Les parlementaires ont voté jeudi.",
+          "example_ko": "의원들이 목요일에 표결했어요.",
+          "note_ko": "여성 une parlementaire."
+        },
+        {
+          "lang": "fr",
+          "word": "le code civil",
+          "pos": "nom masculin",
+          "ko": "민법전",
+          "example": "Le devoir figurait dans le code civil.",
+          "example_ko": "그 의무는 민법전에 있었어요.",
+          "note_ko": "1804년 나폴레옹 법전이 기원."
+        },
+        {
+          "lang": "fr",
+          "word": "un époux / une épouse",
+          "pos": "nom",
+          "ko": "배우자",
+          "example": "Un époux a refusé.",
+          "example_ko": "배우자가 거부했어요.",
+          "note_ko": "복수 les époux는 '부부'를 뜻하기도 해요."
+        },
+        {
+          "lang": "fr",
+          "word": "une obligation",
+          "pos": "nom féminin",
+          "ko": "의무",
+          "example": "Le mariage ne crée aucune obligation.",
+          "example_ko": "결혼은 어떤 의무도 만들지 않아요.",
+          "note_ko": "동사 obliger."
+        },
+        {
+          "lang": "fr",
+          "word": "explicitement",
+          "pos": "adverbe",
+          "ko": "명확하게",
+          "example": "La loi le précise explicitement.",
+          "example_ko": "법은 그것을 분명히 해요.",
+          "note_ko": "형용사 explicite."
+        },
+        {
+          "lang": "fr",
+          "word": "abroger",
+          "pos": "verbe",
+          "ko": "폐지하다",
+          "example": "Le Parlement a abrogé la règle.",
+          "example_ko": "의회가 그 규정을 폐지했어요.",
+          "note_ko": "법률 용어. 명사 une abrogation."
+        },
+        {
+          "lang": "fr",
+          "word": "réclamer",
+          "pos": "verbe",
+          "ko": "강하게 요구하다",
+          "example": "Des associations réclamaient ce changement.",
+          "example_ko": "단체들이 그 변화를 요구했어요.",
+          "note_ko": "비슷한 말 exiger."
+        },
+        {
+          "lang": "fr",
+          "word": "prononcer un divorce",
+          "pos": "locution verbale",
+          "ko": "이혼 판결을 내리다",
+          "example": "Des tribunaux ont prononcé des divorces.",
+          "example_ko": "법원들이 이혼 판결을 내렸어요.",
+          "note_ko": "prononcer = 선고하다."
+        },
+        {
+          "lang": "fr",
+          "word": "le divorce",
+          "pos": "nom masculin",
+          "ko": "이혼",
+          "example": "Le divorce a été prononcé.",
+          "example_ko": "이혼이 선고됐어요.",
+          "note_ko": "동사 divorcer."
+        },
+        {
+          "lang": "fr",
+          "word": "une condamnation",
+          "pos": "nom féminin",
+          "ko": "유죄 판결, 규탄",
+          "example": "Après la condamnation de la France par la CEDH.",
+          "example_ko": "CEDH가 프랑스에 불리한 판결을 한 뒤.",
+          "note_ko": "CEDH = 유럽인권재판소."
+        },
+        {
+          "lang": "fr",
+          "word": "les droits humains",
+          "pos": "nom masculin pluriel",
+          "ko": "인권",
+          "example": "Des organisations de défense des droits humains.",
+          "example_ko": "인권 보호 단체들.",
+          "note_ko": "les droits de l'homme라고도 해요."
+        },
+        {
+          "lang": "fr",
+          "word": "les violences sexuelles",
+          "pos": "nom féminin pluriel",
+          "ko": "성폭력",
+          "example": "Lutter contre les violences sexuelles.",
+          "example_ko": "성폭력에 맞서 싸우다.",
+          "note_ko": "보통 복수형을 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "le consentement",
+          "pos": "nom masculin",
+          "ko": "동의",
+          "example": "Le consentement est essentiel.",
+          "example_ko": "동의가 핵심이에요.",
+          "note_ko": "동사 consentir."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'abolish' a rule means to…",
+          "choices": [
+            "officially end it",
+            "make it stricter",
+            "explain it"
+          ],
+          "answer": 0,
+          "explain_ko": "abolish = 폐지하다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Abroger » une loi, c'est…",
+          "choices": [
+            "la supprimer officiellement",
+            "la voter",
+            "la signer"
+          ],
+          "answer": 0,
+          "explain_ko": "abroger = 폐지하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/la-fin-du-devoir-conjugal_8333823.html",
+          "accessed": "2026-12-18"
+        },
+        {
+          "name": "France 24 (summary only)",
+          "url": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
+          "accessed": "2026-12-18"
+        },
+        {
+          "name": "Le Monde (summary only)",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/17/le-parlement-met-fin-au-devoir-conjugal-et-inscrit-dans-le-code-civil-que-le-mariage-n-implique-aucune-obligation-d-avoir-des-relations-sexuelles_6822565_823448.html",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-18",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-17/8eb31fb28a491602.mp3",
+            "2026-12-17/bea06449b2c42500.mp3",
+            "2026-12-17/c9bfb0ada9793024.mp3"
+          ],
+          "normal": [
+            "2026-12-17/8ffe2fbfd9d10d34.mp3",
+            "2026-12-17/8d7a4a7428cea52d.mp3",
+            "2026-12-17/47c1d89edbbab174.mp3",
+            "2026-12-17/ff5c6c0dde175dc2.mp3",
+            "2026-12-17/d5126903a9304cf0.mp3",
+            "2026-12-17/faa504d18099cff6.mp3",
+            "2026-12-17/321a6b084600e737.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-17/a8921a414fedf233.mp3",
+            "2026-12-17/1b3ae92850539915.mp3",
+            "2026-12-17/65e945ea02439b8d.mp3"
+          ],
+          "normal": [
+            "2026-12-17/abf4a18b9aece4e9.mp3",
+            "2026-12-17/bb9981f2e8a8a474.mp3",
+            "2026-12-17/7b7684a7c1067259.mp3",
+            "2026-12-17/3af3706812352476.mp3",
+            "2026-12-17/6d1108309e0dbbdf.mp3",
+            "2026-12-17/231d4c094fdeeb46.mp3",
+            "2026-12-17/9ca44d5a7e70ef1d.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-17/38a26c11c419a8c4.mp3",
+          "2026-12-17/349504745b3756d9.mp3",
+          "2026-12-17/887a3437f9f8e33d.mp3",
+          "2026-12-17/1bba0aad26b36007.mp3",
+          "2026-12-17/ce16ff25cb0233d9.mp3",
+          "2026-12-17/f9771022cb62a78a.mp3",
+          "2026-12-17/45c1735fecb0c312.mp3",
+          "2026-12-17/1dcd2c4d27a5b67b.mp3",
+          "2026-12-17/1223e6639faf50d8.mp3",
+          "2026-12-17/fbc2aa77e6e3cf89.mp3",
+          "2026-12-17/0e898a6c45883045.mp3",
+          "2026-12-17/6152169014c4509e.mp3",
+          "2026-12-17/7e329129c5c20f88.mp3",
+          "2026-12-17/a4c4aa45b654692a.mp3",
+          "2026-12-17/0e8b196c64386fc4.mp3",
+          "2026-12-17/1f126ef87846e1d2.mp3",
+          "2026-12-17/9b03bd9d8563c343.mp3",
+          "2026-12-17/13cfa88c19624292.mp3",
+          "2026-12-17/b8689091dd1b72bd.mp3",
+          "2026-12-17/02c2a9b895eb63fd.mp3",
+          "2026-12-17/e37247bbc3b7e36f.mp3",
+          "2026-12-17/3725b76cf6bbb059.mp3",
+          "2026-12-17/0050c56af821dd41.mp3",
+          "2026-12-17/cac70047fb456f9e.mp3",
+          "2026-12-17/f65180501667306b.mp3",
+          "2026-12-17/eb95920b0d0b7487.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.161,
+              0.266,
+              0.371,
+              0.476,
+              0.581,
+              0.685,
+              0.79
+            ],
+            [
+              0.109,
+              0.218,
+              0.273,
+              0.327,
+              0.436,
+              0.491,
+              0.545,
+              0.654,
+              0.764,
+              0.818,
+              0.873
+            ],
+            [
+              0.134,
+              0.199,
+              0.33,
+              0.395,
+              0.526,
+              0.591,
+              0.656,
+              0.722
+            ]
+          ],
+          "normal": [
+            [
+              0.065,
+              0.092,
+              0.187,
+              0.201,
+              0.241,
+              0.255,
+              0.268,
+              0.295,
+              0.309,
+              0.349,
+              0.376,
+              0.39,
+              0.403,
+              0.43,
+              0.473,
+              0.587,
+              0.625,
+              0.663,
+              0.701,
+              0.89
+            ],
+            [
+              0.058,
+              0.11,
+              0.137,
+              0.163,
+              0.189,
+              0.215,
+              0.242,
+              0.268,
+              0.373,
+              0.399,
+              0.451,
+              0.478,
+              0.504,
+              0.53,
+              0.556,
+              0.661,
+              0.687,
+              0.714,
+              0.74,
+              0.766,
+              0.819
+            ],
+            [
+              0.136,
+              0.175,
+              0.253,
+              0.291,
+              0.33,
+              0.369,
+              0.408,
+              0.447,
+              0.486,
+              0.525,
+              0.564,
+              0.603,
+              0.766,
+              0.881
+            ],
+            [
+              0.069,
+              0.095,
+              0.148,
+              0.175,
+              0.227,
+              0.254,
+              0.386,
+              0.413,
+              0.439,
+              0.465,
+              0.492,
+              0.518,
+              0.571,
+              0.598,
+              0.624,
+              0.651,
+              0.677,
+              0.73,
+              0.783,
+              0.809,
+              0.836,
+              0.889,
+              0.915,
+              0.942
+            ],
+            [
+              0.054,
+              0.083,
+              0.141,
+              0.198,
+              0.256,
+              0.285,
+              0.343,
+              0.4,
+              0.429,
+              0.458,
+              0.487,
+              0.574,
+              0.603,
+              0.631,
+              0.689,
+              0.734,
+              0.8,
+              0.822,
+              0.844,
+              0.888,
+              0.91,
+              0.932
+            ],
+            [
+              0.088,
+              0.115,
+              0.142,
+              0.195,
+              0.222,
+              0.248,
+              0.275,
+              0.302,
+              0.355,
+              0.408,
+              0.462,
+              0.515,
+              0.542,
+              0.568,
+              0.595,
+              0.622,
+              0.675,
+              0.702,
+              0.729,
+              0.809,
+              0.862,
+              0.889,
+              0.915
+            ],
+            [
+              0.064,
+              0.086,
+              0.15,
+              0.171,
+              0.192,
+              0.214,
+              0.278,
+              0.299,
+              0.321,
+              0.342,
+              0.363,
+              0.406,
+              0.427,
+              0.449,
+              0.47,
+              0.558,
+              0.64,
+              0.68,
+              0.721,
+              0.802,
+              0.843,
+              0.884,
+              0.925
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.122,
+              0.179,
+              0.236,
+              0.292,
+              0.463,
+              0.52,
+              0.577,
+              0.633,
+              0.69
+            ],
+            [
+              0.096,
+              0.141,
+              0.231,
+              0.276,
+              0.321,
+              0.366,
+              0.456,
+              0.546,
+              0.636,
+              0.681,
+              0.817
+            ],
+            [
+              0.125,
+              0.205,
+              0.364,
+              0.602,
+              0.761,
+              0.841,
+              0.92
+            ]
+          ],
+          "normal": [
+            [
+              0.067,
+              0.188,
+              0.206,
+              0.28,
+              0.317,
+              0.336,
+              0.373,
+              0.391,
+              0.447,
+              0.465,
+              0.484,
+              0.521,
+              0.576,
+              0.595,
+              0.613,
+              0.632,
+              0.734,
+              0.768,
+              0.785,
+              0.819,
+              0.853,
+              0.87
+            ],
+            [
+              0.061,
+              0.1,
+              0.119,
+              0.201,
+              0.222,
+              0.243,
+              0.284,
+              0.346,
+              0.429,
+              0.449,
+              0.47,
+              0.511,
+              0.532,
+              0.552,
+              0.594,
+              0.676,
+              0.697,
+              0.718,
+              0.759,
+              0.8,
+              0.821,
+              0.883
+            ],
+            [
+              0.076,
+              0.114,
+              0.191,
+              0.267,
+              0.344,
+              0.382,
+              0.42,
+              0.496,
+              0.573,
+              0.611,
+              0.649,
+              0.729,
+              0.802
+            ],
+            [
+              0.056,
+              0.099,
+              0.12,
+              0.193,
+              0.209,
+              0.289,
+              0.305,
+              0.337,
+              0.353,
+              0.368,
+              0.4,
+              0.448,
+              0.464,
+              0.496,
+              0.528,
+              0.544,
+              0.576,
+              0.623,
+              0.655,
+              0.671,
+              0.719,
+              0.735,
+              0.767,
+              0.783,
+              0.799,
+              0.83,
+              0.878,
+              0.894,
+              0.942
+            ],
+            [
+              0.078,
+              0.101,
+              0.146,
+              0.169,
+              0.214,
+              0.237,
+              0.259,
+              0.282,
+              0.372,
+              0.395,
+              0.418,
+              0.44,
+              0.463,
+              0.486,
+              0.508,
+              0.576,
+              0.599,
+              0.622,
+              0.644,
+              0.725,
+              0.787,
+              0.818,
+              0.879,
+              0.91,
+              0.941
+            ],
+            [
+              0.102,
+              0.129,
+              0.156,
+              0.183,
+              0.237,
+              0.264,
+              0.291,
+              0.345,
+              0.372,
+              0.399,
+              0.453,
+              0.507,
+              0.534,
+              0.561,
+              0.588,
+              0.615,
+              0.642,
+              0.669,
+              0.696,
+              0.777,
+              0.804,
+              0.885,
+              0.912,
+              0.939
+            ],
+            [
+              0.058,
+              0.078,
+              0.138,
+              0.178,
+              0.198,
+              0.219,
+              0.239,
+              0.259,
+              0.319,
+              0.339,
+              0.359,
+              0.379,
+              0.44,
+              0.46,
+              0.48,
+              0.52,
+              0.54,
+              0.56,
+              0.595,
+              0.628,
+              0.661,
+              0.727,
+              0.793,
+              0.826,
+              0.859,
+              0.892,
+              0.925
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}
