@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-18",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-18-01",
+          "ko": "사형 집행이 아홉 번 미뤄진 미국 남성, 30년 만에 법정에서 자유의 몸으로",
+          "en": "Oklahoma Man Who Faced Nine Execution Dates Walks Free From Court",
+          "fr": "Oklahoma : l'homme qui a connu neuf dates d'exécution sort libre du tribunal",
+          "category": "crime",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-18-02",
+          "ko": "앤스로픽, AI가 만든 생물학적 발견 후보 수백 건 공개… 연구비 최대 1억 달러 지원",
+          "en": "Anthropic Unveils Hundreds of Potential Biological Discoveries Made by AI",
+          "fr": "Anthropic dévoile des centaines de découvertes biologiques potentielles issues de l'IA",
+          "category": "science",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-18-03",
+          "ko": "메타, 영국 온라인안전법 벌금·수수료 소송에서 패소",
+          "en": "Meta Loses High Court Challenge Over Ofcom's Online Safety Fines",
+          "fr": "Meta perd son recours contre les amendes de l'Ofcom prévues par la loi sur la sécurité en ligne",
+          "category": "technology",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-18-04",
+          "ko": "웨일스, 영국 최초로 플라스틱 물티슈 판매 금지… 단속은 한계",
+          "en": "Wales Becomes First UK Nation to Ban Plastic Wet Wipes",
+          "fr": "Le pays de Galles, premier du Royaume-Uni à interdire les lingettes contenant du plastique",
+          "category": "environment",
+          "country": "GB"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "count": 4,
       "headlines": [
@@ -1966,6 +2004,6 @@
       ]
     }
   ],
-  "latest": "2026-12-17",
-  "updated_at": "2026-12-18T01:02:32.600Z"
+  "latest": "2026-12-18",
+  "updated_at": "2026-12-18T16:05:52.337Z"
 }
