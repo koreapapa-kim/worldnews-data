@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-19",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-19-01",
+          "ko": "영국 NHS, 알코올 의존 '재택 해독' 치료 시험… 약 500명 참여",
+          "en": "NHS to Trial 'Game-Changing' Home-Based Treatment for Alcohol Dependence",
+          "fr": "Le NHS va tester un traitement « révolutionnaire » de la dépendance à l'alcool à domicile",
+          "category": "health",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-19-02",
+          "ko": "청각장애 고양이 '도넛', 기네스 '가장 시끄러운 울음소리' 기록 달성… 82.7데시벨",
+          "en": "Deaf Cat Donut Sets Guinness World Record for Loudest Miaow",
+          "fr": "Donut, chat sourd, bat le record du monde Guinness du miaulement le plus fort",
+          "category": "culture",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-19-03",
+          "ko": "크리스마스 이브 '콜드 슈퍼문'… 8년 만에 가장 가까운 보름달",
+          "en": "A Cold Supermoon Will Light Up Christmas Eve, the Closest Full Moon in Eight Years",
+          "fr": "Une « super Lune froide » éclairera la veille de Noël, la pleine Lune la plus proche en huit ans",
+          "category": "science",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-19-04",
+          "ko": "마두로 축출에 40만 달러 베팅한 미군 병사, 5개 혐의 중 사기 1건만 유죄",
+          "en": "US Soldier Convicted of Wire Fraud Over $400,000 Bet on Maduro's Removal",
+          "fr": "Un soldat américain condamné pour fraude électronique après un pari de 400 000 dollars sur la chute de Maduro",
+          "category": "crime",
+          "country": "US"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "count": 4,
       "headlines": [
@@ -2004,6 +2042,6 @@
       ]
     }
   ],
-  "latest": "2026-12-18",
-  "updated_at": "2026-12-18T16:05:52.337Z"
+  "latest": "2026-12-19",
+  "updated_at": "2026-12-19T16:56:29.966Z"
 }
