@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-20",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-20-01",
+          "ko": "미국 서머빌시, 정체불명 금속 기둥 앞에서 첫 '사인펠드식' 페스티버스 행사",
+          "en": "Massachusetts City Plans First 'Seinfeld'-Style Festivus Around a Mystery Metal Pole",
+          "fr": "Dans le Massachusetts, une ville organise son premier Festivus autour d'un mystérieux poteau métallique",
+          "category": "culture",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-20-02",
+          "ko": "스코틀랜드 자연보호구역에 희귀한 '도살자 새' 나타났다",
+          "en": "Rare 'Butcher Bird' Spotted on a Scottish Nature Reserve",
+          "fr": "Un rare « oiseau boucher » repéré dans une réserve naturelle d'Écosse",
+          "category": "science",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-20-03",
+          "ko": "프랑스 여자 핸드볼, 독일 꺾고 8년 만에 유럽선수권 우승… 결승 28대 18",
+          "en": "France Beat Germany 28-18 to Win Women's Handball European Championship",
+          "fr": "Handball : les Bleues championnes d'Europe pour la 2e fois, 28-18 contre l'Allemagne",
+          "category": "sports",
+          "country": "PL"
+        },
+        {
+          "id": "2026-12-20-04",
+          "ko": "호주 내무부까지 사이버 공격… 60곳 넘는 기관·기업 피해, 대형마트 진열대 빈다",
+          "en": "Australia's Home Affairs Department Hit in Latest Wave of Cyber-Attacks",
+          "fr": "Australie : le ministère de l'Intérieur touché par la dernière vague de cyberattaques",
+          "category": "tech",
+          "country": "AU"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "count": 4,
       "headlines": [
@@ -2042,6 +2080,6 @@
       ]
     }
   ],
-  "latest": "2026-12-19",
-  "updated_at": "2026-12-19T16:56:29.966Z"
+  "latest": "2026-12-20",
+  "updated_at": "2026-12-21T00:56:09.579Z"
 }
