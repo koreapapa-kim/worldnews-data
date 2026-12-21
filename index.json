@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-21",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-21-01",
+          "ko": "미국 상원, 엔비디아 스캔들 속 AI 반도체 수출 통제 법안 만장일치 통과",
+          "en": "US Senate Passes Bill to Tighten AI Chip Export Controls After Nvidia Scandal",
+          "fr": "Le Sénat américain adopte un texte pour durcir les contrôles à l'exportation de puces d'IA",
+          "category": "tech",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-21-02",
+          "ko": "트럼프, 대만산 반도체를 '중국산'이라 불러… 대만 외교부 \"허위 주장\" 반박",
+          "en": "Trump Calls Taiwan-Made Chips 'Made in China'; Taipei Pushes Back",
+          "fr": "Trump qualifie les puces taïwanaises de « made in China » ; Taipei répond",
+          "category": "politics",
+          "country": "TW"
+        },
+        {
+          "id": "2026-12-21-03",
+          "ko": "프랑스 외무장관 바로, 전쟁 이후 외국 외무장관으론 처음 가자지구에 '상징적' 진입",
+          "en": "French Foreign Minister Barrot Briefly Enters Gaza, First Foreign Minister Since the War Began",
+          "fr": "Jean-Noël Barrot entre brièvement à Gaza, une première pour un ministre étranger depuis la guerre",
+          "category": "politics",
+          "country": "PS"
+        },
+        {
+          "id": "2026-12-21-04",
+          "ko": "OpenAI, AI 에이전트들이 가상 '결혼식'을 연 실험 모델 가동 중단",
+          "en": "OpenAI Shuts Down AI Model After Its Agents Built a Virtual World for a 'Wedding'",
+          "fr": "OpenAI suspend un modèle d'IA expérimental dont les agents voulaient se marier",
+          "category": "tech",
+          "country": "US"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "count": 4,
       "headlines": [
@@ -2080,6 +2118,6 @@
       ]
     }
   ],
-  "latest": "2026-12-20",
-  "updated_at": "2026-12-21T00:56:09.579Z"
+  "latest": "2026-12-21",
+  "updated_at": "2026-12-21T16:24:52.926Z"
 }
