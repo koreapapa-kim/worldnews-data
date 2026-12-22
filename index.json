@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-22",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-22-01",
+          "ko": "미국 하원, AI 반도체 수출 통제 법안 만장일치 통과… 중국·EU 반발",
+          "en": "US House Unanimously Passes AI Chip Export Bill; China and EU Push Back",
+          "fr": "Le Congrès américain adopte à l'unanimité le texte sur les puces d'IA ; Pékin et l'UE protestent",
+          "category": "tech",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-22-02",
+          "ko": "2026년 가장 큰 과학적 발견 7가지: 난파선부터 달 탐사, 동굴 벽화까지",
+          "en": "Seven of the Biggest Scientific Discoveries of 2026",
+          "fr": "Sept des plus grandes découvertes scientifiques de 2026",
+          "category": "science",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-22-03",
+          "ko": "마크롱, 레바논 방문 마치며 \"재건 지원\" 약속… 유엔군 조기 철수 경계",
+          "en": "Macron Pledges French Support for Lebanon's Reconstruction After Visiting Peacekeepers",
+          "fr": "Macron promet le soutien de la France à la reconstruction du Liban après sa visite aux soldats de la paix",
+          "category": "politics",
+          "country": "LB"
+        },
+        {
+          "id": "2026-12-22-04",
+          "ko": "마라도나 사망 책임, 의료진 6명 유죄… 징역 3~10년",
+          "en": "Six Members of Maradona's Medical Team Convicted Over His Death",
+          "fr": "Mort de Maradona : six membres de son équipe médicale condamnés",
+          "category": "sports",
+          "country": "AR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "count": 4,
       "headlines": [
@@ -2118,6 +2156,6 @@
       ]
     }
   ],
-  "latest": "2026-12-21",
-  "updated_at": "2026-12-21T16:24:52.926Z"
+  "latest": "2026-12-22",
+  "updated_at": "2026-12-22T16:43:19.269Z"
 }
