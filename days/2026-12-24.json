@@ -1,0 +1,3111 @@
+{
+  "schema": 1,
+  "date": "2026-12-24",
+  "stories": [
+    {
+      "id": "2026-12-24-01",
+      "category": "science",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.86,
+        "lng": 2.35
+      },
+      "headline": {
+        "en": "France Secures Faster Access to a New Pancreatic Cancer Drug",
+        "ko": "프랑스, 췌장암 신약 조기 접근 약속 받아내",
+        "fr": "La France obtient un accès accéléré à un médicament contre le cancer du pancréas"
+      },
+      "hook": {
+        "en": "Could a new pill bring fresh hope against a formidable cancer?",
+        "ko": "새 알약이 만만치 않은 암에 새로운 희망을 줄 수 있을까요?",
+        "fr": "Un nouveau comprimé peut-il redonner espoir face à un cancer redoutable ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "France will get a new cancer medicine sooner.",
+            "It treats pancreatic cancer.",
+            "Patients may get it as early as January."
+          ],
+          "easy_ko": [
+            "프랑스는 새 암 치료제를 더 빨리 받게 돼요.",
+            "이 약은 췌장암을 치료해요.",
+            "환자들은 이르면 1월에 받을 수 있어요."
+          ],
+          "normal": [
+            "US company Revolution Medicines has agreed to speed up access in France to Rasonque, a new treatment for pancreatic cancer, President Emmanuel Macron announced on Thursday.",
+            "The pill could be available as early as January, subject to the opinion of France's health authority.",
+            "Rasonque is not a cure, but it is considered the first major breakthrough against this cancer in decades.",
+            "It has proved more effective than standard chemotherapy and can give patients additional months of life.",
+            "The drug is already available in some other European countries.",
+            "France has been criticised because patients often wait a very long time for new medicines.",
+            "The government had also faced pressure from patients, including one who filed a legal complaint."
+          ],
+          "normal_ko": [
+            "에마뉘엘 마크롱 대통령은 목요일, 미국 기업 레볼루션 메디슨스가 췌장암 새 치료제 '라손크'를 프랑스에서 더 빨리 쓸 수 있게 하기로 했다고 발표했습니다.",
+            "이 알약은 프랑스 보건당국의 의견에 따라 이르면 1월부터 쓸 수 있습니다.",
+            "라손크는 완치제는 아니지만, 수십 년 만의 첫 큰 돌파구로 여겨집니다.",
+            "표준 항암 화학요법보다 효과가 좋은 것으로 나타났고 환자에게 몇 달의 삶을 더해 줄 수 있습니다.",
+            "이 약은 이미 다른 몇몇 유럽 나라에서는 쓸 수 있습니다.",
+            "프랑스는 환자들이 새 약을 받기까지 오래 기다려야 한다는 비판을 받아 왔습니다.",
+            "정부는 법적 고발을 한 환자를 포함해 환자들의 압박도 받고 있었습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        },
+        "fr": {
+          "easy": [
+            "La France aura plus vite un nouveau médicament contre le cancer.",
+            "Il traite le cancer du pancréas.",
+            "Les patients pourraient l'avoir dès janvier."
+          ],
+          "normal": [
+            "Le laboratoire américain Revolution Medicines s'est engagé à accélérer l'accès en France au Rasonque, un nouveau traitement contre le cancer du pancréas, a annoncé jeudi Emmanuel Macron.",
+            "Ce comprimé pourrait être disponible dès janvier, sous réserve de l'avis de la Haute Autorité de santé.",
+            "Le Rasonque ne guérit pas, mais il est considéré comme la première grande avancée contre ce cancer depuis des décennies.",
+            "Il s'est montré plus efficace que la chimiothérapie classique et peut offrir aux patients des mois de vie supplémentaires.",
+            "Le médicament est déjà disponible dans d'autres pays européens.",
+            "La France est critiquée parce que les patients attendent souvent très longtemps les nouveaux médicaments.",
+            "Le gouvernement subissait aussi la pression de patients, dont une qui a porté plainte."
+          ],
+          "normal_ko": [
+            "에마뉘엘 마크롱 대통령은 목요일, 미국 기업 레볼루션 메디슨스가 췌장암 새 치료제 '라손크'를 프랑스에서 더 빨리 쓸 수 있게 하기로 했다고 발표했습니다.",
+            "이 알약은 프랑스 보건당국의 의견에 따라 이르면 1월부터 쓸 수 있습니다.",
+            "라손크는 완치제는 아니지만, 수십 년 만의 첫 큰 돌파구로 여겨집니다.",
+            "표준 항암 화학요법보다 효과가 좋은 것으로 나타났고 환자에게 몇 달의 삶을 더해 줄 수 있습니다.",
+            "이 약은 이미 다른 몇몇 유럽 나라에서는 쓸 수 있습니다.",
+            "프랑스는 환자들이 새 약을 받기까지 오래 기다려야 한다는 비판을 받아 왔습니다.",
+            "정부는 법적 고발을 한 환자를 포함해 환자들의 압박도 받고 있었습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        }
+      },
+      "ko_note": "췌장암은 발견이 늦고 치료가 어려워 예후가 나쁜 암으로 알려져 있어요. 유럽에서 판매 허가를 받았더라도 프랑스에서는 가격·보험 평가를 거쳐야 해서 시간이 걸리는데, '조기 접근' 제도는 그 전에도 건강보험이 약값을 부담해 주는 길이에요. 라손크는 완치제가 아니라 생존 기간을 늘려 주는 약이에요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "speed up",
+          "pos": "phrasal verb",
+          "ko": "속도를 높이다, 앞당기다",
+          "example": "They want to speed up access.",
+          "example_ko": "그들은 접근을 앞당기고 싶어 해요.",
+          "note_ko": "반대는 slow down."
+        },
+        {
+          "lang": "en",
+          "word": "treatment",
+          "pos": "noun",
+          "ko": "치료(법), 치료제",
+          "example": "It is a new treatment for cancer.",
+          "example_ko": "그것은 새로운 암 치료제예요.",
+          "note_ko": "treat = 치료하다."
+        },
+        {
+          "lang": "en",
+          "word": "pancreatic",
+          "pos": "adjective",
+          "ko": "췌장의",
+          "example": "Pancreatic cancer is hard to treat.",
+          "example_ko": "췌장암은 치료하기 어려워요.",
+          "note_ko": "명사 pancreas(췌장). 발음 [팬크리애틱]."
+        },
+        {
+          "lang": "en",
+          "word": "subject to",
+          "pos": "phrase",
+          "ko": "~에 달려 있는, ~을 전제로",
+          "example": "The plan is subject to approval.",
+          "example_ko": "그 계획은 승인이 필요해요.",
+          "note_ko": "계약·뉴스에서 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "cure",
+          "pos": "noun",
+          "ko": "완치법",
+          "example": "There is no cure yet.",
+          "example_ko": "아직 완치법은 없어요.",
+          "note_ko": "treatment(치료)와 달리 '낫게 하는 것'."
+        },
+        {
+          "lang": "en",
+          "word": "breakthrough",
+          "pos": "noun",
+          "ko": "돌파구, 획기적 발전",
+          "example": "This is a major breakthrough.",
+          "example_ko": "이것은 중대한 돌파구예요.",
+          "note_ko": "break through(돌파하다)에서 온 말."
+        },
+        {
+          "lang": "en",
+          "word": "effective",
+          "pos": "adjective",
+          "ko": "효과적인",
+          "example": "The drug proved effective.",
+          "example_ko": "그 약은 효과가 있는 것으로 나타났어요.",
+          "note_ko": "efficient(효율적인)와 구별."
+        },
+        {
+          "lang": "en",
+          "word": "chemotherapy",
+          "pos": "noun",
+          "ko": "화학 요법(항암 치료)",
+          "example": "She is having chemotherapy.",
+          "example_ko": "그녀는 항암 치료를 받고 있어요.",
+          "note_ko": "줄여서 chemo."
+        },
+        {
+          "lang": "en",
+          "word": "additional",
+          "pos": "adjective",
+          "ko": "추가의",
+          "example": "It gives additional months of life.",
+          "example_ko": "그것은 몇 달의 삶을 더해 줘요.",
+          "note_ko": "add(더하다)의 형용사."
+        },
+        {
+          "lang": "en",
+          "word": "available",
+          "pos": "adjective",
+          "ko": "구할 수 있는, 이용 가능한",
+          "example": "The drug is available in Europe.",
+          "example_ko": "그 약은 유럽에서 구할 수 있어요.",
+          "note_ko": "반대 unavailable."
+        },
+        {
+          "lang": "en",
+          "word": "criticise",
+          "pos": "verb",
+          "ko": "비판하다",
+          "example": "People criticised the delay.",
+          "example_ko": "사람들은 지연을 비판했어요.",
+          "note_ko": "미국식 criticize."
+        },
+        {
+          "lang": "en",
+          "word": "pressure",
+          "pos": "noun",
+          "ko": "압력, 압박",
+          "example": "The government faced pressure.",
+          "example_ko": "정부는 압박을 받았어요.",
+          "note_ko": "put pressure on = 압박하다."
+        },
+        {
+          "lang": "en",
+          "word": "file a complaint",
+          "pos": "phrase",
+          "ko": "고발하다, 항의를 제기하다",
+          "example": "She filed a complaint in court.",
+          "example_ko": "그녀는 법원에 고발했어요.",
+          "note_ko": "file = (서류를) 제출하다."
+        },
+        {
+          "lang": "fr",
+          "word": "un laboratoire",
+          "pos": "nom masculin",
+          "ko": "제약사, 연구소",
+          "example": "Le laboratoire a accepté.",
+          "example_ko": "제약사가 수락했어요.",
+          "note_ko": "프랑스어에서는 제약 회사도 뜻해요."
+        },
+        {
+          "lang": "fr",
+          "word": "s'engager à",
+          "pos": "verbe",
+          "ko": "~하기로 약속하다",
+          "example": "Il s'est engagé à aider.",
+          "example_ko": "그는 돕기로 약속했어요.",
+          "note_ko": "un engagement = 약속."
+        },
+        {
+          "lang": "fr",
+          "word": "un traitement",
+          "pos": "nom masculin",
+          "ko": "치료(제)",
+          "example": "Un nouveau traitement.",
+          "example_ko": "새 치료제.",
+          "note_ko": "traiter = 치료하다."
+        },
+        {
+          "lang": "fr",
+          "word": "un comprimé",
+          "pos": "nom masculin",
+          "ko": "알약",
+          "example": "Prendre un comprimé.",
+          "example_ko": "알약을 먹다.",
+          "note_ko": "comprimer = 압축하다."
+        },
+        {
+          "lang": "fr",
+          "word": "sous réserve de",
+          "pos": "locution",
+          "ko": "~을 조건으로",
+          "example": "Sous réserve de l'accord.",
+          "example_ko": "합의를 전제로.",
+          "note_ko": "격식 있는 표현이에요."
+        },
+        {
+          "lang": "fr",
+          "word": "guérir",
+          "pos": "verbe",
+          "ko": "낫게 하다, 낫다",
+          "example": "Ce médicament ne guérit pas.",
+          "example_ko": "이 약은 완치시키지 않아요.",
+          "note_ko": "la guérison = 완쾌."
+        },
+        {
+          "lang": "fr",
+          "word": "une avancée",
+          "pos": "nom féminin",
+          "ko": "진전, 발전",
+          "example": "Une grande avancée.",
+          "example_ko": "큰 진전.",
+          "note_ko": "avancer = 나아가다."
+        },
+        {
+          "lang": "fr",
+          "word": "efficace",
+          "pos": "adjectif",
+          "ko": "효과적인",
+          "example": "Un traitement efficace.",
+          "example_ko": "효과적인 치료.",
+          "note_ko": "반대 inefficace."
+        },
+        {
+          "lang": "fr",
+          "word": "supplémentaire",
+          "pos": "adjectif",
+          "ko": "추가의",
+          "example": "Des mois supplémentaires.",
+          "example_ko": "추가의 몇 달.",
+          "note_ko": "un supplément = 추가분."
+        },
+        {
+          "lang": "fr",
+          "word": "disponible",
+          "pos": "adjectif",
+          "ko": "구할 수 있는",
+          "example": "Le produit est disponible.",
+          "example_ko": "제품을 구할 수 있어요.",
+          "note_ko": "반대 indisponible."
+        },
+        {
+          "lang": "fr",
+          "word": "critiquer",
+          "pos": "verbe",
+          "ko": "비판하다",
+          "example": "Critiquer les délais.",
+          "example_ko": "지연을 비판하다.",
+          "note_ko": "une critique = 비판."
+        },
+        {
+          "lang": "fr",
+          "word": "subir",
+          "pos": "verbe",
+          "ko": "겪다, 받다",
+          "example": "Subir une pression.",
+          "example_ko": "압박을 받다.",
+          "note_ko": "나쁜 일을 '당하다'."
+        },
+        {
+          "lang": "fr",
+          "word": "porter plainte",
+          "pos": "locution",
+          "ko": "고소하다",
+          "example": "Elle a porté plainte.",
+          "example_ko": "그녀는 고소했어요.",
+          "note_ko": "une plainte = 고소, 불평."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'breakthrough' is…",
+          "choices": [
+            "an important new advance",
+            "a short rest",
+            "a broken machine"
+          ],
+          "answer": 0,
+          "explain_ko": "breakthrough = 돌파구."
+        },
+        {
+          "lang": "fr",
+          "q": "« Porter plainte » signifie…",
+          "choices": [
+            "saisir la justice",
+            "porter un colis",
+            "se sentir fatigué"
+          ],
+          "answer": 0,
+          "explain_ko": "porter plainte = 고소하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+          "accessed": "2026-12-25"
+        },
+        {
+          "name": "France 24 (français)",
+          "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+          "accessed": "2026-12-25"
+        },
+        {
+          "name": "Euronews (summary only)",
+          "url": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-25",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-24/b816c910249379a5.mp3",
+            "2026-12-24/db246f795d27afd8.mp3",
+            "2026-12-24/a78f24fb2a81a4ed.mp3"
+          ],
+          "normal": [
+            "2026-12-24/0e52d2e525abdb1e.mp3",
+            "2026-12-24/fcece6362cf70473.mp3",
+            "2026-12-24/ffa9a686d10d8255.mp3",
+            "2026-12-24/ffb3f5d0d1d42239.mp3",
+            "2026-12-24/8c6e4848a1f140ad.mp3",
+            "2026-12-24/c414896ac0fda996.mp3",
+            "2026-12-24/5414affed545445d.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-24/e82f8ffa8f5a1ab9.mp3",
+            "2026-12-24/e9c8b2549f7180b6.mp3",
+            "2026-12-24/3b97d0df7b317a8e.mp3"
+          ],
+          "normal": [
+            "2026-12-24/19984381f79cdc9c.mp3",
+            "2026-12-24/e80eb7ad934a8650.mp3",
+            "2026-12-24/d9b4dfb16c4225b8.mp3",
+            "2026-12-24/7db5f0fdf0fb5fc2.mp3",
+            "2026-12-24/f1d6cac281499554.mp3",
+            "2026-12-24/dbaef5e76a2dd0c1.mp3",
+            "2026-12-24/a6b8344fe28ce865.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-24/f6d6e381a30b1d95.mp3",
+          "2026-12-24/789528aac0ddeacb.mp3",
+          "2026-12-24/a3ec683cec6a8886.mp3",
+          "2026-12-24/9cc31afe290cb28f.mp3",
+          "2026-12-24/00adfc049f343fc4.mp3",
+          "2026-12-24/db099240dd1cee44.mp3",
+          "2026-12-24/470cb2fddbd1cd04.mp3",
+          "2026-12-24/cc5822f22f340b45.mp3",
+          "2026-12-24/c5c3c277c28e7298.mp3",
+          "2026-12-24/d543ed12855c088d.mp3",
+          "2026-12-24/3c40c920944235f1.mp3",
+          "2026-12-24/4bd208b13e90cd81.mp3",
+          "2026-12-24/e1b425a3a173a5e0.mp3",
+          "2026-12-24/9e8e81e2b9d4b75c.mp3",
+          "2026-12-24/aebd87d587476404.mp3",
+          "2026-12-24/1ca36925200fe12b.mp3",
+          "2026-12-24/6468be0d613333a9.mp3",
+          "2026-12-24/909f5b30ddcffffc.mp3",
+          "2026-12-24/a04a2e6bdba7bdc3.mp3",
+          "2026-12-24/effb6c5cc6189835.mp3",
+          "2026-12-24/30b3c41e44dd84b6.mp3",
+          "2026-12-24/a06fc80c2616bbbe.mp3",
+          "2026-12-24/f2f007e38a62c3ad.mp3",
+          "2026-12-24/ecf61dd7190cdbcb.mp3",
+          "2026-12-24/769fc8068483ff39.mp3",
+          "2026-12-24/6aa274006e91b44d.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.065,
+              0.143,
+              0.221,
+              0.299,
+              0.377,
+              0.455,
+              0.61,
+              0.844
+            ],
+            [
+              0.19,
+              0.291,
+              0.393,
+              0.697
+            ],
+            [
+              0.23,
+              0.342,
+              0.397,
+              0.453,
+              0.509,
+              0.565,
+              0.676,
+              0.732
+            ]
+          ],
+          "normal": [
+            [
+              0.037,
+              0.052,
+              0.099,
+              0.162,
+              0.208,
+              0.224,
+              0.255,
+              0.271,
+              0.287,
+              0.302,
+              0.333,
+              0.349,
+              0.365,
+              0.38,
+              0.456,
+              0.472,
+              0.487,
+              0.518,
+              0.534,
+              0.58,
+              0.622,
+              0.705,
+              0.787,
+              0.842,
+              0.897,
+              0.925
+            ],
+            [
+              0.081,
+              0.111,
+              0.14,
+              0.17,
+              0.2,
+              0.289,
+              0.319,
+              0.378,
+              0.408,
+              0.573,
+              0.631,
+              0.659,
+              0.688,
+              0.774,
+              0.802,
+              0.831,
+              0.859
+            ],
+            [
+              0.112,
+              0.195,
+              0.223,
+              0.25,
+              0.278,
+              0.373,
+              0.403,
+              0.433,
+              0.463,
+              0.554,
+              0.584,
+              0.615,
+              0.675,
+              0.736,
+              0.796,
+              0.826,
+              0.887,
+              0.917
+            ],
+            [
+              0.085,
+              0.117,
+              0.149,
+              0.181,
+              0.214,
+              0.31,
+              0.342,
+              0.406,
+              0.567,
+              0.599,
+              0.631,
+              0.663,
+              0.728,
+              0.856,
+              0.888,
+              0.92
+            ],
+            [
+              0,
+              0.056,
+              0.111,
+              0.167,
+              0.333,
+              0.5,
+              0.556,
+              0.611,
+              0.722,
+              0.889
+            ],
+            [
+              0.025,
+              0.066,
+              0.107,
+              0.149,
+              0.272,
+              0.354,
+              0.437,
+              0.519,
+              0.56,
+              0.602,
+              0.684,
+              0.725,
+              0.766,
+              0.808,
+              0.849
+            ],
+            [
+              0.082,
+              0.107,
+              0.18,
+              0.204,
+              0.253,
+              0.277,
+              0.326,
+              0.35,
+              0.419,
+              0.57,
+              0.62,
+              0.67,
+              0.72,
+              0.771,
+              0.871
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.216,
+              0.259,
+              0.302,
+              0.389,
+              0.432,
+              0.475,
+              0.518,
+              0.605,
+              0.735,
+              0.778,
+              0.821
+            ],
+            [
+              0.146,
+              0.252,
+              0.359,
+              0.466,
+              0.68,
+              0.786
+            ],
+            [
+              0.154,
+              0.232,
+              0.389,
+              0.545,
+              0.702,
+              0.78
+            ]
+          ],
+          "normal": [
+            [
+              0.045,
+              0.06,
+              0.118,
+              0.176,
+              0.234,
+              0.278,
+              0.292,
+              0.336,
+              0.35,
+              0.408,
+              0.438,
+              0.452,
+              0.467,
+              0.481,
+              0.566,
+              0.584,
+              0.621,
+              0.658,
+              0.677,
+              0.695,
+              0.732,
+              0.751,
+              0.82,
+              0.834,
+              0.876,
+              0.904,
+              0.946
+            ],
+            [
+              0.057,
+              0.09,
+              0.19,
+              0.257,
+              0.29,
+              0.39,
+              0.424,
+              0.549,
+              0.576,
+              0.629,
+              0.656,
+              0.709,
+              0.735,
+              0.762,
+              0.788,
+              0.895,
+              0.921
+            ],
+            [
+              0.059,
+              0.082,
+              0.15,
+              0.173,
+              0.219,
+              0.297,
+              0.322,
+              0.348,
+              0.373,
+              0.475,
+              0.501,
+              0.526,
+              0.577,
+              0.603,
+              0.68,
+              0.705,
+              0.731,
+              0.782,
+              0.833,
+              0.858
+            ],
+            [
+              0.061,
+              0.088,
+              0.115,
+              0.169,
+              0.196,
+              0.277,
+              0.303,
+              0.33,
+              0.465,
+              0.545,
+              0.572,
+              0.599,
+              0.653,
+              0.68,
+              0.734,
+              0.76,
+              0.787,
+              0.814,
+              0.841
+            ],
+            [
+              0.165,
+              0.211,
+              0.352,
+              0.398,
+              0.492,
+              0.632,
+              0.678,
+              0.725,
+              0.772
+            ],
+            [
+              0.079,
+              0.116,
+              0.153,
+              0.19,
+              0.301,
+              0.338,
+              0.375,
+              0.412,
+              0.486,
+              0.56,
+              0.597,
+              0.634,
+              0.708,
+              0.745,
+              0.819
+            ],
+            [
+              0.084,
+              0.125,
+              0.247,
+              0.369,
+              0.45,
+              0.491,
+              0.572,
+              0.613,
+              0.718,
+              0.759,
+              0.799,
+              0.839,
+              0.879,
+              0.96
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-24-02",
+      "category": "tech",
+      "region": {
+        "country": "US",
+        "city": "San Francisco",
+        "lat": 37.77,
+        "lng": -122.42
+      },
+      "headline": {
+        "en": "OpenAI's Sam Altman Calls for Stronger Federal Oversight of AI",
+        "ko": "오픈AI의 샘 올트먼, 더 강한 연방 AI 감독 촉구",
+        "fr": "Sam Altman, patron d'OpenAI, réclame un contrôle fédéral plus strict de l'IA"
+      },
+      "hook": {
+        "en": "Has artificial intelligence become too powerful to police itself?",
+        "ko": "AI는 스스로 단속하기에는 너무 강력해진 걸까요?",
+        "fr": "L'IA est-elle devenue trop puissante pour se surveiller elle-même ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The head of OpenAI wants more control of AI.",
+            "He says AI is now smarter than people in some ways.",
+            "He wants a new government agency."
+          ],
+          "easy_ko": [
+            "오픈AI의 대표는 AI를 더 통제하길 원해요.",
+            "그는 AI가 이제 어떤 면에서는 사람보다 똑똑하다고 말해요.",
+            "그는 새 정부 기관을 원해요."
+          ],
+          "normal": [
+            "OpenAI chief Sam Altman has called for stronger federal oversight of artificial intelligence, calling this an urgent moment.",
+            "He wrote that AI models are now smarter than people in some important ways, which requires the government's attention.",
+            "Altman again proposed a federal agency that would protect people from serious harm while giving everyone access to the technology's benefits.",
+            "He said it should set limits on how smart AI can be compared with people, so that humans stay in control.",
+            "The agency would focus only on the few companies developing the most advanced systems.",
+            "Altman also said OpenAI had substantially slowed its progress on capabilities to concentrate on safety.",
+            "Major AI companies signed an accord with President Trump in September, but it relies largely on voluntary measures."
+          ],
+          "normal_ko": [
+            "오픈AI의 샘 올트먼 대표는 지금이 긴급한 순간이라며 AI에 대한 더 강한 연방 감독을 촉구했습니다.",
+            "그는 AI 모델이 이제 몇몇 중요한 면에서 사람보다 똑똑해서 정부의 관심이 필요하다고 썼습니다.",
+            "올트먼은 심각한 피해로부터 사람들을 보호하면서 모두가 기술의 혜택을 누리게 하는 연방 기관을 다시 제안했습니다.",
+            "그는 사람이 통제권을 유지하도록 AI가 사람에 비해 얼마나 똑똑해질 수 있는지에 제한을 둬야 한다고 말했습니다.",
+            "이 기관은 가장 앞선 시스템을 개발하는 소수의 기업만 다루게 됩니다.",
+            "올트먼은 또 오픈AI가 안전에 집중하려고 성능 향상 속도를 크게 늦췄다고 말했습니다.",
+            "주요 AI 기업들은 9월에 트럼프 대통령과 협약을 맺었지만, 주로 자발적인 조치에 기대고 있습니다."
+          ],
+          "normal_paras": [
+            2,
+            3,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le patron d'OpenAI veut plus de contrôle sur l'IA.",
+            "Selon lui, l'IA est déjà plus forte que nous sur certains points.",
+            "Il veut une nouvelle agence publique."
+          ],
+          "normal": [
+            "Sam Altman, le patron d'OpenAI, réclame un contrôle fédéral plus strict de l'intelligence artificielle et parle d'un moment d'urgence.",
+            "Il a écrit que les modèles d'IA sont désormais plus intelligents que les humains sur certains points importants, ce qui exige l'attention du gouvernement.",
+            "Il propose de nouveau une agence fédérale qui protégerait la population contre les dangers graves tout en donnant à tous accès aux bienfaits de la technologie.",
+            "Selon lui, elle devrait limiter l'intelligence de l'IA par rapport aux humains, pour que ceux-ci gardent le contrôle.",
+            "L'agence ne viserait que les quelques entreprises qui développent les systèmes les plus avancés.",
+            "Altman affirme aussi qu'OpenAI a nettement ralenti le développement de ses capacités pour se concentrer sur la sécurité.",
+            "De grandes entreprises de l'IA ont signé en septembre un accord avec le président Trump, qui repose surtout sur des engagements volontaires."
+          ],
+          "normal_ko": [
+            "오픈AI의 샘 올트먼 대표는 지금이 긴급한 순간이라며 AI에 대한 더 강한 연방 감독을 촉구했습니다.",
+            "그는 AI 모델이 이제 몇몇 중요한 면에서 사람보다 똑똑해서 정부의 관심이 필요하다고 썼습니다.",
+            "올트먼은 심각한 피해로부터 사람들을 보호하면서 모두가 기술의 혜택을 누리게 하는 연방 기관을 다시 제안했습니다.",
+            "그는 사람이 통제권을 유지하도록 AI가 사람에 비해 얼마나 똑똑해질 수 있는지에 제한을 둬야 한다고 말했습니다.",
+            "이 기관은 가장 앞선 시스템을 개발하는 소수의 기업만 다루게 됩니다.",
+            "올트먼은 또 오픈AI가 안전에 집중하려고 성능 향상 속도를 크게 늦췄다고 말했습니다.",
+            "주요 AI 기업들은 9월에 트럼프 대통령과 협약을 맺었지만, 주로 자발적인 조치에 기대고 있습니다."
+          ],
+          "normal_paras": [
+            2,
+            3,
+            2
+          ]
+        }
+      },
+      "ko_note": "샘 올트먼은 ChatGPT를 만든 OpenAI의 대표예요. 최근 AI 성능이 빠르게 좋아지면서 업계 안팎에서 규제를 요구하는 목소리가 커지고 있어요. 지금 미국에서는 9월에 맺은 협약처럼 기업의 자발적인 약속이 중심이에요. 올트먼의 말은 그의 주장이며, 실제 기관이 만들어진 것은 아니에요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "call for",
+          "pos": "phrasal verb",
+          "ko": "~을 요구하다, 촉구하다",
+          "example": "He called for stronger rules.",
+          "example_ko": "그는 더 강한 규칙을 촉구했어요.",
+          "note_ko": "뉴스에서 아주 자주 써요."
+        },
+        {
+          "lang": "en",
+          "word": "federal",
+          "pos": "adjective",
+          "ko": "연방의",
+          "example": "It is a federal agency.",
+          "example_ko": "그것은 연방 기관이에요.",
+          "note_ko": "state(주)와 대비돼요."
+        },
+        {
+          "lang": "en",
+          "word": "oversight",
+          "pos": "noun",
+          "ko": "감독",
+          "example": "AI needs human oversight.",
+          "example_ko": "AI에는 사람의 감독이 필요해요.",
+          "note_ko": "동사 oversee."
+        },
+        {
+          "lang": "en",
+          "word": "urgent",
+          "pos": "adjective",
+          "ko": "긴급한",
+          "example": "This is an urgent problem.",
+          "example_ko": "이것은 긴급한 문제예요.",
+          "note_ko": "urgently = 급히."
+        },
+        {
+          "lang": "en",
+          "word": "require",
+          "pos": "verb",
+          "ko": "필요로 하다, 요구하다",
+          "example": "The task requires attention.",
+          "example_ko": "그 일은 주의가 필요해요.",
+          "note_ko": "requirement = 요건."
+        },
+        {
+          "lang": "en",
+          "word": "agency",
+          "pos": "noun",
+          "ko": "(정부) 기관",
+          "example": "A new agency would check AI.",
+          "example_ko": "새 기관이 AI를 점검하게 돼요.",
+          "note_ko": "'대행사'라는 뜻도 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "harm",
+          "pos": "noun",
+          "ko": "해, 피해",
+          "example": "The rules protect people from harm.",
+          "example_ko": "그 규칙은 사람들을 피해로부터 지켜요.",
+          "note_ko": "harmful = 해로운."
+        },
+        {
+          "lang": "en",
+          "word": "compared with",
+          "pos": "phrase",
+          "ko": "~와 비교하여",
+          "example": "It is small compared with others.",
+          "example_ko": "다른 것에 비하면 작아요.",
+          "note_ko": "relative to와 비슷해요."
+        },
+        {
+          "lang": "en",
+          "word": "advanced",
+          "pos": "adjective",
+          "ko": "고급의, 앞선",
+          "example": "They build advanced systems.",
+          "example_ko": "그들은 앞선 시스템을 만들어요.",
+          "note_ko": "advance = 발전."
+        },
+        {
+          "lang": "en",
+          "word": "substantially",
+          "pos": "adverb",
+          "ko": "상당히, 크게",
+          "example": "Costs fell substantially.",
+          "example_ko": "비용이 크게 줄었어요.",
+          "note_ko": "substantial = 상당한."
+        },
+        {
+          "lang": "en",
+          "word": "capability",
+          "pos": "noun",
+          "ko": "능력, 성능",
+          "example": "The model's capability has grown.",
+          "example_ko": "그 모델의 능력이 커졌어요.",
+          "note_ko": "capable = 할 수 있는."
+        },
+        {
+          "lang": "en",
+          "word": "accord",
+          "pos": "noun",
+          "ko": "협약, 합의",
+          "example": "Companies signed an accord.",
+          "example_ko": "기업들이 협약에 서명했어요.",
+          "note_ko": "agreement보다 격식 있어요."
+        },
+        {
+          "lang": "en",
+          "word": "voluntary",
+          "pos": "adjective",
+          "ko": "자발적인",
+          "example": "These measures are voluntary.",
+          "example_ko": "이 조치들은 자발적이에요.",
+          "note_ko": "volunteer = 자원하다."
+        },
+        {
+          "lang": "fr",
+          "word": "réclamer",
+          "pos": "verbe",
+          "ko": "강력히 요구하다",
+          "example": "Il réclame des règles.",
+          "example_ko": "그는 규칙을 요구해요.",
+          "note_ko": "une réclamation = 민원."
+        },
+        {
+          "lang": "fr",
+          "word": "strict",
+          "pos": "adjectif",
+          "ko": "엄격한",
+          "example": "Un contrôle plus strict.",
+          "example_ko": "더 엄격한 통제.",
+          "note_ko": "strictement = 엄격히."
+        },
+        {
+          "lang": "fr",
+          "word": "l'urgence",
+          "pos": "nom féminin",
+          "ko": "긴급함",
+          "example": "Un moment d'urgence.",
+          "example_ko": "긴급한 순간.",
+          "note_ko": "les urgences = 응급실."
+        },
+        {
+          "lang": "fr",
+          "word": "désormais",
+          "pos": "adverbe",
+          "ko": "이제는, 앞으로는",
+          "example": "Désormais, tout change.",
+          "example_ko": "이제는 모든 것이 바뀌어요.",
+          "note_ko": "뉴스에서 자주 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "exiger",
+          "pos": "verbe",
+          "ko": "요구하다",
+          "example": "Cela exige de l'attention.",
+          "example_ko": "그것은 주의를 요해요.",
+          "note_ko": "exigeant = 까다로운."
+        },
+        {
+          "lang": "fr",
+          "word": "la population",
+          "pos": "nom féminin",
+          "ko": "주민, 국민",
+          "example": "Protéger la population.",
+          "example_ko": "국민을 보호하다.",
+          "note_ko": "peuple(민중)과 구별."
+        },
+        {
+          "lang": "fr",
+          "word": "un bienfait",
+          "pos": "nom masculin",
+          "ko": "혜택, 이로움",
+          "example": "Les bienfaits de la technologie.",
+          "example_ko": "기술의 혜택.",
+          "note_ko": "반대 un méfait."
+        },
+        {
+          "lang": "fr",
+          "word": "par rapport à",
+          "pos": "locution",
+          "ko": "~에 비해",
+          "example": "Petit par rapport à l'autre.",
+          "example_ko": "다른 것에 비해 작은.",
+          "note_ko": "아주 흔한 표현이에요."
+        },
+        {
+          "lang": "fr",
+          "word": "viser",
+          "pos": "verbe",
+          "ko": "겨냥하다, 대상으로 하다",
+          "example": "La loi vise les grandes firmes.",
+          "example_ko": "법은 대기업을 겨냥해요.",
+          "note_ko": "une visée = 목표."
+        },
+        {
+          "lang": "fr",
+          "word": "nettement",
+          "pos": "adverbe",
+          "ko": "뚜렷이, 크게",
+          "example": "Les prix ont nettement baissé.",
+          "example_ko": "가격이 뚜렷이 내렸어요.",
+          "note_ko": "net = 분명한."
+        },
+        {
+          "lang": "fr",
+          "word": "ralentir",
+          "pos": "verbe",
+          "ko": "늦추다",
+          "example": "Ralentir le développement.",
+          "example_ko": "개발을 늦추다.",
+          "note_ko": "반대 accélérer."
+        },
+        {
+          "lang": "fr",
+          "word": "reposer sur",
+          "pos": "locution",
+          "ko": "~에 기반하다",
+          "example": "Le plan repose sur la confiance.",
+          "example_ko": "계획은 신뢰에 기반해요.",
+          "note_ko": "reposer = 쉬게 하다."
+        },
+        {
+          "lang": "fr",
+          "word": "un engagement",
+          "pos": "nom masculin",
+          "ko": "약속, 서약",
+          "example": "Des engagements volontaires.",
+          "example_ko": "자발적 약속.",
+          "note_ko": "s'engager = 약속하다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'voluntary' measure is one that…",
+          "choices": [
+            "you choose to take",
+            "the law forces on you",
+            "costs a lot of money"
+          ],
+          "answer": 0,
+          "explain_ko": "voluntary = 자발적인."
+        },
+        {
+          "lang": "fr",
+          "q": "« Désormais » veut dire…",
+          "choices": [
+            "à partir de maintenant",
+            "autrefois",
+            "rarement"
+          ],
+          "answer": 0,
+          "explain_ko": "désormais = 이제부터."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+          "accessed": "2026-12-25"
+        },
+        {
+          "name": "ABC News (The Associated Press)",
+          "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-25",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-24/fd5c6bcac419cb2e.mp3",
+            "2026-12-24/2e07b978f61f5627.mp3",
+            "2026-12-24/cbf5dd200d19368b.mp3"
+          ],
+          "normal": [
+            "2026-12-24/ceab8b75fe10f561.mp3",
+            "2026-12-24/de2afbbae4bd9bc8.mp3",
+            "2026-12-24/0fd1bb52bedf8608.mp3",
+            "2026-12-24/ae60c28129ee2f80.mp3",
+            "2026-12-24/0eb182575a6b058d.mp3",
+            "2026-12-24/5598d3c92d7acc66.mp3",
+            "2026-12-24/b8dadf6dcc3ba39b.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-24/e533c9acf0d1cca2.mp3",
+            "2026-12-24/be4de8d9faef0939.mp3",
+            "2026-12-24/3e4fcacf67a2a54a.mp3"
+          ],
+          "normal": [
+            "2026-12-24/f6fbcdffc62d460b.mp3",
+            "2026-12-24/a811334e776421ce.mp3",
+            "2026-12-24/1068bd420cd0c436.mp3",
+            "2026-12-24/c20dd3b47cf47ee6.mp3",
+            "2026-12-24/43cecf433eddaf85.mp3",
+            "2026-12-24/5be1042d83be8e56.mp3",
+            "2026-12-24/4931e7468bbc70c1.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-24/53d684b4faf9e81c.mp3",
+          "2026-12-24/ac4ce9923ba39816.mp3",
+          "2026-12-24/d42f28a1db0caadc.mp3",
+          "2026-12-24/1183b2b7e5739cf7.mp3",
+          "2026-12-24/90b716eb01dfc65d.mp3",
+          "2026-12-24/cc3a0d11c448c425.mp3",
+          "2026-12-24/34f96c6247cd1586.mp3",
+          "2026-12-24/8847df953acedf0d.mp3",
+          "2026-12-24/9c99625f16f6e9d7.mp3",
+          "2026-12-24/c78d755cf2b4ce4f.mp3",
+          "2026-12-24/d00b132d71e687d1.mp3",
+          "2026-12-24/52dd4e5a9205ff2f.mp3",
+          "2026-12-24/a9b756d9f566d75b.mp3",
+          "2026-12-24/70bf1a7e2de0d951.mp3",
+          "2026-12-24/148b9e60318f8745.mp3",
+          "2026-12-24/aa050541bb9f4406.mp3",
+          "2026-12-24/7bebe78e1bdabdf2.mp3",
+          "2026-12-24/ba13dfa657f455cf.mp3",
+          "2026-12-24/eed53026b79d4a49.mp3",
+          "2026-12-24/9afd8a9a4377f00b.mp3",
+          "2026-12-24/19e768850c105adf.mp3",
+          "2026-12-24/9d01c0f31f5118c4.mp3",
+          "2026-12-24/e33b0e2ac6f94b69.mp3",
+          "2026-12-24/91eea4964ed9840d.mp3",
+          "2026-12-24/0edc17a945f7e6d3.mp3",
+          "2026-12-24/cacff0674b5f9e03.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.083,
+              0.167,
+              0.25,
+              0.5,
+              0.583,
+              0.667,
+              0.833,
+              0.917
+            ],
+            [
+              0,
+              0.083,
+              0.167,
+              0.25,
+              0.333,
+              0.417,
+              0.583,
+              0.667,
+              0.75,
+              0.833,
+              0.917
+            ],
+            [
+              0.067,
+              0.151,
+              0.236,
+              0.321,
+              0.406,
+              0.66
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.081,
+              0.108,
+              0.135,
+              0.189,
+              0.217,
+              0.244,
+              0.271,
+              0.325,
+              0.406,
+              0.487,
+              0.514,
+              0.623,
+              0.777,
+              0.83,
+              0.856,
+              0.882,
+              0.935
+            ],
+            [
+              0,
+              0.038,
+              0.077,
+              0.115,
+              0.153,
+              0.23,
+              0.268,
+              0.307,
+              0.384,
+              0.422,
+              0.46,
+              0.499,
+              0.537,
+              0.652,
+              0.733,
+              0.76,
+              0.813,
+              0.84,
+              0.92
+            ],
+            [
+              0,
+              0.051,
+              0.103,
+              0.154,
+              0.179,
+              0.256,
+              0.333,
+              0.359,
+              0.385,
+              0.436,
+              0.462,
+              0.487,
+              0.538,
+              0.564,
+              0.59,
+              0.641,
+              0.718,
+              0.769,
+              0.795,
+              0.821,
+              0.923
+            ],
+            [
+              0,
+              0.039,
+              0.078,
+              0.117,
+              0.156,
+              0.195,
+              0.273,
+              0.312,
+              0.351,
+              0.39,
+              0.429,
+              0.468,
+              0.507,
+              0.585,
+              0.624,
+              0.736,
+              0.769,
+              0.802,
+              0.868,
+              0.901,
+              0.934
+            ],
+            [
+              0.072,
+              0.108,
+              0.214,
+              0.25,
+              0.321,
+              0.392,
+              0.428,
+              0.463,
+              0.499,
+              0.605,
+              0.748,
+              0.783,
+              0.819,
+              0.89
+            ],
+            [
+              0.071,
+              0.127,
+              0.183,
+              0.211,
+              0.295,
+              0.324,
+              0.436,
+              0.464,
+              0.492,
+              0.548,
+              0.577,
+              0.717,
+              0.745,
+              0.829,
+              0.858
+            ],
+            [
+              0.015,
+              0.071,
+              0.1,
+              0.184,
+              0.212,
+              0.24,
+              0.297,
+              0.325,
+              0.409,
+              0.437,
+              0.465,
+              0.628,
+              0.654,
+              0.681,
+              0.734,
+              0.814,
+              0.841,
+              0.947
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.184,
+              0.237,
+              0.343,
+              0.503,
+              0.556,
+              0.609,
+              0.662,
+              0.768,
+              0.821
+            ],
+            [
+              0.1,
+              0.201,
+              0.308,
+              0.359,
+              0.411,
+              0.513,
+              0.565,
+              0.616,
+              0.667,
+              0.718,
+              0.77,
+              0.872
+            ],
+            [
+              0.214,
+              0.281,
+              0.348,
+              0.415,
+              0.549,
+              0.683
+            ]
+          ],
+          "normal": [
+            [
+              0.029,
+              0.062,
+              0.148,
+              0.173,
+              0.223,
+              0.323,
+              0.374,
+              0.399,
+              0.45,
+              0.527,
+              0.552,
+              0.577,
+              0.603,
+              0.705,
+              0.806,
+              0.832,
+              0.857,
+              0.883,
+              0.908
+            ],
+            [
+              0.059,
+              0.081,
+              0.103,
+              0.146,
+              0.168,
+              0.19,
+              0.233,
+              0.255,
+              0.276,
+              0.341,
+              0.363,
+              0.45,
+              0.472,
+              0.493,
+              0.537,
+              0.559,
+              0.602,
+              0.624,
+              0.735,
+              0.755,
+              0.776,
+              0.816,
+              0.877,
+              0.897
+            ],
+            [
+              0.044,
+              0.065,
+              0.107,
+              0.128,
+              0.17,
+              0.191,
+              0.233,
+              0.296,
+              0.318,
+              0.402,
+              0.423,
+              0.507,
+              0.528,
+              0.549,
+              0.592,
+              0.613,
+              0.634,
+              0.655,
+              0.697,
+              0.718,
+              0.739,
+              0.781,
+              0.802,
+              0.844,
+              0.865,
+              0.887
+            ],
+            [
+              0.075,
+              0.142,
+              0.229,
+              0.254,
+              0.304,
+              0.379,
+              0.478,
+              0.503,
+              0.528,
+              0.553,
+              0.603,
+              0.628,
+              0.713,
+              0.743,
+              0.774,
+              0.835,
+              0.865,
+              0.896
+            ],
+            [
+              0.09,
+              0.162,
+              0.199,
+              0.308,
+              0.345,
+              0.381,
+              0.454,
+              0.563,
+              0.599,
+              0.709,
+              0.745,
+              0.818,
+              0.854,
+              0.891
+            ],
+            [
+              0.1,
+              0.147,
+              0.194,
+              0.24,
+              0.31,
+              0.334,
+              0.38,
+              0.45,
+              0.474,
+              0.567,
+              0.591,
+              0.614,
+              0.707,
+              0.731,
+              0.754,
+              0.824,
+              0.847,
+              0.871
+            ],
+            [
+              0.054,
+              0.078,
+              0.103,
+              0.175,
+              0.2,
+              0.224,
+              0.248,
+              0.297,
+              0.321,
+              0.37,
+              0.394,
+              0.442,
+              0.491,
+              0.515,
+              0.564,
+              0.634,
+              0.653,
+              0.691,
+              0.729,
+              0.748,
+              0.768,
+              0.844
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-24-03",
+      "category": "economy",
+      "region": {
+        "country": "US",
+        "city": "Washington, D.C.",
+        "lat": 38.9,
+        "lng": -77.04
+      },
+      "headline": {
+        "en": "US and China Extend Their Trade Truce by Six Months",
+        "ko": "미국·중국, 무역 휴전 6개월 연장",
+        "fr": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois"
+      },
+      "hook": {
+        "en": "Why did the US and China extend their trade truce?",
+        "ko": "미국과 중국은 왜 무역 휴전을 연장했을까요?",
+        "fr": "Pourquoi les États-Unis et la Chine ont-ils prolongé leur trêve ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The US and China will keep their trade peace.",
+            "They agreed to six more months.",
+            "This avoids new high taxes on imports."
+          ],
+          "easy_ko": [
+            "미국과 중국은 무역 평화를 이어가요.",
+            "두 나라는 6개월 더 하기로 했어요.",
+            "이로써 새로운 높은 수입세를 피해요."
+          ],
+          "normal": [
+            "The United States and China have agreed to extend their trade truce by six months, US officials announced on Wednesday.",
+            "The deal, struck in South Korea in October 2025, will now last until at least July 10 next year instead of expiring in January.",
+            "China's Commerce Ministry confirmed the extension and said both sides would work for stable economic ties.",
+            "The truce had paused steep tariffs, and China had agreed to suspend restrictions on rare earth exports and buy more American farm goods.",
+            "Treasury Secretary Scott Bessent said it avoids unnecessary disruption while the US restores key industries.",
+            "However, tensions remain over computer chips.",
+            "President Trump is considering a law that would tighten controls on advanced chip exports, which Beijing has criticised."
+          ],
+          "normal_ko": [
+            "미국 당국자들은 수요일, 미국과 중국이 무역 휴전을 6개월 연장하기로 했다고 발표했습니다.",
+            "2025년 10월 한국에서 맺은 이 합의는 1월에 끝날 예정이었지만 이제 적어도 내년 7월 10일까지 이어집니다.",
+            "중국 상무부도 연장을 확인하며 양측이 안정적인 경제 관계를 위해 노력하겠다고 말했습니다.",
+            "휴전은 높은 관세를 멈췄고, 중국은 희토류 수출 제한을 유예하고 미국 농산물을 더 사기로 했었습니다.",
+            "스콧 베선트 재무장관은 미국이 핵심 산업을 되살리는 동안 불필요한 혼란을 피할 수 있다고 말했습니다.",
+            "하지만 반도체를 둘러싼 긴장은 남아 있습니다.",
+            "트럼프 대통령은 첨단 반도체 수출 통제를 강화하는 법안을 검토 중이며, 베이징은 이를 비판해 왔습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Les États-Unis et la Chine gardent leur paix commerciale.",
+            "Ils se sont mis d'accord pour six mois de plus.",
+            "Cela évite de nouvelles taxes élevées."
+          ],
+          "normal": [
+            "Les États-Unis et la Chine ont convenu de prolonger leur trêve commerciale de six mois, ont annoncé mercredi des responsables américains.",
+            "L'accord, conclu en Corée du Sud en octobre 2025, durera désormais au moins jusqu'au 10 juillet prochain au lieu d'expirer en janvier.",
+            "Le ministère chinois du Commerce a confirmé la prolongation et dit que les deux pays œuvreraient à des liens économiques stables.",
+            "La trêve avait suspendu de lourds droits de douane, et la Chine s'était engagée à lever ses restrictions sur les terres rares et à acheter davantage de produits agricoles américains.",
+            "Le secrétaire au Trésor, Scott Bessent, a déclaré qu'elle évite des perturbations inutiles pendant que les États-Unis relancent des industries clés.",
+            "Des tensions persistent cependant à propos des puces informatiques.",
+            "Le président Trump examine une loi qui durcirait le contrôle des exportations de puces avancées, critiquée par Pékin."
+          ],
+          "normal_ko": [
+            "미국 당국자들은 수요일, 미국과 중국이 무역 휴전을 6개월 연장하기로 했다고 발표했습니다.",
+            "2025년 10월 한국에서 맺은 이 합의는 1월에 끝날 예정이었지만 이제 적어도 내년 7월 10일까지 이어집니다.",
+            "중국 상무부도 연장을 확인하며 양측이 안정적인 경제 관계를 위해 노력하겠다고 말했습니다.",
+            "휴전은 높은 관세를 멈췄고, 중국은 희토류 수출 제한을 유예하고 미국 농산물을 더 사기로 했었습니다.",
+            "스콧 베선트 재무장관은 미국이 핵심 산업을 되살리는 동안 불필요한 혼란을 피할 수 있다고 말했습니다.",
+            "하지만 반도체를 둘러싼 긴장은 남아 있습니다.",
+            "트럼프 대통령은 첨단 반도체 수출 통제를 강화하는 법안을 검토 중이며, 베이징은 이를 비판해 왔습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "'무역 휴전'은 서로 관세를 올리며 싸우던 것을 잠시 멈추기로 한 약속이에요. 희토류는 전기차·휴대폰 같은 첨단 제품에 꼭 필요한 광물로, 중국이 공급의 큰 부분을 차지해요. 반도체 수출 통제 문제는 여전히 남아 있어서 긴장이 다시 커질 수 있어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "extend",
+          "pos": "verb",
+          "ko": "연장하다",
+          "example": "They agreed to extend the truce.",
+          "example_ko": "그들은 휴전을 연장하기로 했어요.",
+          "note_ko": "명사 extension."
+        },
+        {
+          "lang": "en",
+          "word": "truce",
+          "pos": "noun",
+          "ko": "휴전",
+          "example": "The two countries agreed a truce.",
+          "example_ko": "두 나라는 휴전에 합의했어요.",
+          "note_ko": "ceasefire(정전)와 비슷해요."
+        },
+        {
+          "lang": "en",
+          "word": "strike a deal",
+          "pos": "phrase",
+          "ko": "합의를 맺다",
+          "example": "They struck a deal in Korea.",
+          "example_ko": "그들은 한국에서 합의를 맺었어요.",
+          "note_ko": "strike-struck-struck."
+        },
+        {
+          "lang": "en",
+          "word": "expire",
+          "pos": "verb",
+          "ko": "만료되다",
+          "example": "The deal expires in January.",
+          "example_ko": "그 합의는 1월에 만료돼요.",
+          "note_ko": "명사 expiry / expiration."
+        },
+        {
+          "lang": "en",
+          "word": "confirm",
+          "pos": "verb",
+          "ko": "확인하다",
+          "example": "China confirmed the news.",
+          "example_ko": "중국이 그 소식을 확인했어요.",
+          "note_ko": "confirmation = 확인."
+        },
+        {
+          "lang": "en",
+          "word": "tie",
+          "pos": "noun",
+          "ko": "관계, 유대",
+          "example": "The two sides have close ties.",
+          "example_ko": "양측은 긴밀한 관계예요.",
+          "note_ko": "보통 복수형 ties."
+        },
+        {
+          "lang": "en",
+          "word": "tariff",
+          "pos": "noun",
+          "ko": "관세",
+          "example": "Tariffs make imports expensive.",
+          "example_ko": "관세는 수입품을 비싸게 해요.",
+          "note_ko": "tax보다 구체적이에요."
+        },
+        {
+          "lang": "en",
+          "word": "suspend",
+          "pos": "verb",
+          "ko": "유예하다, 중단하다",
+          "example": "China suspended the restrictions.",
+          "example_ko": "중국은 제한을 유예했어요.",
+          "note_ko": "suspension = 정지."
+        },
+        {
+          "lang": "en",
+          "word": "rare earth",
+          "pos": "noun",
+          "ko": "희토류",
+          "example": "Rare earths are used in phones.",
+          "example_ko": "희토류는 휴대폰에 쓰여요.",
+          "note_ko": "rare earth elements라고도 해요."
+        },
+        {
+          "lang": "en",
+          "word": "disruption",
+          "pos": "noun",
+          "ko": "혼란, 차질",
+          "example": "The deal avoids disruption.",
+          "example_ko": "그 합의는 혼란을 막아요.",
+          "note_ko": "disrupt = 지장을 주다."
+        },
+        {
+          "lang": "en",
+          "word": "restore",
+          "pos": "verb",
+          "ko": "되살리다, 회복하다",
+          "example": "They want to restore industries.",
+          "example_ko": "그들은 산업을 되살리고 싶어 해요.",
+          "note_ko": "restoration = 복원."
+        },
+        {
+          "lang": "en",
+          "word": "tension",
+          "pos": "noun",
+          "ko": "긴장",
+          "example": "Tension remains over chips.",
+          "example_ko": "반도체를 둘러싼 긴장이 남아 있어요.",
+          "note_ko": "tense = 긴장된."
+        },
+        {
+          "lang": "en",
+          "word": "tighten",
+          "pos": "verb",
+          "ko": "강화하다",
+          "example": "The law would tighten controls.",
+          "example_ko": "법은 통제를 강화할 거예요.",
+          "note_ko": "반대 loosen."
+        },
+        {
+          "lang": "fr",
+          "word": "convenir de",
+          "pos": "verbe",
+          "ko": "~에 합의하다",
+          "example": "Ils ont convenu d'une date.",
+          "example_ko": "그들은 날짜에 합의했어요.",
+          "note_ko": "venir처럼 변해요."
+        },
+        {
+          "lang": "fr",
+          "word": "prolonger",
+          "pos": "verbe",
+          "ko": "연장하다",
+          "example": "Prolonger la trêve.",
+          "example_ko": "휴전을 연장하다.",
+          "note_ko": "une prolongation = 연장."
+        },
+        {
+          "lang": "fr",
+          "word": "une trêve",
+          "pos": "nom féminin",
+          "ko": "휴전",
+          "example": "Une trêve commerciale.",
+          "example_ko": "무역 휴전.",
+          "note_ko": "La trêve de Noël(크리스마스 휴전)."
+        },
+        {
+          "lang": "fr",
+          "word": "conclure",
+          "pos": "verbe",
+          "ko": "맺다",
+          "example": "Conclure un accord.",
+          "example_ko": "합의를 맺다.",
+          "note_ko": "une conclusion = 결론."
+        },
+        {
+          "lang": "fr",
+          "word": "expirer",
+          "pos": "verbe",
+          "ko": "만료되다",
+          "example": "Le contrat expire.",
+          "example_ko": "계약이 만료돼요.",
+          "note_ko": "'숨을 내쉬다'는 뜻도 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "œuvrer",
+          "pos": "verbe",
+          "ko": "노력하다, 힘쓰다",
+          "example": "Œuvrer pour la paix.",
+          "example_ko": "평화를 위해 힘쓰다.",
+          "note_ko": "une œuvre = 작품."
+        },
+        {
+          "lang": "fr",
+          "word": "les droits de douane",
+          "pos": "nom masculin",
+          "ko": "관세",
+          "example": "De lourds droits de douane.",
+          "example_ko": "높은 관세.",
+          "note_ko": "la douane = 세관."
+        },
+        {
+          "lang": "fr",
+          "word": "lever",
+          "pos": "verbe",
+          "ko": "해제하다",
+          "example": "Lever les restrictions.",
+          "example_ko": "제한을 해제하다.",
+          "note_ko": "'들어 올리다'가 원뜻."
+        },
+        {
+          "lang": "fr",
+          "word": "les terres rares",
+          "pos": "nom féminin",
+          "ko": "희토류",
+          "example": "La Chine exporte des terres rares.",
+          "example_ko": "중국은 희토류를 수출해요.",
+          "note_ko": "복수로 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "une perturbation",
+          "pos": "nom féminin",
+          "ko": "혼란",
+          "example": "Éviter des perturbations.",
+          "example_ko": "혼란을 피하다.",
+          "note_ko": "perturber = 방해하다."
+        },
+        {
+          "lang": "fr",
+          "word": "relancer",
+          "pos": "verbe",
+          "ko": "되살리다",
+          "example": "Relancer l'économie.",
+          "example_ko": "경제를 되살리다.",
+          "note_ko": "la relance = 경기 부양."
+        },
+        {
+          "lang": "fr",
+          "word": "persister",
+          "pos": "verbe",
+          "ko": "지속되다",
+          "example": "La tension persiste.",
+          "example_ko": "긴장이 지속돼요.",
+          "note_ko": "persistant = 끈질긴."
+        },
+        {
+          "lang": "fr",
+          "word": "durcir",
+          "pos": "verbe",
+          "ko": "강화하다",
+          "example": "Durcir les contrôles.",
+          "example_ko": "통제를 강화하다.",
+          "note_ko": "dur = 단단한."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'tariff' is…",
+          "choices": [
+            "a tax on imported goods",
+            "a type of rare metal",
+            "a meeting of leaders"
+          ],
+          "answer": 0,
+          "explain_ko": "tariff = 관세."
+        },
+        {
+          "lang": "fr",
+          "q": "« Prolonger » signifie…",
+          "choices": [
+            "faire durer plus longtemps",
+            "arrêter net",
+            "raccourcir"
+          ],
+          "answer": 0,
+          "explain_ko": "prolonger = 연장하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "accessed": "2026-12-25"
+        },
+        {
+          "name": "CNBC (summary only)",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+          "accessed": "2026-12-25"
+        },
+        {
+          "name": "Al Jazeera (summary only)",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-25",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-24/3f9e5ee0059022ed.mp3",
+            "2026-12-24/a5431fc8d4a8d401.mp3",
+            "2026-12-24/5b9853f3504712ca.mp3"
+          ],
+          "normal": [
+            "2026-12-24/2804a8463e494382.mp3",
+            "2026-12-24/1f5442a256b02e32.mp3",
+            "2026-12-24/c4aab5540aa424d0.mp3",
+            "2026-12-24/e401e72a6d1bc8ca.mp3",
+            "2026-12-24/de47f50d0880e5f0.mp3",
+            "2026-12-24/2899b2a948a6553e.mp3",
+            "2026-12-24/9de2a6725c4e8ac5.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-24/189d181eb45d1a14.mp3",
+            "2026-12-24/f8cabfdede5d01ae.mp3",
+            "2026-12-24/2eab2e05b3a5a6f7.mp3"
+          ],
+          "normal": [
+            "2026-12-24/a257108e427d2d7d.mp3",
+            "2026-12-24/304c5956e1abbbbc.mp3",
+            "2026-12-24/389bee425e5941a5.mp3",
+            "2026-12-24/c96a353c4a183903.mp3",
+            "2026-12-24/cb01b04537a87496.mp3",
+            "2026-12-24/9d4997352b0a3523.mp3",
+            "2026-12-24/22c7e29ae904e7f7.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-24/2d6fa3ee0c20ebc8.mp3",
+          "2026-12-24/06479ef3e91ecc6b.mp3",
+          "2026-12-24/86509d096f22161f.mp3",
+          "2026-12-24/c908b8693dfada2b.mp3",
+          "2026-12-24/8b12c2a6ce156225.mp3",
+          "2026-12-24/7a1885eed2445f34.mp3",
+          "2026-12-24/ace1757dd1415b9d.mp3",
+          "2026-12-24/3db52791a2e296a8.mp3",
+          "2026-12-24/5890f1770edcf9b9.mp3",
+          "2026-12-24/a1620531a504a990.mp3",
+          "2026-12-24/09e4c3f469112121.mp3",
+          "2026-12-24/ada149b70182a57d.mp3",
+          "2026-12-24/49f55484ab3750ef.mp3",
+          "2026-12-24/d1f7de1f3fe17aa2.mp3",
+          "2026-12-24/d9c098b0e09841be.mp3",
+          "2026-12-24/a885736c1e754a6c.mp3",
+          "2026-12-24/f3497bf615dcdd05.mp3",
+          "2026-12-24/c99ce59e00fc59c9.mp3",
+          "2026-12-24/2dde45e982411379.mp3",
+          "2026-12-24/c21404e99e03ac84.mp3",
+          "2026-12-24/bf151807cce5e2b6.mp3",
+          "2026-12-24/dda91a8ead4ac805.mp3",
+          "2026-12-24/a55a70353d979259.mp3",
+          "2026-12-24/de5fa8fec3fcfaaa.mp3",
+          "2026-12-24/eda35e1d87732cf8.mp3",
+          "2026-12-24/6f84f79f067efa88.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.2,
+              0.271,
+              0.343,
+              0.415,
+              0.558,
+              0.629,
+              0.701,
+              0.772,
+              0.844
+            ],
+            [
+              0,
+              0.143,
+              0.429,
+              0.571,
+              0.714,
+              0.857
+            ],
+            [
+              0.148,
+              0.243,
+              0.432,
+              0.527,
+              0.621,
+              0.716,
+              0.811
+            ]
+          ],
+          "normal": [
+            [
+              0.034,
+              0.067,
+              0.134,
+              0.167,
+              0.201,
+              0.267,
+              0.3,
+              0.367,
+              0.4,
+              0.467,
+              0.5,
+              0.533,
+              0.566,
+              0.6,
+              0.633,
+              0.717,
+              0.743,
+              0.823,
+              0.876,
+              0.902
+            ],
+            [
+              0.038,
+              0.064,
+              0.089,
+              0.114,
+              0.14,
+              0.165,
+              0.216,
+              0.241,
+              0.317,
+              0.437,
+              0.461,
+              0.485,
+              0.509,
+              0.557,
+              0.58,
+              0.604,
+              0.652,
+              0.7,
+              0.724,
+              0.748,
+              0.796,
+              0.819,
+              0.891,
+              0.915
+            ],
+            [
+              0.108,
+              0.173,
+              0.238,
+              0.336,
+              0.401,
+              0.433,
+              0.531,
+              0.563,
+              0.596,
+              0.628,
+              0.661,
+              0.693,
+              0.726,
+              0.758,
+              0.791,
+              0.921
+            ],
+            [
+              0,
+              0.036,
+              0.072,
+              0.108,
+              0.144,
+              0.18,
+              0.293,
+              0.32,
+              0.375,
+              0.402,
+              0.456,
+              0.483,
+              0.538,
+              0.619,
+              0.647,
+              0.674,
+              0.701,
+              0.755,
+              0.783,
+              0.81,
+              0.837,
+              0.946,
+              0.973
+            ],
+            [
+              0.05,
+              0.138,
+              0.255,
+              0.284,
+              0.343,
+              0.372,
+              0.401,
+              0.46,
+              0.607,
+              0.694,
+              0.724,
+              0.753,
+              0.782,
+              0.841,
+              0.87
+            ],
+            [
+              0,
+              0.231,
+              0.385,
+              0.538,
+              0.692,
+              0.923
+            ],
+            [
+              0.056,
+              0.139,
+              0.167,
+              0.195,
+              0.306,
+              0.334,
+              0.362,
+              0.39,
+              0.418,
+              0.473,
+              0.529,
+              0.557,
+              0.613,
+              0.641,
+              0.749,
+              0.781,
+              0.845,
+              0.877
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.144,
+              0.201,
+              0.43,
+              0.487,
+              0.544,
+              0.601,
+              0.658,
+              0.715,
+              0.772
+            ],
+            [
+              0.141,
+              0.21,
+              0.279,
+              0.348,
+              0.417,
+              0.556,
+              0.625,
+              0.694,
+              0.763,
+              0.832
+            ],
+            [
+              0.16,
+              0.301,
+              0.442,
+              0.512,
+              0.653,
+              0.724
+            ]
+          ],
+          "normal": [
+            [
+              0.082,
+              0.102,
+              0.18,
+              0.2,
+              0.22,
+              0.239,
+              0.259,
+              0.318,
+              0.338,
+              0.397,
+              0.416,
+              0.436,
+              0.495,
+              0.515,
+              0.534,
+              0.62,
+              0.639,
+              0.696,
+              0.753,
+              0.772,
+              0.829
+            ],
+            [
+              0.03,
+              0.134,
+              0.184,
+              0.209,
+              0.26,
+              0.285,
+              0.31,
+              0.335,
+              0.385,
+              0.485,
+              0.543,
+              0.602,
+              0.621,
+              0.64,
+              0.679,
+              0.718,
+              0.757,
+              0.795,
+              0.815,
+              0.834,
+              0.892,
+              0.912
+            ],
+            [
+              0.06,
+              0.085,
+              0.158,
+              0.207,
+              0.231,
+              0.28,
+              0.305,
+              0.378,
+              0.402,
+              0.5,
+              0.524,
+              0.549,
+              0.573,
+              0.598,
+              0.622,
+              0.647,
+              0.72,
+              0.744,
+              0.769,
+              0.793,
+              0.915
+            ],
+            [
+              0.049,
+              0.069,
+              0.088,
+              0.127,
+              0.186,
+              0.205,
+              0.225,
+              0.244,
+              0.264,
+              0.322,
+              0.34,
+              0.357,
+              0.374,
+              0.408,
+              0.459,
+              0.477,
+              0.511,
+              0.528,
+              0.579,
+              0.596,
+              0.614,
+              0.631,
+              0.648,
+              0.665,
+              0.682,
+              0.733,
+              0.785,
+              0.802,
+              0.836,
+              0.888
+            ],
+            [
+              0.058,
+              0.079,
+              0.142,
+              0.163,
+              0.223,
+              0.261,
+              0.342,
+              0.362,
+              0.42,
+              0.44,
+              0.478,
+              0.498,
+              0.576,
+              0.634,
+              0.673,
+              0.692,
+              0.712,
+              0.789,
+              0.828,
+              0.848,
+              0.906
+            ],
+            [
+              0.17,
+              0.211,
+              0.293,
+              0.376,
+              0.499,
+              0.54,
+              0.622,
+              0.664,
+              0.705
+            ],
+            [
+              0.072,
+              0.099,
+              0.153,
+              0.18,
+              0.26,
+              0.287,
+              0.314,
+              0.341,
+              0.422,
+              0.449,
+              0.503,
+              0.53,
+              0.638,
+              0.665,
+              0.692,
+              0.804,
+              0.883,
+              0.909
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-24-04",
+      "category": "science",
+      "region": {
+        "country": "US",
+        "city": "Houston",
+        "lat": 29.76,
+        "lng": -95.37
+      },
+      "headline": {
+        "en": "Astronauts Spend Christmas Eve on an Urgent Spacewalk",
+        "ko": "우주비행사들, 크리스마스이브에 긴급 우주유영",
+        "fr": "Des astronautes sortent dans l'espace en urgence la veille de Noël"
+      },
+      "hook": {
+        "en": "Why did two astronauts leave their station on Christmas Eve?",
+        "ko": "두 우주비행사는 왜 크리스마스이브에 우주정거장 밖으로 나갔을까요?",
+        "fr": "Pourquoi deux astronautes sont-ils sortis la veille de Noël ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Two astronauts went outside the space station on Christmas Eve.",
+            "They tried to change a broken pump.",
+            "They will try again on Saturday."
+          ],
+          "easy_ko": [
+            "두 우주비행사가 크리스마스이브에 우주정거장 밖으로 나갔어요.",
+            "그들은 고장 난 펌프를 바꾸려 했어요.",
+            "토요일에 다시 시도할 거예요."
+          ],
+          "normal": [
+            "Two astronauts made an urgent spacewalk on Christmas Eve to replace a failed cooling pump outside the International Space Station.",
+            "NASA's Anil Menon and Canadian astronaut Joshua Kutryk could not disconnect one of the four ammonia lines, because a connector was stuck.",
+            "After about four hours, flight controllers decided to postpone the repair.",
+            "NASA says the seven-person crew is safe and a second cooling loop is working normally.",
+            "The loop is needed to regulate temperatures, including the heat produced by the station's electronics.",
+            "The astronauts are due to try again during a second spacewalk on Saturday.",
+            "If necessary, a third spacewalk could take place the following Tuesday."
+          ],
+          "normal_ko": [
+            "두 우주비행사가 크리스마스이브에 국제우주정거장 밖의 고장 난 냉각 펌프를 교체하려고 긴급 우주유영을 했습니다.",
+            "NASA의 아닐 메논과 캐나다의 조슈아 커트릭은 연결 장치가 끼어 암모니아 관 네 개 중 하나를 분리하지 못했습니다.",
+            "약 4시간 뒤 비행 관제사들은 수리를 미루기로 했습니다.",
+            "NASA는 승무원 7명은 안전하며 두 번째 냉각 회로는 정상 작동 중이라고 말합니다.",
+            "이 회로는 정거장 전자장비가 내는 열을 포함해 온도를 조절하는 데 필요합니다.",
+            "우주비행사들은 토요일 두 번째 우주유영에서 다시 시도할 예정입니다.",
+            "필요하면 그다음 화요일에 세 번째 우주유영을 할 수 있습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Deux astronautes sont sortis de la station la veille de Noël.",
+            "Ils ont essayé de remplacer une pompe en panne.",
+            "Ils réessaieront samedi."
+          ],
+          "normal": [
+            "Deux astronautes ont effectué en urgence une sortie dans l'espace la veille de Noël pour remplacer une pompe de refroidissement en panne sur la Station spatiale internationale.",
+            "L'Américain Anil Menon et le Canadien Joshua Kutryk n'ont pas pu débrancher l'une des quatre conduites d'ammoniac, à cause d'un raccord coincé.",
+            "Après environ quatre heures, les contrôleurs de vol ont décidé de reporter la réparation.",
+            "Selon la NASA, les sept membres d'équipage sont en sécurité et la seconde boucle de refroidissement fonctionne normalement.",
+            "Ce système sert à réguler les températures, notamment la chaleur produite par l'électronique de la station.",
+            "Les astronautes doivent réessayer samedi lors d'une deuxième sortie.",
+            "Si nécessaire, une troisième sortie pourrait avoir lieu le mardi suivant."
+          ],
+          "normal_ko": [
+            "두 우주비행사가 크리스마스이브에 국제우주정거장 밖의 고장 난 냉각 펌프를 교체하려고 긴급 우주유영을 했습니다.",
+            "NASA의 아닐 메논과 캐나다의 조슈아 커트릭은 연결 장치가 끼어 암모니아 관 네 개 중 하나를 분리하지 못했습니다.",
+            "약 4시간 뒤 비행 관제사들은 수리를 미루기로 했습니다.",
+            "NASA는 승무원 7명은 안전하며 두 번째 냉각 회로는 정상 작동 중이라고 말합니다.",
+            "이 회로는 정거장 전자장비가 내는 열을 포함해 온도를 조절하는 데 필요합니다.",
+            "우주비행사들은 토요일 두 번째 우주유영에서 다시 시도할 예정입니다.",
+            "필요하면 그다음 화요일에 세 번째 우주유영을 할 수 있습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "국제우주정거장은 태양빛을 받는 곳과 그늘의 온도 차가 커서 냉각 장치가 아주 중요해요. 냉각에 암모니아를 쓰기 때문에 연결관을 분리할 때 조심해야 해요. 우주유영은 우주복을 입고 정거장 밖에서 작업하는 것이에요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "spacewalk",
+          "pos": "noun",
+          "ko": "우주유영",
+          "example": "The astronauts did a spacewalk.",
+          "example_ko": "우주비행사들은 우주유영을 했어요.",
+          "note_ko": "do/make a spacewalk."
+        },
+        {
+          "lang": "en",
+          "word": "urgent",
+          "pos": "adjective",
+          "ko": "긴급한",
+          "example": "They had an urgent repair.",
+          "example_ko": "긴급한 수리가 있었어요.",
+          "note_ko": "urgently = 급히."
+        },
+        {
+          "lang": "en",
+          "word": "replace",
+          "pos": "verb",
+          "ko": "교체하다",
+          "example": "They need to replace the pump.",
+          "example_ko": "펌프를 교체해야 해요.",
+          "note_ko": "replace A with B."
+        },
+        {
+          "lang": "en",
+          "word": "cooling",
+          "pos": "noun",
+          "ko": "냉각",
+          "example": "The cooling system stopped.",
+          "example_ko": "냉각 장치가 멈췄어요.",
+          "note_ko": "coolant = 냉각재."
+        },
+        {
+          "lang": "en",
+          "word": "disconnect",
+          "pos": "verb",
+          "ko": "분리하다, 연결을 끊다",
+          "example": "Disconnect the power first.",
+          "example_ko": "먼저 전원을 분리하세요.",
+          "note_ko": "반대 connect."
+        },
+        {
+          "lang": "en",
+          "word": "stuck",
+          "pos": "adjective",
+          "ko": "끼어 꼼짝 않는",
+          "example": "The lid is stuck.",
+          "example_ko": "뚜껑이 끼었어요.",
+          "note_ko": "stick의 과거분사."
+        },
+        {
+          "lang": "en",
+          "word": "postpone",
+          "pos": "verb",
+          "ko": "연기하다",
+          "example": "They postponed the repair.",
+          "example_ko": "그들은 수리를 연기했어요.",
+          "note_ko": "put off와 같아요."
+        },
+        {
+          "lang": "en",
+          "word": "crew",
+          "pos": "noun",
+          "ko": "승무원단",
+          "example": "The crew is safe.",
+          "example_ko": "승무원들은 안전해요.",
+          "note_ko": "a crew member."
+        },
+        {
+          "lang": "en",
+          "word": "regulate",
+          "pos": "verb",
+          "ko": "조절하다, 규제하다",
+          "example": "It regulates the temperature.",
+          "example_ko": "그것은 온도를 조절해요.",
+          "note_ko": "regulation = 규제."
+        },
+        {
+          "lang": "en",
+          "word": "electronics",
+          "pos": "noun",
+          "ko": "전자장비",
+          "example": "The electronics produce heat.",
+          "example_ko": "전자장비는 열을 내요.",
+          "note_ko": "항상 -s."
+        },
+        {
+          "lang": "en",
+          "word": "be due to",
+          "pos": "phrase",
+          "ko": "~할 예정이다",
+          "example": "They are due to try again.",
+          "example_ko": "그들은 다시 시도할 예정이에요.",
+          "note_ko": "due to(~때문에)와 구별."
+        },
+        {
+          "lang": "en",
+          "word": "necessary",
+          "pos": "adjective",
+          "ko": "필요한",
+          "example": "Try again if necessary.",
+          "example_ko": "필요하면 다시 하세요.",
+          "note_ko": "if necessary 통째로."
+        },
+        {
+          "lang": "en",
+          "word": "the following",
+          "pos": "phrase",
+          "ko": "그다음의",
+          "example": "It may be the following Tuesday.",
+          "example_ko": "그다음 화요일일 수 있어요.",
+          "note_ko": "next와 비슷해요."
+        },
+        {
+          "lang": "fr",
+          "word": "effectuer",
+          "pos": "verbe",
+          "ko": "수행하다",
+          "example": "Effectuer une réparation.",
+          "example_ko": "수리를 하다.",
+          "note_ko": "faire보다 격식 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "une sortie dans l'espace",
+          "pos": "nom féminin",
+          "ko": "우주유영",
+          "example": "Une sortie dans l'espace.",
+          "example_ko": "우주유영.",
+          "note_ko": "sortie = 외출."
+        },
+        {
+          "lang": "fr",
+          "word": "une pompe",
+          "pos": "nom féminin",
+          "ko": "펌프",
+          "example": "La pompe est en panne.",
+          "example_ko": "펌프가 고장 났어요.",
+          "note_ko": "영어 pump."
+        },
+        {
+          "lang": "fr",
+          "word": "en panne",
+          "pos": "locution",
+          "ko": "고장 난",
+          "example": "Ma voiture est en panne.",
+          "example_ko": "제 차가 고장 났어요.",
+          "note_ko": "tomber en panne = 고장 나다."
+        },
+        {
+          "lang": "fr",
+          "word": "débrancher",
+          "pos": "verbe",
+          "ko": "뽑다, 분리하다",
+          "example": "Débrancher un câble.",
+          "example_ko": "케이블을 뽑다.",
+          "note_ko": "반대 brancher."
+        },
+        {
+          "lang": "fr",
+          "word": "coincé",
+          "pos": "adjectif",
+          "ko": "끼인",
+          "example": "La porte est coincée.",
+          "example_ko": "문이 끼었어요.",
+          "note_ko": "coincer = 끼우다."
+        },
+        {
+          "lang": "fr",
+          "word": "reporter",
+          "pos": "verbe",
+          "ko": "연기하다",
+          "example": "Reporter une réunion.",
+          "example_ko": "회의를 미루다.",
+          "note_ko": "'기자'는 un reporter."
+        },
+        {
+          "lang": "fr",
+          "word": "l'équipage",
+          "pos": "nom masculin",
+          "ko": "승무원단",
+          "example": "L'équipage est en sécurité.",
+          "example_ko": "승무원들은 안전해요.",
+          "note_ko": "équipe(팀)와 구별."
+        },
+        {
+          "lang": "fr",
+          "word": "le refroidissement",
+          "pos": "nom masculin",
+          "ko": "냉각",
+          "example": "Un système de refroidissement.",
+          "example_ko": "냉각 장치.",
+          "note_ko": "froid = 차가운."
+        },
+        {
+          "lang": "fr",
+          "word": "réguler",
+          "pos": "verbe",
+          "ko": "조절하다",
+          "example": "Réguler la température.",
+          "example_ko": "온도를 조절하다.",
+          "note_ko": "régulier = 규칙적인."
+        },
+        {
+          "lang": "fr",
+          "word": "notamment",
+          "pos": "adverbe",
+          "ko": "특히, 그중에서도",
+          "example": "Notamment la chaleur.",
+          "example_ko": "특히 열.",
+          "note_ko": "예를 들 때 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "réessayer",
+          "pos": "verbe",
+          "ko": "다시 시도하다",
+          "example": "Réessayez plus tard.",
+          "example_ko": "나중에 다시 시도하세요.",
+          "note_ko": "essayer에 ré-."
+        },
+        {
+          "lang": "fr",
+          "word": "avoir lieu",
+          "pos": "locution",
+          "ko": "열리다, 일어나다",
+          "example": "La sortie aura lieu samedi.",
+          "example_ko": "우주유영은 토요일에 있어요.",
+          "note_ko": "lieu = 장소."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'postpone' a repair means to…",
+          "choices": [
+            "do it later",
+            "finish it early",
+            "pay for it"
+          ],
+          "answer": 0,
+          "explain_ko": "postpone = 연기하다."
+        },
+        {
+          "lang": "fr",
+          "q": "« En panne » veut dire…",
+          "choices": [
+            "qui ne fonctionne plus",
+            "très neuf",
+            "en vacances"
+          ],
+          "answer": 0,
+          "explain_ko": "en panne = 고장 난."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+          "accessed": "2026-12-25"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-25",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-24/9787e907bb68f2b0.mp3",
+            "2026-12-24/f0bbb040803d9344.mp3",
+            "2026-12-24/15e3cfbf8bfeb85f.mp3"
+          ],
+          "normal": [
+            "2026-12-24/45e3f8f4c5c43055.mp3",
+            "2026-12-24/f06f8980ce218c4d.mp3",
+            "2026-12-24/f6514e242e6435a7.mp3",
+            "2026-12-24/59fd113930a943f7.mp3",
+            "2026-12-24/c7a9588a0146a3cd.mp3",
+            "2026-12-24/2cfe86598b958290.mp3",
+            "2026-12-24/6888e08a53826699.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-24/943144fd0ac090e2.mp3",
+            "2026-12-24/8d6712f167e7a5bd.mp3",
+            "2026-12-24/7dae95d0b82d2b44.mp3"
+          ],
+          "normal": [
+            "2026-12-24/a89be97a4a410056.mp3",
+            "2026-12-24/079b0a79af0c69ad.mp3",
+            "2026-12-24/f367ff6d13087a4e.mp3",
+            "2026-12-24/5c9d32fcdfadf028.mp3",
+            "2026-12-24/21b7348716cbbce8.mp3",
+            "2026-12-24/3dd590a444f41d41.mp3",
+            "2026-12-24/a500da6db0b06bd5.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-24/035eccc6f27c19df.mp3",
+          "2026-12-24/6d55198c2113695b.mp3",
+          "2026-12-24/e2bb283dd90f0370.mp3",
+          "2026-12-24/6b4a076d8220b127.mp3",
+          "2026-12-24/2bd403bd35408427.mp3",
+          "2026-12-24/d5c97b5057fa4ecc.mp3",
+          "2026-12-24/7f76c88a13b98475.mp3",
+          "2026-12-24/6916022158192a5a.mp3",
+          "2026-12-24/18941a5d0d66339a.mp3",
+          "2026-12-24/ae34c8922f034914.mp3",
+          "2026-12-24/85cb0cee88811545.mp3",
+          "2026-12-24/7b3e2d8a0e585d6e.mp3",
+          "2026-12-24/e9b557c9dcd35195.mp3",
+          "2026-12-24/31c04e522f5c3c03.mp3",
+          "2026-12-24/7538fc1814d47f8e.mp3",
+          "2026-12-24/175b5005c8900bec.mp3",
+          "2026-12-24/d7c8887f9fdae9ad.mp3",
+          "2026-12-24/9ef084122febb883.mp3",
+          "2026-12-24/cf9b3d2d05747789.mp3",
+          "2026-12-24/cbe22dff3ba7c3d6.mp3",
+          "2026-12-24/7c6f2f48582c61c7.mp3",
+          "2026-12-24/7c2bd449065e29d1.mp3",
+          "2026-12-24/17c2e5de840df5fa.mp3",
+          "2026-12-24/5d51e22ec8f2ffd2.mp3",
+          "2026-12-24/7edec9212dd14773.mp3",
+          "2026-12-24/9dcd283ddfdda0cf.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.151,
+              0.204,
+              0.363,
+              0.416,
+              0.523,
+              0.576,
+              0.629,
+              0.735,
+              0.788,
+              0.895
+            ],
+            [
+              0.197,
+              0.287,
+              0.376,
+              0.465,
+              0.555,
+              0.644,
+              0.823
+            ],
+            [
+              0.208,
+              0.286,
+              0.365,
+              0.443,
+              0.599,
+              0.678
+            ]
+          ],
+          "normal": [
+            [
+              0.059,
+              0.086,
+              0.166,
+              0.193,
+              0.22,
+              0.274,
+              0.354,
+              0.381,
+              0.435,
+              0.461,
+              0.488,
+              0.542,
+              0.569,
+              0.596,
+              0.649,
+              0.676,
+              0.73,
+              0.757,
+              0.891,
+              0.918
+            ],
+            [
+              0.049,
+              0.098,
+              0.146,
+              0.194,
+              0.219,
+              0.291,
+              0.364,
+              0.412,
+              0.461,
+              0.485,
+              0.509,
+              0.582,
+              0.606,
+              0.63,
+              0.654,
+              0.679,
+              0.751,
+              0.812,
+              0.847,
+              0.865,
+              0.917,
+              0.934
+            ],
+            [
+              0.107,
+              0.136,
+              0.165,
+              0.179,
+              0.221,
+              0.275,
+              0.436,
+              0.543,
+              0.597,
+              0.705,
+              0.758
+            ],
+            [
+              0.103,
+              0.175,
+              0.211,
+              0.247,
+              0.392,
+              0.428,
+              0.464,
+              0.5,
+              0.536,
+              0.572,
+              0.644,
+              0.717,
+              0.753,
+              0.789,
+              0.861
+            ],
+            [
+              0.108,
+              0.126,
+              0.144,
+              0.162,
+              0.18,
+              0.198,
+              0.252,
+              0.345,
+              0.465,
+              0.506,
+              0.546,
+              0.626,
+              0.666,
+              0.706,
+              0.786
+            ],
+            [
+              0.103,
+              0.141,
+              0.255,
+              0.293,
+              0.331,
+              0.369,
+              0.407,
+              0.483,
+              0.559,
+              0.597,
+              0.673,
+              0.787,
+              0.825
+            ],
+            [
+              0.1,
+              0.138,
+              0.364,
+              0.407,
+              0.449,
+              0.577,
+              0.62,
+              0.663,
+              0.705,
+              0.748,
+              0.876
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.093,
+              0.144,
+              0.299,
+              0.35,
+              0.453,
+              0.504,
+              0.556,
+              0.658,
+              0.71,
+              0.761,
+              0.813
+            ],
+            [
+              0.133,
+              0.192,
+              0.252,
+              0.371,
+              0.43,
+              0.608,
+              0.668,
+              0.727,
+              0.787
+            ],
+            [
+              0.197,
+              0.296,
+              0.592
+            ]
+          ],
+          "normal": [
+            [
+              0.05,
+              0.07,
+              0.131,
+              0.152,
+              0.213,
+              0.233,
+              0.274,
+              0.294,
+              0.335,
+              0.356,
+              0.396,
+              0.417,
+              0.437,
+              0.458,
+              0.478,
+              0.498,
+              0.56,
+              0.58,
+              0.6,
+              0.621,
+              0.702,
+              0.723,
+              0.743,
+              0.764,
+              0.784,
+              0.825,
+              0.866
+            ],
+            [
+              0.054,
+              0.142,
+              0.186,
+              0.23,
+              0.251,
+              0.273,
+              0.339,
+              0.383,
+              0.427,
+              0.449,
+              0.471,
+              0.493,
+              0.559,
+              0.58,
+              0.602,
+              0.624,
+              0.668,
+              0.78,
+              0.802,
+              0.824,
+              0.845,
+              0.888
+            ],
+            [
+              0.083,
+              0.144,
+              0.236,
+              0.267,
+              0.429,
+              0.456,
+              0.538,
+              0.565,
+              0.592,
+              0.619,
+              0.701,
+              0.728,
+              0.81,
+              0.837
+            ],
+            [
+              0.075,
+              0.129,
+              0.156,
+              0.21,
+              0.236,
+              0.263,
+              0.29,
+              0.371,
+              0.398,
+              0.425,
+              0.533,
+              0.56,
+              0.587,
+              0.641,
+              0.668,
+              0.695,
+              0.803,
+              0.857
+            ],
+            [
+              0.093,
+              0.118,
+              0.168,
+              0.192,
+              0.217,
+              0.291,
+              0.316,
+              0.471,
+              0.518,
+              0.541,
+              0.589,
+              0.636,
+              0.659,
+              0.777,
+              0.8,
+              0.824
+            ],
+            [
+              0.131,
+              0.177,
+              0.315,
+              0.362,
+              0.454,
+              0.593,
+              0.639,
+              0.685,
+              0.777
+            ],
+            [
+              0.08,
+              0.121,
+              0.38,
+              0.414,
+              0.483,
+              0.553,
+              0.622,
+              0.691,
+              0.726,
+              0.76,
+              0.829
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}

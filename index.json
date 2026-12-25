@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-24",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-24-01",
+          "ko": "프랑스, 췌장암 신약 조기 접근 약속 받아내",
+          "en": "France Secures Faster Access to a New Pancreatic Cancer Drug",
+          "fr": "La France obtient un accès accéléré à un médicament contre le cancer du pancréas",
+          "category": "science",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-24-02",
+          "ko": "오픈AI의 샘 올트먼, 더 강한 연방 AI 감독 촉구",
+          "en": "OpenAI's Sam Altman Calls for Stronger Federal Oversight of AI",
+          "fr": "Sam Altman, patron d'OpenAI, réclame un contrôle fédéral plus strict de l'IA",
+          "category": "tech",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-24-03",
+          "ko": "미국·중국, 무역 휴전 6개월 연장",
+          "en": "US and China Extend Their Trade Truce by Six Months",
+          "fr": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois",
+          "category": "economy",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-24-04",
+          "ko": "우주비행사들, 크리스마스이브에 긴급 우주유영",
+          "en": "Astronauts Spend Christmas Eve on an Urgent Spacewalk",
+          "fr": "Des astronautes sortent dans l'espace en urgence la veille de Noël",
+          "category": "science",
+          "country": "US"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "count": 4,
       "headlines": [
@@ -2194,6 +2232,6 @@
       ]
     }
   ],
-  "latest": "2026-12-23",
-  "updated_at": "2026-12-23T16:57:39.058Z"
+  "latest": "2026-12-24",
+  "updated_at": "2026-12-25T00:03:25.601Z"
 }
