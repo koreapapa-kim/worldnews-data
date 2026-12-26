@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-25",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-25-01",
+          "ko": "Wham!의 'Last Christmas', 영국 차트 새 역사",
+          "en": "Wham!'s 'Last Christmas' Makes UK Chart History",
+          "fr": "« Last Christmas » de Wham! entre dans l'histoire des classements britanniques",
+          "category": "culture",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-25-02",
+          "ko": "중국, 미국의 새 반도체법에 '혼란' 경고",
+          "en": "China Warns of Chaos Over New US Chip Law",
+          "fr": "La Chine met en garde contre le chaos face à une loi américaine sur les puces",
+          "category": "tech",
+          "country": "CN"
+        },
+        {
+          "id": "2026-12-25-03",
+          "ko": "핀란드, 러시아 미사일 추정 물체 격추",
+          "en": "Finland Shoots Down Suspected Russian Missile",
+          "fr": "La Finlande abat un missile présumé russe",
+          "category": "world",
+          "country": "FI"
+        },
+        {
+          "id": "2026-12-25-04",
+          "ko": "프랑스, 해커 주장 뒤 범칙금 온라인 납부 중단",
+          "en": "France Halts Online Fine Payments After Hacker's Claim",
+          "fr": "Amendes : le paiement en ligne suspendu après la revendication d'un pirate",
+          "category": "society",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "count": 4,
       "headlines": [
@@ -2232,6 +2270,6 @@
       ]
     }
   ],
-  "latest": "2026-12-24",
-  "updated_at": "2026-12-25T00:03:25.601Z"
+  "latest": "2026-12-25",
+  "updated_at": "2026-12-26T01:56:39.592Z"
 }
