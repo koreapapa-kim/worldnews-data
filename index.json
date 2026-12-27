@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-26",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-26-01",
+          "ko": "러시아, 크리스마스 휴전 끝나자 공습 재개",
+          "en": "Russia Resumes Strikes as Christmas Truce Ends",
+          "fr": "La Russie reprend ses frappes dès la fin de la trêve de Noël",
+          "category": "war",
+          "country": "UA"
+        },
+        {
+          "id": "2026-12-26-02",
+          "ko": "독일 성우들, AI 문제로 넷플릭스와 맞서",
+          "en": "German Voice Actors Fight Netflix Over AI",
+          "fr": "Des comédiens de doublage allemands s'opposent à Netflix sur l'IA",
+          "category": "tech",
+          "country": "DE"
+        },
+        {
+          "id": "2026-12-26-03",
+          "ko": "콩고 에볼라 사망자 7천 명 넘어",
+          "en": "Ebola Death Toll in Congo Passes 7,000",
+          "fr": "Ebola en RD Congo : plus de 7 000 morts",
+          "category": "health",
+          "country": "CD"
+        },
+        {
+          "id": "2026-12-26-04",
+          "ko": "르노, 화재 위험에 알핀 차주에게 운행 중지 요청",
+          "en": "Renault Tells Alpine Owners to Stop Driving Over Fire Risk",
+          "fr": "Renault demande d'immobiliser des Alpine A390 pour un risque d'incendie",
+          "category": "business",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "count": 4,
       "headlines": [
@@ -2270,6 +2308,6 @@
       ]
     }
   ],
-  "latest": "2026-12-25",
-  "updated_at": "2026-12-26T01:56:39.592Z"
+  "latest": "2026-12-26",
+  "updated_at": "2026-12-27T00:25:19.336Z"
 }
