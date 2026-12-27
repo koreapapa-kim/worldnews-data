@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-27",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-27-01",
+          "ko": "화면을 덜 보면 더 행복해질까?",
+          "en": "Could Less Screen Time Make You Happier?",
+          "fr": "Moins d'écrans, plus de bonheur ?",
+          "category": "health",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-27-02",
+          "ko": "일본, 주일미군 비용 57% 늘리기로",
+          "en": "Japan to Pay Much More to Host US Troops",
+          "fr": "Le Japon paiera bien plus pour accueillir les troupes américaines",
+          "category": "politics",
+          "country": "JP"
+        },
+        {
+          "id": "2026-12-27-03",
+          "ko": "파리의 명물 BHV 백화점, 170년 만에 폐점",
+          "en": "A Famous Paris Store Closes After 170 Years",
+          "fr": "Le BHV ferme ses portes après 170 ans",
+          "category": "business",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-27-04",
+          "ko": "EU, 어미 돼지 가두는 분만틀 없애기로",
+          "en": "EU Plans to Phase Out Cages for Mother Pigs",
+          "fr": "L'UE veut supprimer les cages pour les truies",
+          "category": "environment",
+          "country": "BE"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "count": 4,
       "headlines": [
@@ -2308,6 +2346,6 @@
       ]
     }
   ],
-  "latest": "2026-12-26",
-  "updated_at": "2026-12-27T00:25:19.336Z"
+  "latest": "2026-12-27",
+  "updated_at": "2026-12-27T10:28:35.337Z"
 }
