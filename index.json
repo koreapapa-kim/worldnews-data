@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-28",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-28-01",
+          "ko": "미국, 쿠바 아바나 항구 공습",
+          "en": "US Strikes Cuba's Havana Port",
+          "fr": "Les États-Unis frappent le port de La Havane",
+          "category": "war",
+          "country": "CU"
+        },
+        {
+          "id": "2026-12-28-02",
+          "ko": "비만 치료제가 노화를 늦출 수 있을까?",
+          "en": "Could Weight-Loss Drugs Slow Ageing?",
+          "fr": "Les médicaments minceur ralentissent-ils le vieillissement ?",
+          "category": "health",
+          "country": "GB"
+        },
+        {
+          "id": "2026-12-28-03",
+          "ko": "빙 크로스비, 69년 만에 다시 앨범 1위",
+          "en": "Bing Crosby Is No. 1 Again After 69 Years",
+          "fr": "Bing Crosby de nouveau n° 1 après 69 ans",
+          "category": "culture",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-28-04",
+          "ko": "프랑스, 파라세타몰 자국 생산 재개",
+          "en": "France to Make Its Own Paracetamol Again",
+          "fr": "Le paracétamol « made in France » arrive en 2027",
+          "category": "business",
+          "country": "FR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "count": 4,
       "headlines": [
@@ -2346,6 +2384,6 @@
       ]
     }
   ],
-  "latest": "2026-12-27",
-  "updated_at": "2026-12-27T10:28:35.337Z"
+  "latest": "2026-12-28",
+  "updated_at": "2026-12-28T15:21:14.915Z"
 }
