@@ -1,0 +1,2949 @@
+{
+  "schema": 1,
+  "date": "2026-12-30",
+  "stories": [
+    {
+      "id": "2026-12-30-01",
+      "category": "business",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.85,
+        "lng": 2.34
+      },
+      "headline": {
+        "en": "Gucci Owner's Boss Sorry for 'Cows' Remark",
+        "ko": "구찌 모회사 대표, 고객 '젖소' 발언 사과",
+        "fr": "Kering : le patron s'excuse après avoir comparé des clients à des vaches"
+      },
+      "hook": {
+        "en": "What did a luxury boss say about his best customers?",
+        "ko": "명품 회사 대표는 최고 고객들을 두고 뭐라고 했을까요?",
+        "fr": "Qu'a dit un patron du luxe sur ses meilleurs clients ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A luxury company boss said something rude.",
+            "He compared rich customers to cows.",
+            "Later, he said sorry."
+          ],
+          "easy_ko": [
+            "명품 회사 대표가 무례한 말을 했어요.",
+            "부자 고객들을 젖소에 빗댔어요.",
+            "나중에 사과했어요."
+          ],
+          "normal": [
+            "The boss of Kering, the company that owns Gucci, has apologised after leaked footage showed him mocking its biggest spenders.",
+            "Luca de Meo called them crazy and suggested that the firm milks the same small group like cows.",
+            "After a backlash, he said he was truly sorry and had gone too far during a tough conversation.",
+            "He admitted that the company had often taken its most loyal clients for granted.",
+            "Kering's shares tumbled to a ten-year low on Wednesday.",
+            "The controversy comes as Gucci struggles with weak sales, particularly because of lower demand in China.",
+            "Earlier this month, Gucci's chief executive also regretted saying the brand had ripped off customers."
+          ],
+          "normal_ko": [
+            "구찌를 소유한 케링의 대표가, 최대 고객들을 조롱하는 영상이 유출된 뒤 사과했습니다.",
+            "루카 데 메오는 그들을 '미쳤다'고 부르며, 회사가 늘 같은 소수를 젖소처럼 짜낸다는 취지로 말했습니다.",
+            "반발이 일자 그는 정말 미안하다며, 힘든 대화를 하다가 선을 넘었다고 말했습니다.",
+            "회사가 가장 충성스러운 고객을 당연하게 여긴 적이 많았다고 인정했습니다.",
+            "케링 주가는 수요일 10년 만의 최저치로 급락했습니다.",
+            "이번 논란은 구찌가 특히 중국 수요 감소로 판매 부진을 겪는 가운데 터졌습니다.",
+            "이달 초에는 구찌 대표도 브랜드가 고객에게 바가지를 씌웠다고 한 말을 후회했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Un patron du luxe a tenu des propos choquants.",
+            "Il a comparé de riches clients à des vaches.",
+            "Ensuite, il s'est excusé."
+          ],
+          "normal": [
+            "Le patron de Kering, le groupe propriétaire de Gucci, s'est excusé après la fuite d'une vidéo où il se moque de ses plus gros clients.",
+            "Luca de Meo les a qualifiés de fous et a laissé entendre que le groupe traite un petit cercle comme des vaches à lait.",
+            "Face au tollé, il s'est dit sincèrement désolé et a reconnu être allé trop loin lors d'un échange difficile.",
+            "Il a admis que l'entreprise avait souvent tenu ses clients les plus fidèles pour acquis.",
+            "L'action de Kering a chuté mercredi à son plus bas niveau depuis dix ans.",
+            "La polémique survient alors que Gucci souffre de ventes en berne, notamment à cause d'une demande plus faible en Chine.",
+            "Plus tôt ce mois-ci, la directrice de Gucci avait elle aussi regretté d'avoir dit que la marque avait arnaqué ses clients."
+          ],
+          "normal_ko": [
+            "구찌를 소유한 케링의 대표가, 최대 고객들을 조롱하는 영상이 유출된 뒤 사과했습니다.",
+            "루카 데 메오는 그들을 '미쳤다'고 부르며, 회사가 늘 같은 소수를 젖소처럼 짜낸다는 취지로 말했습니다.",
+            "반발이 일자 그는 정말 미안하다며, 힘든 대화를 하다가 선을 넘었다고 말했습니다.",
+            "회사가 가장 충성스러운 고객을 당연하게 여긴 적이 많았다고 인정했습니다.",
+            "케링 주가는 수요일 10년 만의 최저치로 급락했습니다.",
+            "이번 논란은 구찌가 특히 중국 수요 감소로 판매 부진을 겪는 가운데 터졌습니다.",
+            "이달 초에는 구찌 대표도 브랜드가 고객에게 바가지를 씌웠다고 한 말을 후회했습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        }
+      },
+      "ko_note": "'vache à lait(젖소)'는 프랑스어에서 '돈줄'을 뜻하는 말이고, 영어의 cash cow도 비슷해요. 케링은 프랑스 피노 가문이 대주주인 명품 그룹이에요. 발언은 내부 회의 영상이 유출되면서 알려졌어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "leaked",
+          "pos": "adjective",
+          "ko": "유출된",
+          "example": "We saw a leaked video.",
+          "example_ko": "유출 영상을 봤어요.",
+          "note_ko": "leak = 새다."
+        },
+        {
+          "lang": "en",
+          "word": "mock",
+          "pos": "verb",
+          "ko": "조롱하다",
+          "example": "Don't mock other people.",
+          "example_ko": "남을 조롱하지 마세요.",
+          "note_ko": "make fun of와 비슷."
+        },
+        {
+          "lang": "en",
+          "word": "milk",
+          "pos": "verb",
+          "ko": "(돈을) 짜내다",
+          "example": "They milk their fans.",
+          "example_ko": "그들은 팬에게서 돈을 짜내요.",
+          "note_ko": "'우유'가 동사로."
+        },
+        {
+          "lang": "en",
+          "word": "backlash",
+          "pos": "noun",
+          "ko": "거센 반발",
+          "example": "The ad caused a backlash.",
+          "example_ko": "그 광고는 반발을 불렀어요.",
+          "note_ko": "back + lash."
+        },
+        {
+          "lang": "en",
+          "word": "go too far",
+          "pos": "phrase",
+          "ko": "선을 넘다",
+          "example": "That joke went too far.",
+          "example_ko": "그 농담은 선을 넘었어요.",
+          "note_ko": "과거 went."
+        },
+        {
+          "lang": "en",
+          "word": "loyal",
+          "pos": "adjective",
+          "ko": "충성스러운",
+          "example": "We have loyal customers.",
+          "example_ko": "우리에겐 단골이 있어요.",
+          "note_ko": "loyalty = 충성."
+        },
+        {
+          "lang": "en",
+          "word": "take for granted",
+          "pos": "phrase",
+          "ko": "당연하게 여기다",
+          "example": "Don't take friends for granted.",
+          "example_ko": "친구를 당연하게 여기지 마세요.",
+          "note_ko": "자주 쓰는 표현."
+        },
+        {
+          "lang": "en",
+          "word": "tumble",
+          "pos": "verb",
+          "ko": "급락하다",
+          "example": "Prices tumbled overnight.",
+          "example_ko": "값이 밤새 급락했어요.",
+          "note_ko": "'굴러 넘어지다'도."
+        },
+        {
+          "lang": "en",
+          "word": "controversy",
+          "pos": "noun",
+          "ko": "논란",
+          "example": "The plan caused controversy.",
+          "example_ko": "그 계획은 논란을 불렀어요.",
+          "note_ko": "controversial = 논란의."
+        },
+        {
+          "lang": "en",
+          "word": "struggle",
+          "pos": "verb",
+          "ko": "고전하다",
+          "example": "The shop is struggling.",
+          "example_ko": "그 가게는 고전 중이에요.",
+          "note_ko": "struggle with ~."
+        },
+        {
+          "lang": "en",
+          "word": "demand",
+          "pos": "noun",
+          "ko": "수요",
+          "example": "Demand is falling.",
+          "example_ko": "수요가 줄고 있어요.",
+          "note_ko": "supply and demand."
+        },
+        {
+          "lang": "en",
+          "word": "regret",
+          "pos": "verb",
+          "ko": "후회하다",
+          "example": "I regret what I said.",
+          "example_ko": "내가 한 말을 후회해요.",
+          "note_ko": "regret + -ing."
+        },
+        {
+          "lang": "en",
+          "word": "rip off",
+          "pos": "phrasal verb",
+          "ko": "바가지를 씌우다",
+          "example": "That shop ripped me off.",
+          "example_ko": "그 가게가 바가지를 씌웠어요.",
+          "note_ko": "명사 rip-off."
+        },
+        {
+          "lang": "fr",
+          "word": "une fuite",
+          "pos": "nom féminin",
+          "ko": "유출",
+          "example": "La fuite d'une vidéo.",
+          "example_ko": "영상 유출.",
+          "note_ko": "'누수', '도주'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "se moquer de",
+          "pos": "locution",
+          "ko": "조롱하다",
+          "example": "Il se moque de moi.",
+          "example_ko": "그는 나를 놀려요.",
+          "note_ko": "moquerie = 조롱."
+        },
+        {
+          "lang": "fr",
+          "word": "qualifier de",
+          "pos": "locution",
+          "ko": "~라고 부르다",
+          "example": "Il qualifie cela d'absurde.",
+          "example_ko": "그는 그것을 터무니없다고 해요.",
+          "note_ko": "'자격을 얻다'도."
+        },
+        {
+          "lang": "fr",
+          "word": "une vache à lait",
+          "pos": "nom féminin",
+          "ko": "돈줄",
+          "example": "Ce produit est une vache à lait.",
+          "example_ko": "이 제품은 돈줄이에요.",
+          "note_ko": "영어 cash cow."
+        },
+        {
+          "lang": "fr",
+          "word": "un tollé",
+          "pos": "nom masculin",
+          "ko": "거센 항의",
+          "example": "Un tollé général.",
+          "example_ko": "일제히 터진 항의.",
+          "note_ko": "뉴스에서 자주."
+        },
+        {
+          "lang": "fr",
+          "word": "reconnaître",
+          "pos": "verbe",
+          "ko": "인정하다",
+          "example": "Il reconnaît son erreur.",
+          "example_ko": "그는 실수를 인정해요.",
+          "note_ko": "'알아보다'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "tenir pour acquis",
+          "pos": "locution",
+          "ko": "당연하게 여기다",
+          "example": "Ne tenez rien pour acquis.",
+          "example_ko": "아무것도 당연하게 여기지 마세요.",
+          "note_ko": "acquis = 얻은 것."
+        },
+        {
+          "lang": "fr",
+          "word": "chuter",
+          "pos": "verbe",
+          "ko": "급락하다",
+          "example": "Le cours a chuté.",
+          "example_ko": "주가가 급락했어요.",
+          "note_ko": "chute = 추락."
+        },
+        {
+          "lang": "fr",
+          "word": "une polémique",
+          "pos": "nom féminin",
+          "ko": "논란",
+          "example": "Une polémique éclate.",
+          "example_ko": "논란이 터져요.",
+          "note_ko": "polémiquer = 논쟁하다."
+        },
+        {
+          "lang": "fr",
+          "word": "en berne",
+          "pos": "locution",
+          "ko": "부진한",
+          "example": "Des ventes en berne.",
+          "example_ko": "부진한 판매.",
+          "note_ko": "원래 '조기(반기)'."
+        },
+        {
+          "lang": "fr",
+          "word": "notamment",
+          "pos": "adverbe",
+          "ko": "특히",
+          "example": "Il voyage, notamment en Asie.",
+          "example_ko": "그는 특히 아시아를 여행해요.",
+          "note_ko": "noter와 관련."
+        },
+        {
+          "lang": "fr",
+          "word": "regretter",
+          "pos": "verbe",
+          "ko": "후회하다",
+          "example": "Je regrette mes mots.",
+          "example_ko": "내 말을 후회해요.",
+          "note_ko": "'그리워하다'도."
+        },
+        {
+          "lang": "fr",
+          "word": "arnaquer",
+          "pos": "verbe",
+          "ko": "바가지 씌우다, 사기 치다",
+          "example": "On m'a arnaqué.",
+          "example_ko": "사기당했어요.",
+          "note_ko": "une arnaque = 사기."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "If you take someone 'for granted', you…",
+          "choices": [
+            "do not value them enough",
+            "give them money",
+            "follow their advice"
+          ],
+          "answer": 0,
+          "explain_ko": "take for granted = 당연하게 여기다."
+        },
+        {
+          "lang": "fr",
+          "q": "Un « tollé » est…",
+          "choices": [
+            "une vive protestation",
+            "un grand silence",
+            "une promotion"
+          ],
+          "answer": 0,
+          "explain_ko": "tollé = 거센 항의."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+          "accessed": "2026-12-31"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-31",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-30/bff27fcb030b1544.mp3",
+            "2026-12-30/be88d57af7cc9a26.mp3",
+            "2026-12-30/f54f06542470398d.mp3"
+          ],
+          "normal": [
+            "2026-12-30/7246346590184d2b.mp3",
+            "2026-12-30/b30f4bb17f9539eb.mp3",
+            "2026-12-30/a9cbe12d049ba2cc.mp3",
+            "2026-12-30/cd3f3115900d2088.mp3",
+            "2026-12-30/ad343cf0aa0cba7f.mp3",
+            "2026-12-30/f650b5f1fd131da0.mp3",
+            "2026-12-30/1942d942158e74e9.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-30/ddc02ce265382850.mp3",
+            "2026-12-30/8315268e48c0d119.mp3",
+            "2026-12-30/c9649e7293b556cb.mp3"
+          ],
+          "normal": [
+            "2026-12-30/941e0ab15524592c.mp3",
+            "2026-12-30/b3a717a67bb7914e.mp3",
+            "2026-12-30/73097fd94c5b6a80.mp3",
+            "2026-12-30/46a68cd4512a0f83.mp3",
+            "2026-12-30/a1d88bde12fad034.mp3",
+            "2026-12-30/42b7141768c06251.mp3",
+            "2026-12-30/a68b20002f2fba73.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-30/bb503efa543a340d.mp3",
+          "2026-12-30/ce75b80886924c48.mp3",
+          "2026-12-30/e829441e6ef193bc.mp3",
+          "2026-12-30/594ba59cf44f43de.mp3",
+          "2026-12-30/39f9385161bb76ab.mp3",
+          "2026-12-30/8b9a34564884bb04.mp3",
+          "2026-12-30/916874ca9a4a8fe8.mp3",
+          "2026-12-30/29b24f05ea50caca.mp3",
+          "2026-12-30/e2963324179efb6d.mp3",
+          "2026-12-30/99196ddd7bbb6cfc.mp3",
+          "2026-12-30/c9a5cad041b1c20b.mp3",
+          "2026-12-30/ba221dbe6ed405c1.mp3",
+          "2026-12-30/253bfad252062265.mp3",
+          "2026-12-30/7cc82866841182c9.mp3",
+          "2026-12-30/d6e992aa8a7e4b62.mp3",
+          "2026-12-30/ddc89216f6f329f6.mp3",
+          "2026-12-30/67c3825caa0863f1.mp3",
+          "2026-12-30/db579fdca269a1a6.mp3",
+          "2026-12-30/cf59600c9f320fe7.mp3",
+          "2026-12-30/5c5eaa9f2d3b8d5e.mp3",
+          "2026-12-30/16b5cfd5dc2bd1d7.mp3",
+          "2026-12-30/28fd285dc9e17119.mp3",
+          "2026-12-30/475603ed9ac3b504.mp3",
+          "2026-12-30/a1222aefcf6c397b.mp3",
+          "2026-12-30/df57ab0043265dda.mp3",
+          "2026-12-30/0b33da6d0781c1eb.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.219,
+              0.279,
+              0.459,
+              0.64,
+              0.7,
+              0.76,
+              0.94
+            ],
+            [
+              0.139,
+              0.234,
+              0.426,
+              0.521,
+              0.809,
+              0.904
+            ],
+            [
+              0.075,
+              0.384,
+              0.538,
+              0.692
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.031,
+              0.063,
+              0.094,
+              0.2,
+              0.23,
+              0.319,
+              0.348,
+              0.378,
+              0.437,
+              0.467,
+              0.585,
+              0.644,
+              0.674,
+              0.733,
+              0.763,
+              0.793,
+              0.852,
+              0.881,
+              0.941
+            ],
+            [
+              0.073,
+              0.161,
+              0.206,
+              0.25,
+              0.294,
+              0.338,
+              0.426,
+              0.47,
+              0.559,
+              0.603,
+              0.647,
+              0.691,
+              0.735,
+              0.779,
+              0.823,
+              0.868,
+              0.912,
+              0.956
+            ],
+            [
+              0,
+              0.084,
+              0.126,
+              0.265,
+              0.3,
+              0.335,
+              0.37,
+              0.405,
+              0.475,
+              0.545,
+              0.58,
+              0.615,
+              0.65,
+              0.685,
+              0.72,
+              0.79,
+              0.825,
+              0.86
+            ],
+            [
+              0.058,
+              0.106,
+              0.201,
+              0.249,
+              0.297,
+              0.44,
+              0.487,
+              0.583,
+              0.678,
+              0.726,
+              0.774,
+              0.822,
+              0.869,
+              0.917
+            ],
+            [
+              0,
+              0.143,
+              0.215,
+              0.287,
+              0.358,
+              0.43,
+              0.573,
+              0.645,
+              0.716
+            ],
+            [
+              0.131,
+              0.166,
+              0.308,
+              0.343,
+              0.378,
+              0.449,
+              0.485,
+              0.52,
+              0.556,
+              0.664,
+              0.776,
+              0.821,
+              0.843,
+              0.888,
+              0.933,
+              0.955
+            ],
+            [
+              0,
+              0.08,
+              0.12,
+              0.249,
+              0.324,
+              0.362,
+              0.512,
+              0.587,
+              0.662,
+              0.7,
+              0.737,
+              0.775,
+              0.812,
+              0.85,
+              0.887
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.182,
+              0.241,
+              0.358,
+              0.417,
+              0.475,
+              0.534,
+              0.651,
+              0.709,
+              0.827
+            ],
+            [
+              0.123,
+              0.198,
+              0.272,
+              0.497,
+              0.571,
+              0.646,
+              0.721,
+              0.796,
+              0.87
+            ],
+            [
+              0.339,
+              0.504,
+              0.586,
+              0.668
+            ]
+          ],
+          "normal": [
+            [
+              0.054,
+              0.077,
+              0.124,
+              0.147,
+              0.228,
+              0.252,
+              0.276,
+              0.348,
+              0.372,
+              0.473,
+              0.493,
+              0.552,
+              0.592,
+              0.611,
+              0.631,
+              0.651,
+              0.69,
+              0.71,
+              0.729,
+              0.749,
+              0.788,
+              0.808,
+              0.828,
+              0.847,
+              0.867
+            ],
+            [
+              0.058,
+              0.114,
+              0.141,
+              0.169,
+              0.196,
+              0.224,
+              0.306,
+              0.334,
+              0.362,
+              0.389,
+              0.417,
+              0.472,
+              0.527,
+              0.554,
+              0.582,
+              0.609,
+              0.637,
+              0.665,
+              0.72,
+              0.747,
+              0.775,
+              0.802,
+              0.83,
+              0.857
+            ],
+            [
+              0.121,
+              0.145,
+              0.169,
+              0.289,
+              0.315,
+              0.342,
+              0.368,
+              0.447,
+              0.526,
+              0.553,
+              0.579,
+              0.658,
+              0.685,
+              0.737,
+              0.764,
+              0.79,
+              0.817,
+              0.843,
+              0.896
+            ],
+            [
+              0.091,
+              0.13,
+              0.168,
+              0.246,
+              0.284,
+              0.401,
+              0.478,
+              0.517,
+              0.594,
+              0.633,
+              0.672,
+              0.71,
+              0.749,
+              0.826,
+              0.865
+            ],
+            [
+              0.084,
+              0.168,
+              0.211,
+              0.295,
+              0.337,
+              0.422,
+              0.548,
+              0.59,
+              0.633,
+              0.675,
+              0.717,
+              0.801,
+              0.886,
+              0.928
+            ],
+            [
+              0.067,
+              0.095,
+              0.207,
+              0.263,
+              0.32,
+              0.348,
+              0.404,
+              0.432,
+              0.46,
+              0.489,
+              0.517,
+              0.599,
+              0.664,
+              0.696,
+              0.728,
+              0.761,
+              0.826,
+              0.858,
+              0.891,
+              0.923
+            ],
+            [
+              0.075,
+              0.102,
+              0.129,
+              0.156,
+              0.233,
+              0.256,
+              0.327,
+              0.351,
+              0.398,
+              0.445,
+              0.468,
+              0.516,
+              0.586,
+              0.633,
+              0.657,
+              0.68,
+              0.704,
+              0.751,
+              0.798,
+              0.869,
+              0.892
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-30-02",
+      "category": "war",
+      "region": {
+        "country": "UA",
+        "city": "Kyiv",
+        "lat": 50.45,
+        "lng": 30.52
+      },
+      "headline": {
+        "en": "Heavy Strikes Hours Before New Year Truce",
+        "ko": "새해 휴전 몇 시간 전, 대규모 공습",
+        "fr": "Frappes massives à quelques heures de la trêve du Nouvel An"
+      },
+      "hook": {
+        "en": "What happened just before the new year ceasefire?",
+        "ko": "새해 휴전 직전에 무슨 일이 있었을까요?",
+        "fr": "Que s'est-il passé juste avant la trêve du Nouvel An ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Russia and Ukraine attacked each other.",
+            "A short ceasefire will start soon.",
+            "Both sides are also exchanging prisoners."
+          ],
+          "easy_ko": [
+            "러시아와 우크라이나가 서로 공격했어요.",
+            "짧은 휴전이 곧 시작돼요.",
+            "양측은 포로도 교환하고 있어요."
+          ],
+          "normal": [
+            "Russia and Ukraine traded deadly strikes just hours before a two-day ceasefire was due to mark the new year.",
+            "Ukraine said Moscow fired more than fifty missiles and about three hundred and fifty drones overnight.",
+            "The bombardment targeted energy, heating and water networks, and several people were killed.",
+            "Russian officials said a Ukrainian drone attack on the town of Lgov had killed ten people.",
+            "Meanwhile, both countries began swapping prisoners, with fourteen hundred due to be exchanged over two days.",
+            "The pause in fighting is the second of three short truces brokered by the United States.",
+            "A lasting peace still looks a distant prospect, as the two sides remain far apart."
+          ],
+          "normal_ko": [
+            "러시아와 우크라이나는 새해 이틀 휴전을 몇 시간 앞두고 치명적인 공습을 주고받았습니다.",
+            "우크라이나는 러시아가 밤사이 미사일 50발 이상과 드론 약 350대를 쐈다고 밝혔습니다.",
+            "공습은 에너지·난방·수도망을 겨냥했고 여러 명이 숨졌습니다.",
+            "러시아 당국은 우크라이나의 드론 공격으로 르고프 마을에서 10명이 숨졌다고 말했습니다.",
+            "한편 두 나라는 이틀에 걸쳐 모두 1,400명의 포로 교환을 시작했습니다.",
+            "이번 전투 중지는 미국이 중재한 세 번의 짧은 휴전 가운데 두 번째입니다.",
+            "양측의 입장 차이가 커서 지속적인 평화는 아직 멀어 보입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        },
+        "fr": {
+          "easy": [
+            "La Russie et l'Ukraine se sont attaquées.",
+            "Une courte trêve va commencer.",
+            "Les deux pays échangent aussi des prisonniers."
+          ],
+          "normal": [
+            "La Russie et l'Ukraine ont échangé des frappes meurtrières quelques heures avant une trêve de deux jours prévue pour le Nouvel An.",
+            "Selon Kiev, Moscou a tiré dans la nuit plus de cinquante missiles et environ trois cent cinquante drones.",
+            "Les bombardements ont visé les réseaux d'énergie, de chauffage et d'eau, faisant plusieurs morts.",
+            "Les autorités russes affirment qu'une attaque de drones ukrainiens sur la ville de Lgov a tué dix personnes.",
+            "Parallèlement, les deux pays ont commencé à échanger des prisonniers, mille quatre cents au total sur deux jours.",
+            "Cette pause est la deuxième de trois courtes trêves obtenues par les États-Unis.",
+            "Une paix durable reste une perspective lointaine, tant les positions sont éloignées."
+          ],
+          "normal_ko": [
+            "러시아와 우크라이나는 새해 이틀 휴전을 몇 시간 앞두고 치명적인 공습을 주고받았습니다.",
+            "우크라이나는 러시아가 밤사이 미사일 50발 이상과 드론 약 350대를 쐈다고 밝혔습니다.",
+            "공습은 에너지·난방·수도망을 겨냥했고 여러 명이 숨졌습니다.",
+            "러시아 당국은 우크라이나의 드론 공격으로 르고프 마을에서 10명이 숨졌다고 말했습니다.",
+            "한편 두 나라는 이틀에 걸쳐 모두 1,400명의 포로 교환을 시작했습니다.",
+            "이번 전투 중지는 미국이 중재한 세 번의 짧은 휴전 가운데 두 번째입니다.",
+            "양측의 입장 차이가 커서 지속적인 평화는 아직 멀어 보입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        }
+      },
+      "ko_note": "크리스마스 휴전 전후에도 대규모 공습이 있었어요. 양측의 발표는 각자의 주장이라 독립적으로 확인하기 어려워요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "trade",
+          "pos": "verb",
+          "ko": "주고받다",
+          "example": "They traded insults.",
+          "example_ko": "그들은 모욕을 주고받았어요.",
+          "note_ko": "'거래하다' 외의 뜻."
+        },
+        {
+          "lang": "en",
+          "word": "deadly",
+          "pos": "adjective",
+          "ko": "치명적인",
+          "example": "It was a deadly fire.",
+          "example_ko": "인명 피해가 난 화재였어요.",
+          "note_ko": "dead + ly."
+        },
+        {
+          "lang": "en",
+          "word": "mark",
+          "pos": "verb",
+          "ko": "기념하다",
+          "example": "We mark the new year.",
+          "example_ko": "우리는 새해를 기념해요.",
+          "note_ko": "'표시하다'의 뜻도."
+        },
+        {
+          "lang": "en",
+          "word": "overnight",
+          "pos": "adverb",
+          "ko": "밤사이",
+          "example": "It snowed overnight.",
+          "example_ko": "밤사이 눈이 왔어요.",
+          "note_ko": "'하룻밤 새'."
+        },
+        {
+          "lang": "en",
+          "word": "bombardment",
+          "pos": "noun",
+          "ko": "폭격",
+          "example": "The bombardment lasted hours.",
+          "example_ko": "폭격은 몇 시간 이어졌어요.",
+          "note_ko": "bomb에서 왔어요."
+        },
+        {
+          "lang": "en",
+          "word": "target",
+          "pos": "verb",
+          "ko": "겨냥하다",
+          "example": "They targeted power lines.",
+          "example_ko": "그들은 전선을 겨냥했어요.",
+          "note_ko": "명사 '목표'."
+        },
+        {
+          "lang": "en",
+          "word": "network",
+          "pos": "noun",
+          "ko": "망",
+          "example": "The water network is old.",
+          "example_ko": "수도망이 낡았어요.",
+          "note_ko": "net + work."
+        },
+        {
+          "lang": "en",
+          "word": "swap",
+          "pos": "verb",
+          "ko": "교환하다",
+          "example": "Let's swap seats.",
+          "example_ko": "자리 바꿔요.",
+          "note_ko": "exchange와 비슷."
+        },
+        {
+          "lang": "en",
+          "word": "prisoner",
+          "pos": "noun",
+          "ko": "포로, 수감자",
+          "example": "The prisoners came home.",
+          "example_ko": "포로들이 집에 왔어요.",
+          "note_ko": "prison = 감옥."
+        },
+        {
+          "lang": "en",
+          "word": "pause",
+          "pos": "noun",
+          "ko": "일시 중지",
+          "example": "There was a short pause.",
+          "example_ko": "잠깐 멈췄어요.",
+          "note_ko": "동사도 같아요."
+        },
+        {
+          "lang": "en",
+          "word": "broker",
+          "pos": "verb",
+          "ko": "중재하다",
+          "example": "The US brokered the deal.",
+          "example_ko": "미국이 합의를 중재했어요.",
+          "note_ko": "명사 '중개인'."
+        },
+        {
+          "lang": "en",
+          "word": "prospect",
+          "pos": "noun",
+          "ko": "가망, 전망",
+          "example": "The prospect is good.",
+          "example_ko": "전망이 좋아요.",
+          "note_ko": "prospective = 예비의."
+        },
+        {
+          "lang": "en",
+          "word": "distant",
+          "pos": "adjective",
+          "ko": "먼",
+          "example": "It is a distant memory.",
+          "example_ko": "먼 기억이에요.",
+          "note_ko": "distance = 거리."
+        },
+        {
+          "lang": "fr",
+          "word": "meurtrier",
+          "pos": "adjectif",
+          "ko": "치명적인",
+          "example": "Une attaque meurtrière.",
+          "example_ko": "인명 피해가 난 공격.",
+          "note_ko": "meurtre = 살인."
+        },
+        {
+          "lang": "fr",
+          "word": "une trêve",
+          "pos": "nom féminin",
+          "ko": "휴전",
+          "example": "Respecter la trêve.",
+          "example_ko": "휴전을 지키다.",
+          "note_ko": "cessez-le-feu."
+        },
+        {
+          "lang": "fr",
+          "word": "tirer",
+          "pos": "verbe",
+          "ko": "발사하다",
+          "example": "Tirer un missile.",
+          "example_ko": "미사일을 쏘다.",
+          "note_ko": "'당기다'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "un bombardement",
+          "pos": "nom masculin",
+          "ko": "폭격",
+          "example": "Sous les bombardements.",
+          "example_ko": "폭격 속에서.",
+          "note_ko": "bombe = 폭탄."
+        },
+        {
+          "lang": "fr",
+          "word": "un réseau",
+          "pos": "nom masculin",
+          "ko": "망",
+          "example": "Le réseau électrique.",
+          "example_ko": "전력망.",
+          "note_ko": "'조직'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "les autorités",
+          "pos": "nom féminin pluriel",
+          "ko": "당국",
+          "example": "Les autorités confirment.",
+          "example_ko": "당국이 확인해요.",
+          "note_ko": "복수로 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "parallèlement",
+          "pos": "adverbe",
+          "ko": "한편",
+          "example": "Parallèlement, il étudie.",
+          "example_ko": "한편 그는 공부해요.",
+          "note_ko": "parallèle = 평행."
+        },
+        {
+          "lang": "fr",
+          "word": "un prisonnier",
+          "pos": "nom masculin",
+          "ko": "포로",
+          "example": "Libérer des prisonniers.",
+          "example_ko": "포로를 풀어주다.",
+          "note_ko": "prison = 감옥."
+        },
+        {
+          "lang": "fr",
+          "word": "au total",
+          "pos": "locution",
+          "ko": "모두 합해",
+          "example": "Dix au total.",
+          "example_ko": "모두 열.",
+          "note_ko": "total = 합계."
+        },
+        {
+          "lang": "fr",
+          "word": "obtenir",
+          "pos": "verbe",
+          "ko": "얻어내다",
+          "example": "Obtenir un accord.",
+          "example_ko": "합의를 얻어내다.",
+          "note_ko": "tenir처럼 변해요."
+        },
+        {
+          "lang": "fr",
+          "word": "durable",
+          "pos": "adjectif",
+          "ko": "지속적인",
+          "example": "Une paix durable.",
+          "example_ko": "지속적인 평화.",
+          "note_ko": "durer = 지속되다."
+        },
+        {
+          "lang": "fr",
+          "word": "une perspective",
+          "pos": "nom féminin",
+          "ko": "전망",
+          "example": "Une perspective d'avenir.",
+          "example_ko": "미래 전망.",
+          "note_ko": "'원근법'도."
+        },
+        {
+          "lang": "fr",
+          "word": "éloigné",
+          "pos": "adjectif",
+          "ko": "동떨어진",
+          "example": "Des positions éloignées.",
+          "example_ko": "동떨어진 입장.",
+          "note_ko": "loin = 먼."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'swap' means to…",
+          "choices": [
+            "exchange",
+            "attack",
+            "delay"
+          ],
+          "answer": 0,
+          "explain_ko": "swap = 교환하다."
+        },
+        {
+          "lang": "fr",
+          "q": "Une paix « durable » est une paix…",
+          "choices": [
+            "qui dure longtemps",
+            "très courte",
+            "secrète"
+          ],
+          "answer": 0,
+          "explain_ko": "durable = 오래가는."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+          "accessed": "2026-12-31"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-31",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-30/a9c89e2c06810287.mp3",
+            "2026-12-30/d989a99d9a39a61c.mp3",
+            "2026-12-30/ece4d1a1150b8bfb.mp3"
+          ],
+          "normal": [
+            "2026-12-30/02e0df0a3b9d030d.mp3",
+            "2026-12-30/e12f9bd80be1c1c8.mp3",
+            "2026-12-30/39ead40c051d6bf0.mp3",
+            "2026-12-30/3dae5f6a6ac58577.mp3",
+            "2026-12-30/6150c55fff9d1ccc.mp3",
+            "2026-12-30/9dcdad171a0ed9dd.mp3",
+            "2026-12-30/a486bad4781c7445.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-30/780fd3382c665e69.mp3",
+            "2026-12-30/eb8064967d904fe4.mp3",
+            "2026-12-30/4f5db3c1869ac6b2.mp3"
+          ],
+          "normal": [
+            "2026-12-30/2a93b9ff9dc9e93f.mp3",
+            "2026-12-30/7901d391f7e89cdc.mp3",
+            "2026-12-30/d52ef177421cbd2a.mp3",
+            "2026-12-30/956ea10ea59bed7b.mp3",
+            "2026-12-30/b9a338a278f7f270.mp3",
+            "2026-12-30/babf12922354adf3.mp3",
+            "2026-12-30/cd08c18b2f076c09.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-30/a18d467001fa8cea.mp3",
+          "2026-12-30/05b9d0ce17da0c21.mp3",
+          "2026-12-30/3cb3904a540d03dc.mp3",
+          "2026-12-30/0695722ff7c8de2f.mp3",
+          "2026-12-30/bbe698e1d655fbff.mp3",
+          "2026-12-30/45ef59649f7f39eb.mp3",
+          "2026-12-30/ad7e039a8710ef61.mp3",
+          "2026-12-30/8a79f02715844673.mp3",
+          "2026-12-30/53f9abfb50d0a445.mp3",
+          "2026-12-30/5a80c1fa874954d9.mp3",
+          "2026-12-30/94d47f3196e8ec22.mp3",
+          "2026-12-30/aa6e2cd22b51aa32.mp3",
+          "2026-12-30/bd1f72a27123a62a.mp3",
+          "2026-12-30/53fd1a1cd75fc3a2.mp3",
+          "2026-12-30/4476395e60fd95b7.mp3",
+          "2026-12-30/2e9d6ff2048edc2d.mp3",
+          "2026-12-30/7c14afda8f776ee3.mp3",
+          "2026-12-30/6d656b0f64921252.mp3",
+          "2026-12-30/ede8aad9b73877ab.mp3",
+          "2026-12-30/8d77603b556cb1d9.mp3",
+          "2026-12-30/e0e036aae2504d0b.mp3",
+          "2026-12-30/e66a21a63ec3c5de.mp3",
+          "2026-12-30/0ab2de9821dd574a.mp3",
+          "2026-12-30/dfef660de2842e6b.mp3",
+          "2026-12-30/c164cca5fc04b705.mp3",
+          "2026-12-30/74e186e38c1a8cbf.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.179,
+              0.328,
+              0.402,
+              0.551,
+              0.699,
+              0.774
+            ],
+            [
+              0.14,
+              0.248,
+              0.355,
+              0.678,
+              0.785,
+              0.893
+            ],
+            [
+              0,
+              0.091,
+              0.182,
+              0.273,
+              0.455,
+              0.727
+            ]
+          ],
+          "normal": [
+            [
+              0.093,
+              0.161,
+              0.194,
+              0.262,
+              0.296,
+              0.363,
+              0.397,
+              0.431,
+              0.465,
+              0.532,
+              0.566,
+              0.634,
+              0.735,
+              0.769,
+              0.803,
+              0.837,
+              0.87,
+              0.904,
+              0.938
+            ],
+            [
+              0,
+              0.083,
+              0.125,
+              0.208,
+              0.25,
+              0.292,
+              0.333,
+              0.417,
+              0.5,
+              0.542,
+              0.625,
+              0.667,
+              0.708,
+              0.75,
+              0.833,
+              0.875
+            ],
+            [
+              0,
+              0.039,
+              0.155,
+              0.233,
+              0.431,
+              0.512,
+              0.553,
+              0.634,
+              0.715,
+              0.756,
+              0.878,
+              0.919,
+              0.959
+            ],
+            [
+              0.103,
+              0.18,
+              0.296,
+              0.335,
+              0.374,
+              0.49,
+              0.529,
+              0.606,
+              0.645,
+              0.683,
+              0.722,
+              0.761,
+              0.799,
+              0.838,
+              0.877,
+              0.915
+            ],
+            [
+              0,
+              0.168,
+              0.204,
+              0.275,
+              0.345,
+              0.416,
+              0.544,
+              0.579,
+              0.649,
+              0.684,
+              0.719,
+              0.755,
+              0.79,
+              0.86,
+              0.93,
+              0.965
+            ],
+            [
+              0.103,
+              0.145,
+              0.186,
+              0.228,
+              0.312,
+              0.354,
+              0.395,
+              0.479,
+              0.521,
+              0.562,
+              0.604,
+              0.646,
+              0.73,
+              0.771,
+              0.813,
+              0.897
+            ],
+            [
+              0,
+              0.052,
+              0.155,
+              0.207,
+              0.258,
+              0.31,
+              0.362,
+              0.465,
+              0.633,
+              0.674,
+              0.715,
+              0.755,
+              0.796,
+              0.878,
+              0.918
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.208,
+              0.262,
+              0.37,
+              0.424,
+              0.531,
+              0.585,
+              0.639
+            ],
+            [
+              0.28,
+              0.355,
+              0.43,
+              0.506,
+              0.581
+            ],
+            [
+              0.161,
+              0.232,
+              0.303,
+              0.374,
+              0.515,
+              0.657,
+              0.727
+            ]
+          ],
+          "normal": [
+            [
+              0.077,
+              0.105,
+              0.162,
+              0.19,
+              0.247,
+              0.275,
+              0.36,
+              0.388,
+              0.416,
+              0.473,
+              0.53,
+              0.558,
+              0.614,
+              0.643,
+              0.671,
+              0.699,
+              0.727,
+              0.756,
+              0.812,
+              0.841,
+              0.869,
+              0.925
+            ],
+            [
+              0.108,
+              0.185,
+              0.302,
+              0.36,
+              0.388,
+              0.445,
+              0.474,
+              0.503,
+              0.531,
+              0.56,
+              0.589,
+              0.646,
+              0.703,
+              0.732,
+              0.818,
+              0.846,
+              0.875,
+              0.932
+            ],
+            [
+              0.103,
+              0.129,
+              0.232,
+              0.258,
+              0.309,
+              0.335,
+              0.386,
+              0.545,
+              0.577,
+              0.639,
+              0.67,
+              0.777,
+              0.836,
+              0.895
+            ],
+            [
+              0.109,
+              0.14,
+              0.265,
+              0.296,
+              0.358,
+              0.389,
+              0.483,
+              0.514,
+              0.545,
+              0.639,
+              0.67,
+              0.701,
+              0.732,
+              0.763,
+              0.794,
+              0.826,
+              0.857,
+              0.888
+            ],
+            [
+              0.086,
+              0.241,
+              0.264,
+              0.288,
+              0.311,
+              0.334,
+              0.404,
+              0.428,
+              0.497,
+              0.521,
+              0.652,
+              0.682,
+              0.711,
+              0.741,
+              0.77,
+              0.83,
+              0.859,
+              0.889
+            ],
+            [
+              0.162,
+              0.202,
+              0.241,
+              0.28,
+              0.32,
+              0.398,
+              0.438,
+              0.477,
+              0.517,
+              0.556,
+              0.674,
+              0.713,
+              0.753
+            ],
+            [
+              0.074,
+              0.119,
+              0.163,
+              0.252,
+              0.297,
+              0.342,
+              0.475,
+              0.666,
+              0.7,
+              0.733,
+              0.833,
+              0.866
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-30-03",
+      "category": "technology",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.861,
+        "lng": 2.318
+      },
+      "headline": {
+        "en": "French Parliament Website Hit by Cyberattack",
+        "ko": "프랑스 국회 사이트, 사이버 공격받아",
+        "fr": "Cyberattaque contre le site de l'Assemblée nationale"
+      },
+      "hook": {
+        "en": "Who knocked France's parliament website offline?",
+        "ko": "누가 프랑스 국회 사이트를 멈춰 세웠을까요?",
+        "fr": "Qui a mis hors ligne le site de l'Assemblée nationale ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Hackers attacked a French government website.",
+            "The site stopped working.",
+            "The prime minister wants better protection."
+          ],
+          "easy_ko": [
+            "해커가 프랑스 정부 쪽 사이트를 공격했어요.",
+            "사이트가 작동을 멈췄어요.",
+            "총리는 더 나은 보호를 원해요."
+          ],
+          "normal": [
+            "The website of France's National Assembly has been taken offline by a cyberattack.",
+            "It was inaccessible on Wednesday morning, and the official site for legislative elections was reportedly hacked too.",
+            "Prime Minister Sébastien Lecornu warned that the country faces an unprecedented wave of attacks.",
+            "Artificial intelligence, he said, now allows criminals to launch them on an industrial scale.",
+            "He promised to set cybersecurity priorities for every minister from January.",
+            "A suspected hacker claims to be selling stolen data, but the Assembly has not confirmed any theft.",
+            "Prosecutors in Paris have opened an investigation."
+          ],
+          "normal_ko": [
+            "프랑스 국회(하원) 웹사이트가 사이버 공격으로 멈췄습니다.",
+            "수요일 아침 접속이 안 됐고, 총선 공식 사이트도 해킹당한 것으로 전해졌습니다.",
+            "세바스티앵 르코르뉘 총리는 프랑스가 전례 없는 공격 물결에 직면했다고 경고했습니다.",
+            "그는 인공지능 덕분에 범죄자들이 이제 산업적 규모로 공격할 수 있게 됐다고 말했습니다.",
+            "1월부터 모든 장관에게 사이버 보안 우선 과제를 정해 주겠다고 약속했습니다.",
+            "해커로 추정되는 인물은 훔친 자료를 판다고 주장하지만, 국회는 유출을 확인하지 않았습니다.",
+            "파리 검찰이 수사를 시작했습니다."
+          ],
+          "normal_paras": [
+            2,
+            3,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Des pirates ont attaqué un site officiel français.",
+            "Le site ne fonctionnait plus.",
+            "Le Premier ministre veut mieux se protéger."
+          ],
+          "normal": [
+            "Le site internet de l'Assemblée nationale a été mis hors ligne par une cyberattaque.",
+            "Il était inaccessible mercredi matin, et le site officiel des élections législatives aurait lui aussi été piraté.",
+            "Le Premier ministre, Sébastien Lecornu, a alerté sur une vague d'attaques sans précédent.",
+            "Selon lui, l'intelligence artificielle permet désormais aux criminels de les mener à une échelle industrielle.",
+            "Il a promis de fixer dès janvier des priorités de cybersécurité à chaque ministre.",
+            "Un pirate présumé affirme vendre des données volées, mais l'Assemblée n'a confirmé aucun vol.",
+            "Le parquet de Paris a ouvert une enquête."
+          ],
+          "normal_ko": [
+            "프랑스 국회(하원) 웹사이트가 사이버 공격으로 멈췄습니다.",
+            "수요일 아침 접속이 안 됐고, 총선 공식 사이트도 해킹당한 것으로 전해졌습니다.",
+            "세바스티앵 르코르뉘 총리는 프랑스가 전례 없는 공격 물결에 직면했다고 경고했습니다.",
+            "그는 인공지능 덕분에 범죄자들이 이제 산업적 규모로 공격할 수 있게 됐다고 말했습니다.",
+            "1월부터 모든 장관에게 사이버 보안 우선 과제를 정해 주겠다고 약속했습니다.",
+            "해커로 추정되는 인물은 훔친 자료를 판다고 주장하지만, 국회는 유출을 확인하지 않았습니다.",
+            "파리 검찰이 수사를 시작했습니다."
+          ],
+          "normal_paras": [
+            2,
+            3,
+            2
+          ]
+        }
+      },
+      "ko_note": "프랑스는 최근 공공기관을 노린 해킹이 잇따르고 있어요. 데이터가 실제로 빠져나갔는지는 아직 확인되지 않았어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "offline",
+          "pos": "adverb",
+          "ko": "접속이 끊긴",
+          "example": "The site went offline.",
+          "example_ko": "사이트가 다운됐어요.",
+          "note_ko": "반대 online."
+        },
+        {
+          "lang": "en",
+          "word": "inaccessible",
+          "pos": "adjective",
+          "ko": "접속할 수 없는",
+          "example": "The page was inaccessible.",
+          "example_ko": "페이지에 접속할 수 없었어요.",
+          "note_ko": "access = 접근."
+        },
+        {
+          "lang": "en",
+          "word": "reportedly",
+          "pos": "adverb",
+          "ko": "전해진 바에 따르면",
+          "example": "He reportedly resigned.",
+          "example_ko": "그가 사임했다고 해요.",
+          "note_ko": "확인 전 말에."
+        },
+        {
+          "lang": "en",
+          "word": "unprecedented",
+          "pos": "adjective",
+          "ko": "전례 없는",
+          "example": "It was an unprecedented event.",
+          "example_ko": "전례 없는 사건이었어요.",
+          "note_ko": "precedent = 선례."
+        },
+        {
+          "lang": "en",
+          "word": "wave",
+          "pos": "noun",
+          "ko": "(사건의) 물결",
+          "example": "A wave of crime hit the city.",
+          "example_ko": "범죄가 잇따랐어요.",
+          "note_ko": "'파도'에서."
+        },
+        {
+          "lang": "en",
+          "word": "criminal",
+          "pos": "noun",
+          "ko": "범죄자",
+          "example": "The criminals escaped.",
+          "example_ko": "범죄자들이 달아났어요.",
+          "note_ko": "crime = 범죄."
+        },
+        {
+          "lang": "en",
+          "word": "scale",
+          "pos": "noun",
+          "ko": "규모",
+          "example": "The scale is huge.",
+          "example_ko": "규모가 엄청나요.",
+          "note_ko": "large-scale = 대규모."
+        },
+        {
+          "lang": "en",
+          "word": "priority",
+          "pos": "noun",
+          "ko": "우선 과제",
+          "example": "Safety is our priority.",
+          "example_ko": "안전이 최우선이에요.",
+          "note_ko": "prior = 앞선."
+        },
+        {
+          "lang": "en",
+          "word": "suspected",
+          "pos": "adjective",
+          "ko": "~로 의심되는",
+          "example": "Police held a suspected thief.",
+          "example_ko": "경찰이 절도 용의자를 붙잡았어요.",
+          "note_ko": "suspect = 의심하다."
+        },
+        {
+          "lang": "en",
+          "word": "claim",
+          "pos": "verb",
+          "ko": "주장하다",
+          "example": "He claims to be innocent.",
+          "example_ko": "그는 결백하다고 주장해요.",
+          "note_ko": "claim to ~."
+        },
+        {
+          "lang": "en",
+          "word": "theft",
+          "pos": "noun",
+          "ko": "절도",
+          "example": "They reported the theft.",
+          "example_ko": "그들은 도난을 신고했어요.",
+          "note_ko": "thief = 도둑."
+        },
+        {
+          "lang": "en",
+          "word": "prosecutor",
+          "pos": "noun",
+          "ko": "검사",
+          "example": "The prosecutor opened a case.",
+          "example_ko": "검사가 사건을 시작했어요.",
+          "note_ko": "prosecute = 기소하다."
+        },
+        {
+          "lang": "en",
+          "word": "investigation",
+          "pos": "noun",
+          "ko": "수사",
+          "example": "The investigation continues.",
+          "example_ko": "수사가 계속돼요.",
+          "note_ko": "investigate = 조사하다."
+        },
+        {
+          "lang": "fr",
+          "word": "hors ligne",
+          "pos": "locution",
+          "ko": "접속 불가 상태",
+          "example": "Le site est hors ligne.",
+          "example_ko": "사이트가 꺼져 있어요.",
+          "note_ko": "반대 en ligne."
+        },
+        {
+          "lang": "fr",
+          "word": "inaccessible",
+          "pos": "adjectif",
+          "ko": "접속할 수 없는",
+          "example": "Un site inaccessible.",
+          "example_ko": "접속이 안 되는 사이트.",
+          "note_ko": "accès = 접근."
+        },
+        {
+          "lang": "fr",
+          "word": "pirater",
+          "pos": "verbe",
+          "ko": "해킹하다",
+          "example": "Pirater un compte.",
+          "example_ko": "계정을 해킹하다.",
+          "note_ko": "piratage = 해킹."
+        },
+        {
+          "lang": "fr",
+          "word": "alerter",
+          "pos": "verbe",
+          "ko": "경고하다",
+          "example": "Il alerte sur le danger.",
+          "example_ko": "그는 위험을 경고해요.",
+          "note_ko": "alerte = 경보."
+        },
+        {
+          "lang": "fr",
+          "word": "sans précédent",
+          "pos": "locution",
+          "ko": "전례 없는",
+          "example": "Une crise sans précédent.",
+          "example_ko": "전례 없는 위기.",
+          "note_ko": "précéder = 앞서다."
+        },
+        {
+          "lang": "fr",
+          "word": "mener",
+          "pos": "verbe",
+          "ko": "벌이다, 수행하다",
+          "example": "Mener une attaque.",
+          "example_ko": "공격을 벌이다.",
+          "note_ko": "'이끌다'의 뜻."
+        },
+        {
+          "lang": "fr",
+          "word": "une échelle",
+          "pos": "nom féminin",
+          "ko": "규모",
+          "example": "À grande échelle.",
+          "example_ko": "대규모로.",
+          "note_ko": "'사다리'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "fixer",
+          "pos": "verbe",
+          "ko": "정하다",
+          "example": "Fixer une date.",
+          "example_ko": "날짜를 정하다.",
+          "note_ko": "'고정하다'에서."
+        },
+        {
+          "lang": "fr",
+          "word": "présumé",
+          "pos": "adjectif",
+          "ko": "추정되는",
+          "example": "Le voleur présumé.",
+          "example_ko": "절도 용의자.",
+          "note_ko": "présumer = 추정하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une donnée",
+          "pos": "nom féminin",
+          "ko": "데이터",
+          "example": "Des données personnelles.",
+          "example_ko": "개인 정보.",
+          "note_ko": "보통 복수로."
+        },
+        {
+          "lang": "fr",
+          "word": "un vol",
+          "pos": "nom masculin",
+          "ko": "절도",
+          "example": "Un vol de données.",
+          "example_ko": "데이터 절도.",
+          "note_ko": "'비행'도 vol."
+        },
+        {
+          "lang": "fr",
+          "word": "le parquet",
+          "pos": "nom masculin",
+          "ko": "검찰",
+          "example": "Le parquet enquête.",
+          "example_ko": "검찰이 수사해요.",
+          "note_ko": "'마룻바닥'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "une enquête",
+          "pos": "nom féminin",
+          "ko": "수사",
+          "example": "Ouvrir une enquête.",
+          "example_ko": "수사를 시작하다.",
+          "note_ko": "enquêter = 조사하다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "'Unprecedented' means…",
+          "choices": [
+            "never seen before",
+            "very common",
+            "already solved"
+          ],
+          "answer": 0,
+          "explain_ko": "unprecedented = 전례 없는."
+        },
+        {
+          "lang": "fr",
+          "q": "Ici, « le parquet » désigne…",
+          "choices": [
+            "les procureurs",
+            "le sol en bois",
+            "le Parlement"
+          ],
+          "answer": 0,
+          "explain_ko": "le parquet = 검찰."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Courrier Regional (AFP)",
+          "url": "https://www.courrierregional.com/2026/12/30/cyberattaque-le-site-de-lassemblee-nationale-inaccessible-sebastien-lecornu-alerte-sur-lampleur-de-la-menace/",
+          "accessed": "2026-12-31"
+        },
+        {
+          "name": "Europe 1 (summary only)",
+          "url": "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-31",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-30/5775565fd52477dc.mp3",
+            "2026-12-30/f7bb46182674237a.mp3",
+            "2026-12-30/4ce964fee760b69f.mp3"
+          ],
+          "normal": [
+            "2026-12-30/2bbddbbb0a4c3e5c.mp3",
+            "2026-12-30/08f3e611b46de7cf.mp3",
+            "2026-12-30/934246e6d5cd9fd4.mp3",
+            "2026-12-30/e3466f156f848f18.mp3",
+            "2026-12-30/18c3c09d8f4b4ba7.mp3",
+            "2026-12-30/ea3a4ed113a2f9f5.mp3",
+            "2026-12-30/c16a88a67f1973a3.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-30/0c4899cbcd55bd2b.mp3",
+            "2026-12-30/c4443eb924ceefcc.mp3",
+            "2026-12-30/f8b8809605a78314.mp3"
+          ],
+          "normal": [
+            "2026-12-30/e9b45e540c964366.mp3",
+            "2026-12-30/b0924d38235d4f9c.mp3",
+            "2026-12-30/6118bec9151869b8.mp3",
+            "2026-12-30/48d6d468876e62d4.mp3",
+            "2026-12-30/df87870a57442386.mp3",
+            "2026-12-30/30640cceeb3cf354.mp3",
+            "2026-12-30/52b6130f7b2df4e8.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-30/80bd60b1705623e4.mp3",
+          "2026-12-30/85d7c4e4a89a2d52.mp3",
+          "2026-12-30/784802d3758bf431.mp3",
+          "2026-12-30/3578e2ffc4d6873b.mp3",
+          "2026-12-30/80b58d1c12624f0c.mp3",
+          "2026-12-30/d8d7e4552677fb5a.mp3",
+          "2026-12-30/a44524a2cf2bace3.mp3",
+          "2026-12-30/33b07fef78c2f0c3.mp3",
+          "2026-12-30/8a9d7b940ff4e65d.mp3",
+          "2026-12-30/07c88f5841fdfa1b.mp3",
+          "2026-12-30/8549815b7a607b8e.mp3",
+          "2026-12-30/85f5e9d3dfc46b43.mp3",
+          "2026-12-30/f1cc31f8b85b9cf4.mp3",
+          "2026-12-30/a6176f357e8271af.mp3",
+          "2026-12-30/8869472768138acf.mp3",
+          "2026-12-30/2d65f31af9a11420.mp3",
+          "2026-12-30/e9dd387adc032cdc.mp3",
+          "2026-12-30/3a22faff9ad3c3d8.mp3",
+          "2026-12-30/1e6ad09512f640f1.mp3",
+          "2026-12-30/a4b3350beabd22e0.mp3",
+          "2026-12-30/0f16b6d07ba0e14d.mp3",
+          "2026-12-30/ce3a5e9864588a99.mp3",
+          "2026-12-30/6c79ead76fb17b1d.mp3",
+          "2026-12-30/e51f3ec58508a8bc.mp3",
+          "2026-12-30/bb9fe2f3a51c8c33.mp3",
+          "2026-12-30/365f3cc6e76faaf0.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.182,
+              0.364,
+              0.455,
+              0.545,
+              0.818
+            ],
+            [
+              0.26,
+              0.408,
+              0.556,
+              0.704
+            ],
+            [
+              0,
+              0.091,
+              0.182,
+              0.455,
+              0.545,
+              0.727
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.042,
+              0.125,
+              0.166,
+              0.208,
+              0.333,
+              0.458,
+              0.499,
+              0.541,
+              0.624,
+              0.707,
+              0.749,
+              0.791
+            ],
+            [
+              0.07,
+              0.096,
+              0.122,
+              0.225,
+              0.251,
+              0.329,
+              0.429,
+              0.456,
+              0.484,
+              0.565,
+              0.592,
+              0.619,
+              0.728,
+              0.81,
+              0.837,
+              0.946,
+              0.973
+            ],
+            [
+              0,
+              0.04,
+              0.16,
+              0.28,
+              0.4,
+              0.44,
+              0.48,
+              0.52,
+              0.6,
+              0.64,
+              0.68,
+              0.84,
+              0.88,
+              0.92
+            ],
+            [
+              0.055,
+              0.204,
+              0.408,
+              0.441,
+              0.473,
+              0.506,
+              0.571,
+              0.668,
+              0.701,
+              0.733,
+              0.765,
+              0.798,
+              0.83,
+              0.928
+            ],
+            [
+              0.068,
+              0.103,
+              0.174,
+              0.209,
+              0.245,
+              0.457,
+              0.563,
+              0.598,
+              0.704,
+              0.811,
+              0.846
+            ],
+            [
+              0.087,
+              0.123,
+              0.194,
+              0.266,
+              0.301,
+              0.337,
+              0.373,
+              0.444,
+              0.515,
+              0.628,
+              0.659,
+              0.69,
+              0.783,
+              0.814,
+              0.845,
+              0.907,
+              0.969
+            ],
+            [
+              0,
+              0.25,
+              0.312,
+              0.438,
+              0.5,
+              0.625,
+              0.688
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.109,
+              0.166,
+              0.281,
+              0.339,
+              0.511,
+              0.569,
+              0.626,
+              0.799
+            ],
+            [
+              0.228,
+              0.329,
+              0.43,
+              0.531,
+              0.833
+            ],
+            [
+              0.148,
+              0.216,
+              0.353,
+              0.489,
+              0.557,
+              0.625,
+              0.693
+            ]
+          ],
+          "normal": [
+            [
+              0.134,
+              0.165,
+              0.196,
+              0.29,
+              0.321,
+              0.415,
+              0.508,
+              0.54,
+              0.602,
+              0.633,
+              0.665,
+              0.696,
+              0.727,
+              0.758
+            ],
+            [
+              0.07,
+              0.095,
+              0.143,
+              0.24,
+              0.312,
+              0.415,
+              0.437,
+              0.46,
+              0.482,
+              0.55,
+              0.572,
+              0.64,
+              0.73,
+              0.775,
+              0.797,
+              0.843,
+              0.888
+            ],
+            [
+              0.081,
+              0.118,
+              0.191,
+              0.265,
+              0.376,
+              0.511,
+              0.541,
+              0.629,
+              0.658,
+              0.687,
+              0.746,
+              0.833,
+              0.863
+            ],
+            [
+              0.075,
+              0.132,
+              0.211,
+              0.319,
+              0.427,
+              0.481,
+              0.562,
+              0.588,
+              0.669,
+              0.696,
+              0.723,
+              0.777,
+              0.804,
+              0.831,
+              0.885
+            ],
+            [
+              0.114,
+              0.144,
+              0.174,
+              0.234,
+              0.264,
+              0.324,
+              0.354,
+              0.414,
+              0.444,
+              0.534,
+              0.564,
+              0.744,
+              0.774,
+              0.834
+            ],
+            [
+              0.132,
+              0.164,
+              0.228,
+              0.324,
+              0.388,
+              0.42,
+              0.452,
+              0.516,
+              0.615,
+              0.644,
+              0.732,
+              0.761,
+              0.849,
+              0.907
+            ],
+            [
+              0.258,
+              0.313,
+              0.422,
+              0.476,
+              0.586,
+              0.64,
+              0.749,
+              0.804
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-30-04",
+      "category": "environment",
+      "region": {
+        "country": "BE",
+        "city": "Brussels",
+        "lat": 50.85,
+        "lng": 4.35
+      },
+      "headline": {
+        "en": "EU Forest Law Reaches Coffee and Chocolate",
+        "ko": "EU 산림보호법 시행, 커피·초콜릿도 대상",
+        "fr": "Café, cacao : l'UE durcit les règles contre la déforestation"
+      },
+      "hook": {
+        "en": "Could your morning coffee be linked to a lost forest?",
+        "ko": "아침 커피가 사라진 숲과 관련이 있을 수 있을까요?",
+        "fr": "Votre café du matin vient-il d'une forêt détruite ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Europe has a new law about forests.",
+            "It covers coffee and chocolate.",
+            "Companies must show where products come from."
+          ],
+          "easy_ko": [
+            "유럽에 숲에 관한 새 법이 생겼어요.",
+            "커피와 초콜릿도 해당돼요.",
+            "회사는 제품의 출처를 보여줘야 해요."
+          ],
+          "normal": [
+            "A landmark European law against deforestation has begun to apply after being postponed twice.",
+            "It covers everyday commodities such as coffee, cocoa, soya, palm oil, wood and rubber, as well as chocolate and furniture.",
+            "Large and medium-sized companies must now trace these goods back to where they were produced.",
+            "They have to demonstrate that the land was not cleared of forest after the end of 2020.",
+            "Most small businesses have until the middle of 2027 to comply.",
+            "One major chocolate maker says it uses satellite images and artificial intelligence to spot forest loss.",
+            "For shoppers, however, much of the change will remain invisible."
+          ],
+          "normal_ko": [
+            "두 번 미뤄졌던 유럽의 중요한 산림파괴 방지법이 적용되기 시작했습니다.",
+            "커피, 코코아, 콩, 팜유, 목재, 고무 같은 일상 원자재와 초콜릿, 가구도 대상입니다.",
+            "대기업과 중견기업은 이제 이 상품들의 생산지를 추적해야 합니다.",
+            "2020년 말 이후 숲을 밀어낸 땅이 아님을 입증해야 합니다.",
+            "대부분의 소기업은 2027년 중반까지 준비할 시간이 있습니다.",
+            "한 대형 초콜릿 업체는 위성 사진과 인공지능으로 숲의 손실을 찾는다고 말합니다.",
+            "다만 소비자에게는 변화의 상당 부분이 눈에 보이지 않을 것입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        },
+        "fr": {
+          "easy": [
+            "L'Europe a une nouvelle loi sur les forêts.",
+            "Elle concerne le café et le chocolat.",
+            "Les entreprises doivent prouver l'origine des produits."
+          ],
+          "normal": [
+            "Une loi européenne majeure contre la déforestation est entrée en application après avoir été reportée deux fois.",
+            "Elle concerne des produits courants comme le café, le cacao, le soja, l'huile de palme, le bois et le caoutchouc, mais aussi le chocolat et les meubles.",
+            "Les grandes et moyennes entreprises doivent désormais retracer l'origine de ces marchandises.",
+            "Elles doivent prouver que les terres n'ont pas été déboisées après la fin de 2020.",
+            "La plupart des petites entreprises ont jusqu'au milieu de 2027 pour s'y conformer.",
+            "Un grand chocolatier dit utiliser des images satellite et l'intelligence artificielle pour repérer la disparition des forêts.",
+            "Pour les consommateurs, une bonne partie du changement restera toutefois invisible."
+          ],
+          "normal_ko": [
+            "두 번 미뤄졌던 유럽의 중요한 산림파괴 방지법이 적용되기 시작했습니다.",
+            "커피, 코코아, 콩, 팜유, 목재, 고무 같은 일상 원자재와 초콜릿, 가구도 대상입니다.",
+            "대기업과 중견기업은 이제 이 상품들의 생산지를 추적해야 합니다.",
+            "2020년 말 이후 숲을 밀어낸 땅이 아님을 입증해야 합니다.",
+            "대부분의 소기업은 2027년 중반까지 준비할 시간이 있습니다.",
+            "한 대형 초콜릿 업체는 위성 사진과 인공지능으로 숲의 손실을 찾는다고 말합니다.",
+            "다만 소비자에게는 변화의 상당 부분이 눈에 보이지 않을 것입니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        }
+      },
+      "ko_note": "이 법은 EUDR이라고 불러요. 한국 기업도 EU에 해당 품목을 수출하면 영향을 받을 수 있어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "landmark",
+          "pos": "adjective",
+          "ko": "획기적인",
+          "example": "It is a landmark ruling.",
+          "example_ko": "획기적인 판결이에요.",
+          "note_ko": "명사 '명소'."
+        },
+        {
+          "lang": "en",
+          "word": "deforestation",
+          "pos": "noun",
+          "ko": "산림 파괴",
+          "example": "Deforestation harms wildlife.",
+          "example_ko": "산림 파괴는 야생동물에 해로워요.",
+          "note_ko": "de + forest."
+        },
+        {
+          "lang": "en",
+          "word": "postpone",
+          "pos": "verb",
+          "ko": "연기하다",
+          "example": "They postponed the meeting.",
+          "example_ko": "회의를 연기했어요.",
+          "note_ko": "put off와 같아요."
+        },
+        {
+          "lang": "en",
+          "word": "commodity",
+          "pos": "noun",
+          "ko": "원자재, 상품",
+          "example": "Coffee is a commodity.",
+          "example_ko": "커피는 원자재예요.",
+          "note_ko": "복수 commodities."
+        },
+        {
+          "lang": "en",
+          "word": "rubber",
+          "pos": "noun",
+          "ko": "고무",
+          "example": "The tyre is made of rubber.",
+          "example_ko": "타이어는 고무로 만들어요.",
+          "note_ko": "rub = 문지르다."
+        },
+        {
+          "lang": "en",
+          "word": "trace",
+          "pos": "verb",
+          "ko": "추적하다",
+          "example": "They traced the call.",
+          "example_ko": "그들은 전화를 추적했어요.",
+          "note_ko": "'흔적'의 뜻도."
+        },
+        {
+          "lang": "en",
+          "word": "demonstrate",
+          "pos": "verb",
+          "ko": "입증하다",
+          "example": "He demonstrated his skill.",
+          "example_ko": "그는 실력을 입증했어요.",
+          "note_ko": "'시위하다'도."
+        },
+        {
+          "lang": "en",
+          "word": "clear",
+          "pos": "verb",
+          "ko": "(숲을) 밀다",
+          "example": "They cleared the land.",
+          "example_ko": "그들은 땅을 개간했어요.",
+          "note_ko": "'치우다'의 뜻."
+        },
+        {
+          "lang": "en",
+          "word": "comply",
+          "pos": "verb",
+          "ko": "따르다, 준수하다",
+          "example": "We must comply with the law.",
+          "example_ko": "법을 따라야 해요.",
+          "note_ko": "comply with ~."
+        },
+        {
+          "lang": "en",
+          "word": "satellite",
+          "pos": "noun",
+          "ko": "위성",
+          "example": "Satellite images help us.",
+          "example_ko": "위성 사진이 도움이 돼요.",
+          "note_ko": "발음 [새털라잇]."
+        },
+        {
+          "lang": "en",
+          "word": "spot",
+          "pos": "verb",
+          "ko": "발견하다",
+          "example": "I spotted a mistake.",
+          "example_ko": "실수를 발견했어요.",
+          "note_ko": "'점', '장소'도."
+        },
+        {
+          "lang": "en",
+          "word": "shopper",
+          "pos": "noun",
+          "ko": "쇼핑객",
+          "example": "Shoppers want low prices.",
+          "example_ko": "소비자는 낮은 가격을 원해요.",
+          "note_ko": "shop + er."
+        },
+        {
+          "lang": "en",
+          "word": "invisible",
+          "pos": "adjective",
+          "ko": "보이지 않는",
+          "example": "The change is invisible.",
+          "example_ko": "그 변화는 눈에 안 보여요.",
+          "note_ko": "visible의 반대."
+        },
+        {
+          "lang": "fr",
+          "word": "majeur",
+          "pos": "adjectif",
+          "ko": "중대한",
+          "example": "Une loi majeure.",
+          "example_ko": "중요한 법.",
+          "note_ko": "'성년의'라는 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "reporter",
+          "pos": "verbe",
+          "ko": "연기하다",
+          "example": "Reporter une réunion.",
+          "example_ko": "회의를 미루다.",
+          "note_ko": "'기자'도 reporter."
+        },
+        {
+          "lang": "fr",
+          "word": "courant",
+          "pos": "adjectif",
+          "ko": "일상적인",
+          "example": "Un produit courant.",
+          "example_ko": "흔한 제품.",
+          "note_ko": "'전류'라는 명사도."
+        },
+        {
+          "lang": "fr",
+          "word": "le caoutchouc",
+          "pos": "nom masculin",
+          "ko": "고무",
+          "example": "Des bottes en caoutchouc.",
+          "example_ko": "고무장화.",
+          "note_ko": "끝 c는 발음 안 해요."
+        },
+        {
+          "lang": "fr",
+          "word": "une marchandise",
+          "pos": "nom féminin",
+          "ko": "상품",
+          "example": "Transporter des marchandises.",
+          "example_ko": "상품을 운송하다.",
+          "note_ko": "marchand = 상인."
+        },
+        {
+          "lang": "fr",
+          "word": "retracer",
+          "pos": "verbe",
+          "ko": "추적하다",
+          "example": "Retracer un parcours.",
+          "example_ko": "경로를 되짚다.",
+          "note_ko": "trace = 흔적."
+        },
+        {
+          "lang": "fr",
+          "word": "déboiser",
+          "pos": "verbe",
+          "ko": "벌목하다",
+          "example": "Déboiser une zone.",
+          "example_ko": "지역의 나무를 베다.",
+          "note_ko": "bois = 나무."
+        },
+        {
+          "lang": "fr",
+          "word": "se conformer à",
+          "pos": "locution",
+          "ko": "준수하다",
+          "example": "Se conformer à la règle.",
+          "example_ko": "규칙을 따르다.",
+          "note_ko": "conforme = 적합한."
+        },
+        {
+          "lang": "fr",
+          "word": "un chocolatier",
+          "pos": "nom masculin",
+          "ko": "초콜릿 업체·장인",
+          "example": "Un chocolatier belge.",
+          "example_ko": "벨기에 초콜릿 장인.",
+          "note_ko": "가게 주인도 뜻해요."
+        },
+        {
+          "lang": "fr",
+          "word": "repérer",
+          "pos": "verbe",
+          "ko": "포착하다",
+          "example": "Repérer une erreur.",
+          "example_ko": "오류를 찾아내다.",
+          "note_ko": "repère = 표지."
+        },
+        {
+          "lang": "fr",
+          "word": "la disparition",
+          "pos": "nom féminin",
+          "ko": "사라짐",
+          "example": "La disparition des abeilles.",
+          "example_ko": "꿀벌의 실종.",
+          "note_ko": "disparaître = 사라지다."
+        },
+        {
+          "lang": "fr",
+          "word": "un consommateur",
+          "pos": "nom masculin",
+          "ko": "소비자",
+          "example": "Informer les consommateurs.",
+          "example_ko": "소비자에게 알리다.",
+          "note_ko": "consommer = 소비하다."
+        },
+        {
+          "lang": "fr",
+          "word": "toutefois",
+          "pos": "adverbe",
+          "ko": "그러나",
+          "example": "C'est toutefois possible.",
+          "example_ko": "그래도 가능해요.",
+          "note_ko": "cependant과 비슷."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'comply with' a rule means to…",
+          "choices": [
+            "follow it",
+            "break it",
+            "write it"
+          ],
+          "answer": 0,
+          "explain_ko": "comply = 준수하다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Reporter » une réunion, c'est…",
+          "choices": [
+            "la remettre à plus tard",
+            "en parler dans le journal",
+            "l'annuler pour toujours"
+          ],
+          "answer": 0,
+          "explain_ko": "reporter = 연기하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/eu-deforestation-rules-coffee-chocolate-tyres-eudr/",
+          "accessed": "2026-12-31"
+        },
+        {
+          "name": "Reuters explainer (Yahoo, summary only)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/explainer-europes-anti-deforestation-law-162702469.html",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2026-12-31",
+      "audio": {
+        "en": {
+          "easy": [
+            "2026-12-30/9fd30129785ac666.mp3",
+            "2026-12-30/60f9dc972f87fc03.mp3",
+            "2026-12-30/bb3836b6c912848c.mp3"
+          ],
+          "normal": [
+            "2026-12-30/00932f81a970e015.mp3",
+            "2026-12-30/d55e4aa3c7b31c5f.mp3",
+            "2026-12-30/b8adb8e418c71a9a.mp3",
+            "2026-12-30/2bc1f83cc3fea6ab.mp3",
+            "2026-12-30/7b8adc729d2c5869.mp3",
+            "2026-12-30/c231f5929a337cb9.mp3",
+            "2026-12-30/166f3d3482871774.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2026-12-30/c4e6d23fa8f52a6c.mp3",
+            "2026-12-30/5ea217228369c5f9.mp3",
+            "2026-12-30/ec2f8abc602e00ef.mp3"
+          ],
+          "normal": [
+            "2026-12-30/998e9db20b042e20.mp3",
+            "2026-12-30/f90c10033b111498.mp3",
+            "2026-12-30/ec8dee5c928cff71.mp3",
+            "2026-12-30/ac622bc49c9445bd.mp3",
+            "2026-12-30/5a53894bfa02bc96.mp3",
+            "2026-12-30/1f408de7619db20c.mp3",
+            "2026-12-30/97f8f5245e7914d4.mp3"
+          ]
+        },
+        "vocab": [
+          "2026-12-30/bc6acf3154259d16.mp3",
+          "2026-12-30/28ee70c89ccde8de.mp3",
+          "2026-12-30/2caaee643e0c441b.mp3",
+          "2026-12-30/82ce8dfbb4079d3e.mp3",
+          "2026-12-30/593ca03d73a0574f.mp3",
+          "2026-12-30/56cfcf8999e49ff8.mp3",
+          "2026-12-30/458219e0bcce8915.mp3",
+          "2026-12-30/176714bc8ccae4d1.mp3",
+          "2026-12-30/e75cdd0a491b593b.mp3",
+          "2026-12-30/10878363ac41e074.mp3",
+          "2026-12-30/0dc056025a7b284a.mp3",
+          "2026-12-30/cab3dfb71f473813.mp3",
+          "2026-12-30/18f9858268e5847d.mp3",
+          "2026-12-30/5ed12e0fac5afb9e.mp3",
+          "2026-12-30/cbe22dff3ba7c3d6.mp3",
+          "2026-12-30/fc2684efc6a0fa0c.mp3",
+          "2026-12-30/3765b472a5329b27.mp3",
+          "2026-12-30/cd9379edba8a2ce5.mp3",
+          "2026-12-30/14fcdb9c341db37c.mp3",
+          "2026-12-30/48e455cb17b752f5.mp3",
+          "2026-12-30/d849032fe81d1f41.mp3",
+          "2026-12-30/2ee248e855772afc.mp3",
+          "2026-12-30/f6582aa2ca0d12d9.mp3",
+          "2026-12-30/e79b5575d625ec35.mp3",
+          "2026-12-30/d3b408c85557c736.mp3",
+          "2026-12-30/690e84b4d599277a.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.23,
+              0.367,
+              0.436,
+              0.505,
+              0.573,
+              0.642,
+              0.779
+            ],
+            [
+              0.277,
+              0.35,
+              0.497,
+              0.643,
+              0.716
+            ],
+            [
+              0.255,
+              0.46,
+              0.529,
+              0.597,
+              0.665,
+              0.802,
+              0.87
+            ]
+          ],
+          "normal": [
+            [
+              0.074,
+              0.107,
+              0.174,
+              0.273,
+              0.306,
+              0.372,
+              0.538,
+              0.571,
+              0.638,
+              0.671,
+              0.737,
+              0.803,
+              0.837,
+              0.903
+            ],
+            [
+              0.028,
+              0.044,
+              0.075,
+              0.137,
+              0.2,
+              0.215,
+              0.231,
+              0.297,
+              0.385,
+              0.468,
+              0.495,
+              0.575,
+              0.603,
+              0.632,
+              0.69,
+              0.718,
+              0.747,
+              0.776,
+              0.862,
+              0.891
+            ],
+            [
+              0.124,
+              0.165,
+              0.207,
+              0.332,
+              0.456,
+              0.498,
+              0.539,
+              0.581,
+              0.623,
+              0.664,
+              0.706,
+              0.747,
+              0.789,
+              0.83,
+              0.872
+            ],
+            [
+              0.098,
+              0.135,
+              0.173,
+              0.21,
+              0.323,
+              0.36,
+              0.398,
+              0.435,
+              0.472,
+              0.51,
+              0.547,
+              0.585,
+              0.66,
+              0.734,
+              0.772,
+              0.809,
+              0.847
+            ],
+            [
+              0.092,
+              0.143,
+              0.193,
+              0.346,
+              0.396,
+              0.498,
+              0.548,
+              0.599,
+              0.65,
+              0.802,
+              0.853
+            ],
+            [
+              0.099,
+              0.127,
+              0.185,
+              0.27,
+              0.328,
+              0.356,
+              0.385,
+              0.413,
+              0.499,
+              0.556,
+              0.585,
+              0.699,
+              0.814,
+              0.842,
+              0.871,
+              0.928
+            ],
+            [
+              0.182,
+              0.218,
+              0.291,
+              0.512,
+              0.553,
+              0.595,
+              0.636,
+              0.678,
+              0.719,
+              0.802
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.19,
+              0.312,
+              0.373,
+              0.434,
+              0.556,
+              0.617,
+              0.678,
+              0.739
+            ],
+            [
+              0.14,
+              0.204,
+              0.331,
+              0.395,
+              0.522,
+              0.585,
+              0.649
+            ],
+            [
+              0.152,
+              0.209,
+              0.38,
+              0.437,
+              0.551,
+              0.722,
+              0.779
+            ]
+          ],
+          "normal": [
+            [
+              0.1,
+              0.125,
+              0.15,
+              0.226,
+              0.276,
+              0.301,
+              0.327,
+              0.453,
+              0.478,
+              0.528,
+              0.553,
+              0.654,
+              0.705,
+              0.755,
+              0.806,
+              0.881,
+              0.906
+            ],
+            [
+              0.049,
+              0.068,
+              0.106,
+              0.125,
+              0.163,
+              0.2,
+              0.219,
+              0.238,
+              0.324,
+              0.334,
+              0.356,
+              0.366,
+              0.419,
+              0.438,
+              0.457,
+              0.509,
+              0.523,
+              0.537,
+              0.55,
+              0.564,
+              0.624,
+              0.656,
+              0.721,
+              0.753,
+              0.85,
+              0.882,
+              0.915
+            ],
+            [
+              0.068,
+              0.108,
+              0.147,
+              0.187,
+              0.227,
+              0.346,
+              0.386,
+              0.505,
+              0.624,
+              0.743,
+              0.783,
+              0.823
+            ],
+            [
+              0.068,
+              0.108,
+              0.147,
+              0.225,
+              0.264,
+              0.303,
+              0.342,
+              0.381,
+              0.42,
+              0.498,
+              0.615,
+              0.693,
+              0.733,
+              0.772,
+              0.811
+            ],
+            [
+              0.122,
+              0.157,
+              0.226,
+              0.261,
+              0.331,
+              0.436,
+              0.471,
+              0.54,
+              0.61,
+              0.645,
+              0.75,
+              0.784,
+              0.819
+            ],
+            [
+              0.063,
+              0.084,
+              0.105,
+              0.188,
+              0.209,
+              0.293,
+              0.313,
+              0.355,
+              0.418,
+              0.438,
+              0.522,
+              0.605,
+              0.626,
+              0.688,
+              0.709,
+              0.792,
+              0.813
+            ],
+            [
+              0.109,
+              0.143,
+              0.176,
+              0.382,
+              0.416,
+              0.45,
+              0.519,
+              0.553,
+              0.621,
+              0.724,
+              0.827
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}

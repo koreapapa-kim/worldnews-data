@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-30",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-30-01",
+          "ko": "구찌 모회사 대표, 고객 '젖소' 발언 사과",
+          "en": "Gucci Owner's Boss Sorry for 'Cows' Remark",
+          "fr": "Kering : le patron s'excuse après avoir comparé des clients à des vaches",
+          "category": "business",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-30-02",
+          "ko": "새해 휴전 몇 시간 전, 대규모 공습",
+          "en": "Heavy Strikes Hours Before New Year Truce",
+          "fr": "Frappes massives à quelques heures de la trêve du Nouvel An",
+          "category": "war",
+          "country": "UA"
+        },
+        {
+          "id": "2026-12-30-03",
+          "ko": "프랑스 국회 사이트, 사이버 공격받아",
+          "en": "French Parliament Website Hit by Cyberattack",
+          "fr": "Cyberattaque contre le site de l'Assemblée nationale",
+          "category": "technology",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-30-04",
+          "ko": "EU 산림보호법 시행, 커피·초콜릿도 대상",
+          "en": "EU Forest Law Reaches Coffee and Chocolate",
+          "fr": "Café, cacao : l'UE durcit les règles contre la déforestation",
+          "category": "environment",
+          "country": "BE"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "count": 4,
       "headlines": [
@@ -2422,6 +2460,6 @@
       ]
     }
   ],
-  "latest": "2026-12-29",
-  "updated_at": "2026-12-29T16:10:01.446Z"
+  "latest": "2026-12-30",
+  "updated_at": "2026-12-30T15:05:33.755Z"
 }
