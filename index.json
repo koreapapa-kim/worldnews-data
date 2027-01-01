@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2026-12-31",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2026-12-31-01",
+          "ko": "배우, 'GTA 6' 캐릭터가 자신을 닮았다며 소송",
+          "en": "Actor Sues GTA 6 Makers Over a Lookalike",
+          "fr": "GTA 6 : un acteur poursuit le studio pour un personnage qui lui ressemble",
+          "category": "culture",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-31-02",
+          "ko": "마크롱의 마지막 신년사 \"역사가 평가할 것\"",
+          "en": "Macron's Last New Year Speech: 'History Will Judge'",
+          "fr": "Derniers vœux de Macron : « l'histoire jugera »",
+          "category": "politics",
+          "country": "FR"
+        },
+        {
+          "id": "2026-12-31-03",
+          "ko": "미국, 최소 2042년까지 중국차 금지",
+          "en": "US Bans Chinese Cars Until at Least 2042",
+          "fr": "Les États-Unis interdisent les voitures chinoises au moins jusqu'en 2042",
+          "category": "business",
+          "country": "US"
+        },
+        {
+          "id": "2026-12-31-04",
+          "ko": "미국인 발 묶여, 쿠바는 대화 촉구",
+          "en": "Americans Stranded as Cuba Calls for Talks",
+          "fr": "Américains bloqués, Cuba appelle au dialogue",
+          "category": "war",
+          "country": "CU"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "count": 4,
       "headlines": [
@@ -2460,6 +2498,6 @@
       ]
     }
   ],
-  "latest": "2026-12-30",
-  "updated_at": "2026-12-30T15:05:33.755Z"
+  "latest": "2026-12-31",
+  "updated_at": "2027-01-01T01:16:00.412Z"
 }
