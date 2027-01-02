@@ -2,6 +2,44 @@
   "schema": 1,
   "days": [
     {
+      "date": "2027-01-01",
+      "count": 4,
+      "headlines": [
+        {
+          "id": "2027-01-01-01",
+          "ko": "영국, 2009년 이후 출생자에게 담배 평생 판매 금지",
+          "en": "UK Bans Tobacco Sales to a Whole Generation",
+          "fr": "Royaume-Uni : le tabac interdit à la vente pour toute une génération",
+          "category": "health",
+          "country": "GB"
+        },
+        {
+          "id": "2027-01-01-02",
+          "ko": "폭풍 '에리크'에 프랑스 수십만 가구 정전",
+          "en": "Storm Eric Leaves Half a Million Without Power",
+          "fr": "Tempête Éric : des centaines de milliers de foyers sans courant",
+          "category": "disaster",
+          "country": "FR"
+        },
+        {
+          "id": "2027-01-01-03",
+          "ko": "EU, 러시아산 LNG 수입 전면 중단",
+          "en": "Europe Shuts the Door on Russian LNG",
+          "fr": "L'Europe ferme la porte au GNL russe",
+          "category": "business",
+          "country": "BE"
+        },
+        {
+          "id": "2027-01-01-04",
+          "ko": "미국·이스라엘, 이란 다시 공습",
+          "en": "US and Israel Strike Iran Again",
+          "fr": "Les États-Unis et Israël frappent de nouveau l'Iran",
+          "category": "war",
+          "country": "IR"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "count": 4,
       "headlines": [
@@ -2498,6 +2536,6 @@
       ]
     }
   ],
-  "latest": "2026-12-31",
-  "updated_at": "2027-01-01T01:16:00.412Z"
+  "latest": "2027-01-01",
+  "updated_at": "2027-01-02T04:28:59.075Z"
 }

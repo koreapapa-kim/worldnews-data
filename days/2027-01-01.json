@@ -1,0 +1,2978 @@
+{
+  "schema": 1,
+  "date": "2027-01-01",
+  "stories": [
+    {
+      "id": "2027-01-01-01",
+      "category": "health",
+      "region": {
+        "country": "GB",
+        "city": "London",
+        "lat": 51.5,
+        "lng": -0.12
+      },
+      "headline": {
+        "en": "UK Bans Tobacco Sales to a Whole Generation",
+        "ko": "영국, 2009년 이후 출생자에게 담배 평생 판매 금지",
+        "fr": "Royaume-Uni : le tabac interdit à la vente pour toute une génération"
+      },
+      "hook": {
+        "en": "Could you be banned from buying cigarettes for life?",
+        "ko": "평생 담배를 살 수 없게 될 수도 있을까요?",
+        "fr": "Peut-on être privé de cigarettes à vie ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "Britain has a new law about tobacco.",
+            "People born after 2008 can never buy cigarettes.",
+            "Vapes are not part of this ban."
+          ],
+          "easy_ko": [
+            "영국에 담배에 관한 새 법이 생겼어요.",
+            "2008년 이후에 태어난 사람은 담배를 영영 살 수 없어요.",
+            "전자담배는 이 금지에 들어가지 않아요."
+          ],
+          "normal": [
+            "A landmark law has come into force in the UK, banning tobacco sales to anyone born on or after 1 January 2009.",
+            "Because the legal age effectively rises every year, these young people will never be able to buy cigarettes lawfully.",
+            "It will also be an offence for other adults to buy tobacco on their behalf.",
+            "The ban does not extend to vapes, nor does it make smoking itself illegal.",
+            "The government argues that it will prevent disease and relieve pressure on the health service.",
+            "Opponents, however, call it illiberal and warn that it could fuel a black market.",
+            "Enforcing the rules may prove a challenge for shops, which must now check a customer's year of birth."
+          ],
+          "normal_ko": [
+            "영국에서 2009년 1월 1일 이후 태어난 사람에게 담배 판매를 금지하는 획기적인 법이 시행됐습니다.",
+            "구매 가능 나이가 사실상 해마다 올라가서, 이 젊은이들은 평생 합법적으로 담배를 살 수 없습니다.",
+            "다른 어른이 이들을 대신해 담배를 사 주는 것도 위법입니다.",
+            "전자담배는 금지 대상이 아니며, 흡연 자체가 불법이 되는 것도 아닙니다.",
+            "정부는 질병을 예방하고 의료 서비스의 부담을 덜 것이라고 주장합니다.",
+            "하지만 반대하는 쪽은 자유를 침해한다며 암시장을 키울 수 있다고 경고합니다.",
+            "가게들은 이제 손님의 출생 연도를 확인해야 해서 단속이 쉽지 않을 수 있습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Le Royaume-Uni a une nouvelle loi sur le tabac.",
+            "Les personnes nées après 2008 ne pourront jamais acheter de cigarettes.",
+            "Le vapotage n'est pas concerné."
+          ],
+          "normal": [
+            "Une loi historique est entrée en vigueur au Royaume-Uni : on ne peut plus vendre de tabac aux personnes nées à partir du 1er janvier 2009.",
+            "L'âge légal augmentant de fait chaque année, ces jeunes ne pourront jamais acheter de cigarettes en toute légalité.",
+            "Les autres adultes n'auront pas non plus le droit d'en acheter pour leur compte.",
+            "L'interdiction ne s'étend pas aux cigarettes électroniques et ne rend pas illégal le fait de fumer.",
+            "Le gouvernement estime qu'elle évitera des maladies et soulagera le système de santé.",
+            "Ses détracteurs la jugent toutefois liberticide et redoutent qu'elle alimente le marché noir.",
+            "Son application pourrait être délicate pour les commerçants, qui doivent désormais vérifier l'année de naissance des clients."
+          ],
+          "normal_ko": [
+            "영국에서 2009년 1월 1일 이후 태어난 사람에게 담배 판매를 금지하는 획기적인 법이 시행됐습니다.",
+            "구매 가능 나이가 사실상 해마다 올라가서, 이 젊은이들은 평생 합법적으로 담배를 살 수 없습니다.",
+            "다른 어른이 이들을 대신해 담배를 사 주는 것도 위법입니다.",
+            "전자담배는 금지 대상이 아니며, 흡연 자체가 불법이 되는 것도 아닙니다.",
+            "정부는 질병을 예방하고 의료 서비스의 부담을 덜 것이라고 주장합니다.",
+            "하지만 반대하는 쪽은 자유를 침해한다며 암시장을 키울 수 있다고 경고합니다.",
+            "가게들은 이제 손님의 출생 연도를 확인해야 해서 단속이 쉽지 않을 수 있습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "'담배를 피우면 불법'이 아니라 '파는 것'을 금지한 법이에요. 몰디브가 2025년에 먼저 비슷한 법을 시행했고, 뉴질랜드는 통과시켰다가 시행 전에 폐지했어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "landmark",
+          "pos": "adjective",
+          "ko": "획기적인",
+          "example": "It was a landmark decision.",
+          "example_ko": "획기적인 결정이었어요.",
+          "note_ko": "명사로는 '명소'."
+        },
+        {
+          "lang": "en",
+          "word": "come into force",
+          "pos": "phrase",
+          "ko": "시행되다",
+          "example": "The rule comes into force today.",
+          "example_ko": "그 규칙은 오늘 시행돼요.",
+          "note_ko": "법·규칙에 써요."
+        },
+        {
+          "lang": "en",
+          "word": "effectively",
+          "pos": "adverb",
+          "ko": "사실상",
+          "example": "The road is effectively closed.",
+          "example_ko": "그 길은 사실상 막혔어요.",
+          "note_ko": "'효과적으로'의 뜻도."
+        },
+        {
+          "lang": "en",
+          "word": "lawfully",
+          "pos": "adverb",
+          "ko": "합법적으로",
+          "example": "He entered the country lawfully.",
+          "example_ko": "그는 합법적으로 입국했어요.",
+          "note_ko": "law + ful + ly."
+        },
+        {
+          "lang": "en",
+          "word": "offence",
+          "pos": "noun",
+          "ko": "위법 행위",
+          "example": "Speeding is an offence.",
+          "example_ko": "과속은 위법이에요.",
+          "note_ko": "미국식 offense."
+        },
+        {
+          "lang": "en",
+          "word": "on someone's behalf",
+          "pos": "phrase",
+          "ko": "~을 대신해",
+          "example": "I called on her behalf.",
+          "example_ko": "그녀를 대신해 전화했어요.",
+          "note_ko": "on behalf of ~."
+        },
+        {
+          "lang": "en",
+          "word": "extend",
+          "pos": "verb",
+          "ko": "(적용이) 미치다",
+          "example": "The rule does not extend to staff.",
+          "example_ko": "그 규칙은 직원에게는 적용되지 않아요.",
+          "note_ko": "'늘리다'의 뜻도."
+        },
+        {
+          "lang": "en",
+          "word": "relieve",
+          "pos": "verb",
+          "ko": "덜어주다",
+          "example": "This will relieve the pain.",
+          "example_ko": "통증을 덜어줄 거예요.",
+          "note_ko": "relief = 안도."
+        },
+        {
+          "lang": "en",
+          "word": "opponent",
+          "pos": "noun",
+          "ko": "반대자",
+          "example": "Opponents of the plan protested.",
+          "example_ko": "반대하는 사람들이 항의했어요.",
+          "note_ko": "반대 supporter."
+        },
+        {
+          "lang": "en",
+          "word": "illiberal",
+          "pos": "adjective",
+          "ko": "자유를 제한하는",
+          "example": "Critics call the law illiberal.",
+          "example_ko": "비판자들은 그 법이 자유를 제한한다고 해요.",
+          "note_ko": "il + liberal."
+        },
+        {
+          "lang": "en",
+          "word": "fuel",
+          "pos": "verb",
+          "ko": "부추기다",
+          "example": "The news fuelled rumours.",
+          "example_ko": "그 소식이 소문을 부추겼어요.",
+          "note_ko": "명사로는 '연료'."
+        },
+        {
+          "lang": "en",
+          "word": "black market",
+          "pos": "noun",
+          "ko": "암시장",
+          "example": "Tickets were sold on the black market.",
+          "example_ko": "표가 암시장에서 팔렸어요.",
+          "note_ko": "on the black market."
+        },
+        {
+          "lang": "en",
+          "word": "enforce",
+          "pos": "verb",
+          "ko": "(법을) 집행하다",
+          "example": "Police enforce the law.",
+          "example_ko": "경찰은 법을 집행해요.",
+          "note_ko": "force가 들어 있어요."
+        },
+        {
+          "lang": "fr",
+          "word": "historique",
+          "pos": "adjectif",
+          "ko": "역사적인",
+          "example": "Une décision historique.",
+          "example_ko": "역사적인 결정.",
+          "note_ko": "h는 발음 안 해요."
+        },
+        {
+          "lang": "fr",
+          "word": "entrer en vigueur",
+          "pos": "locution",
+          "ko": "시행되다",
+          "example": "La loi entre en vigueur.",
+          "example_ko": "법이 시행돼요.",
+          "note_ko": "법률 표현."
+        },
+        {
+          "lang": "fr",
+          "word": "de fait",
+          "pos": "locution",
+          "ko": "사실상",
+          "example": "C'est de fait impossible.",
+          "example_ko": "사실상 불가능해요.",
+          "note_ko": "en fait(사실은)과 달라요."
+        },
+        {
+          "lang": "fr",
+          "word": "en toute légalité",
+          "pos": "locution",
+          "ko": "합법적으로",
+          "example": "Il vote en toute légalité.",
+          "example_ko": "그는 합법적으로 투표해요.",
+          "note_ko": "en toute sécurité처럼."
+        },
+        {
+          "lang": "fr",
+          "word": "pour leur compte",
+          "pos": "locution",
+          "ko": "그들을 대신해",
+          "example": "J'agis pour son compte.",
+          "example_ko": "그를 대신해 행동해요.",
+          "note_ko": "compte = 계좌, 몫."
+        },
+        {
+          "lang": "fr",
+          "word": "s'étendre à",
+          "pos": "verbe",
+          "ko": "~까지 미치다",
+          "example": "La règle s'étend à tous.",
+          "example_ko": "규칙은 모두에게 적용돼요.",
+          "note_ko": "'눕다'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "soulager",
+          "pos": "verbe",
+          "ko": "덜어주다",
+          "example": "Cela soulage la douleur.",
+          "example_ko": "통증을 덜어줘요.",
+          "note_ko": "un soulagement = 안도."
+        },
+        {
+          "lang": "fr",
+          "word": "un détracteur",
+          "pos": "nom masculin",
+          "ko": "비판자",
+          "example": "Les détracteurs du projet.",
+          "example_ko": "그 계획의 비판자들.",
+          "note_ko": "반대 un partisan."
+        },
+        {
+          "lang": "fr",
+          "word": "liberticide",
+          "pos": "adjectif",
+          "ko": "자유를 죽이는",
+          "example": "Une loi liberticide.",
+          "example_ko": "자유를 침해하는 법.",
+          "note_ko": "liberté + -cide."
+        },
+        {
+          "lang": "fr",
+          "word": "redouter",
+          "pos": "verbe",
+          "ko": "두려워하다",
+          "example": "Je redoute l'hiver.",
+          "example_ko": "겨울이 두려워요.",
+          "note_ko": "craindre와 비슷."
+        },
+        {
+          "lang": "fr",
+          "word": "alimenter",
+          "pos": "verbe",
+          "ko": "부추기다",
+          "example": "Cela alimente les rumeurs.",
+          "example_ko": "그게 소문을 부추겨요.",
+          "note_ko": "'먹이다'에서."
+        },
+        {
+          "lang": "fr",
+          "word": "le marché noir",
+          "pos": "nom masculin",
+          "ko": "암시장",
+          "example": "Acheter au marché noir.",
+          "example_ko": "암시장에서 사다.",
+          "note_ko": "au marché noir."
+        },
+        {
+          "lang": "fr",
+          "word": "désormais",
+          "pos": "adverbe",
+          "ko": "이제부터",
+          "example": "Désormais, c'est interdit.",
+          "example_ko": "이제 금지예요.",
+          "note_ko": "뉴스에 자주 나와요."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "When a law 'comes into force', it…",
+          "choices": [
+            "starts to apply",
+            "is thrown away",
+            "is first proposed"
+          ],
+          "answer": 0,
+          "explain_ko": "come into force = 시행되다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Désormais » veut dire…",
+          "choices": [
+            "à partir de maintenant",
+            "autrefois",
+            "jamais"
+          ],
+          "answer": 0,
+          "explain_ko": "désormais = 이제부터."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+          "accessed": "2027-01-02"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/uk-tobacco-ban-what-teens-think-9.7478935",
+          "accessed": "2027-01-02"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2027-01-02",
+      "audio": {
+        "en": {
+          "easy": [
+            "2027-01-01/88e5750db1bc7d02.mp3",
+            "2027-01-01/f2b5e87c21ef95df.mp3",
+            "2027-01-01/521e8dc265587339.mp3"
+          ],
+          "normal": [
+            "2027-01-01/7fe8c98887723e5c.mp3",
+            "2027-01-01/fd38e352d1e3a923.mp3",
+            "2027-01-01/1d869ff9b50520dc.mp3",
+            "2027-01-01/72f7578b344e2cb0.mp3",
+            "2027-01-01/f8569a8f15e8baf1.mp3",
+            "2027-01-01/7219aa28778c1c9c.mp3",
+            "2027-01-01/ddd9ed0d84d7c1ba.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2027-01-01/14a3918bdd96cf4d.mp3",
+            "2027-01-01/771240519f3582e3.mp3",
+            "2027-01-01/e5f1892846829b83.mp3"
+          ],
+          "normal": [
+            "2027-01-01/a65697f13f3158a7.mp3",
+            "2027-01-01/32b951af4e8f233a.mp3",
+            "2027-01-01/b54de9f195b51dae.mp3",
+            "2027-01-01/df2a62a5b1d8f090.mp3",
+            "2027-01-01/01c669abf876a5e0.mp3",
+            "2027-01-01/cc5a1e3a3963faba.mp3",
+            "2027-01-01/df7cac50a8946be1.mp3"
+          ]
+        },
+        "vocab": [
+          "2027-01-01/05bb14be5b896ee9.mp3",
+          "2027-01-01/cc029dd0a5bca3dd.mp3",
+          "2027-01-01/58065be9be1d5728.mp3",
+          "2027-01-01/d0bc57a264e4f196.mp3",
+          "2027-01-01/5516ffcfb8c9c4b3.mp3",
+          "2027-01-01/bda8de678e73fafa.mp3",
+          "2027-01-01/098c82d963268c6f.mp3",
+          "2027-01-01/33ac2ef1d131c739.mp3",
+          "2027-01-01/8f03fc16bb10df4d.mp3",
+          "2027-01-01/fc347d5b7283bee9.mp3",
+          "2027-01-01/8e2c50b2471419b3.mp3",
+          "2027-01-01/c6aebcac2a6a1e25.mp3",
+          "2027-01-01/9a240896a94498d8.mp3",
+          "2027-01-01/140f0bf91a4e2741.mp3",
+          "2027-01-01/6c31b26dcf59cfcb.mp3",
+          "2027-01-01/5277c84b9df1de72.mp3",
+          "2027-01-01/4ec265c14f0e15f8.mp3",
+          "2027-01-01/d2064f6528d3ce2d.mp3",
+          "2027-01-01/90bf5c64d07a377c.mp3",
+          "2027-01-01/9b5124d59cb9c410.mp3",
+          "2027-01-01/3785faf7e6ecd9d6.mp3",
+          "2027-01-01/0c116ca973cfa89a.mp3",
+          "2027-01-01/6a12c00354d17491.mp3",
+          "2027-01-01/09d0ed68cf34b167.mp3",
+          "2027-01-01/7780ac20db23dc70.mp3",
+          "2027-01-01/6a35e467ded70b58.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.258,
+              0.385,
+              0.449,
+              0.512,
+              0.575,
+              0.639,
+              0.765
+            ],
+            [
+              0.172,
+              0.228,
+              0.284,
+              0.396,
+              0.564,
+              0.62,
+              0.732,
+              0.788
+            ],
+            [
+              0.17,
+              0.278,
+              0.386,
+              0.494,
+              0.602,
+              0.71,
+              0.818
+            ]
+          ],
+          "normal": [
+            [
+              0.05,
+              0.073,
+              0.119,
+              0.142,
+              0.165,
+              0.188,
+              0.234,
+              0.257,
+              0.28,
+              0.303,
+              0.378,
+              0.435,
+              0.52,
+              0.549,
+              0.577,
+              0.634,
+              0.663,
+              0.691,
+              0.72,
+              0.777,
+              0.805,
+              0.891
+            ],
+            [
+              0.053,
+              0.106,
+              0.133,
+              0.186,
+              0.213,
+              0.347,
+              0.374,
+              0.454,
+              0.539,
+              0.567,
+              0.594,
+              0.621,
+              0.649,
+              0.703,
+              0.731,
+              0.758,
+              0.785,
+              0.812,
+              0.894
+            ],
+            [
+              0.055,
+              0.095,
+              0.135,
+              0.215,
+              0.255,
+              0.295,
+              0.375,
+              0.415,
+              0.495,
+              0.575,
+              0.615,
+              0.655,
+              0.775,
+              0.815,
+              0.855
+            ],
+            [
+              0.101,
+              0.144,
+              0.187,
+              0.23,
+              0.273,
+              0.359,
+              0.403,
+              0.546,
+              0.583,
+              0.621,
+              0.658,
+              0.695,
+              0.77,
+              0.845
+            ],
+            [
+              0,
+              0.042,
+              0.168,
+              0.252,
+              0.294,
+              0.336,
+              0.377,
+              0.461,
+              0.545,
+              0.587,
+              0.671,
+              0.755,
+              0.797,
+              0.839,
+              0.881
+            ],
+            [
+              0.113,
+              0.301,
+              0.568,
+              0.593,
+              0.618,
+              0.718,
+              0.743,
+              0.768,
+              0.793,
+              0.818,
+              0.843,
+              0.868,
+              0.893,
+              0.918
+            ],
+            [
+              0.099,
+              0.212,
+              0.25,
+              0.288,
+              0.325,
+              0.363,
+              0.401,
+              0.476,
+              0.514,
+              0.608,
+              0.638,
+              0.668,
+              0.697,
+              0.727,
+              0.756,
+              0.845,
+              0.875,
+              0.904
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.121,
+              0.181,
+              0.36,
+              0.42,
+              0.48,
+              0.599,
+              0.659,
+              0.719,
+              0.778
+            ],
+            [
+              0.1,
+              0.137,
+              0.211,
+              0.247,
+              0.321,
+              0.431,
+              0.468,
+              0.542,
+              0.615,
+              0.726,
+              0.762
+            ],
+            [
+              0.209,
+              0.288,
+              0.524,
+              0.603,
+              0.682
+            ]
+          ],
+          "normal": [
+            [
+              0.053,
+              0.073,
+              0.093,
+              0.174,
+              0.195,
+              0.235,
+              0.255,
+              0.296,
+              0.316,
+              0.377,
+              0.446,
+              0.468,
+              0.491,
+              0.514,
+              0.537,
+              0.559,
+              0.582,
+              0.628,
+              0.65,
+              0.696,
+              0.719,
+              0.741,
+              0.787,
+              0.81,
+              0.832,
+              0.878
+            ],
+            [
+              0.076,
+              0.106,
+              0.165,
+              0.254,
+              0.284,
+              0.314,
+              0.373,
+              0.52,
+              0.543,
+              0.565,
+              0.588,
+              0.633,
+              0.677,
+              0.745,
+              0.767,
+              0.834,
+              0.857,
+              0.879
+            ],
+            [
+              0.122,
+              0.161,
+              0.2,
+              0.278,
+              0.356,
+              0.395,
+              0.434,
+              0.473,
+              0.512,
+              0.551,
+              0.59,
+              0.707,
+              0.746,
+              0.785
+            ],
+            [
+              0.075,
+              0.197,
+              0.227,
+              0.288,
+              0.319,
+              0.349,
+              0.441,
+              0.594,
+              0.624,
+              0.655,
+              0.685,
+              0.716,
+              0.808,
+              0.838,
+              0.869,
+              0.899
+            ],
+            [
+              0.094,
+              0.127,
+              0.228,
+              0.296,
+              0.329,
+              0.464,
+              0.498,
+              0.599,
+              0.632,
+              0.767,
+              0.801,
+              0.868,
+              0.902
+            ],
+            [
+              0.097,
+              0.131,
+              0.234,
+              0.268,
+              0.302,
+              0.404,
+              0.541,
+              0.575,
+              0.644,
+              0.678,
+              0.78,
+              0.815,
+              0.883
+            ],
+            [
+              0.093,
+              0.118,
+              0.218,
+              0.268,
+              0.293,
+              0.368,
+              0.393,
+              0.418,
+              0.541,
+              0.568,
+              0.594,
+              0.674,
+              0.753,
+              0.806,
+              0.833,
+              0.886,
+              0.912
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2027-01-01-02",
+      "category": "disaster",
+      "region": {
+        "country": "FR",
+        "city": "Paris",
+        "lat": 48.87,
+        "lng": 2.35
+      },
+      "headline": {
+        "en": "Storm Eric Leaves Half a Million Without Power",
+        "ko": "폭풍 '에리크'에 프랑스 수십만 가구 정전",
+        "fr": "Tempête Éric : des centaines de milliers de foyers sans courant"
+      },
+      "hook": {
+        "en": "Did France start the new year in the dark?",
+        "ko": "프랑스는 새해를 어둠 속에서 시작했을까요?",
+        "fr": "La France a-t-elle commencé l'année dans le noir ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "A big storm hit France on New Year's Day.",
+            "Many homes lost electricity.",
+            "Many trains did not run."
+          ],
+          "easy_ko": [
+            "새해 첫날 큰 폭풍이 프랑스를 덮쳤어요.",
+            "많은 집에 전기가 끊겼어요.",
+            "많은 열차가 다니지 못했어요."
+          ],
+          "normal": [
+            "Storm Eric swept into France on New Year's Day, bringing fierce winds, heavy rain and snow.",
+            "Forecasters issued weather alerts for roughly two-thirds of the country.",
+            "Gusts were expected to reach 140 kilometres an hour in parts of the northwest.",
+            "Hundreds of thousands of households were left without electricity.",
+            "Rail operators suspended or slowed services as a precaution, stranding some holidaymakers.",
+            "The transport minister urged anyone returning from the Christmas break to exercise extreme caution.",
+            "Officials also warned of possible flooding in the southwest and a heightened risk of avalanches in the mountains."
+          ],
+          "normal_ko": [
+            "새해 첫날 폭풍 '에리크'가 강풍과 폭우, 눈을 몰고 프랑스를 휩쓸었습니다.",
+            "기상 당국은 전국의 약 3분의 2에 기상 경보를 내렸습니다.",
+            "북서부 일부에는 시속 140km의 돌풍이 예보됐습니다.",
+            "수십만 가구에 전기가 끊겼습니다.",
+            "예방 차원에서 열차 운행이 중단되거나 느려져 일부 휴가객의 발이 묶였습니다.",
+            "교통장관은 연휴에서 돌아오는 사람들에게 극도로 주의하라고 당부했습니다.",
+            "당국은 남서부의 홍수 가능성과 산악 지역의 눈사태 위험도 경고했습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Une forte tempête a frappé la France le 1er janvier.",
+            "Beaucoup de maisons n'ont plus d'électricité.",
+            "Beaucoup de trains n'ont pas roulé."
+          ],
+          "normal": [
+            "La tempête Éric a balayé la France le jour de l'An, avec des vents violents, de fortes pluies et de la neige.",
+            "Les prévisionnistes ont placé environ les deux tiers du pays en vigilance.",
+            "Des rafales pouvant atteindre 140 kilomètres à l'heure étaient attendues par endroits dans le nord-ouest.",
+            "Des centaines de milliers de foyers ont été privés d'électricité.",
+            "Par précaution, la circulation des trains a été suspendue ou ralentie, laissant des vacanciers en rade.",
+            "Le ministre des Transports a appelé à la plus grande prudence ceux qui rentraient des fêtes.",
+            "Les autorités ont aussi mis en garde contre des crues dans le sud-ouest et un risque accru d'avalanches en montagne."
+          ],
+          "normal_ko": [
+            "새해 첫날 폭풍 '에리크'가 강풍과 폭우, 눈을 몰고 프랑스를 휩쓸었습니다.",
+            "기상 당국은 전국의 약 3분의 2에 기상 경보를 내렸습니다.",
+            "북서부 일부에는 시속 140km의 돌풍이 예보됐습니다.",
+            "수십만 가구에 전기가 끊겼습니다.",
+            "예방 차원에서 열차 운행이 중단되거나 느려져 일부 휴가객의 발이 묶였습니다.",
+            "교통장관은 연휴에서 돌아오는 사람들에게 극도로 주의하라고 당부했습니다.",
+            "당국은 남서부의 홍수 가능성과 산악 지역의 눈사태 위험도 경고했습니다."
+          ],
+          "normal_paras": [
+            3,
+            2,
+            2
+          ]
+        }
+      },
+      "ko_note": "프랑스·유럽은 큰 폭풍에 이름을 붙여요. 정전 가구는 오후 3시에 약 40만이었고 나중에 55만으로 보도됐어요. 계속 바뀌는 숫자예요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "sweep",
+          "pos": "verb",
+          "ko": "휩쓸다",
+          "example": "Fire swept through the forest.",
+          "example_ko": "불이 숲을 휩쓸었어요.",
+          "note_ko": "sweep-swept-swept."
+        },
+        {
+          "lang": "en",
+          "word": "fierce",
+          "pos": "adjective",
+          "ko": "사나운, 거센",
+          "example": "We walked in fierce winds.",
+          "example_ko": "거센 바람 속을 걸었어요.",
+          "note_ko": "fierce competition = 치열한 경쟁."
+        },
+        {
+          "lang": "en",
+          "word": "alert",
+          "pos": "noun",
+          "ko": "경보",
+          "example": "They issued a flood alert.",
+          "example_ko": "홍수 경보를 냈어요.",
+          "note_ko": "issue an alert."
+        },
+        {
+          "lang": "en",
+          "word": "roughly",
+          "pos": "adverb",
+          "ko": "대략",
+          "example": "It costs roughly ten dollars.",
+          "example_ko": "대략 10달러예요.",
+          "note_ko": "about과 비슷."
+        },
+        {
+          "lang": "en",
+          "word": "gust",
+          "pos": "noun",
+          "ko": "돌풍",
+          "example": "A gust blew my hat off.",
+          "example_ko": "돌풍에 모자가 날아갔어요.",
+          "note_ko": "순간적으로 센 바람."
+        },
+        {
+          "lang": "en",
+          "word": "household",
+          "pos": "noun",
+          "ko": "가구",
+          "example": "Each household got a letter.",
+          "example_ko": "집집마다 편지를 받았어요.",
+          "note_ko": "house + hold."
+        },
+        {
+          "lang": "en",
+          "word": "precaution",
+          "pos": "noun",
+          "ko": "예방 조치",
+          "example": "Take an umbrella as a precaution.",
+          "example_ko": "만약을 위해 우산을 챙기세요.",
+          "note_ko": "as a precaution."
+        },
+        {
+          "lang": "en",
+          "word": "strand",
+          "pos": "verb",
+          "ko": "발을 묶다",
+          "example": "The strike stranded many passengers.",
+          "example_ko": "파업으로 승객들의 발이 묶였어요.",
+          "note_ko": "주로 be stranded."
+        },
+        {
+          "lang": "en",
+          "word": "holidaymaker",
+          "pos": "noun",
+          "ko": "휴가객",
+          "example": "The beach was full of holidaymakers.",
+          "example_ko": "해변은 휴가객으로 가득했어요.",
+          "note_ko": "영국식 표현."
+        },
+        {
+          "lang": "en",
+          "word": "urge",
+          "pos": "verb",
+          "ko": "강력히 당부하다",
+          "example": "Police urged people to stay home.",
+          "example_ko": "경찰은 집에 있으라고 당부했어요.",
+          "note_ko": "urge + 사람 + to."
+        },
+        {
+          "lang": "en",
+          "word": "exercise caution",
+          "pos": "phrase",
+          "ko": "주의하다",
+          "example": "Drivers should exercise caution.",
+          "example_ko": "운전자는 주의해야 해요.",
+          "note_ko": "격식 있는 be careful."
+        },
+        {
+          "lang": "en",
+          "word": "heightened",
+          "pos": "adjective",
+          "ko": "높아진",
+          "example": "There is a heightened risk of fire.",
+          "example_ko": "화재 위험이 높아졌어요.",
+          "note_ko": "height = 높이."
+        },
+        {
+          "lang": "en",
+          "word": "avalanche",
+          "pos": "noun",
+          "ko": "눈사태",
+          "example": "The avalanche blocked the road.",
+          "example_ko": "눈사태가 길을 막았어요.",
+          "note_ko": "'쇄도'라는 비유로도."
+        },
+        {
+          "lang": "fr",
+          "word": "balayer",
+          "pos": "verbe",
+          "ko": "휩쓸다",
+          "example": "Le vent balaie la côte.",
+          "example_ko": "바람이 해안을 휩쓸어요.",
+          "note_ko": "'비질하다'에서."
+        },
+        {
+          "lang": "fr",
+          "word": "le jour de l'An",
+          "pos": "nom masculin",
+          "ko": "새해 첫날",
+          "example": "On déjeune ensemble le jour de l'An.",
+          "example_ko": "새해 첫날 함께 점심을 먹어요.",
+          "note_ko": "le nouvel an도."
+        },
+        {
+          "lang": "fr",
+          "word": "un prévisionniste",
+          "pos": "nom masculin",
+          "ko": "기상 예보관",
+          "example": "Le prévisionniste annonce la pluie.",
+          "example_ko": "예보관이 비를 알려요.",
+          "note_ko": "prévoir = 예측하다."
+        },
+        {
+          "lang": "fr",
+          "word": "la vigilance",
+          "pos": "nom féminin",
+          "ko": "경계(경보)",
+          "example": "Le département est en vigilance orange.",
+          "example_ko": "그 도는 주황색 경보예요.",
+          "note_ko": "색으로 단계를 나눠요."
+        },
+        {
+          "lang": "fr",
+          "word": "une rafale",
+          "pos": "nom féminin",
+          "ko": "돌풍",
+          "example": "Des rafales de vent.",
+          "example_ko": "돌풍.",
+          "note_ko": "'연발 사격'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "par endroits",
+          "pos": "locution",
+          "ko": "곳곳에",
+          "example": "Il neige par endroits.",
+          "example_ko": "곳곳에 눈이 와요.",
+          "note_ko": "endroit = 장소."
+        },
+        {
+          "lang": "fr",
+          "word": "un foyer",
+          "pos": "nom masculin",
+          "ko": "가구",
+          "example": "Mille foyers sans courant.",
+          "example_ko": "천 가구가 정전이에요.",
+          "note_ko": "'난로', '중심'도."
+        },
+        {
+          "lang": "fr",
+          "word": "priver de",
+          "pos": "verbe",
+          "ko": "~을 빼앗다",
+          "example": "La panne les prive d'eau.",
+          "example_ko": "고장으로 물이 끊겼어요.",
+          "note_ko": "être privé de."
+        },
+        {
+          "lang": "fr",
+          "word": "en rade",
+          "pos": "locution",
+          "ko": "발이 묶인",
+          "example": "Je suis resté en rade.",
+          "example_ko": "발이 묶였어요.",
+          "note_ko": "구어 표현."
+        },
+        {
+          "lang": "fr",
+          "word": "la prudence",
+          "pos": "nom féminin",
+          "ko": "주의, 신중",
+          "example": "Roulez avec prudence.",
+          "example_ko": "조심히 운전하세요.",
+          "note_ko": "prudent = 신중한."
+        },
+        {
+          "lang": "fr",
+          "word": "mettre en garde",
+          "pos": "locution",
+          "ko": "경고하다",
+          "example": "Il nous met en garde.",
+          "example_ko": "그가 우리에게 경고해요.",
+          "note_ko": "mettre en garde contre."
+        },
+        {
+          "lang": "fr",
+          "word": "une crue",
+          "pos": "nom féminin",
+          "ko": "(강의) 범람",
+          "example": "La crue de la rivière.",
+          "example_ko": "강의 범람.",
+          "note_ko": "croître(불어나다)에서."
+        },
+        {
+          "lang": "fr",
+          "word": "accru",
+          "pos": "adjectif",
+          "ko": "커진",
+          "example": "Un risque accru.",
+          "example_ko": "커진 위험.",
+          "note_ko": "accroître의 과거분사."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'gust' is…",
+          "choices": [
+            "a sudden strong wind",
+            "a kind of snow",
+            "a power cut"
+          ],
+          "answer": 0,
+          "explain_ko": "gust = 돌풍."
+        },
+        {
+          "lang": "fr",
+          "q": "« Une crue », c'est…",
+          "choices": [
+            "une rivière qui déborde",
+            "un vent fort",
+            "une panne de train"
+          ],
+          "answer": 0,
+          "explain_ko": "une crue = 범람."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (NBC News)",
+          "url": "https://www.nbcnews.com/weather/storms/storm-eric-slams-france-rcna617364",
+          "accessed": "2027-01-02"
+        },
+        {
+          "name": "Le Monde (headline only)",
+          "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+          "accessed": "2027-01-02"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2027-01-02",
+      "audio": {
+        "en": {
+          "easy": [
+            "2027-01-01/4b5bfd67b2e176e6.mp3",
+            "2027-01-01/e8162ea65280bd5c.mp3",
+            "2027-01-01/8fa7560f1d5ee9eb.mp3"
+          ],
+          "normal": [
+            "2027-01-01/f0020376022f2112.mp3",
+            "2027-01-01/7b8d7b3216c75d9a.mp3",
+            "2027-01-01/73c139a0dc100ba1.mp3",
+            "2027-01-01/3f12209558bb114f.mp3",
+            "2027-01-01/41c8ae0d045f2ba1.mp3",
+            "2027-01-01/b1fe37716fbfa89c.mp3",
+            "2027-01-01/c36851374d8f39f3.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2027-01-01/bd830dcc113bf2b7.mp3",
+            "2027-01-01/1a09ebb412630cba.mp3",
+            "2027-01-01/da0d3715482c25dd.mp3"
+          ],
+          "normal": [
+            "2027-01-01/397d91035def7995.mp3",
+            "2027-01-01/a2091a2a8c1799e1.mp3",
+            "2027-01-01/e57274ad0f1b5dc0.mp3",
+            "2027-01-01/88699f934547ec59.mp3",
+            "2027-01-01/6f1afcda986bab32.mp3",
+            "2027-01-01/32415fefafad3a14.mp3",
+            "2027-01-01/3edcddf4638d4f18.mp3"
+          ]
+        },
+        "vocab": [
+          "2027-01-01/5ad3a98d6b323007.mp3",
+          "2027-01-01/9ae8e09fdc0fcf77.mp3",
+          "2027-01-01/dc90e0e1ea505867.mp3",
+          "2027-01-01/7224086a346e64c7.mp3",
+          "2027-01-01/fad6fc7cb285e148.mp3",
+          "2027-01-01/b7addd2ff485ad63.mp3",
+          "2027-01-01/0ea924c010f38c9c.mp3",
+          "2027-01-01/c663554e0640c402.mp3",
+          "2027-01-01/68c3b908f556cc31.mp3",
+          "2027-01-01/23cf411516e37e40.mp3",
+          "2027-01-01/f5bc4b9bba691d65.mp3",
+          "2027-01-01/7471fec68c0e1643.mp3",
+          "2027-01-01/bd15b716df25974f.mp3",
+          "2027-01-01/82f02bce192803cb.mp3",
+          "2027-01-01/9839ebf9614c5d5e.mp3",
+          "2027-01-01/7d4289b53eadb615.mp3",
+          "2027-01-01/4204fcaaa982721c.mp3",
+          "2027-01-01/4ee338050a27853f.mp3",
+          "2027-01-01/20f388501291be45.mp3",
+          "2027-01-01/7ea844f6600b2b67.mp3",
+          "2027-01-01/bd0d970d996f9456.mp3",
+          "2027-01-01/7fdfd1ba4af66523.mp3",
+          "2027-01-01/a497e673fdb568c1.mp3",
+          "2027-01-01/baeefd9849396964.mp3",
+          "2027-01-01/382ae8b41ea66b30.mp3",
+          "2027-01-01/f3cc6d3766a5e74a.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.179,
+              0.265,
+              0.35,
+              0.436,
+              0.522,
+              0.608,
+              0.694,
+              0.78,
+              0.866
+            ],
+            [
+              0,
+              0.21,
+              0.314,
+              0.419
+            ],
+            [
+              0,
+              0.333,
+              0.5,
+              0.667,
+              0.833
+            ]
+          ],
+          "normal": [
+            [
+              0,
+              0.042,
+              0.125,
+              0.166,
+              0.249,
+              0.291,
+              0.332,
+              0.374,
+              0.416,
+              0.535,
+              0.557,
+              0.569,
+              0.6,
+              0.76,
+              0.84,
+              0.92
+            ],
+            [
+              0,
+              0.211,
+              0.316,
+              0.421,
+              0.526,
+              0.579,
+              0.684,
+              0.789,
+              0.842,
+              0.895
+            ],
+            [
+              0,
+              0.05,
+              0.1,
+              0.199,
+              0.249,
+              0.299,
+              0.398,
+              0.548,
+              0.597,
+              0.647,
+              0.697,
+              0.747,
+              0.796,
+              0.846
+            ],
+            [
+              0,
+              0.111,
+              0.167,
+              0.278,
+              0.333,
+              0.5,
+              0.556,
+              0.611,
+              0.722
+            ],
+            [
+              0.056,
+              0.093,
+              0.242,
+              0.317,
+              0.354,
+              0.391,
+              0.466,
+              0.503,
+              0.541,
+              0.652,
+              0.727,
+              0.764
+            ],
+            [
+              0,
+              0.04,
+              0.12,
+              0.24,
+              0.28,
+              0.36,
+              0.48,
+              0.52,
+              0.56,
+              0.64,
+              0.68,
+              0.72,
+              0.84,
+              0.92
+            ],
+            [
+              0.08,
+              0.175,
+              0.239,
+              0.271,
+              0.303,
+              0.366,
+              0.43,
+              0.462,
+              0.494,
+              0.558,
+              0.59,
+              0.621,
+              0.685,
+              0.717,
+              0.749,
+              0.845,
+              0.877,
+              0.908
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.12,
+              0.178,
+              0.237,
+              0.355,
+              0.413,
+              0.531,
+              0.589,
+              0.648,
+              0.707,
+              0.766
+            ],
+            [
+              0.146,
+              0.278,
+              0.343,
+              0.475,
+              0.54,
+              0.606
+            ],
+            [
+              0.298,
+              0.428,
+              0.493,
+              0.557,
+              0.622,
+              0.687
+            ]
+          ],
+          "normal": [
+            [
+              0.075,
+              0.102,
+              0.155,
+              0.207,
+              0.234,
+              0.286,
+              0.313,
+              0.339,
+              0.366,
+              0.392,
+              0.418,
+              0.516,
+              0.568,
+              0.594,
+              0.62,
+              0.691,
+              0.729,
+              0.767,
+              0.804,
+              0.842,
+              0.88,
+              0.918
+            ],
+            [
+              0.101,
+              0.14,
+              0.3,
+              0.34,
+              0.419,
+              0.539,
+              0.579,
+              0.619,
+              0.658,
+              0.698,
+              0.738,
+              0.778
+            ],
+            [
+              0.088,
+              0.122,
+              0.188,
+              0.255,
+              0.321,
+              0.388,
+              0.488,
+              0.521,
+              0.554,
+              0.621,
+              0.72,
+              0.754,
+              0.82,
+              0.853,
+              0.887
+            ],
+            [
+              0.121,
+              0.166,
+              0.255,
+              0.3,
+              0.39,
+              0.435,
+              0.479,
+              0.524,
+              0.614,
+              0.704
+            ],
+            [
+              0.075,
+              0.101,
+              0.266,
+              0.288,
+              0.375,
+              0.397,
+              0.419,
+              0.441,
+              0.484,
+              0.55,
+              0.572,
+              0.685,
+              0.728,
+              0.75,
+              0.816,
+              0.838
+            ],
+            [
+              0.088,
+              0.127,
+              0.205,
+              0.243,
+              0.321,
+              0.36,
+              0.476,
+              0.515,
+              0.554,
+              0.593,
+              0.632,
+              0.709,
+              0.748,
+              0.787,
+              0.865,
+              0.904
+            ],
+            [
+              0.097,
+              0.125,
+              0.233,
+              0.26,
+              0.315,
+              0.342,
+              0.369,
+              0.396,
+              0.423,
+              0.45,
+              0.477,
+              0.505,
+              0.532,
+              0.586,
+              0.613,
+              0.64,
+              0.695,
+              0.749,
+              0.83,
+              0.857
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2027-01-01-03",
+      "category": "business",
+      "region": {
+        "country": "BE",
+        "city": "Brussels",
+        "lat": 50.85,
+        "lng": 4.35
+      },
+      "headline": {
+        "en": "Europe Shuts the Door on Russian LNG",
+        "ko": "EU, 러시아산 LNG 수입 전면 중단",
+        "fr": "L'Europe ferme la porte au GNL russe"
+      },
+      "hook": {
+        "en": "Can Europe live without Russian gas?",
+        "ko": "유럽은 러시아 가스 없이 살 수 있을까요?",
+        "fr": "L'Europe peut-elle se passer du gaz russe ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The EU stopped buying Russian liquefied gas.",
+            "It wants Russia to get less money.",
+            "Some gas still comes by pipe."
+          ],
+          "easy_ko": [
+            "EU가 러시아 액화가스 수입을 멈췄어요.",
+            "러시아가 돈을 덜 벌게 하려는 거예요.",
+            "일부 가스는 아직 관으로 들어와요."
+          ],
+          "normal": [
+            "The European Union has halted imports of Russian liquefied natural gas, known as LNG, from the start of 2027.",
+            "The ban is intended to deprive the Kremlin of a lucrative source of revenue for its war in Ukraine.",
+            "Last year Russia was the bloc's second-biggest supplier of LNG, behind only the United States.",
+            "The move does not yet sever the link entirely, since pipeline gas may keep flowing until the end of the year.",
+            "Europe has already slashed its dependence on Russian fossil fuels dramatically.",
+            "They met about thirty per cent of its needs in 2021, but only around four per cent in 2026.",
+            "A few landlocked countries, including Hungary and Slovakia, still benefit from exemptions for Russian oil."
+          ],
+          "normal_ko": [
+            "유럽연합이 2027년 시작과 함께 러시아산 액화천연가스(LNG) 수입을 중단했습니다.",
+            "크렘린이 우크라이나 전쟁에 쓰는 큰 수입원을 끊으려는 조치입니다.",
+            "작년에 러시아는 미국에 이어 EU의 두 번째 LNG 공급국이었습니다.",
+            "관으로 오는 가스는 올해 말까지 들어올 수 있어, 아직 관계가 완전히 끊긴 것은 아닙니다.",
+            "유럽은 러시아 화석연료 의존을 이미 크게 줄였습니다.",
+            "2021년에는 필요량의 약 30%였지만 2026년에는 약 4%에 그쳤습니다.",
+            "헝가리와 슬로바키아 등 바다가 없는 일부 나라는 러시아산 석유에 대해 여전히 예외를 적용받습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        },
+        "fr": {
+          "easy": [
+            "L'Union européenne n'achète plus de gaz liquéfié russe.",
+            "Elle veut que la Russie gagne moins d'argent.",
+            "Du gaz arrive encore par gazoduc."
+          ],
+          "normal": [
+            "Depuis le début de 2027, l'Union européenne n'importe plus de gaz naturel liquéfié russe, ou GNL.",
+            "L'interdiction vise à priver le Kremlin d'une manne financière pour sa guerre en Ukraine.",
+            "L'an dernier, la Russie était le deuxième fournisseur de GNL du bloc, derrière les seuls États-Unis.",
+            "La mesure ne coupe pas encore tous les liens : le gaz par gazoduc peut continuer à circuler jusqu'à la fin de l'année.",
+            "L'Europe a déjà considérablement réduit sa dépendance aux énergies fossiles russes.",
+            "Elles couvraient environ trente pour cent de ses besoins en 2021, contre seulement quatre pour cent en 2026.",
+            "Quelques pays enclavés, dont la Hongrie et la Slovaquie, bénéficient toujours de dérogations pour le pétrole russe."
+          ],
+          "normal_ko": [
+            "유럽연합이 2027년 시작과 함께 러시아산 액화천연가스(LNG) 수입을 중단했습니다.",
+            "크렘린이 우크라이나 전쟁에 쓰는 큰 수입원을 끊으려는 조치입니다.",
+            "작년에 러시아는 미국에 이어 EU의 두 번째 LNG 공급국이었습니다.",
+            "관으로 오는 가스는 올해 말까지 들어올 수 있어, 아직 관계가 완전히 끊긴 것은 아닙니다.",
+            "유럽은 러시아 화석연료 의존을 이미 크게 줄였습니다.",
+            "2021년에는 필요량의 약 30%였지만 2026년에는 약 4%에 그쳤습니다.",
+            "헝가리와 슬로바키아 등 바다가 없는 일부 나라는 러시아산 석유에 대해 여전히 예외를 적용받습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        }
+      },
+      "ko_note": "LNG는 가스를 아주 차갑게 액체로 만들어 배로 실어 나르는 거예요. 가스관으로 오는 가스와는 따로예요. 수입 중단이 곧 난방비 하락을 뜻하지는 않아요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "halt",
+          "pos": "verb",
+          "ko": "중단하다",
+          "example": "They halted work.",
+          "example_ko": "그들은 작업을 중단했어요.",
+          "note_ko": "stop보다 격식."
+        },
+        {
+          "lang": "en",
+          "word": "liquefied",
+          "pos": "adjective",
+          "ko": "액화된",
+          "example": "Ships carry liquefied gas.",
+          "example_ko": "배가 액화가스를 실어요.",
+          "note_ko": "liquid = 액체."
+        },
+        {
+          "lang": "en",
+          "word": "deprive",
+          "pos": "verb",
+          "ko": "빼앗다",
+          "example": "The noise deprived me of sleep.",
+          "example_ko": "소음 때문에 잠을 못 잤어요.",
+          "note_ko": "deprive A of B."
+        },
+        {
+          "lang": "en",
+          "word": "lucrative",
+          "pos": "adjective",
+          "ko": "돈벌이가 되는",
+          "example": "It is a lucrative business.",
+          "example_ko": "돈이 되는 사업이에요.",
+          "note_ko": "profitable과 비슷."
+        },
+        {
+          "lang": "en",
+          "word": "revenue",
+          "pos": "noun",
+          "ko": "수입, 세입",
+          "example": "Tax revenue fell.",
+          "example_ko": "세수가 줄었어요.",
+          "note_ko": "회사·정부의 수입."
+        },
+        {
+          "lang": "en",
+          "word": "supplier",
+          "pos": "noun",
+          "ko": "공급자",
+          "example": "We changed our supplier.",
+          "example_ko": "공급처를 바꿨어요.",
+          "note_ko": "supply = 공급하다."
+        },
+        {
+          "lang": "en",
+          "word": "sever",
+          "pos": "verb",
+          "ko": "끊다",
+          "example": "He severed the rope.",
+          "example_ko": "그는 밧줄을 끊었어요.",
+          "note_ko": "severe(심한)와 달라요."
+        },
+        {
+          "lang": "en",
+          "word": "entirely",
+          "pos": "adverb",
+          "ko": "완전히",
+          "example": "I entirely agree.",
+          "example_ko": "완전히 동의해요.",
+          "note_ko": "entire = 전체의."
+        },
+        {
+          "lang": "en",
+          "word": "slash",
+          "pos": "verb",
+          "ko": "대폭 줄이다",
+          "example": "The shop slashed prices.",
+          "example_ko": "가게가 값을 확 내렸어요.",
+          "note_ko": "'베다'에서."
+        },
+        {
+          "lang": "en",
+          "word": "dependence",
+          "pos": "noun",
+          "ko": "의존",
+          "example": "We must reduce our dependence on oil.",
+          "example_ko": "석유 의존을 줄여야 해요.",
+          "note_ko": "depend on."
+        },
+        {
+          "lang": "en",
+          "word": "fossil fuel",
+          "pos": "noun",
+          "ko": "화석연료",
+          "example": "Coal is a fossil fuel.",
+          "example_ko": "석탄은 화석연료예요.",
+          "note_ko": "fossil = 화석."
+        },
+        {
+          "lang": "en",
+          "word": "landlocked",
+          "pos": "adjective",
+          "ko": "바다가 없는",
+          "example": "Austria is a landlocked country.",
+          "example_ko": "오스트리아는 내륙국이에요.",
+          "note_ko": "land + locked."
+        },
+        {
+          "lang": "en",
+          "word": "exemption",
+          "pos": "noun",
+          "ko": "예외, 면제",
+          "example": "Students get a tax exemption.",
+          "example_ko": "학생은 세금이 면제돼요.",
+          "note_ko": "exempt = 면제된."
+        },
+        {
+          "lang": "fr",
+          "word": "liquéfié",
+          "pos": "adjectif",
+          "ko": "액화된",
+          "example": "Du gaz liquéfié.",
+          "example_ko": "액화가스.",
+          "note_ko": "liquide = 액체."
+        },
+        {
+          "lang": "fr",
+          "word": "viser à",
+          "pos": "locution",
+          "ko": "~을 목표로 하다",
+          "example": "La loi vise à protéger.",
+          "example_ko": "그 법은 보호를 목표로 해요.",
+          "note_ko": "viser = 겨냥하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une manne",
+          "pos": "nom féminin",
+          "ko": "큰 돈줄",
+          "example": "Une manne financière.",
+          "example_ko": "거액의 수입원.",
+          "note_ko": "성경의 '만나'에서."
+        },
+        {
+          "lang": "fr",
+          "word": "un fournisseur",
+          "pos": "nom masculin",
+          "ko": "공급자",
+          "example": "Changer de fournisseur.",
+          "example_ko": "공급처를 바꾸다.",
+          "note_ko": "fournir = 공급하다."
+        },
+        {
+          "lang": "fr",
+          "word": "une mesure",
+          "pos": "nom féminin",
+          "ko": "조치",
+          "example": "Prendre une mesure.",
+          "example_ko": "조치를 취하다.",
+          "note_ko": "'치수'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "un lien",
+          "pos": "nom masculin",
+          "ko": "연결, 관계",
+          "example": "Garder le lien.",
+          "example_ko": "관계를 유지하다.",
+          "note_ko": "'링크'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "un gazoduc",
+          "pos": "nom masculin",
+          "ko": "가스관",
+          "example": "Le gazoduc traverse la mer.",
+          "example_ko": "가스관이 바다를 지나요.",
+          "note_ko": "oléoduc = 송유관."
+        },
+        {
+          "lang": "fr",
+          "word": "considérablement",
+          "pos": "adverbe",
+          "ko": "상당히",
+          "example": "Les prix ont considérablement monté.",
+          "example_ko": "값이 상당히 올랐어요.",
+          "note_ko": "considérable = 상당한."
+        },
+        {
+          "lang": "fr",
+          "word": "une dépendance",
+          "pos": "nom féminin",
+          "ko": "의존",
+          "example": "La dépendance au téléphone.",
+          "example_ko": "휴대폰 의존.",
+          "note_ko": "dépendre de."
+        },
+        {
+          "lang": "fr",
+          "word": "couvrir",
+          "pos": "verbe",
+          "ko": "(필요를) 채우다",
+          "example": "Cela couvre nos besoins.",
+          "example_ko": "그걸로 필요를 채워요.",
+          "note_ko": "'덮다'에서."
+        },
+        {
+          "lang": "fr",
+          "word": "enclavé",
+          "pos": "adjectif",
+          "ko": "내륙의",
+          "example": "Un pays enclavé.",
+          "example_ko": "내륙국.",
+          "note_ko": "une enclave = 고립 지역."
+        },
+        {
+          "lang": "fr",
+          "word": "bénéficier de",
+          "pos": "verbe",
+          "ko": "~의 혜택을 받다",
+          "example": "Il bénéficie d'une réduction.",
+          "example_ko": "그는 할인 혜택을 받아요.",
+          "note_ko": "un bénéfice = 이익."
+        },
+        {
+          "lang": "fr",
+          "word": "une dérogation",
+          "pos": "nom féminin",
+          "ko": "예외 허가",
+          "example": "Obtenir une dérogation.",
+          "example_ko": "예외 허가를 받다.",
+          "note_ko": "행정 용어."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "A 'landlocked' country has…",
+          "choices": [
+            "no coast",
+            "no land",
+            "no roads"
+          ],
+          "answer": 0,
+          "explain_ko": "landlocked = 바다가 없는."
+        },
+        {
+          "lang": "fr",
+          "q": "Une « dérogation » est…",
+          "choices": [
+            "une exception autorisée",
+            "une nouvelle taxe",
+            "un tuyau de gaz"
+          ],
+          "answer": 0,
+          "explain_ko": "une dérogation = 예외 허가."
+        }
+      ],
+      "sources": [
+        {
+          "name": "RTÉ News",
+          "url": "https://www.rte.ie/news/2027/0101/1604443-eu-russian-gas/",
+          "accessed": "2027-01-02"
+        },
+        {
+          "name": "France 24 (summary only)",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+          "accessed": "2027-01-02"
+        },
+        {
+          "name": "Le Monde (summary only)",
+          "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+          "accessed": "2027-01-02"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2027-01-02",
+      "audio": {
+        "en": {
+          "easy": [
+            "2027-01-01/aa7deaab1fc3294c.mp3",
+            "2027-01-01/ece8a9b8689bd70e.mp3",
+            "2027-01-01/f80d05bb3bf6d3d1.mp3"
+          ],
+          "normal": [
+            "2027-01-01/331bc6e0188992ea.mp3",
+            "2027-01-01/6d4cdff267cf966e.mp3",
+            "2027-01-01/02d80d296b7eb224.mp3",
+            "2027-01-01/13ce53fcefcc3aa5.mp3",
+            "2027-01-01/436f67ed02d7e589.mp3",
+            "2027-01-01/c107fb9f899a8593.mp3",
+            "2027-01-01/cb208cd3feda1750.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2027-01-01/2d80fab1898ebc0c.mp3",
+            "2027-01-01/4062a4764a0bcf14.mp3",
+            "2027-01-01/16b5175ea5cb86b6.mp3"
+          ],
+          "normal": [
+            "2027-01-01/311bea41834c6547.mp3",
+            "2027-01-01/b5db3a66200ecaf1.mp3",
+            "2027-01-01/fe2805ba281db971.mp3",
+            "2027-01-01/9a24b19dba8b3fb5.mp3",
+            "2027-01-01/0e9f4d1fd37790d7.mp3",
+            "2027-01-01/3509f4efd626c6db.mp3",
+            "2027-01-01/f6f9583941bedf27.mp3"
+          ]
+        },
+        "vocab": [
+          "2027-01-01/5bb9ed9670b80fcb.mp3",
+          "2027-01-01/59832d5dd9e4fadb.mp3",
+          "2027-01-01/aab005a7069a4f25.mp3",
+          "2027-01-01/df0030dc63bc9b7d.mp3",
+          "2027-01-01/5dbef7c0287fba6c.mp3",
+          "2027-01-01/54beb0cd7c362ded.mp3",
+          "2027-01-01/0691cad444547d65.mp3",
+          "2027-01-01/4a637110e8e61109.mp3",
+          "2027-01-01/f0b7cbc5a63d6cd7.mp3",
+          "2027-01-01/89fdbd5fcd4ca274.mp3",
+          "2027-01-01/14275e9eb48c6d7e.mp3",
+          "2027-01-01/27d36f6e97eb6d60.mp3",
+          "2027-01-01/162e0a960ec2eb00.mp3",
+          "2027-01-01/4050819aab52149f.mp3",
+          "2027-01-01/9ad2ca9a695588b8.mp3",
+          "2027-01-01/3289e09bf0736396.mp3",
+          "2027-01-01/a27d29be58ace422.mp3",
+          "2027-01-01/049f3ce573307c4b.mp3",
+          "2027-01-01/27d56f8e95940ff2.mp3",
+          "2027-01-01/58d8169f66c307cc.mp3",
+          "2027-01-01/f6117e2a88483d1e.mp3",
+          "2027-01-01/ca9855476a0eaa9c.mp3",
+          "2027-01-01/574cbae79cfcd0ad.mp3",
+          "2027-01-01/d6f5f508b4258350.mp3",
+          "2027-01-01/aa7e9cd7a37b4aa2.mp3",
+          "2027-01-01/d69b84dbdc21eb55.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0,
+              0.1,
+              0.2,
+              0.3,
+              0.4,
+              0.6,
+              0.9
+            ],
+            [
+              0,
+              0.111,
+              0.222,
+              0.444,
+              0.556,
+              0.667,
+              0.778
+            ],
+            [
+              0,
+              0.167,
+              0.333,
+              0.5,
+              0.667,
+              0.833
+            ]
+          ],
+          "normal": [
+            [
+              0.042,
+              0.068,
+              0.148,
+              0.201,
+              0.227,
+              0.254,
+              0.307,
+              0.333,
+              0.386,
+              0.465,
+              0.545,
+              0.6,
+              0.618,
+              0.636,
+              0.667,
+              0.711,
+              0.756,
+              0.8,
+              0.844
+            ],
+            [
+              0,
+              0.037,
+              0.074,
+              0.111,
+              0.185,
+              0.222,
+              0.296,
+              0.333,
+              0.407,
+              0.444,
+              0.481,
+              0.593,
+              0.63,
+              0.667,
+              0.778,
+              0.815,
+              0.852,
+              0.889,
+              0.926
+            ],
+            [
+              0.059,
+              0.098,
+              0.137,
+              0.215,
+              0.254,
+              0.293,
+              0.332,
+              0.489,
+              0.567,
+              0.606,
+              0.705,
+              0.761,
+              0.817,
+              0.845,
+              0.9
+            ],
+            [
+              0.064,
+              0.093,
+              0.122,
+              0.151,
+              0.181,
+              0.21,
+              0.268,
+              0.298,
+              0.327,
+              0.513,
+              0.54,
+              0.624,
+              0.652,
+              0.68,
+              0.708,
+              0.764,
+              0.82,
+              0.848,
+              0.876,
+              0.904,
+              0.932
+            ],
+            [
+              0.067,
+              0.147,
+              0.187,
+              0.306,
+              0.346,
+              0.386,
+              0.506,
+              0.546,
+              0.626,
+              0.706,
+              0.746
+            ],
+            [
+              0,
+              0.033,
+              0.065,
+              0.13,
+              0.195,
+              0.228,
+              0.261,
+              0.293,
+              0.326,
+              0.358,
+              0.391,
+              0.556,
+              0.592,
+              0.662,
+              0.733,
+              0.769,
+              0.804,
+              0.839,
+              0.875
+            ],
+            [
+              0.065,
+              0.098,
+              0.13,
+              0.195,
+              0.261,
+              0.359,
+              0.457,
+              0.489,
+              0.633,
+              0.662,
+              0.746,
+              0.775,
+              0.859,
+              0.887,
+              0.944
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.134,
+              0.241,
+              0.401,
+              0.507,
+              0.561,
+              0.614,
+              0.667,
+              0.828
+            ],
+            [
+              0.158,
+              0.242,
+              0.327,
+              0.411,
+              0.496,
+              0.665,
+              0.749,
+              0.834
+            ],
+            [
+              0.169,
+              0.253,
+              0.336,
+              0.502,
+              0.668,
+              0.751
+            ]
+          ],
+          "normal": [
+            [
+              0.046,
+              0.103,
+              0.131,
+              0.188,
+              0.217,
+              0.356,
+              0.409,
+              0.49,
+              0.544,
+              0.571,
+              0.597,
+              0.624,
+              0.705,
+              0.785,
+              0.834,
+              0.889
+            ],
+            [
+              0.067,
+              0.228,
+              0.268,
+              0.309,
+              0.389,
+              0.429,
+              0.51,
+              0.55,
+              0.59,
+              0.711,
+              0.751,
+              0.792,
+              0.832,
+              0.872
+            ],
+            [
+              0.052,
+              0.087,
+              0.228,
+              0.259,
+              0.319,
+              0.38,
+              0.411,
+              0.472,
+              0.563,
+              0.593,
+              0.624,
+              0.654,
+              0.742,
+              0.798,
+              0.826,
+              0.854
+            ],
+            [
+              0.064,
+              0.087,
+              0.133,
+              0.156,
+              0.179,
+              0.202,
+              0.248,
+              0.271,
+              0.294,
+              0.317,
+              0.458,
+              0.482,
+              0.506,
+              0.53,
+              0.602,
+              0.626,
+              0.699,
+              0.723,
+              0.795,
+              0.843,
+              0.867,
+              0.891,
+              0.916
+            ],
+            [
+              0.138,
+              0.204,
+              0.238,
+              0.304,
+              0.469,
+              0.535,
+              0.569,
+              0.668,
+              0.701,
+              0.8,
+              0.866
+            ],
+            [
+              0.054,
+              0.081,
+              0.136,
+              0.217,
+              0.244,
+              0.271,
+              0.298,
+              0.325,
+              0.352,
+              0.407,
+              0.434,
+              0.565,
+              0.602,
+              0.676,
+              0.714,
+              0.751,
+              0.788,
+              0.826
+            ],
+            [
+              0.065,
+              0.118,
+              0.145,
+              0.225,
+              0.252,
+              0.279,
+              0.332,
+              0.359,
+              0.386,
+              0.544,
+              0.644,
+              0.694,
+              0.719,
+              0.82,
+              0.845,
+              0.87,
+              0.92
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "2027-01-01-04",
+      "category": "war",
+      "region": {
+        "country": "IR",
+        "city": "Tehran",
+        "lat": 35.69,
+        "lng": 51.39
+      },
+      "headline": {
+        "en": "US and Israel Strike Iran Again",
+        "ko": "미국·이스라엘, 이란 다시 공습",
+        "fr": "Les États-Unis et Israël frappent de nouveau l'Iran"
+      },
+      "hook": {
+        "en": "Is the war with Iran starting again?",
+        "ko": "이란과의 전쟁이 다시 시작되는 걸까요?",
+        "fr": "La guerre avec l'Iran reprend-elle ?"
+      },
+      "summary": {
+        "en": {
+          "easy": [
+            "The US and Israel attacked Iran again.",
+            "Iran fired missiles at Israel.",
+            "Several countries closed their skies."
+          ],
+          "easy_ko": [
+            "미국과 이스라엘이 이란을 다시 공격했어요.",
+            "이란은 이스라엘에 미사일을 쐈어요.",
+            "여러 나라가 하늘길을 닫았어요."
+          ],
+          "normal": [
+            "The United States and Israel have launched a fresh wave of strikes against Iran.",
+            "Explosions were reported in Tehran and a string of other Iranian cities.",
+            "President Trump warned that Iran's energy infrastructure would be obliterated if it targeted the region's energy facilities.",
+            "Iran retaliated by firing missiles towards Israel, where blasts were heard in Jerusalem and Tel Aviv.",
+            "US media reported that Israel had tried to assassinate Iran's supreme leader, Mojtaba Khamenei.",
+            "Iranian state media said a senior adviser to the leader was among the dead.",
+            "Several neighbouring countries closed their airspace as fears of a wider conflict mounted."
+          ],
+          "normal_ko": [
+            "미국과 이스라엘이 이란에 새로운 공습을 퍼부었습니다.",
+            "테헤란을 비롯한 이란의 여러 도시에서 폭발이 보고됐습니다.",
+            "트럼프 대통령은 이란이 중동의 에너지 시설을 노리면 이란의 에너지 기반 시설이 완전히 파괴될 것이라고 경고했습니다.",
+            "이란은 이스라엘 쪽으로 미사일을 쏘며 보복했고, 예루살렘과 텔아비브에서 폭음이 들렸습니다.",
+            "미국 언론은 이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 보도했습니다.",
+            "이란 국영 매체는 최고지도자의 고위 고문이 사망자에 포함됐다고 전했습니다.",
+            "더 큰 충돌에 대한 우려가 커지면서 주변 여러 나라가 영공을 닫았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        },
+        "fr": {
+          "easy": [
+            "Les États-Unis et Israël ont de nouveau attaqué l'Iran.",
+            "L'Iran a tiré des missiles sur Israël.",
+            "Plusieurs pays ont fermé leur ciel."
+          ],
+          "normal": [
+            "Les États-Unis et Israël ont lancé une nouvelle vague de frappes contre l'Iran.",
+            "Des explosions ont été signalées à Téhéran et dans une série d'autres villes iraniennes.",
+            "Donald Trump a prévenu que les infrastructures énergétiques iraniennes seraient anéanties si Téhéran visait les installations de la région.",
+            "L'Iran a riposté en tirant des missiles vers Israël, où des détonations ont retenti à Jérusalem et Tel-Aviv.",
+            "Des médias américains affirment qu'Israël a tenté d'assassiner le guide suprême iranien, Mojtaba Khamenei.",
+            "Selon les médias d'État iraniens, un proche conseiller du guide figure parmi les morts.",
+            "Plusieurs pays voisins ont fermé leur espace aérien, alors que grandissent les craintes d'un conflit plus large."
+          ],
+          "normal_ko": [
+            "미국과 이스라엘이 이란에 새로운 공습을 퍼부었습니다.",
+            "테헤란을 비롯한 이란의 여러 도시에서 폭발이 보고됐습니다.",
+            "트럼프 대통령은 이란이 중동의 에너지 시설을 노리면 이란의 에너지 기반 시설이 완전히 파괴될 것이라고 경고했습니다.",
+            "이란은 이스라엘 쪽으로 미사일을 쏘며 보복했고, 예루살렘과 텔아비브에서 폭음이 들렸습니다.",
+            "미국 언론은 이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 보도했습니다.",
+            "이란 국영 매체는 최고지도자의 고위 고문이 사망자에 포함됐다고 전했습니다.",
+            "더 큰 충돌에 대한 우려가 커지면서 주변 여러 나라가 영공을 닫았습니다."
+          ],
+          "normal_paras": [
+            2,
+            2,
+            3
+          ]
+        }
+      },
+      "ko_note": "미국·이스라엘과 이란의 전쟁은 2026년 2월에 시작됐어요. 암살 시도 보도는 아직 확인되지 않았고, 피해 상황은 계속 바뀌고 있어요.",
+      "vocab": [
+        {
+          "lang": "en",
+          "word": "wave",
+          "pos": "noun",
+          "ko": "(공격·사건의) 물결",
+          "example": "A wave of protests followed.",
+          "example_ko": "시위가 잇따랐어요.",
+          "note_ko": "a wave of ~."
+        },
+        {
+          "lang": "en",
+          "word": "strike",
+          "pos": "noun",
+          "ko": "공습",
+          "example": "The strike hit a base.",
+          "example_ko": "공습이 기지를 때렸어요.",
+          "note_ko": "'파업'의 뜻도."
+        },
+        {
+          "lang": "en",
+          "word": "a string of",
+          "pos": "phrase",
+          "ko": "잇따른, 여러",
+          "example": "He had a string of successes.",
+          "example_ko": "그는 성공을 잇달아 거뒀어요.",
+          "note_ko": "string = 끈."
+        },
+        {
+          "lang": "en",
+          "word": "infrastructure",
+          "pos": "noun",
+          "ko": "기반 시설",
+          "example": "The storm damaged infrastructure.",
+          "example_ko": "폭풍이 기반 시설을 망가뜨렸어요.",
+          "note_ko": "도로·전기·수도 등."
+        },
+        {
+          "lang": "en",
+          "word": "obliterate",
+          "pos": "verb",
+          "ko": "흔적도 없이 없애다",
+          "example": "The bomb obliterated the building.",
+          "example_ko": "폭탄이 건물을 없애버렸어요.",
+          "note_ko": "destroy보다 강해요."
+        },
+        {
+          "lang": "en",
+          "word": "facility",
+          "pos": "noun",
+          "ko": "시설",
+          "example": "The city built a new facility.",
+          "example_ko": "시는 새 시설을 지었어요.",
+          "note_ko": "복수 facilities."
+        },
+        {
+          "lang": "en",
+          "word": "retaliate",
+          "pos": "verb",
+          "ko": "보복하다",
+          "example": "They retaliated with tariffs.",
+          "example_ko": "그들은 관세로 보복했어요.",
+          "note_ko": "retaliation = 보복."
+        },
+        {
+          "lang": "en",
+          "word": "blast",
+          "pos": "noun",
+          "ko": "폭발",
+          "example": "We heard a loud blast.",
+          "example_ko": "큰 폭발음을 들었어요.",
+          "note_ko": "'재미있는 시간'이라는 뜻도."
+        },
+        {
+          "lang": "en",
+          "word": "assassinate",
+          "pos": "verb",
+          "ko": "암살하다",
+          "example": "Someone tried to assassinate the king.",
+          "example_ko": "누군가 왕을 암살하려 했어요.",
+          "note_ko": "assassin = 암살자."
+        },
+        {
+          "lang": "en",
+          "word": "senior",
+          "pos": "adjective",
+          "ko": "고위의",
+          "example": "She is a senior official.",
+          "example_ko": "그녀는 고위 관리예요.",
+          "note_ko": "'연장자의'에서."
+        },
+        {
+          "lang": "en",
+          "word": "airspace",
+          "pos": "noun",
+          "ko": "영공",
+          "example": "The country closed its airspace.",
+          "example_ko": "그 나라는 영공을 닫았어요.",
+          "note_ko": "air + space."
+        },
+        {
+          "lang": "en",
+          "word": "conflict",
+          "pos": "noun",
+          "ko": "분쟁",
+          "example": "The conflict lasted years.",
+          "example_ko": "분쟁은 몇 년 갔어요.",
+          "note_ko": "동사로는 '상충하다'."
+        },
+        {
+          "lang": "en",
+          "word": "mount",
+          "pos": "verb",
+          "ko": "(점점) 커지다",
+          "example": "Pressure is mounting.",
+          "example_ko": "압박이 커지고 있어요.",
+          "note_ko": "'오르다'에서."
+        },
+        {
+          "lang": "fr",
+          "word": "une vague",
+          "pos": "nom féminin",
+          "ko": "물결",
+          "example": "Une vague de froid.",
+          "example_ko": "한파.",
+          "note_ko": "une vague de ~."
+        },
+        {
+          "lang": "fr",
+          "word": "une frappe",
+          "pos": "nom féminin",
+          "ko": "공습",
+          "example": "Une frappe aérienne.",
+          "example_ko": "공습.",
+          "note_ko": "frapper = 때리다."
+        },
+        {
+          "lang": "fr",
+          "word": "signaler",
+          "pos": "verbe",
+          "ko": "알리다, 보고하다",
+          "example": "Signaler un problème.",
+          "example_ko": "문제를 알리다.",
+          "note_ko": "un signal = 신호."
+        },
+        {
+          "lang": "fr",
+          "word": "prévenir",
+          "pos": "verbe",
+          "ko": "경고하다, 알리다",
+          "example": "Je t'avais prévenu.",
+          "example_ko": "내가 경고했잖아.",
+          "note_ko": "'예방하다'도."
+        },
+        {
+          "lang": "fr",
+          "word": "anéantir",
+          "pos": "verbe",
+          "ko": "전멸시키다",
+          "example": "Le feu a anéanti la forêt.",
+          "example_ko": "불이 숲을 없애버렸어요.",
+          "note_ko": "néant = 무(無)."
+        },
+        {
+          "lang": "fr",
+          "word": "une installation",
+          "pos": "nom féminin",
+          "ko": "시설",
+          "example": "Des installations sportives.",
+          "example_ko": "체육 시설.",
+          "note_ko": "'설치'의 뜻도."
+        },
+        {
+          "lang": "fr",
+          "word": "riposter",
+          "pos": "verbe",
+          "ko": "반격하다",
+          "example": "Il a riposté aussitôt.",
+          "example_ko": "그는 즉시 받아쳤어요.",
+          "note_ko": "une riposte."
+        },
+        {
+          "lang": "fr",
+          "word": "une détonation",
+          "pos": "nom féminin",
+          "ko": "폭음",
+          "example": "On a entendu une détonation.",
+          "example_ko": "폭음이 들렸어요.",
+          "note_ko": "détoner = 폭발하다."
+        },
+        {
+          "lang": "fr",
+          "word": "retentir",
+          "pos": "verbe",
+          "ko": "울려 퍼지다",
+          "example": "La sirène retentit.",
+          "example_ko": "사이렌이 울려요.",
+          "note_ko": "소리에 써요."
+        },
+        {
+          "lang": "fr",
+          "word": "le guide suprême",
+          "pos": "nom masculin",
+          "ko": "최고지도자",
+          "example": "Le guide suprême a parlé.",
+          "example_ko": "최고지도자가 말했어요.",
+          "note_ko": "이란에서 쓰는 직함."
+        },
+        {
+          "lang": "fr",
+          "word": "un conseiller",
+          "pos": "nom masculin",
+          "ko": "고문",
+          "example": "Un conseiller du président.",
+          "example_ko": "대통령 고문.",
+          "note_ko": "conseil = 조언."
+        },
+        {
+          "lang": "fr",
+          "word": "l'espace aérien",
+          "pos": "nom masculin",
+          "ko": "영공",
+          "example": "Fermer l'espace aérien.",
+          "example_ko": "영공을 닫다.",
+          "note_ko": "aérien = 공중의."
+        },
+        {
+          "lang": "fr",
+          "word": "une crainte",
+          "pos": "nom féminin",
+          "ko": "우려",
+          "example": "La crainte d'une guerre.",
+          "example_ko": "전쟁에 대한 우려.",
+          "note_ko": "craindre = 두려워하다."
+        }
+      ],
+      "quiz": [
+        {
+          "lang": "en",
+          "q": "To 'retaliate' means to…",
+          "choices": [
+            "hit back",
+            "give up",
+            "apologise"
+          ],
+          "answer": 0,
+          "explain_ko": "retaliate = 보복하다."
+        },
+        {
+          "lang": "fr",
+          "q": "« Riposter », c'est…",
+          "choices": [
+            "répondre à une attaque",
+            "s'enfuir",
+            "signer la paix"
+          ],
+          "answer": 0,
+          "explain_ko": "riposter = 반격하다."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+          "accessed": "2027-01-02"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+          "accessed": "2027-01-02"
+        },
+        {
+          "name": "NPR (summary only)",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "accessed": "2027-01-02"
+        }
+      ],
+      "ai_assisted": true,
+      "reviewed_at": "2027-01-02",
+      "audio": {
+        "en": {
+          "easy": [
+            "2027-01-01/e07ca4bdff9bbf5c.mp3",
+            "2027-01-01/1827be367f75b77b.mp3",
+            "2027-01-01/9789efda545f3a1e.mp3"
+          ],
+          "normal": [
+            "2027-01-01/e77ee3a7e0c46dcd.mp3",
+            "2027-01-01/e2729e06f84c3ead.mp3",
+            "2027-01-01/7054ca584d041946.mp3",
+            "2027-01-01/06048f1f7e60aa76.mp3",
+            "2027-01-01/7f992d6cb63f7102.mp3",
+            "2027-01-01/fa782131d64dbd62.mp3",
+            "2027-01-01/d5a3f054aaf6c9c5.mp3"
+          ]
+        },
+        "fr": {
+          "easy": [
+            "2027-01-01/c77354a1a8f21d17.mp3",
+            "2027-01-01/8b745ebf3d4ef609.mp3",
+            "2027-01-01/a361280a054342d8.mp3"
+          ],
+          "normal": [
+            "2027-01-01/cd6ecd77f6886f55.mp3",
+            "2027-01-01/36d44255c53a1737.mp3",
+            "2027-01-01/d9691a1b8b0a5068.mp3",
+            "2027-01-01/bb16436c4e7dc893.mp3",
+            "2027-01-01/3e2ca4c360c78e8a.mp3",
+            "2027-01-01/5fec9eebd445ae3e.mp3",
+            "2027-01-01/d6749ae8c34034b0.mp3"
+          ]
+        },
+        "vocab": [
+          "2027-01-01/53df4b4db15cb583.mp3",
+          "2027-01-01/ec74b9c9bbb1ff72.mp3",
+          "2027-01-01/f786611a9ee0fe73.mp3",
+          "2027-01-01/3b84a017e290a02e.mp3",
+          "2027-01-01/727e9b451e4bc8d3.mp3",
+          "2027-01-01/7755df29d235a923.mp3",
+          "2027-01-01/2e81e482c00a54f5.mp3",
+          "2027-01-01/878021c640a210a3.mp3",
+          "2027-01-01/9bea5271f7143e60.mp3",
+          "2027-01-01/2025d8ace422cc92.mp3",
+          "2027-01-01/f1f823d2de883dd5.mp3",
+          "2027-01-01/ff118c967d1d22dc.mp3",
+          "2027-01-01/c340365ecd4dd1e9.mp3",
+          "2027-01-01/809720094beb36f0.mp3",
+          "2027-01-01/daec5cdff48ffa6c.mp3",
+          "2027-01-01/cffbc3c3a24e6619.mp3",
+          "2027-01-01/31710a594f783786.mp3",
+          "2027-01-01/a27d6e11e574e78f.mp3",
+          "2027-01-01/c5e5c3d2d4d69633.mp3",
+          "2027-01-01/75f8c175da029aa5.mp3",
+          "2027-01-01/5532ed23aebbc1d2.mp3",
+          "2027-01-01/3b6a7ba54d2f12ba.mp3",
+          "2027-01-01/17286395d21d73f6.mp3",
+          "2027-01-01/e0eed883c9d59838.mp3",
+          "2027-01-01/a7594feec5250c36.mp3",
+          "2027-01-01/1019ea5248afd14e.mp3"
+        ]
+      },
+      "timing": {
+        "en": {
+          "easy": [
+            [
+              0.169,
+              0.235,
+              0.301,
+              0.368,
+              0.5,
+              0.633,
+              0.765
+            ],
+            [
+              0.193,
+              0.395,
+              0.496,
+              0.697,
+              0.798
+            ],
+            [
+              0.143,
+              0.413,
+              0.593,
+              0.682,
+              0.772
+            ]
+          ],
+          "normal": [
+            [
+              0.164,
+              0.206,
+              0.291,
+              0.334,
+              0.376,
+              0.461,
+              0.503,
+              0.546,
+              0.588,
+              0.631,
+              0.673,
+              0.716,
+              0.758,
+              0.843
+            ],
+            [
+              0.094,
+              0.211,
+              0.25,
+              0.328,
+              0.367,
+              0.445,
+              0.484,
+              0.523,
+              0.561,
+              0.6,
+              0.678,
+              0.795
+            ],
+            [
+              0,
+              0.084,
+              0.112,
+              0.14,
+              0.168,
+              0.224,
+              0.308,
+              0.421,
+              0.449,
+              0.477,
+              0.589,
+              0.617,
+              0.645,
+              0.701,
+              0.729,
+              0.785,
+              0.869
+            ],
+            [
+              0.063,
+              0.125,
+              0.219,
+              0.251,
+              0.313,
+              0.376,
+              0.439,
+              0.564,
+              0.593,
+              0.622,
+              0.651,
+              0.679,
+              0.708,
+              0.823,
+              0.852,
+              0.88
+            ],
+            [
+              0.091,
+              0.122,
+              0.184,
+              0.246,
+              0.277,
+              0.339,
+              0.371,
+              0.402,
+              0.433,
+              0.557,
+              0.619,
+              0.681,
+              0.803,
+              0.881
+            ],
+            [
+              0.095,
+              0.213,
+              0.252,
+              0.33,
+              0.369,
+              0.408,
+              0.487,
+              0.604,
+              0.643,
+              0.682,
+              0.761,
+              0.8,
+              0.878,
+              0.917
+            ],
+            [
+              0.098,
+              0.218,
+              0.338,
+              0.419,
+              0.459,
+              0.499,
+              0.579,
+              0.619,
+              0.659,
+              0.699,
+              0.739,
+              0.819,
+              0.9
+            ]
+          ]
+        },
+        "fr": {
+          "easy": [
+            [
+              0.235,
+              0.277,
+              0.449,
+              0.492,
+              0.577,
+              0.62,
+              0.663,
+              0.748,
+              0.877
+            ],
+            [
+              0.235,
+              0.347,
+              0.403,
+              0.515,
+              0.571,
+              0.683,
+              0.739
+            ],
+            [
+              0.269,
+              0.428,
+              0.508,
+              0.587,
+              0.746,
+              0.826
+            ]
+          ],
+          "normal": [
+            [
+              0.078,
+              0.121,
+              0.291,
+              0.333,
+              0.418,
+              0.461,
+              0.546,
+              0.589,
+              0.674,
+              0.759,
+              0.801,
+              0.844,
+              0.886
+            ],
+            [
+              0.072,
+              0.108,
+              0.216,
+              0.252,
+              0.325,
+              0.433,
+              0.469,
+              0.577,
+              0.613,
+              0.65,
+              0.686,
+              0.758,
+              0.794,
+              0.83
+            ],
+            [
+              0.123,
+              0.162,
+              0.181,
+              0.201,
+              0.258,
+              0.278,
+              0.297,
+              0.374,
+              0.471,
+              0.528,
+              0.567,
+              0.625,
+              0.644,
+              0.702,
+              0.741,
+              0.76,
+              0.837,
+              0.856,
+              0.876
+            ],
+            [
+              0.073,
+              0.128,
+              0.155,
+              0.237,
+              0.264,
+              0.319,
+              0.346,
+              0.401,
+              0.428,
+              0.528,
+              0.55,
+              0.573,
+              0.664,
+              0.687,
+              0.755,
+              0.778,
+              0.869,
+              0.892
+            ],
+            [
+              0.067,
+              0.094,
+              0.148,
+              0.257,
+              0.311,
+              0.365,
+              0.392,
+              0.446,
+              0.555,
+              0.582,
+              0.609,
+              0.663,
+              0.788,
+              0.867
+            ],
+            [
+              0.079,
+              0.138,
+              0.167,
+              0.225,
+              0.284,
+              0.427,
+              0.462,
+              0.498,
+              0.605,
+              0.641,
+              0.676,
+              0.748,
+              0.819,
+              0.855
+            ],
+            [
+              0.117,
+              0.179,
+              0.209,
+              0.271,
+              0.302,
+              0.364,
+              0.395,
+              0.457,
+              0.584,
+              0.64,
+              0.668,
+              0.723,
+              0.751,
+              0.779,
+              0.806,
+              0.862,
+              0.89
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "audio_base": "https://koreapapa-kim.github.io/worldnews-audio"
+}
